@@ -38,7 +38,7 @@ just ask: open an issue on this repository. We will take the material down promp
 | `reveng ge/`, `reveng age/` | Reverse engineering of the two originals: docs, disassembly, extracted data and tools. |
 | `original ge/`, `original age/` | The original game files, unmodified. |
 | `music/` | The original music, extracted and converted. |
-| `promo/` | Screenshots and drafts of announcement posts (r/retrogaming, r/godot). |
+| `promo/` | Screenshots: the original look next to the remake. |
 | `TODO.md` | Open work and items waiting to be checked in play. |
 
 Tests (developers): `cd remake && bash run_tests.sh all`.
