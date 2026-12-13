@@ -5,6 +5,17 @@ A fan remake, in Godot 4.7, of Coktel Vision's DOS games **Galactic Empire** (19
 
 To install, run and uninstall it, see **[INSTALL.md](INSTALL.md)**.
 
+**Download:** the Windows build is on the [Releases page](https://github.com/mstevana/gempire/releases).
+
+## Screenshots
+
+The original look on the left (press **F2** in game to switch), the remake on the right, from the same spot.
+
+![Advanced Galactic Empire: the city](promo/1_age_city.jpg)
+![Galactic Empire: Ether](promo/2_ge_ether_outskirts.jpg)
+![Galactic Empire: a base door on Ether](promo/3_ge_ether_base.jpg)
+![Advanced Galactic Empire: the fortress](promo/4_age_fortress.jpg)
+
 ## Copyright, abandonware and takedown
 
 The original games were published by Coktel Vision (Tomahawk label). The company passed through Sierra On-Line,
@@ -26,6 +37,7 @@ just ask: open an issue on this repository. We will take the material down promp
 | `reveng ge/`, `reveng age/` | Reverse engineering of the two originals: docs, disassembly, extracted data and tools. |
 | `original ge/`, `original age/` | The original game files, unmodified. |
 | `music/` | The original music, extracted and converted. |
+| `promo/` | Screenshots and drafts of announcement posts. |
 | `TODO.md` | Open work and items waiting to be checked in play. |
 
 Tests (developers): `cd remake && bash run_tests.sh all`.
