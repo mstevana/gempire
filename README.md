@@ -11,10 +11,11 @@ To install, run and uninstall it, see **[INSTALL.md](INSTALL.md)**.
 
 The original look on the left (press **F2** in game to switch), the remake on the right, from the same spot.
 
-![Advanced Galactic Empire: the city](promo/1_age_city.jpg)
-![Galactic Empire: Ether](promo/2_ge_ether_outskirts.jpg)
-![Galactic Empire: a base door on Ether](promo/3_ge_ether_base.jpg)
-![Advanced Galactic Empire: the fortress](promo/4_age_fortress.jpg)
+![Galactic Empire: the cockpit on Ether](promo/1_ge_cockpit.jpg)
+![Advanced Galactic Empire: the city](promo/2_age_city.jpg)
+![Galactic Empire: Ether](promo/3_ge_ether_outskirts.jpg)
+![Galactic Empire: a base door on Ether](promo/4_ge_ether_base.jpg)
+![Advanced Galactic Empire: the fortress](promo/5_age_fortress.jpg)
 
 ## Copyright, abandonware and takedown
 

@@ -4,7 +4,7 @@
 I remade Coktel Vision's Galactic Empire (1990) and Advanced Galactic Empire (1991) in Godot, free, with a key to switch back to the original look
 
 ## Images (in this order)
-1_age_city.jpg, 2_ge_ether_outskirts.jpg, 3_ge_ether_base.jpg, 4_age_fortress.jpg
+1_ge_cockpit.jpg, 2_age_city.jpg, 3_ge_ether_outskirts.jpg, 4_ge_ether_base.jpg, 5_age_fortress.jpg
 
 ## Body
 Galactic Empire and its sequel Advanced Galactic Empire were two of Coktel Vision's early 3D games: you explore alien planets and cities from a hover-pod, in flat-shaded polygons: talk to NPCs, pick up items, solve puzzles and fight your way through. I loved them as a kid and they've never been re-released, so I rebuilt both in Godot 4 as a personal preservation project.
