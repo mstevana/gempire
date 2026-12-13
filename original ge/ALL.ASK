@@ -1,0 +1,121 @@
+@G0
+Choisissez l'interface graphique :
+couleurs
+Votre choix : [ ]
+@M0
+Poss‚dez vous une souris :
+Souris compatible Microsoft
+Pas de souris ou autres cas.
+Votre choix : [ ]
+@S0
+Quel type de son d‚sirez vous :
+Pas de sons.
+Pas d'interface sonore.
+Sons Interface InterSound MDO.
+ATTENTION, pour cette option, vous devez IMPERATIVEMENT
+poss‚der l'interface InterSound MDO.
+Votre choix : [ ]
+@P0
+Votre configuration actuelle est la suivante :
+- Carte Vid‚o :
+couleurs
+- Souris compatible MicroSoft.
+- Pas de souris compatible MicroSoft.
+Confirmez-vous (O/N) ?
+@G2
+Choose the graphic interface :
+colors
+Your choice : [ ]
+@G3
+Escoge la tarjeta gr fica :
+colores
+Tu elecci¢n : [ ]
+@G1
+WOHLEN SIE DAS GRAFIK-KARTE :
+FARBEN
+IHRE WAHL   : [ ]
+@G4
+Scegliete la scheda grafica :
+colori
+La vostra scelta : [ ]
+@M2
+Do you have a mouse :
+Compatible Microsoft mouse
+No mouse, or other cases.
+Your choice : [ ]
+@M3
+Posees un rat¢n :
+Rat¢n compatible Microsoft
+Sin rat¢n u otros casos.
+Tu elecci¢n : [ ]
+@M1
+BESITZEN SIE EINE MAUS :
+MAUS KOMPATIBEL MICROSOFT
+KEIN MAUS ODER AND
+IHRE WAHL   : [ ]
+@M4
+Avete un mouse ?
+Mouse compatibile MICROSOFT
+Senza mouse o altro
+La vostra scelta : [ ]
+@S2
+What type of sound would you like :
+No Sound.
+Sounds.
+Sounds with Interface InterSound MDO .
+CAUTION  for this option you must have the InterSound
+MDO Interface.
+Your choice : [ ]
+@S3
+¨ Qu‚ tipo de sonido deseas ? :
+Sin sonido.
+Sin interface sonoro.
+Sonido con Interface InterSound MDO.
+­ATENCION! para esta opci¢n, deber s NECESARIAMENTE
+poseer el Interface InterSound MDO.
+Tu elecci¢n : [ ]
+@S1
+
+KEIN TON.
+KEINE KARTE FUR DEN TON.
+TON MIT KARTE INTERSOUND MDO.
+ACHTUNG ! ZUM DIES AN ENTSCHEIDEN, MUSSEN SIE
+UNBEDINGT EINE KARTE INTERSOUND MDO BESITZEN.
+IHRE WAHL   : [ ]
+@S4
+Che tipo (genere) di suoni vorreste avere :
+Niente suoni.
+Suoni senza InterSound MDO.
+Suoni con interfaccia InterSound MDO.
+Attenzione ! per questa opzione dovete avere
+l'interfaccia InterSound MDO.
+La vostra scelta : [ ]
+@P2
+Your present configuration is the following :
+- Video Card : 
+colors
+- Microsoft compatible Mouse.
+- No Microsoft compatible Mouse.
+Confirm (Y/N) ?
+@P1
+Your present configuration is the following :
+- Video Card : 
+colors
+- Microsoft compatible Mouse.
+- No Microsoft compatible Mouse.
+Confirm (Y/N) ?
+@P4
+La configurazione Š la seguente :
+- Scheda Video : 
+colori
+- Mouse compatible MicroSoft.
+- Senza mouse o altro.
+Conferma (S/N) ?
+@P3
+Tu disposici¢n actual es la siguiente :
+- Tarjeta gr fica : 
+colores
+- Rat¢n compatible MicroSoft.
+- Sin rat¢n compatible MicroSoft.
+¨ Convalidas (S/N) ?
+#

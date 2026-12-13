@@ -1,0 +1,37 @@
+TBR: {'version': (1, 0), 'count': 9, 'timbre_pos': 87, 'size': 591, 'consumed': 591, 'leftover': 0, 'gap_between_names_and_params': 0}
+  timbre 0 frhorn1   op0=[2, 1, 6, 5, 5, 1, 3, 10, 31, 0, 0, 0, 1] op1=[2, 1, 85, 10, 1, 1, 10, 10, 0, 0, 0, 0, 1] waves=0,0
+  timbre 1 strnlong  op0=[1, 1, 3, 11, 13, 1, 1, 3, 15, 1, 1, 0, 1] op1=[0, 1, 12, 1, 7, 1, 2, 4, 0, 0, 0, 0, 1] waves=3,1
+  timbre 2 piano1    op0=[1, 1, 3, 15, 5, 0, 1, 3, 15, 0, 0, 0, 1] op1=[0, 1, 65526, 13, 7, 0, 2, 4, 0, 0, 0, 1, 1] waves=0,0
+  timbre 3 trumpet1  op0=[0, 1, 7, 4, 0, 1, 1, 11, 28, 0, 0, 1, 1] op1=[2, 1, 0, 9, 3, 1, 2, 11, 0, 0, 1, 0, 1] waves=0,0
+  timbre 4 bdrum1    op0=[0, 0, 0, 10, 4, 0, 8, 12, 11, 0, 0, 0, 1] op1=[0, 0, 47, 13, 4, 0, 6, 15, 0, 0, 0, 0, 1] waves=0,0
+  timbre 5 rksnare1  op0=[0, 12, 65464, 12, 11, 0, 7, 4, 0, 0, 0, 0, 0] op1=[60, 0, 47, 23, 0, 0, 0, 0, 0, 60, 61, 60, 0] waves=0,0
+  timbre 6 tom1      op0=[0, 4, 0, 15, 11, 0, 7, 5, 0, 0, 0, 0, 0] op1=[0, 0, 47, 13, 4, 0, 6, 15, 0, 0, 0, 0, 0] waves=0,0
+  timbre 7 cymbal1   op0=[0, 1, 0, 15, 11, 0, 5, 5, 0, 0, 0, 0, 0] op1=[0, 0, 47, 13, 4, 0, 6, 15, 0, 0, 0, 0, 0] waves=0,0
+  timbre 8 hihat1    op0=[0, 1, 0, 15, 11, 0, 7, 5, 0, 0, 0, 0, 0] op1=[0, 46, 4, 17, 0, 0, 0, 0, 0, 46, 23, 60, 0] waves=0,0
+MDY header: {'version': (1, 0), 'song_id': 0, 'name': '', 'ticks_per_beat': 240, 'beats_per_measure': 4, 'length_ticks': 87360, 'data_size': 17810, 'num_commands': 4575, 'unused1': '0000000000000000', 'sound_mode': 1, 'pitch_bend_range': 1, 'base_tempo': 90, 'unused2': '0000000000000000'}
+MDY parse: {'file_size': 17880, 'header_size': 70, 'data_size': 17810, 'consumed_data': 17810, 'leftover_in_data': 0, 'leftover_after_data': 0, 'end_marker': True, 'commands': 4574, 'end_tick': 87361, 'warnings': []}
+event kinds: {'prog': 15, 'bend': 9, 'vol': 10, 'tempo': 2, 'on': 2269, 'off': 2269, 'end': 1}
+  voice  0:  196 notes, range 48..60, programs [(1, 'frhorn1'), (30721, 'strnlong'), (61441, 'frhorn1')]
+  voice  1:  188 notes, range 53..68, programs [(1, 'frhorn1'), (30721, 'strnlong'), (61441, 'frhorn1')]
+  voice  2:  188 notes, range 56..67, programs [(1, 'frhorn1'), (30721, 'strnlong'), (61441, 'frhorn1')]
+  voice  3:  406 notes, range 24..39, programs [(1, 'piano1')]
+  voice  4:  218 notes, range 49..66, programs [(1, 'trumpet1')]
+  voice  6:  262 notes, range 40..50, programs [(1, 'bdrum1')]
+  voice  7:  165 notes, range 71..71, programs [(1, 'rksnare1')]
+  voice  9:   18 notes, range 73..74, programs [(1, 'cymbal1')]
+  voice 10:  628 notes, range 72..72, programs [(1, 'hihat1')]
+tempo events: [(1, (1, 0)), (61441, (1, 64))]
+tempo log (tick, tempo, ticks/s): [(0, 90, 360.0428485214243), (1, 90, 360.0428485214243), (61441, 135, 540.1457673155273)]
+song length: 218.636 s (87361 ticks), 8278 OPL writes
+MUS (speaker bank): {'size': 6482, 'consumed': 6482, 'leftover': 0, 'tail': ''}, 9 effects
+  fx id   0 (ETOU    ) hdr 000103:   2 records, 0.144 s, 22..883 Hz
+  fx id   1 (SIFFLE2 ) hdr 000105:  60 records, 0.607 s, 30..929 Hz
+  fx id   2 (MORTH   ) hdr 000203:  97 records, 1.158 s, 39..801 Hz
+  fx id   3 (ATAK3   ) hdr 000103:  87 records, 0.644 s, 117..1105 Hz
+  fx id   4 (ATAK1   ) hdr 00010c: 143 records, 0.675 s, 111..3541 Hz
+  fx id   5 (BEBE    ) hdr 00010d:  96 records, 0.642 s, 20..4017 Hz
+  fx id   6 (EXPLO   ) hdr 000405: 376 records, 2.544 s, 19..786 Hz
+  fx id   7 (CHOC1   ) hdr 000104: 180 records, 0.477 s, 19..620 Hz
+  fx id   8 (DRING   ) hdr 00010c:  30 records, 0.315 s, 20..1417 Hz
+WAV: raw peak 5931 (OPL units), gain 0.00015, 9774156 samples @44.1k (221.64 s)
+per-voice RMS (OPL units, 0-5 melodic, 6 BD, 7 SD, 8 TOM, 9 CYM, 10 HH): 373, 359, 354, 549, 30, 0, 329, 94, 1, 12, 55
