@@ -1,14 +1,31 @@
 # gempire
 
-A personal Godot 4.7 remake of Coktel Vision's DOS games **Galactic Empire** (1990) and **Advanced Galactic Empire**,
-both playable from one app.
+A fan remake, in Godot 4.7, of Coktel Vision's DOS games **Galactic Empire** (1990) and
+**A.G.E. – Advanced Galactic Empire** (1991), both playable from one app. It is a non-commercial preservation project.
+
+To install, run and uninstall it, see **[INSTALL.md](INSTALL.md)**.
+
+## Copyright, abandonware and takedown
+
+The original games were published by Coktel Vision (Tomahawk label). The company passed through Sierra On-Line,
+Vivendi and Mindscape, and Mindscape closed in 2011. We researched who holds the rights to these two games today
+and could not trace the current copyright holder: no publisher has re-released or sold them since, and no public
+record says where their rights went.
+
+We therefore treat the original software as **abandonware**. This repository is an attempt to preserve the games,
+and what we have learned about how they work, for future generations. It is not sold and earns nothing.
+
+**Takedown:** if you hold the copyright to these games or to any material in this repository and want it removed,
+just ask: open an issue on this repository. We will take the material down promptly, with no discussion needed.
+
+## What is here
 
 | Folder | What it holds |
 |---|---|
-| `remake/` | The Godot project (open `remake/project.godot`). Read `remake/README.md` first: structure, decisions, tools, tests. |
+| `remake/` | The Godot project (open `remake/project.godot`). Developers: read `remake/README.md` first (structure, decisions, tools, tests). |
 | `reveng ge/`, `reveng age/` | Reverse engineering of the two originals: docs, disassembly, extracted data and tools. |
-| `original ge/`, `original age/` | The original game files (never modified). |
+| `original ge/`, `original age/` | The original game files, unmodified. |
 | `music/` | The original music, extracted and converted. |
 | `TODO.md` | Open work and items waiting to be checked in play. |
 
-Tests: `cd remake && bash run_tests.sh all`.
+Tests (developers): `cd remake && bash run_tests.sh all`.
