@@ -6,6 +6,7 @@ config_version=5
 config/name="Galactic Empire Remake"
 config/description="Personal remake of Coktel Vision's Galactic Empire (1990)."
 run/main_scene="res://scenes/game_select.tscn"
+config/icon="res://icon.png"
 config/features=PackedStringArray("4.7", "Forward Plus")
 
 [autoload]

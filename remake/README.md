@@ -3152,6 +3152,12 @@ Check: `tests/test_age_play.tscn -- --game=age` (90+ checks; the missile node: s
   `tests/*`, `tools/*`, `build/*`, `stdout.txt` / `stderr.txt` (2026-12-13; nothing outside tests/ loads a tests/
   file). The pck holds data/, games/, cockpit/, art/ (prebuilt .scn / .res), scenes/, scripts (compiled), shaders,
   textures and the imported textures / sounds in `.godot/imported/`.
+- **App icon** (2026-12-13, user request "an icon that looks like a FORMEC"): the FORMEC01 Warhound (soldier
+  livery) rendered by `tools/icon_render.tscn` (transparent background, front three-quarter view, hover glow
+  hidden), then `tools/make_icon.py <png>` puts it on a dark starry rounded badge with an amber hover glow and writes
+  `icon.png` (256 px, `config/icon`) and `icon.ico` (16..256 px, the preset's `application/icon`, embedded in the exe).
+  Command: `./godot_bg.sh --path . --resolution 1024x1024 res://tools/icon_render.tscn -- --out=<png> --dist=5.0
+  --yaw=40 --pitch=22`.
 - **Package:** zip the two files in a folder `gempire-windows-x64/` as `gempire-windows-x64-<date>.zip` (~97 MB),
   outside the repo, for a GitHub release; players follow `../INSTALL.md` "Quick start".
 - **Smoke check** (the exported exe through `./godot_bg.sh`, `GODOT_GUI=<exe>`): `-- --sandbox --screenshot=...`
