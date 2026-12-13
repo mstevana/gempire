@@ -6,23 +6,69 @@ This is a fan remake of two DOS games by Coktel Vision, **Galactic Empire** (199
 **Advanced Galactic Empire** (1991). Both games are in one app, and you pick one when it starts. The remake is
 built with the free **Godot** game engine, version **4.7**.
 
-You do **not** need DOSBox or the original DOS games. Everything the remake needs is in the project folder.
+You do **not** need DOSBox or the original DOS games. Everything the remake needs is in the download.
 (The repository also has the original files and reverse-engineering notes, but only for reference.)
 
-At the moment there is **no ready-to-run download** (no `.exe` to double-click). To play, you need two
-things: the free Godot program and the project files. This guide covers both, step by step. A
-ready-to-run Windows build is planned. The project already has an export preset for it, but no build has
-been published yet.
+There are two ways to play:
+
+- **Quick start (Windows):** download the ready-to-run build, unzip it, double-click `GalacticEmpire.exe`.
+  Nothing else to install, no Godot needed. See "Quick start" right below.
+- **From the source (Windows, macOS, Linux):** download the project files and the free Godot program, and run
+  the project in Godot. Sections 1 to 5 cover this step by step. Use it on macOS or Linux, or to play the
+  newest version of the project before a new build is published.
+
+---
+
+## Quick start (prebuilt Windows download)
+
+**You need:** Windows 10 or 11, 64-bit, and a graphics card with **Vulkan** support (see section 1). About
+**100 MB** for the download and **200 MB** for the unpacked game. The game later stores up to about
+**200 MB** of caches in your user profile (section 7).
+
+1. Open the **Releases** page of the project: **https://github.com/mstevana/gempire/releases**
+2. Under the newest release, in **Assets**, download `gempire-windows-x64-<date>.zip` (about 100 MB).
+3. Right-click the ZIP and choose **Extract All...**, for example into `C:\Games`. You get the folder
+   `C:\Games\gempire-windows-x64\` with two files, `GalacticEmpire.exe` and `GalacticEmpire.pck`. Keep them
+   together: the `.pck` file holds the game data.
+4. Double-click **`GalacticEmpire.exe`**. The game select screen opens. The controls are in section 6.
+5. **Windows SmartScreen:** the first time, Windows may show "Windows protected your PC", because the program
+   is not signed by a publisher. Click **More info**, then **Run anyway**. Only do this for a ZIP you
+   downloaded from the project's own Releases page.
+
+The first start, and the first visit to some places, can pause for a few seconds while the graphics card
+compiles its shaders and the game builds its city cache. This happens only once.
+
+**Shortcut with options:** right-click `GalacticEmpire.exe` → **Show more options** → **Create shortcut**, then
+open the shortcut's **Properties** and add the options at the end of **Target**, after ` -- `, for example:
+
+```
+"C:\Games\gempire-windows-x64\GalacticEmpire.exe" -- --game=age --skip-intro
+```
+
+The options are the same as in section 5 (`--game=ge|age`, `--skip-intro`, `--hud=...`).
+
+**Update:** download the new ZIP and replace the folder. Saves and settings are stored elsewhere (section 7)
+and are kept.
+
+**Uninstall:** delete the `gempire-windows-x64` folder (and the ZIP), then the saves, settings and caches
+folder `%APPDATA%\Godot\app_userdata\Galactic Empire Remake\` (section 7; copy the `ge` and `age` folders first
+if you want to keep your saved games). Nothing is installed in Windows and nothing is added to the Start menu.
+
+**Problems?** The game writes a log to `%APPDATA%\Godot\app_userdata\Galactic Empire Remake\logs\godot.log`.
+Section 10 lists the usual fixes (graphics driver, settings).
 
 ---
 
 ## 1. What you need
 
+Sections 1 to 5 are for playing from the source with Godot. For the prebuilt Windows download, see
+"Quick start" above (the graphics card note below applies to it too).
+
 | | |
 |---|---|
 | **Operating system** | Windows 10 or 11, 64-bit (the main target). macOS and Linux should work but have not been tested (see sections 8 and 9). |
 | **Graphics card** | Must support **Vulkan**. Most cards from 2016 or later do (NVIDIA GTX 600 series or newer, AMD Radeon HD 7000 / RX series or newer, Intel HD 500 series or newer integrated graphics). Update your graphics driver first. The game has been tested on an AMD Radeon RX 6800 XT. A mid-range card is recommended, because the 3D city in Advanced Galactic Empire is detailed. Exact minimum: (to check). |
-| **Disk space** | About **3.5 GB free during setup**: the download is about 1.5 GB (to check: the exact ZIP size), and the unpacked folder is about 1.6 GB. After setup you can delete the ZIP. Godot itself takes about 150 MB. On first start the project builds about 0.1 to 0.5 GB of import data (to check), and the game later saves about 75 MB of cache (to check). |
+| **Disk space** | About **3.5 GB free during setup**: the download is about 1.5 GB (to check: the exact ZIP size), and the unpacked folder is about 1.6 GB. After setup you can delete the ZIP. Godot itself takes about 150 MB. On first start the project builds about 0.1 to 0.5 GB of import data (to check), and the game later saves about 75 MB of city cache and about 100 MB of shader cache. |
 | **Internet** | Only for the downloads. The game runs offline. |
 | **Input** | Keyboard and mouse. A gamepad also works. |
 
@@ -206,11 +252,15 @@ Inside it:
 | `controls.cfg` | your key and gamepad bindings |
 | `ge\` | Galactic Empire: `save_01.json` ... (save slots), `autosave_N.json`, the game's own `settings.cfg` (language etc.) |
 | `age\` | Advanced Galactic Empire: the same for the second game |
-| `cache\` | rebuildable data, for example `cache\age_city\`, the pre-built rust-glow city (about 75 MB, to check). Deleting it is safe: the game rebuilds it (the first city load is then slower). |
+| `cache\` | rebuildable data, for example `cache\age_city\`, the pre-built rust-glow city (about 75 MB). Deleting it is safe: the game rebuilds it (the first city load is then slower). |
+| `shader_cache\`, `vulkan\` | compiled shaders for your graphics card (about 100 MB together). Safe to delete: they are rebuilt (the first minutes then stutter again). |
+| `logs\` | `godot.log`, the log of the last run (useful when reporting a problem) |
 
 **To back up your saves,** copy the `ge` and `age` folders.
 
-Godot also keeps its shader cache and editor settings in `%APPDATA%\Godot\` (outside the game folder).
+The prebuilt game (Quick start) and a run from the source with Godot use this same folder, so they share saves
+and settings. The Godot editor also keeps its own settings and project list in `%APPDATA%\Godot\` (outside the
+game folder); the prebuilt game does not use them.
 
 ---
 
@@ -316,9 +366,10 @@ To remove everything, delete these three folders:
    other things.
 3. **Saves, settings and caches:** `%APPDATA%\Godot\app_userdata\Galactic Empire Remake\`. Press **Win + R**,
    paste the path, and press Enter. This **deletes your saved games** (the `ge` and `age` folders), so copy them
-   first if you want to keep them. It also deletes the city cache (about 75 MB, to check).
+   first if you want to keep them. It also deletes the city cache (about 75 MB) and the shader cache.
    - If you don't use Godot for anything else, you can delete the whole `%APPDATA%\Godot\` folder (Godot's own
-     editor settings, project list and shader cache), and `%LOCALAPPDATA%\Godot\` if it exists (to check).
+     editor settings, project list and shader cache), and `%LOCALAPPDATA%\Godot\` (the Godot editor keeps a documentation cache there; the prebuilt game does
+     not create it).
 
 Any shortcut you created can simply be deleted.
 

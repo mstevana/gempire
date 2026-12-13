@@ -9,3 +9,5 @@ stderr.txt
 # Python caches
 __pycache__/
 *.pyc
+# Exported builds (remake/export_presets.cfg -> build/windows/); packaged ZIPs go outside the repo
+remake/build/

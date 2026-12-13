@@ -3136,7 +3136,36 @@ Check: `tests/test_age_play.tscn -- --game=age` (90+ checks; the missile node: s
 - **Export:** `export_presets.cfg` (Windows Desktop, `build/windows/`): include filter for the files the loaders read
   with FileAccess (`*.json, *.3D, *.3DB, *.idx, *.IMD, *.txt, *.RXY, *.CMP, *.LET, *.ASK`, both cases), excludes
   py / md / dot, the screenshots and the shot / perf tools; `test_game` checks every non-imported data file under
-  data/, games/, cockpit/ matches. Not exported yet (export templates not checked).
+  data/, games/, cockpit/ matches. First exported 2026-12-13 (see "Build (Windows export)" below).
+
+### Build (Windows export) (2026-12-13)
+- **Templates:** the official Godot 4.7.2 export templates (`Godot_v4.7.2-stable_export_templates.tpz` from the
+  godotengine/godot-builds GitHub release 4.7.2-stable, checked against its `SHA512-SUMS.txt`), unzipped so the
+  `templates/` contents are in `%APPDATA%\Godot\export_templates\4.7.2.stable\` (`version.txt` = `4.7.2.stable`).
+- **Export** (from the repo root; a fresh clone first needs `--headless --path remake --import`):
+  `"$GODOT" --headless --path remake --export-release "Windows Desktop" "$(pwd -W)/remake/build/windows/GalacticEmpire.exe"`
+  (GUI exe, ~40 s). Output: `GalacticEmpire.exe` (release template, ~104 MB) + `GalacticEmpire.pck` (~81 MB), a
+  separate pck (`binary_format/embed_pck=false`: a plain exe is friendlier to SmartScreen / antivirus scans) and no
+  console wrapper (only made for debug exports). `remake/build/` is git-ignored and in the preset's exclude filter;
+  put a `.gdignore` in it so the editor does not scan it.
+- **Preset filters:** `export_filter=all_resources` + the include filter above; the exclude filter also drops
+  `tests/*`, `tools/*`, `build/*`, `stdout.txt` / `stderr.txt` (2026-12-13; nothing outside tests/ loads a tests/
+  file). The pck holds data/, games/, cockpit/, art/ (prebuilt .scn / .res), scenes/, scripts (compiled), shaders,
+  textures and the imported textures / sounds in `.godot/imported/`.
+- **Package:** zip the two files in a folder `gempire-windows-x64/` as `gempire-windows-x64-<date>.zip` (~97 MB),
+  outside the repo, for a GitHub release; players follow `../INSTALL.md` "Quick start".
+- **Smoke check** (the exported exe through `./godot_bg.sh`, `GODOT_GUI=<exe>`): `-- --sandbox --screenshot=...`
+  (selector), `-- --world=1|4 [--hud=classic]`, `-- --game=age --world=M1_00|M2_00 [--hud=classic]`,
+  `-- --game=age --world=M6_00` (2D room), `-- --game=ge|age` (intros), each with `--screenshot=`. 2026-12-13: all
+  rendered as from the source, no errors beyond the usual "ObjectDB instances leaked" / "resources still in use"
+  exit messages (the source run prints the same). Release builds refuse a scene path on the command line
+  (`res://tests/...`, `age_room.tscn`), so the test suites and tools run from the source only.
+- **Notes:** user data is `%APPDATA%\Godot\app_userdata\Galactic Empire Remake\` (no custom user dir), shared with
+  source runs; the exported game also logs to `logs/godot.log` there. The AGE city cache key differs between the
+  export and a source run, so a PC that runs both keeps one `cache/age_city/M1_00_*.scn` (~72 MB) of each.
+  `SpriteBillboard._image`'s fallback (`Image.load_from_file` on the source PNG) only serves headless runs, which
+  the export does not ship PNGs for; windowed exports use the imported textures. No app icon is set yet
+  (`application/icon`), so the exe shows Godot's.
 - **Missile camera, resolved 2026-10-04:** the "accumulating roll" and "north at the first launch" of the first
   port came from a misread copy direction (0:1885 is memcpy(dst, src, n)); DOSBox and the re-read asm agree on a
   bank equal to the steering word and a launch along the player's heading ("Missile camera" above).
