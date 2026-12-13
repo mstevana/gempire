@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/disver1_hull.res" id="1_5e5re"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_art.gd" id="2_h64vi"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/disver1.res" id="3_511dj"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/disver1_fine.res" id="4_a5wwt"]
+
+[node name="DISVER1" type="MeshInstance3D" unique_id=674740993]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_5e5re")
+script = ExtResource("2_h64vi")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1561529400]
+visibility_range_end = 260.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_511dj")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1443528011]
+cast_shadow = 0
+visibility_range_end = 45.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_a5wwt")

@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tente_hull.res" id="1_f78qk"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_2yr00"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tente.res" id="3_p37y4"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tente_fine.res" id="4_7qdcy"]
+
+[node name="TENTE" type="MeshInstance3D" unique_id=284433954]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_f78qk")
+script = ExtResource("2_2yr00")
+metadata/art_replacement = true
+metadata/model = "TENTE"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1122857000]
+visibility_range_end = 250.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_p37y4")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1263753364]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_7qdcy")

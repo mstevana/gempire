@@ -1,0 +1,10284 @@
+{
+ "game": "age",
+ "format": "age-sprites-1",
+ "rule": "draw the first slot k (0..7) with frame >= 0 and max_depth > view depth (2B22:06E1); no scaling at run time; colour 0 transparent; frame rects are <sheet>.RXY entries {left,right,top,bottom}",
+ "bands": {
+  "note": "creature/NPC images are not in the base sheet: the level scripts copy a 66-row 1H*/1B* sheet into one of two bands of the sheet surface with PICTURE (op 0x3B, 1631:275E -> world+0x5E). The frames of a model in a band show whatever sheet the script loaded last; band_sheet is the one named like the model (the PNGs are composed with it).",
+  "rows": {
+   "1MOND": {
+    "H": 69,
+    "B": 135,
+    "height": 66
+   },
+   "1MOND1": {
+    "H": 69,
+    "B": 135,
+    "height": 66
+   },
+   "1MOND2": {
+    "H": 68,
+    "B": 134,
+    "height": 66
+   }
+  }
+ },
+ "sheets": {
+  "1MOND": {
+   "palette": "JOUR_2.CLT",
+   "rects_lrtb": [
+    [
+     260,
+     283,
+     105,
+     126
+    ],
+    [
+     260,
+     299,
+     68,
+     104
+    ],
+    [
+     216,
+     259,
+     68,
+     114
+    ],
+    [
+     168,
+     215,
+     68,
+     123
+    ],
+    [
+     112,
+     167,
+     68,
+     133
+    ],
+    [
+     24,
+     31,
+     56,
+     67
+    ],
+    [
+     40,
+     47,
+     56,
+     67
+    ],
+    [
+     32,
+     39,
+     56,
+     67
+    ],
+    [
+     8,
+     15,
+     56,
+     67
+    ],
+    [
+     0,
+     7,
+     56,
+     67
+    ],
+    [
+     16,
+     23,
+     56,
+     67
+    ],
+    [
+     56,
+     111,
+     68,
+     133
+    ],
+    [
+     0,
+     55,
+     68,
+     133
+    ],
+    [
+     260,
+     283,
+     171,
+     192
+    ],
+    [
+     260,
+     299,
+     134,
+     170
+    ],
+    [
+     216,
+     259,
+     134,
+     180
+    ],
+    [
+     168,
+     215,
+     134,
+     189
+    ],
+    [
+     112,
+     167,
+     134,
+     199
+    ],
+    [
+     56,
+     111,
+     134,
+     199
+    ],
+    [
+     0,
+     55,
+     134,
+     199
+    ],
+    [
+     276,
+     287,
+     51,
+     56
+    ],
+    [
+     260,
+     271,
+     51,
+     59
+    ],
+    [
+     244,
+     255,
+     49,
+     60
+    ],
+    [
+     172,
+     187,
+     0,
+     17
+    ],
+    [
+     156,
+     171,
+     0,
+     20
+    ],
+    [
+     136,
+     155,
+     0,
+     26
+    ],
+    [
+     260,
+     283,
+     39,
+     40
+    ],
+    [
+     236,
+     259,
+     39,
+     41
+    ],
+    [
+     236,
+     259,
+     33,
+     38
+    ],
+    [
+     260,
+     283,
+     33,
+     38
+    ],
+    [
+     252,
+     275,
+     12,
+     21
+    ],
+    [
+     252,
+     275,
+     22,
+     31
+    ],
+    [
+     252,
+     275,
+     0,
+     11
+    ],
+    [
+     204,
+     235,
+     41,
+     43
+    ],
+    [
+     204,
+     235,
+     34,
+     40
+    ],
+    [
+     172,
+     203,
+     34,
+     40
+    ],
+    [
+     276,
+     307,
+     23,
+     32
+    ],
+    [
+     276,
+     307,
+     0,
+     10
+    ],
+    [
+     276,
+     307,
+     11,
+     22
+    ],
+    [
+     112,
+     135,
+     0,
+     31
+    ],
+    [
+     88,
+     111,
+     0,
+     38
+    ],
+    [
+     60,
+     87,
+     0,
+     41
+    ],
+    [
+     32,
+     59,
+     0,
+     46
+    ],
+    [
+     0,
+     31,
+     0,
+     53
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     172,
+     179,
+     41,
+     49
+    ],
+    [
+     188,
+     195,
+     41,
+     49
+    ],
+    [
+     180,
+     187,
+     41,
+     49
+    ],
+    [
+     308,
+     315,
+     27,
+     35
+    ],
+    [
+     308,
+     315,
+     18,
+     26
+    ],
+    [
+     308,
+     315,
+     9,
+     17
+    ],
+    [
+     308,
+     315,
+     0,
+     8
+    ],
+    [
+     300,
+     307,
+     33,
+     41
+    ],
+    [
+     292,
+     299,
+     33,
+     41
+    ],
+    [
+     284,
+     291,
+     33,
+     41
+    ]
+   ],
+   "rxy_count_field": 54,
+   "png": "sheets/1MOND.png"
+  },
+  "1MOND1": {
+   "palette": "JOUR_1.CLT",
+   "rects_lrtb": [
+    [
+     304,
+     307,
+     57,
+     61
+    ],
+    [
+     104,
+     107,
+     63,
+     66
+    ],
+    [
+     240,
+     243,
+     55,
+     60
+    ],
+    [
+     24,
+     31,
+     52,
+     59
+    ],
+    [
+     16,
+     23,
+     52,
+     59
+    ],
+    [
+     0,
+     7,
+     52,
+     59
+    ],
+    [
+     8,
+     15,
+     52,
+     59
+    ],
+    [
+     260,
+     283,
+     105,
+     126
+    ],
+    [
+     260,
+     299,
+     68,
+     104
+    ],
+    [
+     216,
+     259,
+     68,
+     114
+    ],
+    [
+     168,
+     215,
+     68,
+     123
+    ],
+    [
+     112,
+     167,
+     68,
+     133
+    ],
+    [
+     56,
+     111,
+     68,
+     133
+    ],
+    [
+     0,
+     55,
+     68,
+     133
+    ],
+    [
+     56,
+     111,
+     134,
+     199
+    ],
+    [
+     0,
+     55,
+     134,
+     199
+    ],
+    [
+     112,
+     167,
+     134,
+     199
+    ],
+    [
+     168,
+     215,
+     134,
+     189
+    ],
+    [
+     216,
+     259,
+     134,
+     180
+    ],
+    [
+     76,
+     91,
+     63,
+     67
+    ],
+    [
+     36,
+     51,
+     60,
+     65
+    ],
+    [
+     0,
+     19,
+     60,
+     67
+    ],
+    [
+     188,
+     207,
+     59,
+     67
+    ],
+    [
+     208,
+     231,
+     59,
+     67
+    ],
+    [
+     212,
+     239,
+     45,
+     55
+    ],
+    [
+     132,
+     163,
+     43,
+     55
+    ],
+    [
+     68,
+     99,
+     49,
+     62
+    ],
+    [
+     260,
+     299,
+     134,
+     170
+    ],
+    [
+     100,
+     131,
+     49,
+     62
+    ],
+    [
+     260,
+     283,
+     171,
+     192
+    ],
+    [
+     288,
+     299,
+     53,
+     58
+    ],
+    [
+     272,
+     283,
+     53,
+     61
+    ],
+    [
+     252,
+     271,
+     51,
+     62
+    ],
+    [
+     308,
+     319,
+     32,
+     39
+    ],
+    [
+     148,
+     163,
+     56,
+     67
+    ],
+    [
+     208,
+     231,
+     28,
+     44
+    ],
+    [
+     176,
+     207,
+     0,
+     26
+    ],
+    [
+     140,
+     175,
+     0,
+     32
+    ],
+    [
+     100,
+     139,
+     0,
+     39
+    ],
+    [
+     52,
+     99,
+     0,
+     47
+    ],
+    [
+     0,
+     51,
+     0,
+     48
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     240,
+     247,
+     39,
+     42
+    ],
+    [
+     20,
+     35,
+     60,
+     67
+    ],
+    [
+     132,
+     147,
+     56,
+     65
+    ],
+    [
+     188,
+     211,
+     45,
+     58
+    ],
+    [
+     176,
+     207,
+     28,
+     44
+    ],
+    [
+     248,
+     279,
+     23,
+     41
+    ],
+    [
+     248,
+     279,
+     0,
+     22
+    ],
+    [
+     232,
+     239,
+     39,
+     43
+    ],
+    [
+     176,
+     183,
+     60,
+     66
+    ],
+    [
+     308,
+     319,
+     23,
+     31
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     52,
+     63,
+     63,
+     67
+    ],
+    [
+     164,
+     175,
+     60,
+     67
+    ],
+    [
+     232,
+     247,
+     28,
+     38
+    ],
+    [
+     164,
+     187,
+     45,
+     59
+    ],
+    [
+     280,
+     307,
+     23,
+     42
+    ],
+    [
+     280,
+     315,
+     0,
+     22
+    ],
+    [
+     208,
+     247,
+     0,
+     27
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     64,
+     75,
+     63,
+     66
+    ],
+    [
+     52,
+     63,
+     60,
+     62
+    ]
+   ],
+   "rxy_count_field": 60,
+   "png": "sheets/1MOND1.png"
+  },
+  "1MOND2": {
+   "palette": "JOUR_4.CLT",
+   "rects_lrtb": [
+    [
+     68,
+     95,
+     56,
+     67
+    ],
+    [
+     96,
+     123,
+     56,
+     66
+    ],
+    [
+     248,
+     275,
+     33,
+     42
+    ],
+    [
+     20,
+     47,
+     60,
+     67
+    ],
+    [
+     48,
+     63,
+     60,
+     66
+    ],
+    [
+     232,
+     247,
+     41,
+     46
+    ],
+    [
+     196,
+     211,
+     63,
+     67
+    ],
+    [
+     220,
+     227,
+     64,
+     66
+    ],
+    [
+     164,
+     179,
+     54,
+     65
+    ],
+    [
+     276,
+     291,
+     33,
+     43
+    ],
+    [
+     312,
+     319,
+     22,
+     31
+    ],
+    [
+     124,
+     131,
+     56,
+     64
+    ],
+    [
+     228,
+     235,
+     56,
+     62
+    ],
+    [
+     224,
+     231,
+     51,
+     55
+    ],
+    [
+     212,
+     219,
+     63,
+     66
+    ],
+    [
+     228,
+     235,
+     63,
+     65
+    ],
+    [
+     132,
+     163,
+     54,
+     65
+    ],
+    [
+     248,
+     279,
+     22,
+     32
+    ],
+    [
+     280,
+     311,
+     22,
+     31
+    ],
+    [
+     0,
+     19,
+     60,
+     66
+    ],
+    [
+     212,
+     227,
+     56,
+     62
+    ],
+    [
+     248,
+     263,
+     43,
+     45
+    ],
+    [
+     248,
+     271,
+     0,
+     21
+    ],
+    [
+     272,
+     295,
+     0,
+     21
+    ],
+    [
+     296,
+     315,
+     0,
+     21
+    ],
+    [
+     180,
+     195,
+     47,
+     65
+    ],
+    [
+     196,
+     211,
+     47,
+     62
+    ],
+    [
+     212,
+     223,
+     43,
+     55
+    ],
+    [
+     292,
+     303,
+     32,
+     42
+    ],
+    [
+     304,
+     315,
+     32,
+     41
+    ],
+    [
+     236,
+     247,
+     59,
+     66
+    ],
+    [
+     224,
+     231,
+     43,
+     50
+    ],
+    [
+     316,
+     319,
+     0,
+     6
+    ],
+    [
+     252,
+     255,
+     63,
+     66
+    ],
+    [
+     252,
+     255,
+     48,
+     51
+    ],
+    [
+     252,
+     255,
+     53,
+     56
+    ],
+    [
+     252,
+     255,
+     59,
+     62
+    ],
+    [
+     248,
+     251,
+     54,
+     57
+    ],
+    [
+     248,
+     251,
+     50,
+     53
+    ],
+    [
+     264,
+     275,
+     43,
+     45
+    ],
+    [
+     232,
+     243,
+     47,
+     52
+    ],
+    [
+     260,
+     283,
+     105,
+     126
+    ],
+    [
+     260,
+     299,
+     68,
+     104
+    ],
+    [
+     216,
+     259,
+     68,
+     114
+    ],
+    [
+     168,
+     215,
+     68,
+     123
+    ],
+    [
+     236,
+     247,
+     53,
+     58
+    ],
+    [
+     304,
+     315,
+     42,
+     44
+    ],
+    [
+     112,
+     167,
+     68,
+     133
+    ],
+    [
+     56,
+     111,
+     68,
+     133
+    ],
+    [
+     0,
+     55,
+     68,
+     133
+    ],
+    [
+     260,
+     283,
+     171,
+     192
+    ],
+    [
+     260,
+     299,
+     134,
+     170
+    ],
+    [
+     216,
+     259,
+     134,
+     180
+    ],
+    [
+     168,
+     215,
+     134,
+     189
+    ],
+    [
+     112,
+     167,
+     134,
+     199
+    ],
+    [
+     56,
+     111,
+     134,
+     199
+    ],
+    [
+     0,
+     55,
+     134,
+     199
+    ],
+    [
+     296,
+     307,
+     54,
+     59
+    ],
+    [
+     280,
+     291,
+     54,
+     62
+    ],
+    [
+     260,
+     279,
+     52,
+     63
+    ],
+    [
+     196,
+     211,
+     0,
+     11
+    ],
+    [
+     180,
+     195,
+     0,
+     14
+    ],
+    [
+     164,
+     179,
+     0,
+     18
+    ],
+    [
+     140,
+     163,
+     0,
+     23
+    ],
+    [
+     112,
+     139,
+     0,
+     28
+    ],
+    [
+     76,
+     111,
+     0,
+     33
+    ],
+    [
+     40,
+     75,
+     0,
+     36
+    ],
+    [
+     0,
+     39,
+     0,
+     40
+    ],
+    [
+     16,
+     31,
+     46,
+     54
+    ],
+    [
+     40,
+     55,
+     43,
+     54
+    ],
+    [
+     64,
+     83,
+     38,
+     54
+    ],
+    [
+     88,
+     107,
+     35,
+     53
+    ],
+    [
+     116,
+     139,
+     31,
+     51
+    ],
+    [
+     148,
+     175,
+     25,
+     48
+    ],
+    [
+     180,
+     211,
+     18,
+     46
+    ],
+    [
+     212,
+     247,
+     2,
+     33
+    ]
+   ],
+   "rxy_count_field": 76,
+   "png": "sheets/1MOND2.png"
+  }
+ },
+ "band_sheets": [
+  "1BALIEN",
+  "1BBONZE",
+  "1BBOSSU",
+  "1BCHEFSO",
+  "1BCRAPO",
+  "1BESCAR",
+  "1BGREMLI",
+  "1BMARCH",
+  "1BMEDUSE",
+  "1BMOTO",
+  "1BPIEU",
+  "1BROBERT",
+  "1BROBY",
+  "1BTECHNO",
+  "1BTEKNOT",
+  "1BTORTUE",
+  "1HBOUYON",
+  "1HCLOPOR",
+  "1HCRABE",
+  "1HDOUANE",
+  "1HFISH",
+  "1HFOURBE",
+  "1HGORE",
+  "1HMUTANT",
+  "1HPRETRE",
+  "1HROBOBM",
+  "1HVERS",
+  "1HYODA",
+  "1MOND2B",
+  "1MOND2C"
+ ],
+ "sprites": {
+  "CRABE.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1HCRABE",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 11,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "CRABE/0_f11.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 10,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "CRABE/1_f10.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 9,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "CRABE/2_f09.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 8,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "CRABE/3_f08.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 7,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "CRABE/4_f07.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 32,
+     "rect_lrtb": [
+      252,
+      271,
+      51,
+      62
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "CRABE/5_f32.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 31,
+     "rect_lrtb": [
+      272,
+      283,
+      53,
+      61
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "CRABE/6_f31.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 30,
+     "rect_lrtb": [
+      288,
+      299,
+      53,
+      58
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "CRABE/7_f30.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "PIEUVRE.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1BPIEU",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 16,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "PIEUVRE/0_f16.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 17,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "PIEUVRE/1_f17.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 18,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "PIEUVRE/2_f18.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 170,
+     "frame": 27,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "PIEUVRE/3_f27.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 220,
+     "frame": 29,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "PIEUVRE/4_f29.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 32,
+     "rect_lrtb": [
+      252,
+      271,
+      51,
+      62
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "PIEUVRE/5_f32.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 31,
+     "rect_lrtb": [
+      272,
+      283,
+      53,
+      61
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "PIEUVRE/6_f31.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 30,
+     "rect_lrtb": [
+      288,
+      299,
+      53,
+      58
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "PIEUVRE/7_f30.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "GROPOTO.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": -1,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 50,
+     "frame": 40,
+     "rect_lrtb": [
+      0,
+      51,
+      0,
+      48
+     ],
+     "size": [
+      52,
+      49
+     ],
+     "band": "base",
+     "png": "GROPOTO/0_f40.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 75,
+     "frame": 39,
+     "rect_lrtb": [
+      52,
+      99,
+      0,
+      47
+     ],
+     "size": [
+      48,
+      48
+     ],
+     "band": "base",
+     "png": "GROPOTO/1_f39.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 100,
+     "frame": 38,
+     "rect_lrtb": [
+      100,
+      139,
+      0,
+      39
+     ],
+     "size": [
+      40,
+      40
+     ],
+     "band": "base",
+     "png": "GROPOTO/2_f38.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 125,
+     "frame": 37,
+     "rect_lrtb": [
+      140,
+      175,
+      0,
+      32
+     ],
+     "size": [
+      36,
+      33
+     ],
+     "band": "base",
+     "png": "GROPOTO/3_f37.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 150,
+     "frame": 36,
+     "rect_lrtb": [
+      176,
+      207,
+      0,
+      26
+     ],
+     "size": [
+      32,
+      27
+     ],
+     "band": "base",
+     "png": "GROPOTO/4_f36.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 200,
+     "frame": 35,
+     "rect_lrtb": [
+      208,
+      231,
+      28,
+      44
+     ],
+     "size": [
+      24,
+      17
+     ],
+     "band": "base",
+     "png": "GROPOTO/5_f35.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 250,
+     "frame": 34,
+     "rect_lrtb": [
+      148,
+      163,
+      56,
+      67
+     ],
+     "size": [
+      16,
+      12
+     ],
+     "band": "base",
+     "png": "GROPOTO/6_f34.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 12800,
+     "frame": 33,
+     "rect_lrtb": [
+      308,
+      319,
+      32,
+      39
+     ],
+     "size": [
+      12,
+      8
+     ],
+     "band": "base",
+     "png": "GROPOTO/7_f33.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "MEDUSE.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1BMEDUSE",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 16,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "MEDUSE/0_f16.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 17,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "MEDUSE/1_f17.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 18,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "MEDUSE/2_f18.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 170,
+     "frame": 27,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "MEDUSE/3_f27.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 220,
+     "frame": 29,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "MEDUSE/4_f29.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 32,
+     "rect_lrtb": [
+      252,
+      271,
+      51,
+      62
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "MEDUSE/5_f32.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 31,
+     "rect_lrtb": [
+      272,
+      283,
+      53,
+      61
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "MEDUSE/6_f31.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 30,
+     "rect_lrtb": [
+      288,
+      299,
+      53,
+      58
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "MEDUSE/7_f30.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "DOUANE2.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1HDOUANE",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 11,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "DOUANE2/0_f11.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 10,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "DOUANE2/1_f10.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 9,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "DOUANE2/2_f09.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 8,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "DOUANE2/3_f08.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 7,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "DOUANE2/4_f07.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 32,
+     "rect_lrtb": [
+      252,
+      271,
+      51,
+      62
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "DOUANE2/5_f32.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 31,
+     "rect_lrtb": [
+      272,
+      283,
+      53,
+      61
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "DOUANE2/6_f31.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 30,
+     "rect_lrtb": [
+      288,
+      299,
+      53,
+      58
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "DOUANE2/7_f30.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "ROBERT.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1BROBERT",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 16,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "ROBERT/0_f16.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 17,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "ROBERT/1_f17.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 18,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "ROBERT/2_f18.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 170,
+     "frame": 27,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "ROBERT/3_f27.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 220,
+     "frame": 29,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "ROBERT/4_f29.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 32,
+     "rect_lrtb": [
+      252,
+      271,
+      51,
+      62
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "ROBERT/5_f32.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 31,
+     "rect_lrtb": [
+      272,
+      283,
+      53,
+      61
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "ROBERT/6_f31.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 30,
+     "rect_lrtb": [
+      288,
+      299,
+      53,
+      58
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "ROBERT/7_f30.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "MOTO2.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1BMOTO",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 16,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "MOTO2/0_f16.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 17,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "MOTO2/1_f17.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 18,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "MOTO2/2_f18.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 170,
+     "frame": 27,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "MOTO2/3_f27.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 220,
+     "frame": 29,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "MOTO2/4_f29.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 32,
+     "rect_lrtb": [
+      252,
+      271,
+      51,
+      62
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "MOTO2/5_f32.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 31,
+     "rect_lrtb": [
+      272,
+      283,
+      53,
+      61
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "MOTO2/6_f31.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 30,
+     "rect_lrtb": [
+      288,
+      299,
+      53,
+      58
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "MOTO2/7_f30.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "NBC2.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": 400,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 400,
+     "frame": 0,
+     "rect_lrtb": [
+      304,
+      307,
+      57,
+      61
+     ],
+     "size": [
+      4,
+      5
+     ],
+     "band": "base",
+     "png": "NBC2/0_f00.png"
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "CHARDON.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": 500,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 75,
+     "frame": 55,
+     "rect_lrtb": [
+      248,
+      279,
+      0,
+      22
+     ],
+     "size": [
+      32,
+      23
+     ],
+     "band": "base",
+     "png": "CHARDON/0_f55.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 100,
+     "frame": 54,
+     "rect_lrtb": [
+      248,
+      279,
+      23,
+      41
+     ],
+     "size": [
+      32,
+      19
+     ],
+     "band": "base",
+     "png": "CHARDON/1_f54.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 125,
+     "frame": 53,
+     "rect_lrtb": [
+      176,
+      207,
+      28,
+      44
+     ],
+     "size": [
+      32,
+      17
+     ],
+     "band": "base",
+     "png": "CHARDON/2_f53.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 52,
+     "rect_lrtb": [
+      188,
+      211,
+      45,
+      58
+     ],
+     "size": [
+      24,
+      14
+     ],
+     "band": "base",
+     "png": "CHARDON/3_f52.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 175,
+     "frame": 51,
+     "rect_lrtb": [
+      132,
+      147,
+      56,
+      65
+     ],
+     "size": [
+      16,
+      10
+     ],
+     "band": "base",
+     "png": "CHARDON/4_f51.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 225,
+     "frame": 50,
+     "rect_lrtb": [
+      20,
+      35,
+      60,
+      67
+     ],
+     "size": [
+      16,
+      8
+     ],
+     "band": "base",
+     "png": "CHARDON/5_f50.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 400,
+     "frame": 49,
+     "rect_lrtb": [
+      240,
+      247,
+      39,
+      42
+     ],
+     "size": [
+      8,
+      4
+     ],
+     "band": "base",
+     "png": "CHARDON/6_f49.png"
+    },
+    null
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "POTO3.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": -1,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 50,
+     "frame": 26,
+     "rect_lrtb": [
+      68,
+      99,
+      49,
+      62
+     ],
+     "size": [
+      32,
+      14
+     ],
+     "band": "base",
+     "png": "POTO3/0_f26.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 75,
+     "frame": 25,
+     "rect_lrtb": [
+      132,
+      163,
+      43,
+      55
+     ],
+     "size": [
+      32,
+      13
+     ],
+     "band": "base",
+     "png": "POTO3/1_f25.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 100,
+     "frame": 24,
+     "rect_lrtb": [
+      212,
+      239,
+      45,
+      55
+     ],
+     "size": [
+      28,
+      11
+     ],
+     "band": "base",
+     "png": "POTO3/2_f24.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 125,
+     "frame": 22,
+     "rect_lrtb": [
+      188,
+      207,
+      59,
+      67
+     ],
+     "size": [
+      20,
+      9
+     ],
+     "band": "base",
+     "png": "POTO3/3_f22.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 150,
+     "frame": 20,
+     "rect_lrtb": [
+      36,
+      51,
+      60,
+      65
+     ],
+     "size": [
+      16,
+      6
+     ],
+     "band": "base",
+     "png": "POTO3/4_f20.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 200,
+     "frame": 19,
+     "rect_lrtb": [
+      76,
+      91,
+      63,
+      67
+     ],
+     "size": [
+      16,
+      5
+     ],
+     "band": "base",
+     "png": "POTO3/5_f19.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 250,
+     "frame": 84,
+     "rect_lrtb": [
+      64,
+      75,
+      63,
+      66
+     ],
+     "size": [
+      12,
+      4
+     ],
+     "band": "base",
+     "png": "POTO3/6_f84.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 12800,
+     "frame": 85,
+     "rect_lrtb": [
+      52,
+      63,
+      60,
+      62
+     ],
+     "size": [
+      12,
+      3
+     ],
+     "band": "base",
+     "png": "POTO3/7_f85.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "GREMLIN.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1BGREMLI",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 16,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "GREMLIN/0_f16.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 17,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "GREMLIN/1_f17.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 18,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "GREMLIN/2_f18.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 170,
+     "frame": 27,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "GREMLIN/3_f27.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 220,
+     "frame": 29,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "GREMLIN/4_f29.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 32,
+     "rect_lrtb": [
+      252,
+      271,
+      51,
+      62
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "GREMLIN/5_f32.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 31,
+     "rect_lrtb": [
+      272,
+      283,
+      53,
+      61
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "GREMLIN/6_f31.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 30,
+     "rect_lrtb": [
+      288,
+      299,
+      53,
+      58
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "GREMLIN/7_f30.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "CACTUS.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": 500,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 75,
+     "frame": 81,
+     "rect_lrtb": [
+      208,
+      247,
+      0,
+      27
+     ],
+     "size": [
+      40,
+      28
+     ],
+     "band": "base",
+     "png": "CACTUS/0_f81.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 100,
+     "frame": 80,
+     "rect_lrtb": [
+      280,
+      315,
+      0,
+      22
+     ],
+     "size": [
+      36,
+      23
+     ],
+     "band": "base",
+     "png": "CACTUS/1_f80.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 125,
+     "frame": 79,
+     "rect_lrtb": [
+      280,
+      307,
+      23,
+      42
+     ],
+     "size": [
+      28,
+      20
+     ],
+     "band": "base",
+     "png": "CACTUS/2_f79.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 78,
+     "rect_lrtb": [
+      164,
+      187,
+      45,
+      59
+     ],
+     "size": [
+      24,
+      15
+     ],
+     "band": "base",
+     "png": "CACTUS/3_f78.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 175,
+     "frame": 77,
+     "rect_lrtb": [
+      232,
+      247,
+      28,
+      38
+     ],
+     "size": [
+      16,
+      11
+     ],
+     "band": "base",
+     "png": "CACTUS/4_f77.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 225,
+     "frame": 76,
+     "rect_lrtb": [
+      164,
+      175,
+      60,
+      67
+     ],
+     "size": [
+      12,
+      8
+     ],
+     "band": "base",
+     "png": "CACTUS/5_f76.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 75,
+     "rect_lrtb": [
+      52,
+      63,
+      63,
+      67
+     ],
+     "size": [
+      12,
+      5
+     ],
+     "band": "base",
+     "png": "CACTUS/6_f75.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 400,
+     "frame": 56,
+     "rect_lrtb": [
+      232,
+      239,
+      39,
+      43
+     ],
+     "size": [
+      8,
+      5
+     ],
+     "band": "base",
+     "png": "CACTUS/7_f56.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "MARCHAND.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1BMARCH",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 16,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "MARCHAND/0_f16.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 17,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "MARCHAND/1_f17.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 18,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "MARCHAND/2_f18.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 170,
+     "frame": 27,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "MARCHAND/3_f27.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 220,
+     "frame": 29,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "MARCHAND/4_f29.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 32,
+     "rect_lrtb": [
+      252,
+      271,
+      51,
+      62
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "MARCHAND/5_f32.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 31,
+     "rect_lrtb": [
+      272,
+      283,
+      53,
+      61
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "MARCHAND/6_f31.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 30,
+     "rect_lrtb": [
+      288,
+      299,
+      53,
+      58
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "MARCHAND/7_f30.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "TECHNO2.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1BTECHNO",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 16,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "TECHNO2/0_f16.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 17,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "TECHNO2/1_f17.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 18,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "TECHNO2/2_f18.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 170,
+     "frame": 27,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "TECHNO2/3_f27.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 220,
+     "frame": 29,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "TECHNO2/4_f29.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 32,
+     "rect_lrtb": [
+      252,
+      271,
+      51,
+      62
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "TECHNO2/5_f32.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 31,
+     "rect_lrtb": [
+      272,
+      283,
+      53,
+      61
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "TECHNO2/6_f31.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 30,
+     "rect_lrtb": [
+      288,
+      299,
+      53,
+      58
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "TECHNO2/7_f30.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "FOURBE2.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1HFOURBE",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 11,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "FOURBE2/0_f11.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 10,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "FOURBE2/1_f10.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 9,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "FOURBE2/2_f09.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 8,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "FOURBE2/3_f08.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 7,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "FOURBE2/4_f07.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 32,
+     "rect_lrtb": [
+      252,
+      271,
+      51,
+      62
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "FOURBE2/5_f32.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 31,
+     "rect_lrtb": [
+      272,
+      283,
+      53,
+      61
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "FOURBE2/6_f31.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 30,
+     "rect_lrtb": [
+      288,
+      299,
+      53,
+      58
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "FOURBE2/7_f30.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "PRETRE.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1HPRETRE",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 11,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "PRETRE/0_f11.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 10,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "PRETRE/1_f10.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 9,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "PRETRE/2_f09.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 8,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "PRETRE/3_f08.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 7,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "PRETRE/4_f07.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 32,
+     "rect_lrtb": [
+      252,
+      271,
+      51,
+      62
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "PRETRE/5_f32.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 31,
+     "rect_lrtb": [
+      272,
+      283,
+      53,
+      61
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "PRETRE/6_f31.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 30,
+     "rect_lrtb": [
+      288,
+      299,
+      53,
+      58
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "PRETRE/7_f30.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "FISH2.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1HFISH",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 11,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "FISH2/0_f11.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 10,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "FISH2/1_f10.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 9,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "FISH2/2_f09.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 8,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "FISH2/3_f08.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 7,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "FISH2/4_f07.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 32,
+     "rect_lrtb": [
+      252,
+      271,
+      51,
+      62
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "FISH2/5_f32.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 31,
+     "rect_lrtb": [
+      272,
+      283,
+      53,
+      61
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "FISH2/6_f31.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 30,
+     "rect_lrtb": [
+      288,
+      299,
+      53,
+      58
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "FISH2/7_f30.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "GORE.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1HGORE",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 11,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "GORE/0_f11.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 10,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "GORE/1_f10.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 9,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "GORE/2_f09.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 8,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "GORE/3_f08.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 7,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "GORE/4_f07.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 32,
+     "rect_lrtb": [
+      252,
+      271,
+      51,
+      62
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "GORE/5_f32.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 31,
+     "rect_lrtb": [
+      272,
+      283,
+      53,
+      61
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "GORE/6_f31.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 30,
+     "rect_lrtb": [
+      288,
+      299,
+      53,
+      58
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "GORE/7_f30.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "TEKNOTE.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1BTEKNOT",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 16,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "TEKNOTE/0_f16.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 17,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "TEKNOTE/1_f17.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 18,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "TEKNOTE/2_f18.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 170,
+     "frame": 27,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "TEKNOTE/3_f27.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 220,
+     "frame": 29,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "TEKNOTE/4_f29.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 32,
+     "rect_lrtb": [
+      252,
+      271,
+      51,
+      62
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "TEKNOTE/5_f32.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 31,
+     "rect_lrtb": [
+      272,
+      283,
+      53,
+      61
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "TEKNOTE/6_f31.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 30,
+     "rect_lrtb": [
+      288,
+      299,
+      53,
+      58
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "TEKNOTE/7_f30.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "MEDUSE2.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1BMEDUSE",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 11,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "MEDUSE2/0_f11.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 10,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "MEDUSE2/1_f10.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 9,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "MEDUSE2/2_f09.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 8,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "MEDUSE2/3_f08.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 7,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "MEDUSE2/4_f07.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 32,
+     "rect_lrtb": [
+      252,
+      271,
+      51,
+      62
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "MEDUSE2/5_f32.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 31,
+     "rect_lrtb": [
+      272,
+      283,
+      53,
+      61
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "MEDUSE2/6_f31.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 30,
+     "rect_lrtb": [
+      288,
+      299,
+      53,
+      58
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "MEDUSE2/7_f30.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "BONZE2.3D": {
+   "sheet": "1MOND1",
+   "palette": "JOUR_1.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1BBONZE",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 16,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "BONZE2/0_f16.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 17,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "BONZE2/1_f17.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 18,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "BONZE2/2_f18.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 170,
+     "frame": 27,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "BONZE2/3_f27.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 220,
+     "frame": 29,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "BONZE2/4_f29.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 32,
+     "rect_lrtb": [
+      252,
+      271,
+      51,
+      62
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "BONZE2/5_f32.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 31,
+     "rect_lrtb": [
+      272,
+      283,
+      53,
+      61
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "BONZE2/6_f31.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 30,
+     "rect_lrtb": [
+      288,
+      299,
+      53,
+      58
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "BONZE2/7_f30.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "NBC.3D": {
+   "sheet": "1MOND",
+   "palette": "JOUR_2.CLT",
+   "radius": 100,
+   "draw_limit": 400,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 400,
+     "frame": 5,
+     "rect_lrtb": [
+      24,
+      31,
+      56,
+      67
+     ],
+     "size": [
+      8,
+      12
+     ],
+     "band": "base",
+     "png": "NBC/0_f05.png"
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "MOTO.3D": {
+   "sheet": "1MOND",
+   "palette": "JOUR_2.CLT",
+   "radius": 50,
+   "draw_limit": 500,
+   "w26": 1,
+   "band_sheet": "1BMOTO",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 17,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "MOTO/0_f17.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 16,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "MOTO/1_f16.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 15,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "MOTO/2_f15.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 14,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "MOTO/3_f14.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 175,
+     "frame": 13,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "MOTO/4_f13.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 200,
+     "frame": 22,
+     "rect_lrtb": [
+      244,
+      255,
+      49,
+      60
+     ],
+     "size": [
+      12,
+      12
+     ],
+     "band": "base",
+     "png": "MOTO/5_f22.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 21,
+     "rect_lrtb": [
+      260,
+      271,
+      51,
+      59
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "MOTO/6_f21.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 20,
+     "rect_lrtb": [
+      276,
+      287,
+      51,
+      56
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "MOTO/7_f20.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "CHEFSOLD.3D": {
+   "sheet": "1MOND",
+   "palette": "JOUR_2.CLT",
+   "radius": 50,
+   "draw_limit": 500,
+   "w26": 1,
+   "band_sheet": "1BCHEFSO",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 17,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "CHEFSOLD/0_f17.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 16,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "CHEFSOLD/1_f16.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 15,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "CHEFSOLD/2_f15.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 14,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "CHEFSOLD/3_f14.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 175,
+     "frame": 13,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "CHEFSOLD/4_f13.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 200,
+     "frame": 22,
+     "rect_lrtb": [
+      244,
+      255,
+      49,
+      60
+     ],
+     "size": [
+      12,
+      12
+     ],
+     "band": "base",
+     "png": "CHEFSOLD/5_f22.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 21,
+     "rect_lrtb": [
+      260,
+      271,
+      51,
+      59
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "CHEFSOLD/6_f21.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 20,
+     "rect_lrtb": [
+      276,
+      287,
+      51,
+      56
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "CHEFSOLD/7_f20.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "DOUANIER.3D": {
+   "sheet": "1MOND",
+   "palette": "JOUR_2.CLT",
+   "radius": 50,
+   "draw_limit": 300,
+   "w26": 1,
+   "band_sheet": "1HDOUANE",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 4,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "DOUANIER/0_f04.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 3,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "DOUANIER/1_f03.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 2,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "DOUANIER/2_f02.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 1,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "DOUANIER/3_f01.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 175,
+     "frame": 0,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "DOUANIER/4_f00.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 200,
+     "frame": 22,
+     "rect_lrtb": [
+      244,
+      255,
+      49,
+      60
+     ],
+     "size": [
+      12,
+      12
+     ],
+     "band": "base",
+     "png": "DOUANIER/5_f22.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 21,
+     "rect_lrtb": [
+      260,
+      271,
+      51,
+      59
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "DOUANIER/6_f21.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 20,
+     "rect_lrtb": [
+      276,
+      287,
+      51,
+      56
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "DOUANIER/7_f20.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "BOSSU.3D": {
+   "sheet": "1MOND",
+   "palette": "JOUR_2.CLT",
+   "radius": 50,
+   "draw_limit": 500,
+   "w26": 1,
+   "band_sheet": "1BBOSSU",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 17,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "BOSSU/0_f17.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 16,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "BOSSU/1_f16.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 15,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "BOSSU/2_f15.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 14,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "BOSSU/3_f14.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 175,
+     "frame": 13,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "BOSSU/4_f13.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 200,
+     "frame": 22,
+     "rect_lrtb": [
+      244,
+      255,
+      49,
+      60
+     ],
+     "size": [
+      12,
+      12
+     ],
+     "band": "base",
+     "png": "BOSSU/5_f22.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 21,
+     "rect_lrtb": [
+      260,
+      271,
+      51,
+      59
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "BOSSU/6_f21.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 20,
+     "rect_lrtb": [
+      276,
+      287,
+      51,
+      56
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "BOSSU/7_f20.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "ALIEN.3D": {
+   "sheet": "1MOND",
+   "palette": "JOUR_2.CLT",
+   "radius": 50,
+   "draw_limit": 500,
+   "w26": 1,
+   "band_sheet": "1BALIEN",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 17,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "ALIEN/0_f17.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 16,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "ALIEN/1_f16.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 15,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "ALIEN/2_f15.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 14,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "ALIEN/3_f14.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 175,
+     "frame": 13,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "ALIEN/4_f13.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 200,
+     "frame": 22,
+     "rect_lrtb": [
+      244,
+      255,
+      49,
+      60
+     ],
+     "size": [
+      12,
+      12
+     ],
+     "band": "base",
+     "png": "ALIEN/5_f22.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 21,
+     "rect_lrtb": [
+      260,
+      271,
+      51,
+      59
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "ALIEN/6_f21.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 20,
+     "rect_lrtb": [
+      276,
+      287,
+      51,
+      56
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "ALIEN/7_f20.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "VERS.3D": {
+   "sheet": "1MOND",
+   "palette": "JOUR_2.CLT",
+   "radius": 50,
+   "draw_limit": 300,
+   "w26": 1,
+   "band_sheet": "1HVERS",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 4,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "VERS/0_f04.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 3,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "VERS/1_f03.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 2,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "VERS/2_f02.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 1,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "VERS/3_f01.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 175,
+     "frame": 0,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "VERS/4_f00.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 200,
+     "frame": 22,
+     "rect_lrtb": [
+      244,
+      255,
+      49,
+      60
+     ],
+     "size": [
+      12,
+      12
+     ],
+     "band": "base",
+     "png": "VERS/5_f22.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 21,
+     "rect_lrtb": [
+      260,
+      271,
+      51,
+      59
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "VERS/6_f21.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 20,
+     "rect_lrtb": [
+      276,
+      287,
+      51,
+      56
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "VERS/7_f20.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "BOUYON.3D": {
+   "sheet": "1MOND",
+   "palette": "JOUR_2.CLT",
+   "radius": 50,
+   "draw_limit": 300,
+   "w26": 1,
+   "band_sheet": "1HBOUYON",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 4,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "BOUYON/0_f04.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 3,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "BOUYON/1_f03.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 2,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "BOUYON/2_f02.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 1,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "BOUYON/3_f01.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 175,
+     "frame": 0,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "BOUYON/4_f00.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 200,
+     "frame": 22,
+     "rect_lrtb": [
+      244,
+      255,
+      49,
+      60
+     ],
+     "size": [
+      12,
+      12
+     ],
+     "band": "base",
+     "png": "BOUYON/5_f22.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 21,
+     "rect_lrtb": [
+      260,
+      271,
+      51,
+      59
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "BOUYON/6_f21.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 20,
+     "rect_lrtb": [
+      276,
+      287,
+      51,
+      56
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "BOUYON/7_f20.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "ROBOTBM.3D": {
+   "sheet": "1MOND",
+   "palette": "JOUR_2.CLT",
+   "radius": 50,
+   "draw_limit": 300,
+   "w26": 1,
+   "band_sheet": "1HROBOBM",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 4,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "ROBOTBM/0_f04.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 3,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "ROBOTBM/1_f03.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 2,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "ROBOTBM/2_f02.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 1,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "ROBOTBM/3_f01.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 175,
+     "frame": 0,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "ROBOTBM/4_f00.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 200,
+     "frame": 22,
+     "rect_lrtb": [
+      244,
+      255,
+      49,
+      60
+     ],
+     "size": [
+      12,
+      12
+     ],
+     "band": "base",
+     "png": "ROBOTBM/5_f22.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 21,
+     "rect_lrtb": [
+      260,
+      271,
+      51,
+      59
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "ROBOTBM/6_f21.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 20,
+     "rect_lrtb": [
+      276,
+      287,
+      51,
+      56
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "ROBOTBM/7_f20.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "COMREB.3D": {
+   "sheet": "1MOND",
+   "palette": "JOUR_2.CLT",
+   "radius": 100,
+   "draw_limit": 400,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 300,
+     "frame": 68,
+     "rect_lrtb": [
+      284,
+      291,
+      33,
+      41
+     ],
+     "size": [
+      8,
+      9
+     ],
+     "band": "base",
+     "png": "COMREB/0_f68.png"
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "FISH.3D": {
+   "sheet": "1MOND",
+   "palette": "JOUR_2.CLT",
+   "radius": 50,
+   "draw_limit": 300,
+   "w26": 1,
+   "band_sheet": "1HFISH",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 4,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "FISH/0_f04.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 3,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "FISH/1_f03.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 2,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "FISH/2_f02.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 1,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "FISH/3_f01.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 175,
+     "frame": 0,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "FISH/4_f00.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 200,
+     "frame": 22,
+     "rect_lrtb": [
+      244,
+      255,
+      49,
+      60
+     ],
+     "size": [
+      12,
+      12
+     ],
+     "band": "base",
+     "png": "FISH/5_f22.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 21,
+     "rect_lrtb": [
+      260,
+      271,
+      51,
+      59
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "FISH/6_f21.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 20,
+     "rect_lrtb": [
+      276,
+      287,
+      51,
+      56
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "FISH/7_f20.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "DCA1.3D": {
+   "sheet": "1MOND",
+   "palette": "JOUR_2.CLT",
+   "radius": 100,
+   "draw_limit": 400,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 400,
+     "frame": 5,
+     "rect_lrtb": [
+      24,
+      31,
+      56,
+      67
+     ],
+     "size": [
+      8,
+      12
+     ],
+     "band": "base",
+     "png": "DCA1/0_f05.png"
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "BONZE.3D": {
+   "sheet": "1MOND",
+   "palette": "JOUR_2.CLT",
+   "radius": 50,
+   "draw_limit": 500,
+   "w26": 1,
+   "band_sheet": "1BBONZE",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 17,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "BONZE/0_f17.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 16,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "BONZE/1_f16.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 15,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "BONZE/2_f15.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 14,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "BONZE/3_f14.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 175,
+     "frame": 13,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "BONZE/4_f13.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 200,
+     "frame": 22,
+     "rect_lrtb": [
+      244,
+      255,
+      49,
+      60
+     ],
+     "size": [
+      12,
+      12
+     ],
+     "band": "base",
+     "png": "BONZE/5_f22.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 21,
+     "rect_lrtb": [
+      260,
+      271,
+      51,
+      59
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "BONZE/6_f21.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 20,
+     "rect_lrtb": [
+      276,
+      287,
+      51,
+      56
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "BONZE/7_f20.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "POTO2.3D": {
+   "sheet": "1MOND",
+   "palette": "JOUR_2.CLT",
+   "radius": 100,
+   "draw_limit": -1,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 50,
+     "frame": 32,
+     "rect_lrtb": [
+      252,
+      275,
+      0,
+      11
+     ],
+     "size": [
+      24,
+      12
+     ],
+     "band": "base",
+     "png": "POTO2/0_f32.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 70,
+     "frame": 30,
+     "rect_lrtb": [
+      252,
+      275,
+      12,
+      21
+     ],
+     "size": [
+      24,
+      10
+     ],
+     "band": "base",
+     "png": "POTO2/1_f30.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 100,
+     "frame": 31,
+     "rect_lrtb": [
+      252,
+      275,
+      22,
+      31
+     ],
+     "size": [
+      24,
+      10
+     ],
+     "band": "base",
+     "png": "POTO2/2_f31.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 125,
+     "frame": 29,
+     "rect_lrtb": [
+      260,
+      283,
+      33,
+      38
+     ],
+     "size": [
+      24,
+      6
+     ],
+     "band": "base",
+     "png": "POTO2/3_f29.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 150,
+     "frame": 28,
+     "rect_lrtb": [
+      236,
+      259,
+      33,
+      38
+     ],
+     "size": [
+      24,
+      6
+     ],
+     "band": "base",
+     "png": "POTO2/4_f28.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 200,
+     "frame": 27,
+     "rect_lrtb": [
+      236,
+      259,
+      39,
+      41
+     ],
+     "size": [
+      24,
+      3
+     ],
+     "band": "base",
+     "png": "POTO2/5_f27.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 12800,
+     "frame": 26,
+     "rect_lrtb": [
+      260,
+      283,
+      39,
+      40
+     ],
+     "size": [
+      24,
+      2
+     ],
+     "band": "base",
+     "png": "POTO2/6_f26.png"
+    },
+    null
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "CRISTAU.3D": {
+   "sheet": "1MOND",
+   "palette": "JOUR_2.CLT",
+   "radius": 100,
+   "draw_limit": 400,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 55,
+     "frame": 38,
+     "rect_lrtb": [
+      276,
+      307,
+      11,
+      22
+     ],
+     "size": [
+      32,
+      12
+     ],
+     "band": "base",
+     "png": "CRISTAU/0_f38.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 75,
+     "frame": 37,
+     "rect_lrtb": [
+      276,
+      307,
+      0,
+      10
+     ],
+     "size": [
+      32,
+      11
+     ],
+     "band": "base",
+     "png": "CRISTAU/1_f37.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 100,
+     "frame": 36,
+     "rect_lrtb": [
+      276,
+      307,
+      23,
+      32
+     ],
+     "size": [
+      32,
+      10
+     ],
+     "band": "base",
+     "png": "CRISTAU/2_f36.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 35,
+     "rect_lrtb": [
+      172,
+      203,
+      34,
+      40
+     ],
+     "size": [
+      32,
+      7
+     ],
+     "band": "base",
+     "png": "CRISTAU/3_f35.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 34,
+     "rect_lrtb": [
+      204,
+      235,
+      34,
+      40
+     ],
+     "size": [
+      32,
+      7
+     ],
+     "band": "base",
+     "png": "CRISTAU/4_f34.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 33,
+     "rect_lrtb": [
+      204,
+      235,
+      41,
+      43
+     ],
+     "size": [
+      32,
+      3
+     ],
+     "band": "base",
+     "png": "CRISTAU/5_f33.png"
+    },
+    null,
+    null
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "TECHNO.3D": {
+   "sheet": "1MOND",
+   "palette": "JOUR_2.CLT",
+   "radius": 50,
+   "draw_limit": 500,
+   "w26": 1,
+   "band_sheet": "1BTECHNO",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 17,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "TECHNO/0_f17.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 16,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "TECHNO/1_f16.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 15,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "TECHNO/2_f15.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 14,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "TECHNO/3_f14.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 175,
+     "frame": 13,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "TECHNO/4_f13.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 200,
+     "frame": 22,
+     "rect_lrtb": [
+      244,
+      255,
+      49,
+      60
+     ],
+     "size": [
+      12,
+      12
+     ],
+     "band": "base",
+     "png": "TECHNO/5_f22.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 21,
+     "rect_lrtb": [
+      260,
+      271,
+      51,
+      59
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "TECHNO/6_f21.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 20,
+     "rect_lrtb": [
+      276,
+      287,
+      51,
+      56
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "TECHNO/7_f20.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "FOURBE.3D": {
+   "sheet": "1MOND",
+   "palette": "JOUR_2.CLT",
+   "radius": 50,
+   "draw_limit": 300,
+   "w26": 1,
+   "band_sheet": "1HFOURBE",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 4,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "FOURBE/0_f04.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 3,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "FOURBE/1_f03.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 2,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "FOURBE/2_f02.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 1,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "FOURBE/3_f01.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 175,
+     "frame": 0,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "FOURBE/4_f00.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 200,
+     "frame": 22,
+     "rect_lrtb": [
+      244,
+      255,
+      49,
+      60
+     ],
+     "size": [
+      12,
+      12
+     ],
+     "band": "base",
+     "png": "FOURBE/5_f22.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 21,
+     "rect_lrtb": [
+      260,
+      271,
+      51,
+      59
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "FOURBE/6_f21.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 20,
+     "rect_lrtb": [
+      276,
+      287,
+      51,
+      56
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "FOURBE/7_f20.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "MUTANTE.3D": {
+   "sheet": "1MOND",
+   "palette": "JOUR_2.CLT",
+   "radius": 50,
+   "draw_limit": 500,
+   "w26": 1,
+   "band_sheet": "1HMUTANT",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 4,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "MUTANTE/0_f04.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 3,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "MUTANTE/1_f03.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 2,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "MUTANTE/2_f02.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 1,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "MUTANTE/3_f01.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 175,
+     "frame": 0,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "MUTANTE/4_f00.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 200,
+     "frame": 22,
+     "rect_lrtb": [
+      244,
+      255,
+      49,
+      60
+     ],
+     "size": [
+      12,
+      12
+     ],
+     "band": "base",
+     "png": "MUTANTE/5_f22.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 21,
+     "rect_lrtb": [
+      260,
+      271,
+      51,
+      59
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "MUTANTE/6_f21.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 20,
+     "rect_lrtb": [
+      276,
+      287,
+      51,
+      56
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "MUTANTE/7_f20.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "GROPOTO2.3D": {
+   "sheet": "1MOND",
+   "palette": "JOUR_2.CLT",
+   "radius": 100,
+   "draw_limit": -1,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 50,
+     "frame": 43,
+     "rect_lrtb": [
+      0,
+      31,
+      0,
+      53
+     ],
+     "size": [
+      32,
+      54
+     ],
+     "band": "base",
+     "png": "GROPOTO2/0_f43.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 70,
+     "frame": 42,
+     "rect_lrtb": [
+      32,
+      59,
+      0,
+      46
+     ],
+     "size": [
+      28,
+      47
+     ],
+     "band": "base",
+     "png": "GROPOTO2/1_f42.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 100,
+     "frame": 41,
+     "rect_lrtb": [
+      60,
+      87,
+      0,
+      41
+     ],
+     "size": [
+      28,
+      42
+     ],
+     "band": "base",
+     "png": "GROPOTO2/2_f41.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 125,
+     "frame": 40,
+     "rect_lrtb": [
+      88,
+      111,
+      0,
+      38
+     ],
+     "size": [
+      24,
+      39
+     ],
+     "band": "base",
+     "png": "GROPOTO2/3_f40.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 150,
+     "frame": 39,
+     "rect_lrtb": [
+      112,
+      135,
+      0,
+      31
+     ],
+     "size": [
+      24,
+      32
+     ],
+     "band": "base",
+     "png": "GROPOTO2/4_f39.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 200,
+     "frame": 25,
+     "rect_lrtb": [
+      136,
+      155,
+      0,
+      26
+     ],
+     "size": [
+      20,
+      27
+     ],
+     "band": "base",
+     "png": "GROPOTO2/5_f25.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 24,
+     "rect_lrtb": [
+      156,
+      171,
+      0,
+      20
+     ],
+     "size": [
+      16,
+      21
+     ],
+     "band": "base",
+     "png": "GROPOTO2/6_f24.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 23,
+     "rect_lrtb": [
+      172,
+      187,
+      0,
+      17
+     ],
+     "size": [
+      16,
+      18
+     ],
+     "band": "base",
+     "png": "GROPOTO2/7_f23.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "NBC3.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": 400,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 400,
+     "frame": 33,
+     "rect_lrtb": [
+      252,
+      255,
+      63,
+      66
+     ],
+     "size": [
+      4,
+      4
+     ],
+     "band": "base",
+     "png": "NBC3/0_f33.png"
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "GROPOT41.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": -1,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 50,
+     "frame": 75,
+     "rect_lrtb": [
+      212,
+      247,
+      2,
+      33
+     ],
+     "size": [
+      36,
+      32
+     ],
+     "band": "base",
+     "png": "GROPOT41/0_f75.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 75,
+     "frame": 74,
+     "rect_lrtb": [
+      180,
+      211,
+      18,
+      46
+     ],
+     "size": [
+      32,
+      29
+     ],
+     "band": "base",
+     "png": "GROPOT41/1_f74.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 100,
+     "frame": 73,
+     "rect_lrtb": [
+      148,
+      175,
+      25,
+      48
+     ],
+     "size": [
+      28,
+      24
+     ],
+     "band": "base",
+     "png": "GROPOT41/2_f73.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 72,
+     "rect_lrtb": [
+      116,
+      139,
+      31,
+      51
+     ],
+     "size": [
+      24,
+      21
+     ],
+     "band": "base",
+     "png": "GROPOT41/3_f72.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 71,
+     "rect_lrtb": [
+      88,
+      107,
+      35,
+      53
+     ],
+     "size": [
+      20,
+      19
+     ],
+     "band": "base",
+     "png": "GROPOT41/4_f71.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 70,
+     "rect_lrtb": [
+      64,
+      83,
+      38,
+      54
+     ],
+     "size": [
+      20,
+      17
+     ],
+     "band": "base",
+     "png": "GROPOT41/5_f70.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 350,
+     "frame": 69,
+     "rect_lrtb": [
+      40,
+      55,
+      43,
+      54
+     ],
+     "size": [
+      16,
+      12
+     ],
+     "band": "base",
+     "png": "GROPOT41/6_f69.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 12800,
+     "frame": 68,
+     "rect_lrtb": [
+      16,
+      31,
+      46,
+      54
+     ],
+     "size": [
+      16,
+      9
+     ],
+     "band": "base",
+     "png": "GROPOT41/7_f68.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "ROCHE.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": -1,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 75,
+     "frame": 0,
+     "rect_lrtb": [
+      68,
+      95,
+      56,
+      67
+     ],
+     "size": [
+      28,
+      12
+     ],
+     "band": "base",
+     "png": "ROCHE/0_f00.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 100,
+     "frame": 1,
+     "rect_lrtb": [
+      96,
+      123,
+      56,
+      66
+     ],
+     "size": [
+      28,
+      11
+     ],
+     "band": "base",
+     "png": "ROCHE/1_f01.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 125,
+     "frame": 2,
+     "rect_lrtb": [
+      248,
+      275,
+      33,
+      42
+     ],
+     "size": [
+      28,
+      10
+     ],
+     "band": "base",
+     "png": "ROCHE/2_f02.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 3,
+     "rect_lrtb": [
+      20,
+      47,
+      60,
+      67
+     ],
+     "size": [
+      28,
+      8
+     ],
+     "band": "base",
+     "png": "ROCHE/3_f03.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 175,
+     "frame": 4,
+     "rect_lrtb": [
+      48,
+      63,
+      60,
+      66
+     ],
+     "size": [
+      16,
+      7
+     ],
+     "band": "base",
+     "png": "ROCHE/4_f04.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 5,
+     "rect_lrtb": [
+      232,
+      247,
+      41,
+      46
+     ],
+     "size": [
+      16,
+      6
+     ],
+     "band": "base",
+     "png": "ROCHE/5_f05.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 6,
+     "rect_lrtb": [
+      196,
+      211,
+      63,
+      67
+     ],
+     "size": [
+      16,
+      5
+     ],
+     "band": "base",
+     "png": "ROCHE/6_f06.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 12800,
+     "frame": 7,
+     "rect_lrtb": [
+      220,
+      227,
+      64,
+      66
+     ],
+     "size": [
+      8,
+      3
+     ],
+     "band": "base",
+     "png": "ROCHE/7_f07.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "QUARTZ.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 75,
+     "frame": 16,
+     "rect_lrtb": [
+      132,
+      163,
+      54,
+      65
+     ],
+     "size": [
+      32,
+      12
+     ],
+     "band": "base",
+     "png": "QUARTZ/0_f16.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 100,
+     "frame": 17,
+     "rect_lrtb": [
+      248,
+      279,
+      22,
+      32
+     ],
+     "size": [
+      32,
+      11
+     ],
+     "band": "base",
+     "png": "QUARTZ/1_f17.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 125,
+     "frame": 18,
+     "rect_lrtb": [
+      280,
+      311,
+      22,
+      31
+     ],
+     "size": [
+      32,
+      10
+     ],
+     "band": "base",
+     "png": "QUARTZ/2_f18.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 19,
+     "rect_lrtb": [
+      0,
+      19,
+      60,
+      66
+     ],
+     "size": [
+      20,
+      7
+     ],
+     "band": "base",
+     "png": "QUARTZ/3_f19.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 20,
+     "rect_lrtb": [
+      212,
+      227,
+      56,
+      62
+     ],
+     "size": [
+      16,
+      7
+     ],
+     "band": "base",
+     "png": "QUARTZ/4_f20.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 300,
+     "frame": 21,
+     "rect_lrtb": [
+      248,
+      263,
+      43,
+      45
+     ],
+     "size": [
+      16,
+      3
+     ],
+     "band": "base",
+     "png": "QUARTZ/5_f21.png"
+    },
+    null,
+    null
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "GROPOT4D.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": -1,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 50,
+     "frame": 75,
+     "rect_lrtb": [
+      212,
+      247,
+      2,
+      33
+     ],
+     "size": [
+      36,
+      32
+     ],
+     "band": "base",
+     "png": "GROPOT4D/0_f75.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 75,
+     "frame": 74,
+     "rect_lrtb": [
+      180,
+      211,
+      18,
+      46
+     ],
+     "size": [
+      32,
+      29
+     ],
+     "band": "base",
+     "png": "GROPOT4D/1_f74.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 100,
+     "frame": 73,
+     "rect_lrtb": [
+      148,
+      175,
+      25,
+      48
+     ],
+     "size": [
+      28,
+      24
+     ],
+     "band": "base",
+     "png": "GROPOT4D/2_f73.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 72,
+     "rect_lrtb": [
+      116,
+      139,
+      31,
+      51
+     ],
+     "size": [
+      24,
+      21
+     ],
+     "band": "base",
+     "png": "GROPOT4D/3_f72.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 71,
+     "rect_lrtb": [
+      88,
+      107,
+      35,
+      53
+     ],
+     "size": [
+      20,
+      19
+     ],
+     "band": "base",
+     "png": "GROPOT4D/4_f71.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 70,
+     "rect_lrtb": [
+      64,
+      83,
+      38,
+      54
+     ],
+     "size": [
+      20,
+      17
+     ],
+     "band": "base",
+     "png": "GROPOT4D/5_f70.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 350,
+     "frame": 69,
+     "rect_lrtb": [
+      40,
+      55,
+      43,
+      54
+     ],
+     "size": [
+      16,
+      12
+     ],
+     "band": "base",
+     "png": "GROPOT4D/6_f69.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 12800,
+     "frame": 68,
+     "rect_lrtb": [
+      16,
+      31,
+      46,
+      54
+     ],
+     "size": [
+      16,
+      9
+     ],
+     "band": "base",
+     "png": "GROPOT4D/7_f68.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "GROPOT4C.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": -1,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 50,
+     "frame": 67,
+     "rect_lrtb": [
+      0,
+      39,
+      0,
+      40
+     ],
+     "size": [
+      40,
+      41
+     ],
+     "band": "base",
+     "png": "GROPOT4C/0_f67.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 75,
+     "frame": 66,
+     "rect_lrtb": [
+      40,
+      75,
+      0,
+      36
+     ],
+     "size": [
+      36,
+      37
+     ],
+     "band": "base",
+     "png": "GROPOT4C/1_f66.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 100,
+     "frame": 65,
+     "rect_lrtb": [
+      76,
+      111,
+      0,
+      33
+     ],
+     "size": [
+      36,
+      34
+     ],
+     "band": "base",
+     "png": "GROPOT4C/2_f65.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 64,
+     "rect_lrtb": [
+      112,
+      139,
+      0,
+      28
+     ],
+     "size": [
+      28,
+      29
+     ],
+     "band": "base",
+     "png": "GROPOT4C/3_f64.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 63,
+     "rect_lrtb": [
+      140,
+      163,
+      0,
+      23
+     ],
+     "size": [
+      24,
+      24
+     ],
+     "band": "base",
+     "png": "GROPOT4C/4_f63.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 62,
+     "rect_lrtb": [
+      164,
+      179,
+      0,
+      18
+     ],
+     "size": [
+      16,
+      19
+     ],
+     "band": "base",
+     "png": "GROPOT4C/5_f62.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 350,
+     "frame": 61,
+     "rect_lrtb": [
+      180,
+      195,
+      0,
+      14
+     ],
+     "size": [
+      16,
+      15
+     ],
+     "band": "base",
+     "png": "GROPOT4C/6_f61.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 12800,
+     "frame": 60,
+     "rect_lrtb": [
+      196,
+      211,
+      0,
+      11
+     ],
+     "size": [
+      16,
+      12
+     ],
+     "band": "base",
+     "png": "GROPOT4C/7_f60.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "BALISE.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 75,
+     "frame": 25,
+     "rect_lrtb": [
+      180,
+      195,
+      47,
+      65
+     ],
+     "size": [
+      16,
+      19
+     ],
+     "band": "base",
+     "png": "BALISE/0_f25.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 100,
+     "frame": 26,
+     "rect_lrtb": [
+      196,
+      211,
+      47,
+      62
+     ],
+     "size": [
+      16,
+      16
+     ],
+     "band": "base",
+     "png": "BALISE/1_f26.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 125,
+     "frame": 27,
+     "rect_lrtb": [
+      212,
+      223,
+      43,
+      55
+     ],
+     "size": [
+      12,
+      13
+     ],
+     "band": "base",
+     "png": "BALISE/2_f27.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 28,
+     "rect_lrtb": [
+      292,
+      303,
+      32,
+      42
+     ],
+     "size": [
+      12,
+      11
+     ],
+     "band": "base",
+     "png": "BALISE/3_f28.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 175,
+     "frame": 29,
+     "rect_lrtb": [
+      304,
+      315,
+      32,
+      41
+     ],
+     "size": [
+      12,
+      10
+     ],
+     "band": "base",
+     "png": "BALISE/4_f29.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 200,
+     "frame": 30,
+     "rect_lrtb": [
+      236,
+      247,
+      59,
+      66
+     ],
+     "size": [
+      12,
+      8
+     ],
+     "band": "base",
+     "png": "BALISE/5_f30.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 250,
+     "frame": 31,
+     "rect_lrtb": [
+      224,
+      231,
+      43,
+      50
+     ],
+     "size": [
+      8,
+      8
+     ],
+     "band": "base",
+     "png": "BALISE/6_f31.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 350,
+     "frame": 32,
+     "rect_lrtb": [
+      316,
+      319,
+      0,
+      6
+     ],
+     "size": [
+      4,
+      7
+     ],
+     "band": "base",
+     "png": "BALISE/7_f32.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "YODA.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1HYODA",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 47,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "YODA/0_f47.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 44,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "YODA/1_f44.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 43,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "YODA/2_f43.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 42,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "YODA/3_f42.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 41,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "YODA/4_f41.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 59,
+     "rect_lrtb": [
+      260,
+      279,
+      52,
+      63
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "YODA/5_f59.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 58,
+     "rect_lrtb": [
+      280,
+      291,
+      54,
+      62
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "YODA/6_f58.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 57,
+     "rect_lrtb": [
+      296,
+      307,
+      54,
+      59
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "YODA/7_f57.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "GROPOTO4.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": -1,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 50,
+     "frame": 67,
+     "rect_lrtb": [
+      0,
+      39,
+      0,
+      40
+     ],
+     "size": [
+      40,
+      41
+     ],
+     "band": "base",
+     "png": "GROPOTO4/0_f67.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 75,
+     "frame": 66,
+     "rect_lrtb": [
+      40,
+      75,
+      0,
+      36
+     ],
+     "size": [
+      36,
+      37
+     ],
+     "band": "base",
+     "png": "GROPOTO4/1_f66.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 100,
+     "frame": 65,
+     "rect_lrtb": [
+      76,
+      111,
+      0,
+      33
+     ],
+     "size": [
+      36,
+      34
+     ],
+     "band": "base",
+     "png": "GROPOTO4/2_f65.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 64,
+     "rect_lrtb": [
+      112,
+      139,
+      0,
+      28
+     ],
+     "size": [
+      28,
+      29
+     ],
+     "band": "base",
+     "png": "GROPOTO4/3_f64.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 63,
+     "rect_lrtb": [
+      140,
+      163,
+      0,
+      23
+     ],
+     "size": [
+      24,
+      24
+     ],
+     "band": "base",
+     "png": "GROPOTO4/4_f63.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 62,
+     "rect_lrtb": [
+      164,
+      179,
+      0,
+      18
+     ],
+     "size": [
+      16,
+      19
+     ],
+     "band": "base",
+     "png": "GROPOTO4/5_f62.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 350,
+     "frame": 61,
+     "rect_lrtb": [
+      180,
+      195,
+      0,
+      14
+     ],
+     "size": [
+      16,
+      15
+     ],
+     "band": "base",
+     "png": "GROPOTO4/6_f61.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 12800,
+     "frame": 60,
+     "rect_lrtb": [
+      196,
+      211,
+      0,
+      11
+     ],
+     "size": [
+      16,
+      12
+     ],
+     "band": "base",
+     "png": "GROPOTO4/7_f60.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "POIREAU.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": -1,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 75,
+     "frame": 8,
+     "rect_lrtb": [
+      164,
+      179,
+      54,
+      65
+     ],
+     "size": [
+      16,
+      12
+     ],
+     "band": "base",
+     "png": "POIREAU/0_f08.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 100,
+     "frame": 9,
+     "rect_lrtb": [
+      276,
+      291,
+      33,
+      43
+     ],
+     "size": [
+      16,
+      11
+     ],
+     "band": "base",
+     "png": "POIREAU/1_f09.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 125,
+     "frame": 10,
+     "rect_lrtb": [
+      312,
+      319,
+      22,
+      31
+     ],
+     "size": [
+      8,
+      10
+     ],
+     "band": "base",
+     "png": "POIREAU/2_f10.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 11,
+     "rect_lrtb": [
+      124,
+      131,
+      56,
+      64
+     ],
+     "size": [
+      8,
+      9
+     ],
+     "band": "base",
+     "png": "POIREAU/3_f11.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 175,
+     "frame": 12,
+     "rect_lrtb": [
+      228,
+      235,
+      56,
+      62
+     ],
+     "size": [
+      8,
+      7
+     ],
+     "band": "base",
+     "png": "POIREAU/4_f12.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 220,
+     "frame": 13,
+     "rect_lrtb": [
+      224,
+      231,
+      51,
+      55
+     ],
+     "size": [
+      8,
+      5
+     ],
+     "band": "base",
+     "png": "POIREAU/5_f13.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 270,
+     "frame": 14,
+     "rect_lrtb": [
+      212,
+      219,
+      63,
+      66
+     ],
+     "size": [
+      8,
+      4
+     ],
+     "band": "base",
+     "png": "POIREAU/6_f14.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 12800,
+     "frame": 15,
+     "rect_lrtb": [
+      228,
+      235,
+      63,
+      65
+     ],
+     "size": [
+      8,
+      3
+     ],
+     "band": "base",
+     "png": "POIREAU/7_f15.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "ESCARGO.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1BESCAR",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 54,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "ESCARGO/0_f54.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 53,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "ESCARGO/1_f53.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 52,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "ESCARGO/2_f52.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 51,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "ESCARGO/3_f51.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 50,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "ESCARGO/4_f50.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 59,
+     "rect_lrtb": [
+      260,
+      279,
+      52,
+      63
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "ESCARGO/5_f59.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 58,
+     "rect_lrtb": [
+      280,
+      291,
+      54,
+      62
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "ESCARGO/6_f58.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 57,
+     "rect_lrtb": [
+      296,
+      307,
+      54,
+      59
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "ESCARGO/7_f57.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "CRAPAUD.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1BCRAPO",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 54,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "CRAPAUD/0_f54.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 53,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "CRAPAUD/1_f53.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 52,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "CRAPAUD/2_f52.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 51,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "CRAPAUD/3_f51.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 50,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "CRAPAUD/4_f50.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 59,
+     "rect_lrtb": [
+      260,
+      279,
+      52,
+      63
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "CRAPAUD/5_f59.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 58,
+     "rect_lrtb": [
+      280,
+      291,
+      54,
+      62
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "CRAPAUD/6_f58.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 57,
+     "rect_lrtb": [
+      296,
+      307,
+      54,
+      59
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "CRAPAUD/7_f57.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "CLOPORT.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1HCLOPOR",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 47,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "CLOPORT/0_f47.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 44,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "CLOPORT/1_f44.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 43,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "CLOPORT/2_f43.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 42,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "CLOPORT/3_f42.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 41,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "CLOPORT/4_f41.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 59,
+     "rect_lrtb": [
+      260,
+      279,
+      52,
+      63
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "CLOPORT/5_f59.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 58,
+     "rect_lrtb": [
+      280,
+      291,
+      54,
+      62
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "CLOPORT/6_f58.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 57,
+     "rect_lrtb": [
+      296,
+      307,
+      54,
+      59
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "CLOPORT/7_f57.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "TORTUE.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1BTORTUE",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 54,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "TORTUE/0_f54.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 53,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "TORTUE/1_f53.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 52,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "TORTUE/2_f52.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 51,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "TORTUE/3_f51.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 50,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "TORTUE/4_f50.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 59,
+     "rect_lrtb": [
+      260,
+      279,
+      52,
+      63
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "TORTUE/5_f59.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 58,
+     "rect_lrtb": [
+      280,
+      291,
+      54,
+      62
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "TORTUE/6_f58.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 57,
+     "rect_lrtb": [
+      296,
+      307,
+      54,
+      59
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "TORTUE/7_f57.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "BOUYON2.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1HBOUYON",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 47,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "BOUYON2/0_f47.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 44,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "BOUYON2/1_f44.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 43,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "BOUYON2/2_f43.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 42,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "BOUYON2/3_f42.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 41,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "BOUYON2/4_f41.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 59,
+     "rect_lrtb": [
+      260,
+      279,
+      52,
+      63
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "BOUYON2/5_f59.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 58,
+     "rect_lrtb": [
+      280,
+      291,
+      54,
+      62
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "BOUYON2/6_f58.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 57,
+     "rect_lrtb": [
+      296,
+      307,
+      54,
+      59
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "BOUYON2/7_f57.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "CRABE2.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1HCRABE",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 47,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "CRABE2/0_f47.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 44,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "CRABE2/1_f44.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 43,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "CRABE2/2_f43.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 42,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "CRABE2/3_f42.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 41,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "CRABE2/4_f41.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 59,
+     "rect_lrtb": [
+      260,
+      279,
+      52,
+      63
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "CRABE2/5_f59.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 58,
+     "rect_lrtb": [
+      280,
+      291,
+      54,
+      62
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "CRABE2/6_f58.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 57,
+     "rect_lrtb": [
+      296,
+      307,
+      54,
+      59
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "CRABE2/7_f57.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "PIEUVRE2.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1BPIEU",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 54,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "PIEUVRE2/0_f54.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 53,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "PIEUVRE2/1_f53.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 52,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "PIEUVRE2/2_f52.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 51,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "PIEUVRE2/3_f51.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 50,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "PIEUVRE2/4_f50.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 59,
+     "rect_lrtb": [
+      260,
+      279,
+      52,
+      63
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "PIEUVRE2/5_f59.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 58,
+     "rect_lrtb": [
+      280,
+      291,
+      54,
+      62
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "PIEUVRE2/6_f58.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 57,
+     "rect_lrtb": [
+      296,
+      307,
+      54,
+      59
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "PIEUVRE2/7_f57.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "BOSSU2.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1BBOSSU",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 54,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "BOSSU2/0_f54.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 53,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "BOSSU2/1_f53.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 52,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "BOSSU2/2_f52.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 51,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "BOSSU2/3_f51.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 50,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "BOSSU2/4_f50.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 59,
+     "rect_lrtb": [
+      260,
+      279,
+      52,
+      63
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "BOSSU2/5_f59.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 58,
+     "rect_lrtb": [
+      280,
+      291,
+      54,
+      62
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "BOSSU2/6_f58.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 57,
+     "rect_lrtb": [
+      296,
+      307,
+      54,
+      59
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "BOSSU2/7_f57.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "PRETRE2.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1HPRETRE",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 47,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "PRETRE2/0_f47.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 44,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "PRETRE2/1_f44.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 43,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "PRETRE2/2_f43.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 42,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "PRETRE2/3_f42.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 41,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "PRETRE2/4_f41.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 59,
+     "rect_lrtb": [
+      260,
+      279,
+      52,
+      63
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "PRETRE2/5_f59.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 58,
+     "rect_lrtb": [
+      280,
+      291,
+      54,
+      62
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "PRETRE2/6_f58.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 57,
+     "rect_lrtb": [
+      296,
+      307,
+      54,
+      59
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "PRETRE2/7_f57.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "ROBOTBM2.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1HROBOBM",
+   "band": "H",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 47,
+     "rect_lrtb": [
+      112,
+      167,
+      68,
+      133
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "H",
+     "png": "ROBOTBM2/0_f47.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 44,
+     "rect_lrtb": [
+      168,
+      215,
+      68,
+      123
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "H",
+     "png": "ROBOTBM2/1_f44.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 43,
+     "rect_lrtb": [
+      216,
+      259,
+      68,
+      114
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "H",
+     "png": "ROBOTBM2/2_f43.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 42,
+     "rect_lrtb": [
+      260,
+      299,
+      68,
+      104
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "H",
+     "png": "ROBOTBM2/3_f42.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 41,
+     "rect_lrtb": [
+      260,
+      283,
+      105,
+      126
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "H",
+     "png": "ROBOTBM2/4_f41.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 59,
+     "rect_lrtb": [
+      260,
+      279,
+      52,
+      63
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "ROBOTBM2/5_f59.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 58,
+     "rect_lrtb": [
+      280,
+      291,
+      54,
+      62
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "ROBOTBM2/6_f58.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 57,
+     "rect_lrtb": [
+      296,
+      307,
+      54,
+      59
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "ROBOTBM2/7_f57.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "TECHNO3.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1BTECHNO",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 54,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "TECHNO3/0_f54.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 53,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "TECHNO3/1_f53.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 52,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "TECHNO3/2_f52.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 51,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "TECHNO3/3_f51.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 50,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "TECHNO3/4_f50.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 59,
+     "rect_lrtb": [
+      260,
+      279,
+      52,
+      63
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "TECHNO3/5_f59.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 58,
+     "rect_lrtb": [
+      280,
+      291,
+      54,
+      62
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "TECHNO3/6_f58.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 57,
+     "rect_lrtb": [
+      296,
+      307,
+      54,
+      59
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "TECHNO3/7_f57.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "GROPOT4E.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": -1,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 50,
+     "frame": 67,
+     "rect_lrtb": [
+      0,
+      39,
+      0,
+      40
+     ],
+     "size": [
+      40,
+      41
+     ],
+     "band": "base",
+     "png": "GROPOT4E/0_f67.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 75,
+     "frame": 66,
+     "rect_lrtb": [
+      40,
+      75,
+      0,
+      36
+     ],
+     "size": [
+      36,
+      37
+     ],
+     "band": "base",
+     "png": "GROPOT4E/1_f66.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 100,
+     "frame": 65,
+     "rect_lrtb": [
+      76,
+      111,
+      0,
+      33
+     ],
+     "size": [
+      36,
+      34
+     ],
+     "band": "base",
+     "png": "GROPOT4E/2_f65.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 64,
+     "rect_lrtb": [
+      112,
+      139,
+      0,
+      28
+     ],
+     "size": [
+      28,
+      29
+     ],
+     "band": "base",
+     "png": "GROPOT4E/3_f64.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 63,
+     "rect_lrtb": [
+      140,
+      163,
+      0,
+      23
+     ],
+     "size": [
+      24,
+      24
+     ],
+     "band": "base",
+     "png": "GROPOT4E/4_f63.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 62,
+     "rect_lrtb": [
+      164,
+      179,
+      0,
+      18
+     ],
+     "size": [
+      16,
+      19
+     ],
+     "band": "base",
+     "png": "GROPOT4E/5_f62.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 350,
+     "frame": 61,
+     "rect_lrtb": [
+      180,
+      195,
+      0,
+      14
+     ],
+     "size": [
+      16,
+      15
+     ],
+     "band": "base",
+     "png": "GROPOT4E/6_f61.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 12800,
+     "frame": 60,
+     "rect_lrtb": [
+      196,
+      211,
+      0,
+      11
+     ],
+     "size": [
+      16,
+      12
+     ],
+     "band": "base",
+     "png": "GROPOT4E/7_f60.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "GROPOT4F.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": -1,
+   "w26": 1,
+   "band_sheet": null,
+   "band": null,
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 50,
+     "frame": 75,
+     "rect_lrtb": [
+      212,
+      247,
+      2,
+      33
+     ],
+     "size": [
+      36,
+      32
+     ],
+     "band": "base",
+     "png": "GROPOT4F/0_f75.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 75,
+     "frame": 74,
+     "rect_lrtb": [
+      180,
+      211,
+      18,
+      46
+     ],
+     "size": [
+      32,
+      29
+     ],
+     "band": "base",
+     "png": "GROPOT4F/1_f74.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 100,
+     "frame": 73,
+     "rect_lrtb": [
+      148,
+      175,
+      25,
+      48
+     ],
+     "size": [
+      28,
+      24
+     ],
+     "band": "base",
+     "png": "GROPOT4F/2_f73.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 150,
+     "frame": 72,
+     "rect_lrtb": [
+      116,
+      139,
+      31,
+      51
+     ],
+     "size": [
+      24,
+      21
+     ],
+     "band": "base",
+     "png": "GROPOT4F/3_f72.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 71,
+     "rect_lrtb": [
+      88,
+      107,
+      35,
+      53
+     ],
+     "size": [
+      20,
+      19
+     ],
+     "band": "base",
+     "png": "GROPOT4F/4_f71.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 70,
+     "rect_lrtb": [
+      64,
+      83,
+      38,
+      54
+     ],
+     "size": [
+      20,
+      17
+     ],
+     "band": "base",
+     "png": "GROPOT4F/5_f70.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 350,
+     "frame": 69,
+     "rect_lrtb": [
+      40,
+      55,
+      43,
+      54
+     ],
+     "size": [
+      16,
+      12
+     ],
+     "band": "base",
+     "png": "GROPOT4F/6_f69.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 12800,
+     "frame": 68,
+     "rect_lrtb": [
+      16,
+      31,
+      46,
+      54
+     ],
+     "size": [
+      16,
+      9
+     ],
+     "band": "base",
+     "png": "GROPOT4F/7_f68.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  },
+  "ROBY.3D": {
+   "sheet": "1MOND2",
+   "palette": "JOUR_4.CLT",
+   "radius": 100,
+   "draw_limit": 450,
+   "w26": 1,
+   "band_sheet": "1BROBY",
+   "band": "B",
+   "frames": [
+    {
+     "slot": 0,
+     "max_depth": 85,
+     "frame": 54,
+     "rect_lrtb": [
+      112,
+      167,
+      134,
+      199
+     ],
+     "size": [
+      56,
+      66
+     ],
+     "band": "B",
+     "png": "ROBY/0_f54.png"
+    },
+    {
+     "slot": 1,
+     "max_depth": 115,
+     "frame": 53,
+     "rect_lrtb": [
+      168,
+      215,
+      134,
+      189
+     ],
+     "size": [
+      48,
+      56
+     ],
+     "band": "B",
+     "png": "ROBY/1_f53.png"
+    },
+    {
+     "slot": 2,
+     "max_depth": 135,
+     "frame": 52,
+     "rect_lrtb": [
+      216,
+      259,
+      134,
+      180
+     ],
+     "size": [
+      44,
+      47
+     ],
+     "band": "B",
+     "png": "ROBY/2_f52.png"
+    },
+    {
+     "slot": 3,
+     "max_depth": 160,
+     "frame": 51,
+     "rect_lrtb": [
+      260,
+      299,
+      134,
+      170
+     ],
+     "size": [
+      40,
+      37
+     ],
+     "band": "B",
+     "png": "ROBY/3_f51.png"
+    },
+    {
+     "slot": 4,
+     "max_depth": 200,
+     "frame": 50,
+     "rect_lrtb": [
+      260,
+      283,
+      171,
+      192
+     ],
+     "size": [
+      24,
+      22
+     ],
+     "band": "B",
+     "png": "ROBY/4_f50.png"
+    },
+    {
+     "slot": 5,
+     "max_depth": 250,
+     "frame": 59,
+     "rect_lrtb": [
+      260,
+      279,
+      52,
+      63
+     ],
+     "size": [
+      20,
+      12
+     ],
+     "band": "base",
+     "png": "ROBY/5_f59.png"
+    },
+    {
+     "slot": 6,
+     "max_depth": 300,
+     "frame": 58,
+     "rect_lrtb": [
+      280,
+      291,
+      54,
+      62
+     ],
+     "size": [
+      12,
+      9
+     ],
+     "band": "base",
+     "png": "ROBY/6_f58.png"
+    },
+    {
+     "slot": 7,
+     "max_depth": 450,
+     "frame": 57,
+     "rect_lrtb": [
+      296,
+      307,
+      54,
+      59
+     ],
+     "size": [
+      12,
+      6
+     ],
+     "band": "base",
+     "png": "ROBY/7_f57.png"
+    }
+   ],
+   "anchor": "bottom-centre of the frame at the object position (2B22:06E1..080C)"
+  }
+ }
+}

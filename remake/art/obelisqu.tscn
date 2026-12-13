@@ -1,0 +1,44 @@
+[gd_scene format=4]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/obelisqu_hull.res" id="1_144kb"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/obelisqu.res" id="2_ioogh"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/obelisqu_fine.res" id="3_yb0nb"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/obelisqu_ground.res" id="4_s0upt"]
+[ext_resource type="Script" path="res://scripts/art/ground_tint.gd" id="5_b0dea"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/obelisqu_scatter.res" id="6_oiwvg"]
+
+[node name="OBELISQU" type="MeshInstance3D" unique_id=1810673537]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_144kb")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1561849250]
+visibility_range_end = 400.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_ioogh")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1309638382]
+cast_shadow = 0
+visibility_range_end = 40.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_yb0nb")
+
+[node name="Ground" type="MeshInstance3D" parent="Detail" unique_id=385672068]
+cast_shadow = 0
+visibility_range_end = 180.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_s0upt")
+script = ExtResource("5_b0dea")
+
+[node name="Scatter" type="MeshInstance3D" parent="Detail" unique_id=1023668012]
+cast_shadow = 0
+visibility_range_end = 150.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_oiwvg")
+metadata/scatter_pieces = PackedVector4Array(0.28589556, 0.02450556, 0.9914265, 0.09802224, 0.22378741, 0.014809636, -0.6515243, 0.059238546, -0.29479992, 0.029585034, 0.2623579, 0.118340135, 0.417375, 0.0145207625, 0.96091163, 0.05808305, 0.33503705, 0.030470066, 0.2436077, 0.12188026, 0.55020237, 0.03909047, -1.1860855, 0.15636188, 0.5639798, 0.018041234, -1.2465045, 0.07216494, 0.2569509, 0.026403133, -0.76325214, 0.10561253)

@@ -1,0 +1,141 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_sprite.gd" id="1_hm7mn"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/marchand_torso.res" id="2_uv7ln"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/marchand_head.res" id="3_roh4g"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/marchand_visor.res" id="4_aaqi4"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/marchand_arml.res" id="5_4l4iq"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/marchand_forel.res" id="6_w0qu1"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/marchand_armr.res" id="7_s3775"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/marchand_forer.res" id="8_oiqpk"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/marchand_legl.res" id="9_ngx2v"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/marchand_shinl.res" id="10_qulv3"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/marchand_legr.res" id="11_5yfgt"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/marchand_shinr.res" id="12_2q3il"]
+
+[node name="MARCHAND" type="Node3D" unique_id=1384044371]
+script = ExtResource("1_hm7mn")
+art_model = "MARCHAND"
+metadata/sprite = true
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "MARCHAND"
+metadata/morph_mode = "blockout"
+metadata/being = "humanoid"
+
+[node name="Detail" type="Node3D" parent="." unique_id=1759368260]
+
+[node name="Rig" type="Node3D" parent="Detail" unique_id=1949437479]
+metadata/role = "rig"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Torso" type="MeshInstance3D" parent="Detail/Rig" unique_id=797453986]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.52, 0)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_uv7ln")
+metadata/role = "torso"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Head" type="MeshInstance3D" parent="Detail/Rig/Torso" unique_id=935122612]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46000004, 0)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_roh4g")
+metadata/role = "head"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Visor" type="MeshInstance3D" parent="Detail/Rig/Torso/Head" unique_id=1167068647]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07999992, -0.16)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_aaqi4")
+metadata/role = "glow"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="ArmL" type="MeshInstance3D" parent="Detail/Rig/Torso" unique_id=1517448590]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29, 0.38, 0)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_4l4iq")
+metadata/role = "arm"
+metadata/phase = 0.0
+metadata/side = -1.0
+
+[node name="ForeL" type="MeshInstance3D" parent="Detail/Rig/Torso/ArmL" unique_id=241034775]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.08000001, -0.22000003, 0.02)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_w0qu1")
+metadata/role = "fore"
+metadata/phase = 0.0
+metadata/side = -1.0
+
+[node name="ArmR" type="MeshInstance3D" parent="Detail/Rig/Torso" unique_id=1649224869]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.29, 0.38, 0)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("7_s3775")
+metadata/role = "arm"
+metadata/phase = 0.0
+metadata/side = 1.0
+
+[node name="ForeR" type="MeshInstance3D" parent="Detail/Rig/Torso/ArmR" unique_id=92166982]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08000001, -0.22000003, 0.02)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("8_oiqpk")
+metadata/role = "fore"
+metadata/phase = 0.0
+metadata/side = 1.0
+
+[node name="LegL" type="MeshInstance3D" parent="Detail/Rig" unique_id=33661501]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13, 0.5, 0.02)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("9_ngx2v")
+metadata/role = "leg"
+metadata/phase = 0.0
+metadata/side = -1.0
+
+[node name="ShinL" type="MeshInstance3D" parent="Detail/Rig/LegL" unique_id=133766690]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.030000001, -0.22, -0.05)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("10_qulv3")
+metadata/role = "shin"
+metadata/phase = 0.0
+metadata/side = -1.0
+
+[node name="LegR" type="MeshInstance3D" parent="Detail/Rig" unique_id=656412997]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13, 0.5, 0.02)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("11_5yfgt")
+metadata/role = "leg"
+metadata/phase = 0.0
+metadata/side = 1.0
+
+[node name="ShinR" type="MeshInstance3D" parent="Detail/Rig/LegR" unique_id=1405936249]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.030000001, -0.22, -0.05)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("12_2q3il")
+metadata/role = "shin"
+metadata/phase = 0.0
+metadata/side = 1.0

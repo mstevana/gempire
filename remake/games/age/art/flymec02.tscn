@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/flymec02_hull.res" id="1_crfpu"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_art.gd" id="2_0u43s"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/flymec02.res" id="3_kofgd"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/flymec02_fine.res" id="4_hcj1t"]
+
+[node name="FLYMEC02" type="MeshInstance3D" unique_id=632440387]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_crfpu")
+script = ExtResource("2_0u43s")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1867816071]
+visibility_range_end = 500.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_kofgd")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=33822047]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_hcj1t")

@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/medibl00_hull.res" id="1_wiqyg"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_art.gd" id="2_l7kg1"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/medibl00.res" id="3_m0a5u"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/medibl00_fine.res" id="4_y0nkd"]
+
+[node name="MEDIBL00" type="MeshInstance3D" unique_id=1640434499]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_wiqyg")
+script = ExtResource("2_l7kg1")
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "MEDIBL00"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1718082533]
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_m0a5u")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=953485665]
+cast_shadow = 0
+visibility_range_end = 40.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_y0nkd")

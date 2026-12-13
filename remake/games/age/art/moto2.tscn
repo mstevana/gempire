@@ -1,0 +1,130 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_sprite.gd" id="1_u0st3"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/moto2_bike.res" id="2_f2bj1"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/moto2_wings.res" id="3_kur2p"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/moto2_lamp.res" id="4_n4ptl"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/moto2_gun.res" id="5_o1j4q"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/moto2_jets.res" id="6_wmgac"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/moto2_rider.res" id="7_u4css"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/moto2_head.res" id="8_220ki"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/moto2_visor.res" id="9_kpein"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/moto2_arml.res" id="10_mufpt"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/moto2_armr.res" id="11_lbxpm"]
+
+[node name="MOTO2" type="Node3D" unique_id=340301230]
+script = ExtResource("1_u0st3")
+art_model = "MOTO2"
+metadata/sprite = true
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "MOTO2"
+metadata/morph_mode = "blockout"
+metadata/being = "biker"
+
+[node name="Detail" type="Node3D" parent="." unique_id=2104515047]
+
+[node name="Rig" type="Node3D" parent="Detail" unique_id=195921799]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+metadata/role = "rig"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Bike" type="MeshInstance3D" parent="Detail/Rig" unique_id=899683795]
+visibility_range_end = 180.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_f2bj1")
+metadata/role = ""
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Wings" type="MeshInstance3D" parent="Detail/Rig/Bike" unique_id=1722160183]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.49999997, 0.05)
+visibility_range_end = 180.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_kur2p")
+metadata/role = ""
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Lamp" type="MeshInstance3D" parent="Detail/Rig/Bike" unique_id=34671655]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, -0.28)
+visibility_range_end = 180.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_n4ptl")
+metadata/role = "glow"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Gun" type="MeshInstance3D" parent="Detail/Rig/Bike" unique_id=680373785]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, -0.4)
+visibility_range_end = 180.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_o1j4q")
+metadata/role = "gun"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Jets" type="MeshInstance3D" parent="Detail/Rig/Bike" unique_id=1380997484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.42000002, 0)
+visibility_range_end = 180.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_wmgac")
+metadata/role = "hover"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Rider" type="MeshInstance3D" parent="Detail/Rig" unique_id=1766440388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.32000002, 0.18)
+visibility_range_end = 180.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("7_u4css")
+metadata/role = "torso"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Head" type="MeshInstance3D" parent="Detail/Rig/Rider" unique_id=833937153]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.31999993, -0.080000006)
+visibility_range_end = 180.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("8_220ki")
+metadata/role = "head"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Visor" type="MeshInstance3D" parent="Detail/Rig/Rider/Head" unique_id=1439189552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09000003, -0.25)
+visibility_range_end = 180.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("9_kpein")
+metadata/role = "glow"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="ArmL" type="MeshInstance3D" parent="Detail/Rig/Rider" unique_id=825181879]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17, 0.23999995, -0.02000001)
+visibility_range_end = 180.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("10_mufpt")
+metadata/role = "arm"
+metadata/phase = 0.0
+metadata/side = -1.0
+
+[node name="ArmR" type="MeshInstance3D" parent="Detail/Rig/Rider" unique_id=1531362446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.17, 0.23999995, -0.02000001)
+visibility_range_end = 180.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("11_lbxpm")
+metadata/role = "arm"
+metadata/phase = 0.0
+metadata/side = 1.0

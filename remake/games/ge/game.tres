@@ -1,0 +1,96 @@
+[gd_resource type="Resource" script_class="GameDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/game/game_definition.gd" id="1_def"]
+
+[resource]
+script = ExtResource("1_def")
+id = "ge"
+title = "Galactic Empire"
+year = 1990
+subtitle = "Coktel Vision, 1990. Three worlds of the Ether: the astroport, Tiph-Ether, the Malkout."
+order = 0
+playable = true
+status = ""
+main_scene = "res://scenes/main.tscn"
+data_dir = "res://data/"
+art_dir = "res://art/"
+music = "res://data/music/EMPIRE.wav"
+languages = PackedStringArray("fr", "de", "en")
+default_language = "en"
+data_versions = {
+"de": "E",
+"en": "B",
+"fr": "B"
+}
+levels = {
+1: {
+"dialogue": "dialogue/DLG1%s.json",
+"kind": "3d",
+"logic": "worlds/MONDE1%s_entities.json",
+"name": "Planet 1: the arrival compound",
+"world": "worlds/MONDE1.json"
+},
+2: {
+"dialogue": "dialogue/DLG2%s.json",
+"kind": "3d",
+"logic": "worlds/MONDE2%s_entities.json",
+"name": "Planet 2: the city of Tiph-Ether",
+"world": "worlds/MONDE2.json"
+},
+4: {
+"kind": "3d",
+"logic": "worlds/MONDE4%s_entities.json",
+"name": "Planet 4: the Ether surface",
+"world": "worlds/MONDE4.json"
+}
+}
+start_level = 1
+level_order = [1, 4, 2, 4]
+formats = {
+"actor_ops": 35,
+"event_ops": 39,
+"events": ["ZONE_CONTACT", "LABEL", "HIT", "ACTION", "ITEM", "ZONE_ENTER", "ZONE_LEAVE"],
+"model_version": 3,
+"trigger_size": 6,
+"world_version": 10
+}
+event_ops_extra = {}
+systems = {
+"arrival": "res://games/ge/scripts/story/arrival_fx.gd",
+"cockpit_remade": "res://games/ge/scripts/cockpit/remade_cockpit.gd",
+"combat": "res://games/ge/scripts/ai/combat.gd",
+"creatures": "res://games/ge/scripts/ai/animals.gd",
+"debug": "res://games/ge/scripts/debug_tools.gd",
+"dialogue": "res://games/ge/scripts/dialogue/dialogue_ui.gd",
+"host": "res://games/ge/scripts/main.gd",
+"hud": "res://games/ge/scripts/hud/hud.gd",
+"intro": "res://games/ge/scripts/story/intro_anim.gd",
+"journal": "res://games/ge/scripts/journal.gd",
+"npc_ai": "res://games/ge/scripts/ai/npc_ai.gd",
+"radar": "res://games/ge/scripts/hud/radar.gd",
+"save": "res://games/ge/scripts/ge_save.gd",
+"stats": "res://games/ge/scripts/survival_stats.gd"
+}
+classic = {
+"cockpit": "res://games/ge/scripts/cockpit/classic_cockpit.gd",
+"dialogue": "res://games/ge/scripts/dialogue/classic_dialogue.gd",
+"ground_dots": "res://scripts/art/classic_ground_dots.gd",
+"models": "res://scripts/art/classic_models.gd",
+"palettes": "res://cockpit/palettes.json",
+"pointer": "res://games/ge/scripts/cockpit/classic_pointer.gd",
+"sky_shader": "res://shaders/classic_sky.gdshader"
+}
+game_settings = {
+"assist": ["hints"],
+"display": ["cockpit"],
+"game": ["data_version", "language"]
+}
+art_map = {
+"coverage": "res://scripts/art/art_coverage.gd",
+"sprites": "none"
+}
+rules = {
+"pickup_reach": 100,
+"tick_s": 0.07,
+"view_range_default": 225
+}

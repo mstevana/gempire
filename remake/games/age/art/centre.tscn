@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/centre_hull.res" id="1_fuwb8"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_art.gd" id="2_jonti"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/centre.res" id="3_5ibfr"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/centre_fine.res" id="4_7sy8h"]
+
+[node name="CENTRE" type="MeshInstance3D" unique_id=1436749171]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_fuwb8")
+script = ExtResource("2_jonti")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=879420369]
+visibility_range_end = 260.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_5ibfr")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=280352627]
+cast_shadow = 0
+visibility_range_end = 55.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_7sy8h")

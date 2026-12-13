@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/filaser_hull.res" id="1_ucwsm"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/filaser.res" id="2_le57p"]
+
+[node name="FILASER" type="MeshInstance3D" unique_id=1620895301]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_ucwsm")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1703458774]
+cast_shadow = 0
+visibility_range_end = 180.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_le57p")

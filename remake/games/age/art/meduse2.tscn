@@ -1,0 +1,251 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_sprite.gd" id="1_ful32"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_bell.res" id="2_5nu0e"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_organs.res" id="3_jfj5i"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_tent0_0.res" id="4_a12mx"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_tent0_1.res" id="5_yavhk"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_tent0_2.res" id="6_7nnq8"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_tent1_0.res" id="7_wi4yw"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_tent1_1.res" id="8_my1vn"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_tent1_2.res" id="9_2h845"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_tent2_0.res" id="10_lpqw0"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_tent2_1.res" id="11_3jbet"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_tent2_2.res" id="12_7fsct"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_tent3_0.res" id="13_jighe"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_tent3_1.res" id="14_nqry0"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_tent3_2.res" id="15_kkwkq"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_tent4_0.res" id="16_lowf8"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_tent4_1.res" id="17_s5cd2"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_tent4_2.res" id="18_yikcn"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_tent5_0.res" id="19_jse0e"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_tent5_1.res" id="20_hgpoy"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_tent5_2.res" id="21_58pta"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/meduse2_oralarms.res" id="22_uf5nh"]
+
+[node name="MEDUSE2" type="Node3D" unique_id=706794288]
+script = ExtResource("1_ful32")
+art_model = "MEDUSE2"
+metadata/sprite = true
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "MEDUSE2"
+metadata/morph_mode = "blockout"
+metadata/being = "jelly"
+
+[node name="Detail" type="Node3D" parent="." unique_id=1113727385]
+
+[node name="Rig" type="Node3D" parent="Detail" unique_id=1440696044]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
+metadata/role = "rig"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Bell" type="MeshInstance3D" parent="Detail/Rig" unique_id=987125584]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_5nu0e")
+metadata/role = "bell"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Organs" type="MeshInstance3D" parent="Detail/Rig/Bell" unique_id=2095953256]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.049999952, 0)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_jfj5i")
+metadata/role = "glow"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Tent0_0" type="MeshInstance3D" parent="Detail/Rig" unique_id=1305601387]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.038213458, 0.01999998, 0.011820808)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_a12mx")
+metadata/role = "tent"
+metadata/phase = 0.3
+metadata/side = 1.0
+
+[node name="Tent0_1" type="MeshInstance3D" parent="Detail/Rig/Tent0_0" unique_id=67446236]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14330047, -0.100000024, 0.04432803)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_yavhk")
+metadata/role = "tent"
+metadata/phase = 1.2
+metadata/side = 1.0
+
+[node name="Tent0_2" type="MeshInstance3D" parent="Detail/Rig/Tent0_0/Tent0_1" unique_id=1835685981]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06687355, -0.16, 0.020686414)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_7nnq8")
+metadata/role = "tent"
+metadata/phase = 2.1
+metadata/side = 1.0
+
+[node name="Tent1_0" type="MeshInstance3D" parent="Detail/Rig" unique_id=1496036451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00886961, -0.060000002, 0.039004233)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("7_wi4yw")
+metadata/role = "tent"
+metadata/phase = 1.3471975511965977
+metadata/side = -1.0
+
+[node name="Tent1_1" type="MeshInstance3D" parent="Detail/Rig/Tent1_0" unique_id=383986362]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.033261035, -0.099999994, 0.14626586)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("8_my1vn")
+metadata/role = "tent"
+metadata/phase = 2.2471975511965976
+metadata/side = -1.0
+
+[node name="Tent1_2" type="MeshInstance3D" parent="Detail/Rig/Tent1_0/Tent1_1" unique_id=118115355]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.015521817, -0.16, 0.06825742)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("9_2h845")
+metadata/role = "tent"
+metadata/phase = 3.147197551196598
+metadata/side = -1.0
+
+[node name="Tent2_0" type="MeshInstance3D" parent="Detail/Rig" unique_id=98623025]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.02934385, 0.01999998, 0.027183423)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("10_lpqw0")
+metadata/role = "tent"
+metadata/phase = 2.394395102393195
+metadata/side = 1.0
+
+[node name="Tent2_1" type="MeshInstance3D" parent="Detail/Rig/Tent2_0" unique_id=322925332]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.110039435, -0.100000024, 0.10193784)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("11_3jbet")
+metadata/role = "tent"
+metadata/phase = 3.294395102393195
+metadata/side = 1.0
+
+[node name="Tent2_2" type="MeshInstance3D" parent="Detail/Rig/Tent2_0/Tent2_1" unique_id=1498068023]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05135174, -0.16, 0.04757099)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("12_7fsct")
+metadata/role = "tent"
+metadata/phase = 4.194395102393195
+metadata/side = 1.0
+
+[node name="Tent3_0" type="MeshInstance3D" parent="Detail/Rig" unique_id=499926866]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.038213458, -0.060000002, -0.011820808)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("13_jighe")
+metadata/role = "tent"
+metadata/phase = 3.441592653589793
+metadata/side = -1.0
+
+[node name="Tent3_1" type="MeshInstance3D" parent="Detail/Rig/Tent3_0" unique_id=1250364898]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.14330047, -0.099999994, -0.04432803)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("14_nqry0")
+metadata/role = "tent"
+metadata/phase = 4.341592653589793
+metadata/side = -1.0
+
+[node name="Tent3_2" type="MeshInstance3D" parent="Detail/Rig/Tent3_0/Tent3_1" unique_id=669876749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.06687355, -0.16, -0.020686414)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("15_kkwkq")
+metadata/role = "tent"
+metadata/phase = 5.241592653589793
+metadata/side = -1.0
+
+[node name="Tent4_0" type="MeshInstance3D" parent="Detail/Rig" unique_id=1289797277]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00886961, 0.01999998, -0.039004233)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("16_lowf8")
+metadata/role = "tent"
+metadata/phase = 4.48879020478639
+metadata/side = 1.0
+
+[node name="Tent4_1" type="MeshInstance3D" parent="Detail/Rig/Tent4_0" unique_id=330580975]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.033261035, -0.100000024, -0.14626586)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("17_s5cd2")
+metadata/role = "tent"
+metadata/phase = 5.388790204786391
+metadata/side = 1.0
+
+[node name="Tent4_2" type="MeshInstance3D" parent="Detail/Rig/Tent4_0/Tent4_1" unique_id=1368592436]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.015521817, -0.16, -0.06825742)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("18_yikcn")
+metadata/role = "tent"
+metadata/phase = 6.28879020478639
+metadata/side = 1.0
+
+[node name="Tent5_0" type="MeshInstance3D" parent="Detail/Rig" unique_id=1121096873]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02934385, -0.060000002, -0.027183423)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("19_jse0e")
+metadata/role = "tent"
+metadata/phase = 5.535987755982989
+metadata/side = -1.0
+
+[node name="Tent5_1" type="MeshInstance3D" parent="Detail/Rig/Tent5_0" unique_id=714591525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.110039435, -0.099999994, -0.10193784)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("20_hgpoy")
+metadata/role = "tent"
+metadata/phase = 6.435987755982989
+metadata/side = -1.0
+
+[node name="Tent5_2" type="MeshInstance3D" parent="Detail/Rig/Tent5_0/Tent5_1" unique_id=1719706987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05135174, -0.16, -0.04757099)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("21_58pta")
+metadata/role = "tent"
+metadata/phase = 7.3359877559829885
+metadata/side = -1.0
+
+[node name="OralArms" type="MeshInstance3D" parent="Detail/Rig" unique_id=1771293238]
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("22_uf5nh")
+metadata/role = "tent"
+metadata/phase = 2.0
+metadata/side = 1.0

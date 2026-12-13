@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/badgpont_hull.res" id="1_kpgue"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g1_art.gd" id="2_sivkh"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/badgpont.res" id="3_dq7sj"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/badgpont_fine.res" id="4_jo3ty"]
+
+[node name="BADGPONT" type="MeshInstance3D" unique_id=350202714]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_kpgue")
+script = ExtResource("2_sivkh")
+metadata/art_replacement = true
+metadata/age_art = "g1"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=306690285]
+visibility_range_end = 90.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_dq7sj")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1849471998]
+cast_shadow = 0
+visibility_range_end = 18.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_jo3ty")

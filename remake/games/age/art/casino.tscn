@@ -1,0 +1,46 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/casino_hull.res" id="1_ilwno"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g1_art.gd" id="2_ck76b"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/casino.res" id="3_iadxo"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/casino_fine.res" id="4_1kqam"]
+
+[node name="CASINO" type="MeshInstance3D" unique_id=771672681]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_ilwno")
+script = ExtResource("2_ck76b")
+metadata/art_replacement = true
+metadata/age_art = "g1"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=2023762991]
+visibility_range_end = 400.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_iadxo")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1489334406]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_1kqam")
+
+[node name="@OmniLight3D@4" type="OmniLight3D" parent="." unique_id=1054869990]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.875, 1.6, 0)
+light_color = Color(1, 0.75, 0.45, 1)
+light_energy = 0.6
+distance_fade_enabled = true
+distance_fade_length = 12.0
+omni_range = 4.5
+metadata/art_part = true
+
+[node name="@OmniLight3D@5" type="OmniLight3D" parent="." unique_id=1228569729]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.875, 1.6, 0)
+light_color = Color(1, 0.75, 0.45, 1)
+light_energy = 0.6
+distance_fade_enabled = true
+distance_fade_length = 12.0
+omni_range = 4.5
+metadata/art_part = true

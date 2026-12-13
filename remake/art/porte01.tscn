@@ -1,0 +1,73 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/porte01_hull.res" id="1_01pwl"]
+[ext_resource type="Script" path="res://scripts/art/morph_art.gd" id="2_fnwjp"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/porte01.res" id="3_7kpgk"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/porte_bottom.res" id="4_jsnio"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/porte_left.res" id="5_n1vwv"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/porte_right.res" id="6_k2paj"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/porte_hub.res" id="7_5rxtf"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/porte_lens.res" id="8_ie4oi"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/porte01_fine.res" id="9_rre60"]
+
+[node name="PORTE01" type="MeshInstance3D" unique_id=838671538]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_01pwl")
+script = ExtResource("2_fnwjp")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/morph_pair = ["PORTE", "PORTE01"]
+metadata/morph_rest = 1.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1061814958]
+visibility_range_end = 250.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_7kpgk")
+
+[node name="Bottom" type="MeshInstance3D" parent="Detail" unique_id=2081025895]
+mesh = ExtResource("4_jsnio")
+metadata/morph = {
+"ease": 0.8,
+"frame": Basis(1, 0, 0, 0, 1, 0, 0, 0, 1),
+"pivot": Vector3(0, 0, -0.1),
+"scale": Vector3(1, 0.04, 1)
+}
+
+[node name="Left" type="MeshInstance3D" parent="Detail" unique_id=1244975470]
+mesh = ExtResource("5_n1vwv")
+metadata/morph = {
+"ease": 0.8,
+"frame": Basis(0.47885212, 0.87789553, 0, 0.87789553, -0.47885212, 0, 0, 0, 1),
+"pivot": Vector3(-1.125, 0, -0.088),
+"scale": Vector3(1, 0.04, 1)
+}
+
+[node name="Right" type="MeshInstance3D" parent="Detail" unique_id=1633826374]
+mesh = ExtResource("6_k2paj")
+metadata/morph = {
+"ease": 0.8,
+"frame": Basis(-0.47885212, 0.87789553, 0, 0.87789553, 0.47885212, 0, 0, 0, 1),
+"pivot": Vector3(1.125, 0, -0.076),
+"scale": Vector3(1, 0.04, 1)
+}
+
+[node name="Hub" type="MeshInstance3D" parent="Detail" unique_id=308470124]
+mesh = ExtResource("7_5rxtf")
+metadata/morph = {
+"show": Vector2(0, 0.06)
+}
+
+[node name="Lens" type="MeshInstance3D" parent="Detail/Hub" unique_id=485290406]
+cast_shadow = 0
+mesh = ExtResource("8_ie4oi")
+metadata/morph = {}
+metadata/glow = true
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1273975895]
+cast_shadow = 0
+visibility_range_end = 50.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("9_rre60")

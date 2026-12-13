@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_sprite_prop.gd" id="1_tr02s"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/poto3_base.res" id="2_dj543"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/poto3_fine.res" id="3_6f7t2"]
+
+[node name="POTO3" type="Node3D" unique_id=539001700]
+script = ExtResource("1_tr02s")
+art_model = "POTO3"
+idle_style = 2
+metadata/art_replacement = true
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="Node3D" parent="." unique_id=1621564423]
+
+[node name="Base" type="MeshInstance3D" parent="Detail" unique_id=1432283741]
+visibility_range_end = 70.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_dj543")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1803424726]
+cast_shadow = 0
+visibility_range_end = 25.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_6f7t2")

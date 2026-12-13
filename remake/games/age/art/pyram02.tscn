@@ -1,0 +1,31 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pyram02_hull.res" id="1_uviyn"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_rkq3k"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pyram02.res" id="3_owhn5"]
+
+[node name="PYRAM02" type="MeshInstance3D" unique_id=1950629771]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_uviyn")
+script = ExtResource("2_rkq3k")
+metadata/art_replacement = true
+metadata/model = "PYRAM02"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=941830900]
+cast_shadow = 0
+visibility_range_end = 200.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_owhn5")
+
+[node name="Light" type="OmniLight3D" parent="." unique_id=405857271]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.64, 0.1)
+light_color = Color(0.4, 1, 0.85, 1)
+light_energy = 0.5
+distance_fade_enabled = true
+distance_fade_begin = 50.0
+omni_range = 3.0
+metadata/remake_only = true

@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/clikflic_hull.res" id="1_q0r7s"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_art.gd" id="2_6w21n"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/clikflic.res" id="3_ktsrd"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/clikflic_fine.res" id="4_orkgi"]
+
+[node name="CLIKFLIC" type="MeshInstance3D" unique_id=1752829851]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_q0r7s")
+script = ExtResource("2_6w21n")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1183398435]
+cast_shadow = 0
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_ktsrd")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1680688488]
+cast_shadow = 0
+visibility_range_end = 30.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_orkgi")

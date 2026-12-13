@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/fusigau_hull.res" id="1_eakxd"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/fusigau.res" id="2_8ymxf"]
+
+[node name="FUSIGAU" type="MeshInstance3D" unique_id=1109954684]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_eakxd")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1745390505]
+visibility_range_end = 70.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_8ymxf")

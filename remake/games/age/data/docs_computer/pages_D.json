@@ -1,0 +1,498 @@
+{
+ "language": "es",
+ "letter": "D",
+ "menu": [
+  "Formec",
+  "Armas",
+  "Cartas",
+  "Sistemas",
+  "Iniciación"
+ ],
+ "welcome": [
+  "",
+  "ESTAS CONECTADO AL SERVICIO DE DOCUMENTACION",
+  "",
+  "Cliquea sobre el menú para elegir",
+  "",
+  "Cliquea sobre la flecha para abandonar",
+  "",
+  "."
+ ],
+ "formec_menu": [
+  "AntiGrav",
+  "Protección",
+  "Mantenedor-Vida",
+  "Bloc Motor",
+  "Comandos",
+  "Armas"
+ ],
+ "formec": {
+  "ANTIGRAV": [
+   "GENERADOR ANTIGRAV",
+   "Repulsor de campo",
+   "gravitatorio",
+   "de potencia media",
+   "Altitud fija =  120cm"
+  ],
+  "MOTEUR": [
+   "BLOC MOTOR",
+   "Modulador",
+   "electro-magnético",
+   "alternativo de",
+   "compensador integrado",
+   "Velocidad = 20 m/s"
+  ],
+  "MAINTIEN": [
+   "CONSERVACION DE VIDA",
+   "Aprovisionado",
+   "por dos esferas de",
+   "vida, este aparato",
+   "proporciona agua,",
+   "alimentos y oxígeno"
+  ],
+  "PROTECT": [
+   "PROTECCION",
+   "Pantalla de estasis",
+   "regulable utilizando",
+   "la energía de combate",
+   "Protección contra",
+   "todas las armas"
+  ],
+  "TABLEAU": [
+   "COMANDOS",
+   ""
+  ]
+ },
+ "weapons_menu": [
+  "LASER",
+  "ATURDIDOR",
+  "LANZA-GAS",
+  "FUSIL DE FUSION",
+  "SPHEROGEL",
+  "GRANADA",
+  "MINA"
+ ],
+ "weapons": {
+  "LASER": [
+   "LASER",
+   "Arma de rayo laser",
+   "Energía Utilizada: 10%",
+   "Uso: destrucción",
+   "Nota: puede destruir",
+   "algunas trampas"
+  ],
+  "ETOUR": [
+   "ATURDIDOR",
+   "Arma de flujo sónico",
+   "Energía Utilizada: 10%",
+   "Uso: inmovilización",
+   "Nota: efecto",
+   "totalmente momentáneo"
+  ],
+  "GAZ": [
+   "LANZA-GAS",
+   "Proyector de gas fluo",
+   "Energía Utilizada: 20%",
+   "Uso: ahogo",
+   "Nota: destruye el",
+   "oxígeno del entorno"
+  ],
+  "FUSION": [
+   "FUSIL DE FUSION",
+   "Lanzador de plasma",
+   "Energía Utilizada: 30%",
+   "Uso: destrucción",
+   "Nota: aumenta la",
+   "temperatura interna"
+  ],
+  "SPHEROGEL": [
+   "SPHEROGEL",
+   "Proyector de gas cryo",
+   "Energía Utilizada: 10%",
+   "Uso: inmovilización",
+   "Nota: puede helar los",
+   "mecanismos frágiles"
+  ],
+  "GRENADE": [
+   "GRANADA",
+   "Bomba A arrojable",
+   "Energía Utilizada: 0%",
+   "Uso: destrucción",
+   "Nota: ineficacia",
+   "contra pantallas Beta"
+  ],
+  "MINE": [
+   "MINA",
+   "Bomba neutrogénica",
+   "Energía Utilizada: 0%",
+   "Uso: destrucción",
+   "Nota: disparo por",
+   "proximidad"
+  ],
+  "TEST": [
+   "Acción",
+   "Función"
+  ]
+ },
+ "planets_menu": [
+  "Dari",
+  "Kharma",
+  "Kaiser",
+  "Stix",
+  "Sabra",
+  "Falien",
+  "RAA IV"
+ ],
+ "planets": {
+  "PLANET0": [
+   "Dari",
+   "Planetoïde",
+   "sín interés",
+   ""
+  ],
+  "PLANET2": [
+   "Kaiser",
+   "Planeta principal",
+   "inicio de tu misión",
+   "Gobernado por S.E.",
+   "Konrad Lonasi"
+  ],
+  "PLANET3": [
+   "Stix",
+   "Planeta minero",
+   "poco explotado"
+  ],
+  "PLANET4": [
+   "Sabra",
+   "Reserva ecológica"
+  ],
+  "PLANET5": [
+   "Falien",
+   "Mundo prisión"
+  ],
+  "PLANET6": [
+   "RAA IV",
+   "Estrella verde"
+  ],
+  "TEST": [
+   "Texto",
+   "Video"
+  ]
+ },
+ "cities_menu": [
+  "Sombra",
+  "Massad City",
+  "Teknopolis",
+  "Rachnou City"
+ ],
+ "antigrav": [
+  "GENERADOR ANTIGRAV",
+  "Repulsor de camp",
+  "gravitatorio de media",
+  "potencia.",
+  "Altitud fija =  120cm"
+ ],
+ "dashboard_help": [
+  {
+   "help_rect": 0,
+   "title": "BRUJULA",
+   "lines": [
+    "La brújula sirve para conocer tu",
+    "orientación en el mundo:",
+    "Nort = 0# Est = 90# Sur = 180# Oest = 270#"
+   ]
+  },
+  {
+   "help_rect": 3,
+   "title": "ALARMA CALOR",
+   "lines": [
+    "Parpadea si la temperatura es demasiado ALTA",
+    "en tu formec",
+    "Es necesario enfriarla con un REGUL'AIRE"
+   ]
+  },
+  {
+   "help_rect": 2,
+   "title": "TERMOMETRO",
+   "lines": [
+    "Cursor al centro = temperatura ideal",
+    "Dominante rojo = el calor sube",
+    "Dominante azul = el frío aumenta"
+   ]
+  },
+  {
+   "help_rect": 1,
+   "title": "ALARMA FRIO",
+   "lines": [
+    "Parpadea si la temperatura es",
+    "demasiado BAJA en tu formec",
+    "Necesitas recargarla con un  REGUL'AIRE"
+   ]
+  },
+  {
+   "help_rect": 4,
+   "title": "ALARMA DE OXIGENO",
+   "lines": [
+    "Parpadea cuando te falta oxígeno",
+    "Es necesario encontrar rápidamente",
+    "una esfera de oxígeno o un medicobloc"
+   ]
+  },
+  {
+   "help_rect": 5,
+   "title": "NIVEL DE OXIGENO",
+   "lines": [
+    "Indica tu nivel de oxígeno",
+    "ATENCION: El consumo varía según el",
+    "lugar donde estás"
+   ]
+  },
+  {
+   "help_rect": 6,
+   "title": "ALARMA DE RECARGA DE ENERGIA",
+   "lines": [
+    "Parpadea cuando tu capacidad",
+    "ofensiva o defensiva es",
+    "demasiado baja"
+   ]
+  },
+  {
+   "help_rect": 7,
+   "title": "NIVEL DE RECARGA DE ENERGIA",
+   "lines": [
+    "Indica tu capacidad ofensiva o",
+    "defensiva. Este nivel baja cuando utilizas",
+    "tus armas o tu pantalla protectora"
+   ]
+  },
+  {
+   "help_rect": 8,
+   "title": "ALARMA DE SUPERVIVENCIA",
+   "lines": [
+    "¡ATENCION! Parpadea cuando",
+    "tu energía vital está demasiado baja",
+    "¡Es necesario elevarla rápidamente!"
+   ]
+  },
+  {
+   "help_rect": 9,
+   "title": "NIVEL DE SUPERVIVENCIA",
+   "lines": [
+    "El nivel verde indica tu energía vital",
+    "¡MUY IMPORTANTE! ¡vigilar de cerca!"
+   ]
+  },
+  {
+   "help_rect": 10,
+   "title": "APARATO DE MENSAJES",
+   "lines": [
+    "Parpadea cuando un interlocutor",
+    "quiere hablarte,",
+    "Cliquea entonces sobre el botón COMUNICACION"
+   ]
+  },
+  {
+   "help_rect": 11,
+   "title": "APARATO DE MENSAJES",
+   "lines": [
+    "Parpadea cuando un interlocutor",
+    "te busca para hablarte,",
+    "Cliquea entonces el botón COMUNICACION"
+   ]
+  },
+  {
+   "help_rect": 12,
+   "title": "VENTANA DE COMUNICACION",
+   "lines": [
+    "Es aquí donde tendrás los mensajes",
+    "de tu biordenador de a bordo.",
+    "También algunos mensajes exteriores."
+   ]
+  },
+  {
+   "help_rect": 13,
+   "title": "EXPLICACIONES DE PANEL DE A BORDO",
+   "lines": [
+    "Lleva el RATON sobre las diferentes zonas de",
+    "tu PANEL DE A BORDO.",
+    "Recibirás todas las informaciones útiles"
+   ]
+  },
+  {
+   "help_rect": 14,
+   "title": "RADAR",
+   "lines": [
+    "Tu eres el punto rojo en el centro",
+    "Azul = Ser   Verde = Animal",
+    "Blanco = oxígeno en órbita"
+   ]
+  },
+  {
+   "help_rect": 15,
+   "title": "OBJETO PRESELECCIONADO",
+   "lines": [
+    "Puedes seleccionar este objeto",
+    "cliqueando debajo. Aparecerá entonces en",
+    "el selector principal"
+   ]
+  },
+  {
+   "help_rect": 16,
+   "title": "OBJETO  PRESELECCIONADO",
+   "lines": [
+    "Puedes seleccionar este objeto",
+    "cliqueando debajo. Aparecerá entonces en",
+    "el selector principal"
+   ]
+  },
+  {
+   "help_rect": 17,
+   "title": "SELECTOR  PRINCIPAL DEL OBJETO",
+   "lines": [
+    "Es necesario cliquear sobre esta pantalla",
+    "para activar el objeto que contiene.",
+    "Para desactivarlo cliquear de nuevo."
+   ]
+  },
+  {
+   "help_rect": 18,
+   "title": "PARA PONER UN OBJETO EN EL INVENTARIO",
+   "lines": [
+    "Cuando lo tenga cliquea AQUI",
+    "Para utilizarlo inmediatamente",
+    "cliquea sobre el selector principal."
+   ]
+  },
+  {
+   "help_rect": 19,
+   "title": "PARA TIRAR FUERA UN OBJETO",
+   "lines": [
+    "Ponlo en el selector principal",
+    "después cliquea AQUI"
+   ]
+  },
+  {
+   "help_rect": 20,
+   "title": "MODO MISIL",
+   "lines": [
+    "Para recuperar el oxígeno en órbita.",
+    "Selecciona un laser después cliquea AQUI",
+    "Para abandonar, cliquea el botón derecho"
+   ]
+  },
+  {
+   "help_rect": 21,
+   "title": "ACCESO AL INVENTARIO",
+   "lines": [
+    "Cliquea sobre un objeto para desplazarlo",
+    "sobre el inventario o sobre los selectores",
+    "Cliquea a la derecha para volver al juego"
+   ]
+  },
+  {
+   "help_rect": 22,
+   "title": "MENU DE JUEGO",
+   "lines": [
+    "NEW = nueva partida",
+    "LOAD = carga una partida salvaguardada",
+    "SAVE = salvaguarda una partida en curso",
+    "QUIT = abandona el juego",
+    "ABOUT = informaciones",
+    "PAUSE = interrupción provisional"
+   ]
+  },
+  {
+   "help_rect": 23,
+   "title": "VISTA EXTERIOR",
+   "lines": [
+    "Deslízate con las flechas para cambiar",
+    "el punto de vista de tu camara"
+   ]
+  },
+  {
+   "help_rect": 24,
+   "title": "DOCUMENTACION",
+   "lines": [
+    "Está en el servicio de documentación",
+    "Para conseguir todo en el juego",
+    "Cliquea AQUI"
+   ]
+  },
+  {
+   "help_rect": 25,
+   "title": "COMUNICACION",
+   "lines": [
+    "Para hablar a un interlocutor",
+    "cliquea sobre él  y después acciona este botón"
+   ]
+  },
+  {
+   "help_rect": 26,
+   "title": "AUMENTAR LA PANTALLA PROTECTORA",
+   "lines": [
+    "¡Atención! A mayor potencia de la pantalla",
+    "menos eficacia para tus armas...",
+    "Además, ¡vigila el consumo!"
+   ]
+  },
+  {
+   "help_rect": 27,
+   "title": "DISMINUIR LA PANTALLA PROTECTORA",
+   "lines": [
+    "¡Atención! A menor potencia de la pantalla",
+    "tus armas serán más eficaces...",
+    "¡Pero tu serás más vulnerable!"
+   ]
+  },
+  {
+   "help_rect": 29,
+   "title": "AUMENTAR LA POTENCIA DE LAS ARMAS",
+   "lines": [
+    "¡Atención! A mayor potencia de tu arma",
+    "menos protegido estarás. ¡Pero el",
+    "consumo difiere según el arma!"
+   ]
+  },
+  {
+   "help_rect": 28,
+   "title": "DISMINUIR LA POTENCIA DE LAS ARMAS",
+   "lines": [
+    "¡Atención! A menor potencia de tu",
+    "arma, mayor protección. ¡Pero el",
+    "consumo difiere según el arma!"
+   ]
+  },
+  {
+   "help_rect": 30,
+   "title": "NIVEL DE LA PANTALLA PROTECTORA",
+   "lines": [
+    "Este nivel (en azul) forma pareja",
+    "con el del arma (en rojo)"
+   ]
+  },
+  {
+   "help_rect": 31,
+   "title": "NIVEL DE POTENCIA DEL ARMA",
+   "lines": [
+    "Este nivel (en rojo) forma pareja",
+    "con la de la armadura (en azul)"
+   ]
+  },
+  {
+   "help_rect": 32,
+   "title": "INFORMACION",
+   "lines": [
+    "En esta ventana aparece el nombre",
+    "del objeto que has seleccionado"
+   ]
+  },
+  {
+   "help_rect": 33,
+   "title": "RADAR",
+   "lines": [
+    "En esta pantalla aparecen",
+    "los objetos que te rodean"
+   ]
+  }
+ ]
+}

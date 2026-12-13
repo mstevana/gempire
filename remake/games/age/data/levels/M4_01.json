@@ -1,0 +1,5084 @@
+{
+ "game": "age",
+ "format": "age-level-1",
+ "file": "M4_01.DAT",
+ "level": "M4_01",
+ "size": 2596,
+ "planet": 4,
+ "sublevel": 1,
+ "level_code": 401,
+ "header_bytes": [
+  0,
+  0
+ ],
+ "kind": "3d",
+ "view_height_2d": null,
+ "world_json": "M4_01.json",
+ "species_raw_hex": "00000000000000000000000000000000000000000000000000000000260000041a00320d0300100f0f001700040028000f14030f2f310f001b0004f61e00140f030836380f001300020046001423030f363805001a0005005000192803082f311400220005fb3c000f1e030a040c0100240005f618000a0c0300040c0a00140004003c00191e030f36380f00150005005a00192d03122f3105001600040064001932031236381900260004001600320b03000b0d0f000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+ "creature_species": [
+  {
+   "id": 2,
+   "name_str": 38,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 0,
+   "b03": 4,
+   "hp": 26,
+   "b06_attack_period": 50,
+   "b07_attack_power": 13,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 16,
+   "b0B_anim": 15,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "260000041a00320d0300100f0f00"
+  },
+  {
+   "id": 3,
+   "name_str": 23,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 40,
+   "b06_attack_period": 15,
+   "b07_attack_power": 20,
+   "b08_attack_type": 3,
+   "b09_protection": 15,
+   "b0A_aggressive": 47,
+   "b0B_anim": 49,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "1700040028000f14030f2f310f00"
+  },
+  {
+   "id": 4,
+   "name_str": 27,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 246,
+   "hp": 30,
+   "b06_attack_period": 20,
+   "b07_attack_power": 15,
+   "b08_attack_type": 3,
+   "b09_protection": 8,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "1b0004f61e00140f030836380f00"
+  },
+  {
+   "id": 5,
+   "name_str": 19,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 2,
+   "b03": 0,
+   "hp": 70,
+   "b06_attack_period": 20,
+   "b07_attack_power": 35,
+   "b08_attack_type": 3,
+   "b09_protection": 15,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 5,
+   "b0D": 0,
+   "raw": "1300020046001423030f36380500"
+  },
+  {
+   "id": 6,
+   "name_str": 26,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 0,
+   "hp": 80,
+   "b06_attack_period": 25,
+   "b07_attack_power": 40,
+   "b08_attack_type": 3,
+   "b09_protection": 8,
+   "b0A_aggressive": 47,
+   "b0B_anim": 49,
+   "b0C_anim": 20,
+   "b0D": 0,
+   "raw": "1a0005005000192803082f311400"
+  },
+  {
+   "id": 7,
+   "name_str": 34,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 251,
+   "hp": 60,
+   "b06_attack_period": 15,
+   "b07_attack_power": 30,
+   "b08_attack_type": 3,
+   "b09_protection": 10,
+   "b0A_aggressive": 4,
+   "b0B_anim": 12,
+   "b0C_anim": 1,
+   "b0D": 0,
+   "raw": "220005fb3c000f1e030a040c0100"
+  },
+  {
+   "id": 8,
+   "name_str": 36,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 246,
+   "hp": 24,
+   "b06_attack_period": 10,
+   "b07_attack_power": 12,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 4,
+   "b0B_anim": 12,
+   "b0C_anim": 10,
+   "b0D": 0,
+   "raw": "240005f618000a0c0300040c0a00"
+  },
+  {
+   "id": 9,
+   "name_str": 20,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 60,
+   "b06_attack_period": 25,
+   "b07_attack_power": 30,
+   "b08_attack_type": 3,
+   "b09_protection": 15,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "140004003c00191e030f36380f00"
+  },
+  {
+   "id": 10,
+   "name_str": 21,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 0,
+   "hp": 90,
+   "b06_attack_period": 25,
+   "b07_attack_power": 45,
+   "b08_attack_type": 3,
+   "b09_protection": 18,
+   "b0A_aggressive": 47,
+   "b0B_anim": 49,
+   "b0C_anim": 5,
+   "b0D": 0,
+   "raw": "150005005a00192d03122f310500"
+  },
+  {
+   "id": 11,
+   "name_str": 22,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 100,
+   "b06_attack_period": 25,
+   "b07_attack_power": 50,
+   "b08_attack_type": 3,
+   "b09_protection": 18,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 25,
+   "b0D": 0,
+   "raw": "1600040064001932031236381900"
+  },
+  {
+   "id": 12,
+   "name_str": 38,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 22,
+   "b06_attack_period": 50,
+   "b07_attack_power": 11,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 11,
+   "b0B_anim": 13,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "260004001600320b03000b0d0f00"
+  }
+ ],
+ "segment_repeaters_raw": [
+  [
+   -1,
+   250,
+   50,
+   100
+  ],
+  [
+   -1,
+   250,
+   100,
+   150
+  ],
+  [
+   -1,
+   250,
+   50,
+   100
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ]
+ ],
+ "segment_repeaters": [],
+ "list_a": [],
+ "list_b": [],
+ "horizon_word": 1525,
+ "params": [
+  33,
+  12,
+  6,
+  14,
+  100,
+  100,
+  12,
+  100,
+  350,
+  100,
+  15,
+  80,
+  350,
+  15,
+  20,
+  20,
+  120,
+  60,
+  45,
+  90,
+  48,
+  224,
+  1,
+  -5,
+  256,
+  8,
+  15,
+  0,
+  250,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "params_named": {
+  "reach_range": 100,
+  "npc_stop_distance": 12,
+  "npc_fire_range": 100,
+  "oxygen_drain_period": 350,
+  "bump_margin": 15,
+  "screen_drain_factor": 80,
+  "npc_wake_range": 350,
+  "inventory_capacity": 15,
+  "stun_time_spherogel": 120,
+  "stun_time_kind2": 60,
+  "stun_time_kind4": 45,
+  "stun_time_stunner": 90,
+  "stun_time_kind10": 48,
+  "combat_dose_bonus_on_load": 224,
+  "p2C": 1,
+  "p2E": -5,
+  "repeater_cadence": 8,
+  "p34_player": 15,
+  "p36_player": 0
+ },
+ "entities": [
+  {
+   "index": 0,
+   "hp": 1000,
+   "rt_bob": 0,
+   "rt_sway": 0,
+   "obj_index": 46,
+   "rt_dx32": 0,
+   "rt_dz32": 0,
+   "rt_heading": 0,
+   "sway_period": 246,
+   "rt_freeze": 0,
+   "rt_fire_count": 0,
+   "rt_fire_delay": 0,
+   "speed": 8,
+   "fire_period": 10,
+   "shot_param": 13,
+   "shot_type": 5,
+   "f1E": 0,
+   "f1F": 54,
+   "f20": 56,
+   "f21": 3,
+   "mode": 0,
+   "held_item": 99,
+   "rt_dormant": 0,
+   "name_str": 4,
+   "names": {
+    "A": "Robot guard",
+    "B": "Robot de chasse",
+    "C": "Robot inseguitore",
+    "D": "Robot de caza",
+    "E": "Sicherungsroboter"
+   },
+   "protection": 0,
+   "attitude": "hostile",
+   "object_ref": "obj#46 ROBY.3D id=42",
+   "model": "ROBY.3D",
+   "pos": [
+    -598,
+    -5,
+    12
+   ],
+   "raw": "e80300000000000000002e0000000000000000000000f6000000080a0d050036380300630004"
+  },
+  {
+   "index": 1,
+   "hp": 1000,
+   "rt_bob": 0,
+   "rt_sway": 0,
+   "obj_index": 47,
+   "rt_dx32": 0,
+   "rt_dz32": 0,
+   "rt_heading": 0,
+   "sway_period": 246,
+   "rt_freeze": 0,
+   "rt_fire_count": 0,
+   "rt_fire_delay": 0,
+   "speed": 8,
+   "fire_period": 10,
+   "shot_param": 13,
+   "shot_type": 5,
+   "f1E": 0,
+   "f1F": 54,
+   "f20": 56,
+   "f21": 3,
+   "mode": 0,
+   "held_item": 99,
+   "rt_dormant": 0,
+   "name_str": 4,
+   "names": {
+    "A": "Robot guard",
+    "B": "Robot de chasse",
+    "C": "Robot inseguitore",
+    "D": "Robot de caza",
+    "E": "Sicherungsroboter"
+   },
+   "protection": 0,
+   "attitude": "hostile",
+   "object_ref": "obj#47 ROBY.3D id=42",
+   "model": "ROBY.3D",
+   "pos": [
+    -150,
+    -5,
+    332
+   ],
+   "raw": "e80300000000000000002f0000000000000000000000f6000000080a0d050036380300630004"
+  },
+  {
+   "index": 2,
+   "hp": 1500,
+   "rt_bob": 0,
+   "rt_sway": 0,
+   "obj_index": 48,
+   "rt_dx32": 0,
+   "rt_dz32": 0,
+   "rt_heading": 0,
+   "sway_period": 246,
+   "rt_freeze": 0,
+   "rt_fire_count": 0,
+   "rt_fire_delay": 0,
+   "speed": 4,
+   "fire_period": 10,
+   "shot_param": 15,
+   "shot_type": 13,
+   "f1E": 0,
+   "f1F": 47,
+   "f20": 49,
+   "f21": 3,
+   "mode": 0,
+   "held_item": 99,
+   "rt_dormant": 0,
+   "name_str": 5,
+   "names": {
+    "A": "Combat robot",
+    "B": "Robot de combat",
+    "C": "Robot",
+    "D": "Robot de combate",
+    "E": "Kampfroboter"
+   },
+   "protection": 0,
+   "attitude": "hostile",
+   "object_ref": "obj#48 ROBOTBM2.3D id=48",
+   "model": "ROBOTBM2.3D",
+   "pos": [
+    448,
+    -5,
+    -436
+   ],
+   "raw": "dc050000000000000000300000000000000000000000f6000000040a0f0d002f310300630005"
+  },
+  {
+   "index": 3,
+   "hp": 1500,
+   "rt_bob": 0,
+   "rt_sway": 0,
+   "obj_index": 49,
+   "rt_dx32": 0,
+   "rt_dz32": 0,
+   "rt_heading": 0,
+   "sway_period": 246,
+   "rt_freeze": 0,
+   "rt_fire_count": 0,
+   "rt_fire_delay": 0,
+   "speed": 4,
+   "fire_period": 10,
+   "shot_param": 15,
+   "shot_type": 13,
+   "f1E": 0,
+   "f1F": 47,
+   "f20": 49,
+   "f21": 3,
+   "mode": 0,
+   "held_item": 99,
+   "rt_dormant": 0,
+   "name_str": 5,
+   "names": {
+    "A": "Combat robot",
+    "B": "Robot de combat",
+    "C": "Robot",
+    "D": "Robot de combate",
+    "E": "Kampfroboter"
+   },
+   "protection": 0,
+   "attitude": "hostile",
+   "object_ref": "obj#49 ROBOTBM2.3D id=48",
+   "model": "ROBOTBM2.3D",
+   "pos": [
+    128,
+    -5,
+    204
+   ],
+   "raw": "dc050000000000000000310000000000000000000000f6000000040a0f0d002f310300630005"
+  },
+  {
+   "index": 4,
+   "hp": 500,
+   "rt_bob": 0,
+   "rt_sway": 0,
+   "obj_index": 50,
+   "rt_dx32": 0,
+   "rt_dz32": 0,
+   "rt_heading": 0,
+   "sway_period": 246,
+   "rt_freeze": 0,
+   "rt_fire_count": 0,
+   "rt_fire_delay": 0,
+   "speed": 6,
+   "fire_period": 10,
+   "shot_param": 15,
+   "shot_type": 13,
+   "f1E": 0,
+   "f1F": 0,
+   "f20": 0,
+   "f21": 3,
+   "mode": 0,
+   "held_item": 99,
+   "rt_dormant": 0,
+   "name_str": 6,
+   "names": {
+    "A": "Robot berserk",
+    "B": "Robot Berserk",
+    "C": "Robot impazzito",
+    "D": "Robot Berserk",
+    "E": "Berserko-Roboter"
+   },
+   "protection": 0,
+   "attitude": "hostile",
+   "object_ref": "obj#50 ROBOT1.3D id=38",
+   "model": "ROBOT1.3D",
+   "pos": [
+    -128,
+    0,
+    588
+   ],
+   "raw": "f4010000000000000000320000000000000000000000f6000000060a0f0d0000000300630006"
+  },
+  {
+   "index": 5,
+   "hp": 500,
+   "rt_bob": 0,
+   "rt_sway": 0,
+   "obj_index": 51,
+   "rt_dx32": 0,
+   "rt_dz32": 0,
+   "rt_heading": 0,
+   "sway_period": 246,
+   "rt_freeze": 0,
+   "rt_fire_count": 0,
+   "rt_fire_delay": 0,
+   "speed": 6,
+   "fire_period": 10,
+   "shot_param": 15,
+   "shot_type": 13,
+   "f1E": 0,
+   "f1F": 0,
+   "f20": 0,
+   "f21": 3,
+   "mode": 0,
+   "held_item": 99,
+   "rt_dormant": 0,
+   "name_str": 6,
+   "names": {
+    "A": "Robot berserk",
+    "B": "Robot Berserk",
+    "C": "Robot impazzito",
+    "D": "Robot Berserk",
+    "E": "Berserko-Roboter"
+   },
+   "protection": 0,
+   "attitude": "hostile",
+   "object_ref": "obj#51 ROBOT2.3D id=39",
+   "model": "ROBOT2.3D",
+   "pos": [
+    -512,
+    0,
+    -564
+   ],
+   "raw": "f4010000000000000000330000000000000000000000f6000000060a0f0d0000000300630006"
+  },
+  {
+   "index": 6,
+   "hp": 2000,
+   "rt_bob": 0,
+   "rt_sway": 0,
+   "obj_index": 52,
+   "rt_dx32": 0,
+   "rt_dz32": 0,
+   "rt_heading": 0,
+   "sway_period": 4,
+   "rt_freeze": 0,
+   "rt_fire_count": 0,
+   "rt_fire_delay": 0,
+   "speed": 2,
+   "fire_period": 40,
+   "shot_param": 22,
+   "shot_type": 5,
+   "f1E": 0,
+   "f1F": 0,
+   "f20": 0,
+   "f21": 3,
+   "mode": 0,
+   "held_item": 99,
+   "rt_dormant": 0,
+   "name_str": 7,
+   "names": {
+    "A": "U.B. 42",
+    "B": "U.B. 42",
+    "C": "U.B. 42",
+    "D": "U.B. 42",
+    "E": "U.B. 42"
+   },
+   "protection": 0,
+   "attitude": "hostile",
+   "object_ref": "obj#52 CERBER.3D id=52",
+   "model": "CERBER.3D",
+   "pos": [
+    816,
+    0,
+    -840
+   ],
+   "raw": "d007000000000000000034000000000000000000000004000000022816050000000300630007"
+  }
+ ],
+ "sounds": [
+  "",
+  "2ETOU.SND",
+  "1LASER5.SND"
+ ],
+ "triggers": [
+  {
+   "index": 0,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 98,
+   "script_offset": 0,
+   "param_meaning": "fresh entry (low detail)",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  SET_GVAR gvar90 = 0",
+    "0003  PICTURE \"1MOND2.CMP\" y=0 h=200",
+    "0007  ACTION WORLD 100",
+    "0011  SOUND_LOAD 1",
+    "0013  SOUND_LOAD 2",
+    "0015  END"
+   ]
+  },
+  {
+   "index": 1,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 99,
+   "script_offset": 0,
+   "param_meaning": "fresh entry (high detail) / use",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  SET_GVAR gvar90 = 0",
+    "0003  PICTURE \"1MOND2.CMP\" y=0 h=200",
+    "0007  ACTION WORLD 100",
+    "0011  SOUND_LOAD 1",
+    "0013  SOUND_LOAD 2",
+    "0015  END"
+   ]
+  },
+  {
+   "index": 2,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 88,
+   "script_offset": 0,
+   "param_meaning": "restored entry (low)",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  SET_GVAR gvar90 = 0",
+    "0003  PICTURE \"1MOND2.CMP\" y=0 h=200",
+    "0007  ACTION WORLD 100",
+    "0011  SOUND_LOAD 1",
+    "0013  SOUND_LOAD 2",
+    "0015  END"
+   ]
+  },
+  {
+   "index": 3,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 89,
+   "script_offset": 0,
+   "param_meaning": "restored entry (high)",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  SET_GVAR gvar90 = 0",
+    "0003  PICTURE \"1MOND2.CMP\" y=0 h=200",
+    "0007  ACTION WORLD 100",
+    "0011  SOUND_LOAD 1",
+    "0013  SOUND_LOAD 2",
+    "0015  END"
+   ]
+  },
+  {
+   "index": 4,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 100,
+   "script_offset": 16,
+   "param_meaning": "action 100",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0016  PICTURE \"1HROBOBM.CMP\" y=69 h=66",
+    "0020  PICTURE \"1BROBY.CMP\" y=135 h=66",
+    "0024  SET_ENTRY 100",
+    "0026  END"
+   ]
+  },
+  {
+   "index": 5,
+   "key": -52,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 1,
+   "script_offset": 27,
+   "param_meaning": "player event 1",
+   "key_meaning": "obj#52 CERBER.3D id=52 @[816, 0, -840]",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0027  INC_VAR obj#52",
+    "0030  CALL 15",
+    "0032  END"
+   ]
+  },
+  {
+   "index": 6,
+   "key": 15,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 33,
+   "param_meaning": "",
+   "key_meaning": "label 15",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0033  IF_VAR obj#52.var == 3",
+    "0037  SKIP 1",
+    "0039  END",
+    "0040  MSG \"╚ D.A.R.C Operation successfull! Greets!Ã\"",
+    "0042  FX_OBJ obj#52 bit=11 val=99",
+    "0047  SET_GVAR gvar45 = 1",
+    "0050  EXTERN 5 5 0   ; goto_level(p=a,n=b)"
+   ]
+  },
+  {
+   "index": 7,
+   "key": 832,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 84,
+   "script_offset": 58,
+   "param_meaning": "item activated",
+   "key_meaning": "id 832",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0058  PALETTE 20 0 0 0 0",
+    "0064  END"
+   ]
+  },
+  {
+   "index": 8,
+   "key": 421,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 1,
+   "script_offset": 65,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 421",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0065  ACTOR_STOP self",
+    "0068  FX bit=6 val=99",
+    "0071  SET_VAR self 0",
+    "0075  END"
+   ]
+  },
+  {
+   "index": 9,
+   "key": 30,
+   "w2": 0,
+   "w4": 0,
+   "event": "item",
+   "event_code": 21,
+   "param": 2,
+   "script_offset": 76,
+   "param_meaning": "item event (1 taken, 2 dropped, 3 used...)",
+   "key_meaning": "item 30 Anti-gaz scren",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0076  IF_VAR gvar11 == 0",
+    "0080  END",
+    "0081  SET_GVAR gvar11 = 0",
+    "0084  END"
+   ]
+  },
+  {
+   "index": 10,
+   "key": 848,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 84,
+   "script_offset": 85,
+   "param_meaning": "item activated",
+   "key_meaning": "id 848",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0085  IF_VAR gvar11 == 1",
+    "0089  SKIP 2",
+    "0091  SET_GVAR gvar11 = 1",
+    "0094  END",
+    "0095  SET_GVAR gvar11 = 0",
+    "0098  END"
+   ]
+  },
+  {
+   "index": 11,
+   "key": 838,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 84,
+   "script_offset": 99,
+   "param_meaning": "item activated",
+   "key_meaning": "id 838",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0099  IF_VAR self.var == 1",
+    "0103  END",
+    "0104  PALETTE 4 0 24 0 1",
+    "0110  PALETTE 5 0 28 0 1",
+    "0116  PALETTE 6 0 32 0 1",
+    "0122  PALETTE 7 0 36 0 1",
+    "0128  PALETTE 8 0 40 0 1",
+    "0134  PALETTE 9 0 44 0 1",
+    "0140  PALETTE 10 0 47 0 1",
+    "0146  PALETTE 11 0 51 0 1",
+    "0152  PALETTE 12 0 55 0 1",
+    "0158  PALETTE 13 0 59 0 1",
+    "0164  PALETTE 14 0 63 0 1",
+    "0170  PALETTE 21 0 59 0 1",
+    "0176  PALETTE 22 0 28 0 1",
+    "0182  SET_VAR self 1",
+    "0186  END"
+   ]
+  },
+  {
+   "index": 12,
+   "key": 838,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 85,
+   "script_offset": 187,
+   "param_meaning": "item deactivated",
+   "key_meaning": "id 838",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0187  PALETTE 20 1 1 1 1",
+    "0193  SET_VAR self 0",
+    "0197  END"
+   ]
+  },
+  {
+   "index": 13,
+   "key": 841,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 84,
+   "script_offset": 198,
+   "param_meaning": "item activated",
+   "key_meaning": "id 841",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0198  STAT_SET 0 1",
+    "0201  STAT_SET 1 10",
+    "0204  STAT_SET 2 44",
+    "0207  STAT_SET 3 216",
+    "0210  STAT_SET 4 1",
+    "0213  STAT_SET 5 80",
+    "0216  ACTION id841 85 (switched off)",
+    "0220  ITEM_TAKE item24",
+    "0222  MOVE id841 (0,-500,0)",
+    "0237  END"
+   ]
+  },
+  {
+   "index": 14,
+   "key": 16,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 238,
+   "param_meaning": "",
+   "key_meaning": "label 16",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0238  MOVE_TO_OBJ obj#45 0",
+    "0243  MOVE_TO_OBJ obj#42 0",
+    "0248  VIEW_MODE 2",
+    "0250  ACTOR_GOTO id603 1",
+    "0254  SOUND 101(0EXPLO.SND) count=1 rate=0",
+    "0259  PALETTE 4 34 0 0 1",
+    "0265  PALETTE 5 42 4 0 1",
+    "0271  PALETTE 6 47 9 0 1",
+    "0277  PALETTE 7 48 14 0 1",
+    "0283  PALETTE 8 50 19 0 1",
+    "0289  PALETTE 9 53 26 0 1",
+    "0295  PALETTE 10 55 32 0 1",
+    "0301  PALETTE 11 57 38 0 1",
+    "0307  PALETTE 12 59 45 0 1",
+    "0313  PALETTE 13 61 53 0 1",
+    "0319  PALETTE 14 63 61 0 1",
+    "0325  PALETTE 21 61 53 0 1",
+    "0331  PALETTE 22 42 4 0 1",
+    "0337  AFTER2 10 17",
+    "0340  END"
+   ]
+  },
+  {
+   "index": 15,
+   "key": 17,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 341,
+   "param_meaning": "",
+   "key_meaning": "label 17",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0341  PALETTE 20 0 0 0 0",
+    "0347  VIEW_MODE 1",
+    "0349  END"
+   ]
+  },
+  {
+   "index": 16,
+   "key": 999,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 5,
+   "script_offset": 350,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 999 = any creature (ids 2..30)",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0350  CALL 85",
+    "0352  END"
+   ]
+  },
+  {
+   "index": 17,
+   "key": 999,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 8,
+   "script_offset": 353,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 999 = any creature (ids 2..30)",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0353  CALL 16",
+    "0355  END"
+   ]
+  },
+  {
+   "index": 18,
+   "key": 999,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 7,
+   "script_offset": 353,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 999 = any creature (ids 2..30)",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0353  CALL 16",
+    "0355  END"
+   ]
+  },
+  {
+   "index": 19,
+   "key": 999,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 98,
+   "script_offset": 356,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 999 = any creature (ids 2..30)",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0356  FX bit=0 val=0",
+    "0359  CALL 16",
+    "0361  END"
+   ]
+  },
+  {
+   "index": 20,
+   "key": 999,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 96,
+   "script_offset": 356,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 999 = any creature (ids 2..30)",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0356  FX bit=0 val=0",
+    "0359  CALL 16",
+    "0361  END"
+   ]
+  },
+  {
+   "index": 21,
+   "key": -1,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 1,
+   "script_offset": 362,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "obj#1 VEHIC01.3D id=1 @[-832, -15, 760]",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0362  FX bit=99 val=99",
+    "0365  STAT_SUB 1 1",
+    "0368  FX bit=6 val=12",
+    "0371  FX bit=1 val=12",
+    "0374  PALETTE -5 -9 -9 9 1",
+    "0380  PALETTE -6 -9 -9 9 1",
+    "0386  PALETTE -7 -9 -9 9 1",
+    "0392  PALETTE -8 -9 -9 9 1",
+    "0398  PALETTE -9 -9 -9 9 1",
+    "0404  PALETTE -1 -9 -9 9 1",
+    "0410  PALETTE -11 -9 -9 9 1",
+    "0416  PALETTE -12 -9 -9 9 1",
+    "0422  PALETTE -13 -9 -9 9 1",
+    "0428  PALETTE -14 -9 -9 9 1",
+    "0434  PALETTE -15 -9 -9 9 1",
+    "0440  PALETTE -16 -9 -9 9 1",
+    "0446  PALETTE 21 20 20 40 1",
+    "0452  PALETTE 22 10 10 30 1",
+    "0458  AFTER2 10 17",
+    "0461  SOUND 104(5CHOC.SND) count=1 rate=0",
+    "0466  END"
+   ]
+  },
+  {
+   "index": 22,
+   "key": -1,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 3,
+   "script_offset": 467,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "obj#1 VEHIC01.3D id=1 @[-832, -15, 760]",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0467  FX bit=99 val=99",
+    "0470  FX bit=1 val=10",
+    "0473  FX bit=6 val=10",
+    "0476  FX bit=3 val=10",
+    "0479  SOUND 104(5CHOC.SND) count=1 rate=0",
+    "0484  IF_VAR gvar11 == 1",
+    "0488  SKIP 14",
+    "0490  STAT_SUB 2 10",
+    "0493  PALETTE -5 -9 9 -9 1",
+    "0499  PALETTE -6 -9 9 -9 1",
+    "0505  PALETTE -7 -9 9 -9 1",
+    "0511  PALETTE -8 -9 9 -9 1",
+    "0517  PALETTE -9 -9 9 -9 1",
+    "0523  PALETTE -10 -9 9 -9 1",
+    "0529  PALETTE -11 -9 9 -9 1",
+    "0535  PALETTE -12 -9 9 -9 1",
+    "0541  PALETTE -13 -9 9 -9 1",
+    "0547  PALETTE -14 -9 9 -9 1",
+    "0553  PALETTE -15 -9 9 -9 1",
+    "0559  PALETTE -16 -9 9 -9 1",
+    "0565  PALETTE 21 20 40 20 1",
+    "0571  PALETTE 22 10 30 10 1",
+    "0577  AFTER2 10 17",
+    "0580  END"
+   ]
+  },
+  {
+   "index": 23,
+   "key": -1,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 5,
+   "script_offset": 584,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "obj#1 VEHIC01.3D id=1 @[-832, -15, 760]",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0584  FX bit=99 val=99",
+    "0587  STAT_ADD 1 1",
+    "0590  FX bit=1 val=10",
+    "0593  FX bit=7 val=10",
+    "0596  FX bit=8 val=4",
+    "0599  PALETTE -5 9 -9 -2 1",
+    "0605  PALETTE -6 9 -9 -2 1",
+    "0611  PALETTE -7 9 -9 -2 1",
+    "0617  PALETTE -8 9 -9 -2 1",
+    "0623  PALETTE -9 9 -9 -2 1",
+    "0629  PALETTE -10 9 -9 -2 1",
+    "0635  PALETTE -11 9 -9 -2 1",
+    "0641  PALETTE -12 9 -9 -2 1",
+    "0647  PALETTE -13 9 -9 -2 1",
+    "0653  PALETTE -14 9 -9 -2 1",
+    "0659  PALETTE -15 9 -9 -2 1",
+    "0665  PALETTE -16 5 -5 -5 1",
+    "0671  PALETTE 21 40 20 20 1",
+    "0677  PALETTE 22 30 10 10 1",
+    "0683  AFTER2 10 17",
+    "0686  SOUND 104(5CHOC.SND) count=1 rate=0",
+    "0691  END"
+   ]
+  },
+  {
+   "index": 24,
+   "key": -1,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 7,
+   "script_offset": 692,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "obj#1 VEHIC01.3D id=1 @[-832, -15, 760]",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0692  FX bit=99 val=99",
+    "0695  FX bit=8 val=4",
+    "0698  CALL 88",
+    "0700  END"
+   ]
+  },
+  {
+   "index": 25,
+   "key": -1,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 8,
+   "script_offset": 692,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "obj#1 VEHIC01.3D id=1 @[-832, -15, 760]",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0692  FX bit=99 val=99",
+    "0695  FX bit=8 val=4",
+    "0698  CALL 88",
+    "0700  END"
+   ]
+  },
+  {
+   "index": 26,
+   "key": -1,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 9,
+   "script_offset": 701,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "obj#1 VEHIC01.3D id=1 @[-832, -15, 760]",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0701  FX bit=99 val=99",
+    "0704  FX bit=6 val=3",
+    "0707  FX bit=4 val=3",
+    "0710  AFTER 5 15",
+    "0713  SOUND 104(5CHOC.SND) count=1 rate=0",
+    "0718  END"
+   ]
+  },
+  {
+   "index": 27,
+   "key": -1,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 12,
+   "script_offset": 719,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "obj#1 VEHIC01.3D id=1 @[-832, -15, 760]",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0719  FX bit=99 val=99",
+    "0722  FX bit=9 val=3",
+    "0725  FX bit=1 val=3",
+    "0728  SOUND 104(5CHOC.SND) count=1 rate=0",
+    "0733  END"
+   ]
+  },
+  {
+   "index": 28,
+   "key": -1,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 13,
+   "script_offset": 719,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "obj#1 VEHIC01.3D id=1 @[-832, -15, 760]",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0719  FX bit=99 val=99",
+    "0722  FX bit=9 val=3",
+    "0725  FX bit=1 val=3",
+    "0728  SOUND 104(5CHOC.SND) count=1 rate=0",
+    "0733  END"
+   ]
+  },
+  {
+   "index": 29,
+   "key": -1,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 96,
+   "script_offset": 734,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "obj#1 VEHIC01.3D id=1 @[-832, -15, 760]",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0734  FX bit=10 val=99",
+    "0737  CALL 16",
+    "0739  END"
+   ]
+  },
+  {
+   "index": 30,
+   "key": -1,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 98,
+   "script_offset": 740,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "obj#1 VEHIC01.3D id=1 @[-832, -15, 760]",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0740  SOUND 104(5CHOC.SND) count=1 rate=0",
+    "0745  END"
+   ]
+  },
+  {
+   "index": 31,
+   "key": 88,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 1,
+   "script_offset": 746,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 88 = any NPC (ids 31..99)",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0746  FX bit=99 val=99",
+    "0749  CALL 81",
+    "0751  END"
+   ]
+  },
+  {
+   "index": 32,
+   "key": 88,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 3,
+   "script_offset": 752,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 88 = any NPC (ids 31..99)",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0752  FX bit=99 val=99",
+    "0755  CALL 83",
+    "0757  END"
+   ]
+  },
+  {
+   "index": 33,
+   "key": 88,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 5,
+   "script_offset": 758,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 88 = any NPC (ids 31..99)",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0758  FX bit=99 val=99",
+    "0761  CALL 85",
+    "0763  END"
+   ]
+  },
+  {
+   "index": 34,
+   "key": 88,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 7,
+   "script_offset": 764,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 88 = any NPC (ids 31..99)",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0764  FX bit=99 val=99",
+    "0767  CALL 87",
+    "0769  END"
+   ]
+  },
+  {
+   "index": 35,
+   "key": 88,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 8,
+   "script_offset": 770,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 88 = any NPC (ids 31..99)",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0770  FX bit=99 val=99",
+    "0773  CALL 88",
+    "0775  END"
+   ]
+  },
+  {
+   "index": 36,
+   "key": 88,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 9,
+   "script_offset": 776,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 88 = any NPC (ids 31..99)",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0776  FX bit=99 val=99",
+    "0779  CALL 89",
+    "0781  END"
+   ]
+  },
+  {
+   "index": 37,
+   "key": 88,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 13,
+   "script_offset": 782,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 88 = any NPC (ids 31..99)",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0782  FX bit=99 val=99",
+    "0785  CALL 92",
+    "0787  END"
+   ]
+  },
+  {
+   "index": 38,
+   "key": 88,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 12,
+   "script_offset": 782,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 88 = any NPC (ids 31..99)",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0782  FX bit=99 val=99",
+    "0785  CALL 92",
+    "0787  END"
+   ]
+  },
+  {
+   "index": 39,
+   "key": 88,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 96,
+   "script_offset": 788,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 88 = any NPC (ids 31..99)",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0788  FX bit=99 val=99",
+    "0791  FX bit=10 val=99",
+    "0794  CALL 16",
+    "0796  END"
+   ]
+  },
+  {
+   "index": 40,
+   "key": 88,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 98,
+   "script_offset": 788,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 88 = any NPC (ids 31..99)",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0788  FX bit=99 val=99",
+    "0791  FX bit=10 val=99",
+    "0794  CALL 16",
+    "0796  END"
+   ]
+  },
+  {
+   "index": 41,
+   "key": 800,
+   "w2": 0,
+   "w4": -1,
+   "event": "action",
+   "event_code": 16,
+   "param": 84,
+   "script_offset": 797,
+   "param_meaning": "item activated",
+   "key_meaning": "id 800 = ids 800..809",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0797  SET_VAR self 10",
+    "0801  MSG \"Robot guard\"",
+    "0803  END"
+   ]
+  },
+  {
+   "index": 42,
+   "key": 800,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 98,
+   "script_offset": 804,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 800 = ids 800..809",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0804  SET_VAR self 0",
+    "0808  FX bit=10 val=99",
+    "0811  FX bit=9 val=99",
+    "0814  CALL 16",
+    "0816  END"
+   ]
+  },
+  {
+   "index": 43,
+   "key": 800,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 1,
+   "script_offset": 817,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 800 = ids 800..809",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0817  SET_VAR self 0",
+    "0821  ACTOR_STOP self",
+    "0824  MSG \"1BROBY.CMP\"",
+    "0826  CALL 81",
+    "0828  END"
+   ]
+  },
+  {
+   "index": 44,
+   "key": 800,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 0,
+   "script_offset": 829,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 800 = ids 800..809",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0829  FX bit=10 val=99",
+    "0832  SET_VAR self 0",
+    "0836  CALL 16",
+    "0838  END"
+   ]
+  },
+  {
+   "index": 45,
+   "key": 810,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 0,
+   "script_offset": 839,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "id 810",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0839  FX bit=10 val=99",
+    "0842  CALL 88",
+    "0844  END"
+   ]
+  },
+  {
+   "index": 46,
+   "key": 0,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 1,
+   "script_offset": 845,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "self",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0845  FX bit=99 val=99",
+    "0848  FX bit=1 val=99",
+    "0851  FX bit=6 val=99",
+    "0854  END"
+   ]
+  },
+  {
+   "index": 47,
+   "key": 0,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 2,
+   "script_offset": 855,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "self",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0855  FX bit=99 val=99",
+    "0858  FX bit=1 val=4",
+    "0861  END"
+   ]
+  },
+  {
+   "index": 48,
+   "key": 0,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 3,
+   "script_offset": 862,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "self",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0862  FX bit=99 val=99",
+    "0865  FX bit=1 val=4",
+    "0868  FX bit=6 val=4",
+    "0871  FX bit=12 val=4",
+    "0874  FX bit=3 val=4",
+    "0877  END"
+   ]
+  },
+  {
+   "index": 49,
+   "key": 0,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 5,
+   "script_offset": 878,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "self",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0878  FX bit=99 val=99",
+    "0881  FX bit=1 val=4",
+    "0884  FX bit=7 val=99",
+    "0887  FX bit=8 val=4",
+    "0890  END"
+   ]
+  },
+  {
+   "index": 50,
+   "key": 0,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 7,
+   "script_offset": 891,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "self",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0891  FX bit=99 val=99",
+    "0894  FX bit=1 val=2",
+    "0897  FX bit=12 val=2",
+    "0900  CALL 16",
+    "0902  END"
+   ]
+  },
+  {
+   "index": 51,
+   "key": 0,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 9,
+   "script_offset": 903,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "self",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0903  FX bit=99 val=99",
+    "0906  FX bit=6 val=3",
+    "0909  END"
+   ]
+  },
+  {
+   "index": 52,
+   "key": 0,
+   "w2": 0,
+   "w4": -1,
+   "event": "hit",
+   "event_code": 15,
+   "param": 12,
+   "script_offset": 910,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "self",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0910  FX bit=99 val=99",
+    "0913  FX bit=9 val=3",
+    "0916  FX bit=1 val=3",
+    "0919  END"
+   ]
+  },
+  {
+   "index": 53,
+   "key": 0,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 13,
+   "script_offset": 920,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "self",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0920  FX bit=99 val=99",
+    "0923  FX bit=9 val=3",
+    "0926  FX bit=1 val=3",
+    "0929  END"
+   ]
+  },
+  {
+   "index": 54,
+   "key": 81,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 930,
+   "param_meaning": "",
+   "key_meaning": "label 81",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0930  FX bit=6 val=12",
+    "0933  SOUND 103(3CHOCMOU.SND) count=1 rate=0",
+    "0938  END"
+   ]
+  },
+  {
+   "index": 55,
+   "key": 83,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 939,
+   "param_meaning": "",
+   "key_meaning": "label 83",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0939  FX bit=1 val=10",
+    "0942  FX bit=6 val=10",
+    "0945  FX bit=3 val=10",
+    "0948  SOUND 103(3CHOCMOU.SND) count=1 rate=0",
+    "0953  END"
+   ]
+  },
+  {
+   "index": 56,
+   "key": 85,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 954,
+   "param_meaning": "",
+   "key_meaning": "label 85",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0954  FX bit=1 val=10",
+    "0957  FX bit=7 val=10",
+    "0960  FX bit=8 val=10",
+    "0963  SOUND 103(3CHOCMOU.SND) count=1 rate=0",
+    "0968  END"
+   ]
+  },
+  {
+   "index": 57,
+   "key": 87,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 969,
+   "param_meaning": "",
+   "key_meaning": "label 87",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0969  FX bit=9 val=4",
+    "0972  CALL 16",
+    "0974  END"
+   ]
+  },
+  {
+   "index": 58,
+   "key": 88,
+   "w2": 0,
+   "w4": -1,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 975,
+   "param_meaning": "",
+   "key_meaning": "label 88",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0975  FX bit=9 val=4",
+    "0978  CALL 16",
+    "0980  END"
+   ]
+  },
+  {
+   "index": 59,
+   "key": 89,
+   "w2": 0,
+   "w4": -1,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 981,
+   "param_meaning": "",
+   "key_meaning": "label 89",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0981  FX bit=1 val=9",
+    "0984  FX bit=6 val=9",
+    "0987  SOUND 103(3CHOCMOU.SND) count=1 rate=0",
+    "0992  END"
+   ]
+  },
+  {
+   "index": 60,
+   "key": 92,
+   "w2": 0,
+   "w4": -1,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 993,
+   "param_meaning": "",
+   "key_meaning": "label 92",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0993  FX bit=9 val=3",
+    "0996  FX bit=1 val=3",
+    "0999  SOUND 103(3CHOCMOU.SND) count=1 rate=0",
+    "1004  END"
+   ]
+  }
+ ],
+ "script_bytes": 1005,
+ "script_code_hex": "415a003b0300c80719fc6439013902003b0145423b0287423e640043ccff0c0f0024ccff03250100020812ccff0b63412d0114050005000000002e1400000000001d00001106632300000000240b000000410b0000240b00012502410b0100410b000024000001002e04001800012e05001c00012e06002000012e07002400012e08002800012e09002c00012e0a002f00012e0b003300012e0c003700012e0d003b00012e0e003f00012e15003b00012e16001c000123000001002e140101010123000000000b00010b010a0b022c0b03d80b04010b055007490355171819490300000000fffffe0c00000000002d2d0000002d2a0000003c021e5b020103650100002e04220000012e052a0400012e062f0900012e07300e00012e08321300012e09351a00012e0a372000012e0b392600012e0c3b2d00012e0d3d3500012e0e3f3d00012e153d3500012e162a0400014a0a11002e14000000003c01000c55000c10001100000c10001163630a010111060c11010c2efbf7f709012efaf7f709012ef9f7f709012ef8f7f709012ef7f7f709012efff7f709012ef5f7f709012ef4f7f709012ef3f7f709012ef2f7f709012ef1f7f709012ef0f7f709012e15141428012e160a0a1e014a0a1103680100000011636311010a11060a11030a0368010000240b0001250e0a020a2efbf709f7012efaf709f7012ef9f709f7012ef8f709f7012ef7f709f7012ef6f709f7012ef5f709f7012ef4f709f7012ef3f709f7012ef2f709f7012ef1f709f7012ef0f709f7012e15142814012e160a1e0a014a0a110002410011636309010111010a11070a1108042efb09f7fe012efa09f7fe012ef909f7fe012ef809f7fe012ef709f7fe012ef609f7fe012ef509f7fe012ef409f7fe012ef309f7fe012ef209f7fe012ef109f7fe012ef005fbfb012e15281414012e161e0a0a014a0a110368010000001163631108040c580011636311060311040346050f036801000000116363110903110103036801000000110a630c10000368010000001163630c51001163630c53001163630c55001163630c57001163630c58001163630c59001163630c5c00116363110a630c10002300000a02040023000000110a631109630c1000230000001d000002020c5100110a63230000000c1000110a630c58001163631101631106630011636311010400116363110104110604110c041103040011636311010411076311080400116363110102110c020c100011636311060300116363110903110103001163631109031101030011060c03670100000011010a11060a11030a03670100000011010a11070a11080a0367010000001109040c10001109040c1000110109110609036701000000110903110103036701000000",
+ "disassembly": [
+  {
+   "pc": 0,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    90,
+    0
+   ],
+   "text": "SET_GVAR gvar90 = 0"
+  },
+  {
+   "pc": 3,
+   "op": 59,
+   "mnemonic": "PICTURE",
+   "args": [
+    3,
+    0,
+    200
+   ],
+   "text": "PICTURE \"1MOND2.CMP\" y=0 h=200"
+  },
+  {
+   "pc": 7,
+   "op": 7,
+   "mnemonic": "ACTION",
+   "args": [
+    -999,
+    100
+   ],
+   "text": "ACTION WORLD 100"
+  },
+  {
+   "pc": 11,
+   "op": 57,
+   "mnemonic": "SOUND_LOAD",
+   "args": [
+    1
+   ],
+   "text": "SOUND_LOAD 1"
+  },
+  {
+   "pc": 13,
+   "op": 57,
+   "mnemonic": "SOUND_LOAD",
+   "args": [
+    2
+   ],
+   "text": "SOUND_LOAD 2"
+  },
+  {
+   "pc": 15,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 16,
+   "op": 59,
+   "mnemonic": "PICTURE",
+   "args": [
+    1,
+    69,
+    66
+   ],
+   "text": "PICTURE \"1HROBOBM.CMP\" y=69 h=66"
+  },
+  {
+   "pc": 20,
+   "op": 59,
+   "mnemonic": "PICTURE",
+   "args": [
+    2,
+    135,
+    66
+   ],
+   "text": "PICTURE \"1BROBY.CMP\" y=135 h=66"
+  },
+  {
+   "pc": 24,
+   "op": 62,
+   "mnemonic": "SET_ENTRY",
+   "args": [
+    100
+   ],
+   "text": "SET_ENTRY 100"
+  },
+  {
+   "pc": 26,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 27,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -52
+   ],
+   "text": "INC_VAR obj#52"
+  },
+  {
+   "pc": 30,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    15
+   ],
+   "text": "CALL 15"
+  },
+  {
+   "pc": 32,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 33,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    -52,
+    3
+   ],
+   "text": "IF_VAR obj#52.var == 3"
+  },
+  {
+   "pc": 37,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    1
+   ],
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 39,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 40,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    8
+   ],
+   "text": "MSG \"╚ D.A.R.C Operation successfull! Greets!Ã\""
+  },
+  {
+   "pc": 42,
+   "op": 18,
+   "mnemonic": "FX_OBJ",
+   "args": [
+    -52,
+    11,
+    99
+   ],
+   "text": "FX_OBJ obj#52 bit=11 val=99"
+  },
+  {
+   "pc": 47,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    45,
+    1
+   ],
+   "text": "SET_GVAR gvar45 = 1"
+  },
+  {
+   "pc": 50,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    5,
+    5,
+    0
+   ],
+   "text": "EXTERN 5 5 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 57,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 58,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    20,
+    0,
+    0,
+    0,
+    0
+   ],
+   "text": "PALETTE 20 0 0 0 0"
+  },
+  {
+   "pc": 64,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 65,
+   "op": 29,
+   "mnemonic": "ACTOR_STOP",
+   "args": [
+    0
+   ],
+   "text": "ACTOR_STOP self"
+  },
+  {
+   "pc": 68,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    6,
+    99
+   ],
+   "text": "FX bit=6 val=99"
+  },
+  {
+   "pc": 71,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    0,
+    0
+   ],
+   "text": "SET_VAR self 0"
+  },
+  {
+   "pc": 75,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 76,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    11,
+    0
+   ],
+   "text": "IF_VAR gvar11 == 0"
+  },
+  {
+   "pc": 80,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 81,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    11,
+    0
+   ],
+   "text": "SET_GVAR gvar11 = 0"
+  },
+  {
+   "pc": 84,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 85,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    11,
+    1
+   ],
+   "text": "IF_VAR gvar11 == 1"
+  },
+  {
+   "pc": 89,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    2
+   ],
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 91,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    11,
+    1
+   ],
+   "text": "SET_GVAR gvar11 = 1"
+  },
+  {
+   "pc": 94,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 95,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    11,
+    0
+   ],
+   "text": "SET_GVAR gvar11 = 0"
+  },
+  {
+   "pc": 98,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 99,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    0,
+    1
+   ],
+   "text": "IF_VAR self.var == 1"
+  },
+  {
+   "pc": 103,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 104,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    4,
+    0,
+    24,
+    0,
+    1
+   ],
+   "text": "PALETTE 4 0 24 0 1"
+  },
+  {
+   "pc": 110,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    5,
+    0,
+    28,
+    0,
+    1
+   ],
+   "text": "PALETTE 5 0 28 0 1"
+  },
+  {
+   "pc": 116,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    6,
+    0,
+    32,
+    0,
+    1
+   ],
+   "text": "PALETTE 6 0 32 0 1"
+  },
+  {
+   "pc": 122,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    7,
+    0,
+    36,
+    0,
+    1
+   ],
+   "text": "PALETTE 7 0 36 0 1"
+  },
+  {
+   "pc": 128,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    8,
+    0,
+    40,
+    0,
+    1
+   ],
+   "text": "PALETTE 8 0 40 0 1"
+  },
+  {
+   "pc": 134,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    9,
+    0,
+    44,
+    0,
+    1
+   ],
+   "text": "PALETTE 9 0 44 0 1"
+  },
+  {
+   "pc": 140,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    10,
+    0,
+    47,
+    0,
+    1
+   ],
+   "text": "PALETTE 10 0 47 0 1"
+  },
+  {
+   "pc": 146,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    11,
+    0,
+    51,
+    0,
+    1
+   ],
+   "text": "PALETTE 11 0 51 0 1"
+  },
+  {
+   "pc": 152,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    12,
+    0,
+    55,
+    0,
+    1
+   ],
+   "text": "PALETTE 12 0 55 0 1"
+  },
+  {
+   "pc": 158,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    13,
+    0,
+    59,
+    0,
+    1
+   ],
+   "text": "PALETTE 13 0 59 0 1"
+  },
+  {
+   "pc": 164,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    14,
+    0,
+    63,
+    0,
+    1
+   ],
+   "text": "PALETTE 14 0 63 0 1"
+  },
+  {
+   "pc": 170,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    21,
+    0,
+    59,
+    0,
+    1
+   ],
+   "text": "PALETTE 21 0 59 0 1"
+  },
+  {
+   "pc": 176,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    22,
+    0,
+    28,
+    0,
+    1
+   ],
+   "text": "PALETTE 22 0 28 0 1"
+  },
+  {
+   "pc": 182,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    0,
+    1
+   ],
+   "text": "SET_VAR self 1"
+  },
+  {
+   "pc": 186,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 187,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    20,
+    1,
+    1,
+    1,
+    1
+   ],
+   "text": "PALETTE 20 1 1 1 1"
+  },
+  {
+   "pc": 193,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    0,
+    0
+   ],
+   "text": "SET_VAR self 0"
+  },
+  {
+   "pc": 197,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 198,
+   "op": 11,
+   "mnemonic": "STAT_SET",
+   "args": [
+    0,
+    1
+   ],
+   "text": "STAT_SET 0 1"
+  },
+  {
+   "pc": 201,
+   "op": 11,
+   "mnemonic": "STAT_SET",
+   "args": [
+    1,
+    10
+   ],
+   "text": "STAT_SET 1 10"
+  },
+  {
+   "pc": 204,
+   "op": 11,
+   "mnemonic": "STAT_SET",
+   "args": [
+    2,
+    44
+   ],
+   "text": "STAT_SET 2 44"
+  },
+  {
+   "pc": 207,
+   "op": 11,
+   "mnemonic": "STAT_SET",
+   "args": [
+    3,
+    216
+   ],
+   "text": "STAT_SET 3 216"
+  },
+  {
+   "pc": 210,
+   "op": 11,
+   "mnemonic": "STAT_SET",
+   "args": [
+    4,
+    1
+   ],
+   "text": "STAT_SET 4 1"
+  },
+  {
+   "pc": 213,
+   "op": 11,
+   "mnemonic": "STAT_SET",
+   "args": [
+    5,
+    80
+   ],
+   "text": "STAT_SET 5 80"
+  },
+  {
+   "pc": 216,
+   "op": 7,
+   "mnemonic": "ACTION",
+   "args": [
+    841,
+    85
+   ],
+   "text": "ACTION id841 85 (switched off)"
+  },
+  {
+   "pc": 220,
+   "op": 23,
+   "mnemonic": "ITEM_TAKE",
+   "args": [
+    24
+   ],
+   "text": "ITEM_TAKE item24"
+  },
+  {
+   "pc": 222,
+   "op": 25,
+   "mnemonic": "MOVE",
+   "args": [
+    841,
+    0,
+    -500,
+    0
+   ],
+   "text": "MOVE id841 (0,-500,0)"
+  },
+  {
+   "pc": 237,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 238,
+   "op": 45,
+   "mnemonic": "MOVE_TO_OBJ",
+   "args": [
+    45,
+    0
+   ],
+   "text": "MOVE_TO_OBJ obj#45 0"
+  },
+  {
+   "pc": 243,
+   "op": 45,
+   "mnemonic": "MOVE_TO_OBJ",
+   "args": [
+    42,
+    0
+   ],
+   "text": "MOVE_TO_OBJ obj#42 0"
+  },
+  {
+   "pc": 248,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    2
+   ],
+   "text": "VIEW_MODE 2"
+  },
+  {
+   "pc": 250,
+   "op": 30,
+   "mnemonic": "ACTOR_GOTO",
+   "args": [
+    603,
+    1
+   ],
+   "text": "ACTOR_GOTO id603 1"
+  },
+  {
+   "pc": 254,
+   "op": 3,
+   "mnemonic": "SOUND",
+   "args": [
+    101,
+    1,
+    0
+   ],
+   "text": "SOUND 101(0EXPLO.SND) count=1 rate=0"
+  },
+  {
+   "pc": 259,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    4,
+    34,
+    0,
+    0,
+    1
+   ],
+   "text": "PALETTE 4 34 0 0 1"
+  },
+  {
+   "pc": 265,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    5,
+    42,
+    4,
+    0,
+    1
+   ],
+   "text": "PALETTE 5 42 4 0 1"
+  },
+  {
+   "pc": 271,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    6,
+    47,
+    9,
+    0,
+    1
+   ],
+   "text": "PALETTE 6 47 9 0 1"
+  },
+  {
+   "pc": 277,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    7,
+    48,
+    14,
+    0,
+    1
+   ],
+   "text": "PALETTE 7 48 14 0 1"
+  },
+  {
+   "pc": 283,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    8,
+    50,
+    19,
+    0,
+    1
+   ],
+   "text": "PALETTE 8 50 19 0 1"
+  },
+  {
+   "pc": 289,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    9,
+    53,
+    26,
+    0,
+    1
+   ],
+   "text": "PALETTE 9 53 26 0 1"
+  },
+  {
+   "pc": 295,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    10,
+    55,
+    32,
+    0,
+    1
+   ],
+   "text": "PALETTE 10 55 32 0 1"
+  },
+  {
+   "pc": 301,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    11,
+    57,
+    38,
+    0,
+    1
+   ],
+   "text": "PALETTE 11 57 38 0 1"
+  },
+  {
+   "pc": 307,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    12,
+    59,
+    45,
+    0,
+    1
+   ],
+   "text": "PALETTE 12 59 45 0 1"
+  },
+  {
+   "pc": 313,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    13,
+    61,
+    53,
+    0,
+    1
+   ],
+   "text": "PALETTE 13 61 53 0 1"
+  },
+  {
+   "pc": 319,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    14,
+    63,
+    61,
+    0,
+    1
+   ],
+   "text": "PALETTE 14 63 61 0 1"
+  },
+  {
+   "pc": 325,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    21,
+    61,
+    53,
+    0,
+    1
+   ],
+   "text": "PALETTE 21 61 53 0 1"
+  },
+  {
+   "pc": 331,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    22,
+    42,
+    4,
+    0,
+    1
+   ],
+   "text": "PALETTE 22 42 4 0 1"
+  },
+  {
+   "pc": 337,
+   "op": 74,
+   "mnemonic": "AFTER2",
+   "args": [
+    10,
+    17
+   ],
+   "text": "AFTER2 10 17"
+  },
+  {
+   "pc": 340,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 341,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    20,
+    0,
+    0,
+    0,
+    0
+   ],
+   "text": "PALETTE 20 0 0 0 0"
+  },
+  {
+   "pc": 347,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    1
+   ],
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 349,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 350,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    85
+   ],
+   "text": "CALL 85"
+  },
+  {
+   "pc": 352,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 353,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    16
+   ],
+   "text": "CALL 16"
+  },
+  {
+   "pc": 355,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 356,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    0,
+    0
+   ],
+   "text": "FX bit=0 val=0"
+  },
+  {
+   "pc": 359,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    16
+   ],
+   "text": "CALL 16"
+  },
+  {
+   "pc": 361,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 362,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 365,
+   "op": 10,
+   "mnemonic": "STAT_SUB",
+   "args": [
+    1,
+    1
+   ],
+   "text": "STAT_SUB 1 1"
+  },
+  {
+   "pc": 368,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    6,
+    12
+   ],
+   "text": "FX bit=6 val=12"
+  },
+  {
+   "pc": 371,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    1,
+    12
+   ],
+   "text": "FX bit=1 val=12"
+  },
+  {
+   "pc": 374,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -5,
+    -9,
+    -9,
+    9,
+    1
+   ],
+   "text": "PALETTE -5 -9 -9 9 1"
+  },
+  {
+   "pc": 380,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -6,
+    -9,
+    -9,
+    9,
+    1
+   ],
+   "text": "PALETTE -6 -9 -9 9 1"
+  },
+  {
+   "pc": 386,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -7,
+    -9,
+    -9,
+    9,
+    1
+   ],
+   "text": "PALETTE -7 -9 -9 9 1"
+  },
+  {
+   "pc": 392,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -8,
+    -9,
+    -9,
+    9,
+    1
+   ],
+   "text": "PALETTE -8 -9 -9 9 1"
+  },
+  {
+   "pc": 398,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -9,
+    -9,
+    -9,
+    9,
+    1
+   ],
+   "text": "PALETTE -9 -9 -9 9 1"
+  },
+  {
+   "pc": 404,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -1,
+    -9,
+    -9,
+    9,
+    1
+   ],
+   "text": "PALETTE -1 -9 -9 9 1"
+  },
+  {
+   "pc": 410,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -11,
+    -9,
+    -9,
+    9,
+    1
+   ],
+   "text": "PALETTE -11 -9 -9 9 1"
+  },
+  {
+   "pc": 416,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -12,
+    -9,
+    -9,
+    9,
+    1
+   ],
+   "text": "PALETTE -12 -9 -9 9 1"
+  },
+  {
+   "pc": 422,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -13,
+    -9,
+    -9,
+    9,
+    1
+   ],
+   "text": "PALETTE -13 -9 -9 9 1"
+  },
+  {
+   "pc": 428,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -14,
+    -9,
+    -9,
+    9,
+    1
+   ],
+   "text": "PALETTE -14 -9 -9 9 1"
+  },
+  {
+   "pc": 434,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -15,
+    -9,
+    -9,
+    9,
+    1
+   ],
+   "text": "PALETTE -15 -9 -9 9 1"
+  },
+  {
+   "pc": 440,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -16,
+    -9,
+    -9,
+    9,
+    1
+   ],
+   "text": "PALETTE -16 -9 -9 9 1"
+  },
+  {
+   "pc": 446,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    21,
+    20,
+    20,
+    40,
+    1
+   ],
+   "text": "PALETTE 21 20 20 40 1"
+  },
+  {
+   "pc": 452,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    22,
+    10,
+    10,
+    30,
+    1
+   ],
+   "text": "PALETTE 22 10 10 30 1"
+  },
+  {
+   "pc": 458,
+   "op": 74,
+   "mnemonic": "AFTER2",
+   "args": [
+    10,
+    17
+   ],
+   "text": "AFTER2 10 17"
+  },
+  {
+   "pc": 461,
+   "op": 3,
+   "mnemonic": "SOUND",
+   "args": [
+    104,
+    1,
+    0
+   ],
+   "text": "SOUND 104(5CHOC.SND) count=1 rate=0"
+  },
+  {
+   "pc": 466,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 467,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 470,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    1,
+    10
+   ],
+   "text": "FX bit=1 val=10"
+  },
+  {
+   "pc": 473,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    6,
+    10
+   ],
+   "text": "FX bit=6 val=10"
+  },
+  {
+   "pc": 476,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    3,
+    10
+   ],
+   "text": "FX bit=3 val=10"
+  },
+  {
+   "pc": 479,
+   "op": 3,
+   "mnemonic": "SOUND",
+   "args": [
+    104,
+    1,
+    0
+   ],
+   "text": "SOUND 104(5CHOC.SND) count=1 rate=0"
+  },
+  {
+   "pc": 484,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    11,
+    1
+   ],
+   "text": "IF_VAR gvar11 == 1"
+  },
+  {
+   "pc": 488,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    14
+   ],
+   "text": "SKIP 14"
+  },
+  {
+   "pc": 490,
+   "op": 10,
+   "mnemonic": "STAT_SUB",
+   "args": [
+    2,
+    10
+   ],
+   "text": "STAT_SUB 2 10"
+  },
+  {
+   "pc": 493,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -5,
+    -9,
+    9,
+    -9,
+    1
+   ],
+   "text": "PALETTE -5 -9 9 -9 1"
+  },
+  {
+   "pc": 499,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -6,
+    -9,
+    9,
+    -9,
+    1
+   ],
+   "text": "PALETTE -6 -9 9 -9 1"
+  },
+  {
+   "pc": 505,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -7,
+    -9,
+    9,
+    -9,
+    1
+   ],
+   "text": "PALETTE -7 -9 9 -9 1"
+  },
+  {
+   "pc": 511,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -8,
+    -9,
+    9,
+    -9,
+    1
+   ],
+   "text": "PALETTE -8 -9 9 -9 1"
+  },
+  {
+   "pc": 517,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -9,
+    -9,
+    9,
+    -9,
+    1
+   ],
+   "text": "PALETTE -9 -9 9 -9 1"
+  },
+  {
+   "pc": 523,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -10,
+    -9,
+    9,
+    -9,
+    1
+   ],
+   "text": "PALETTE -10 -9 9 -9 1"
+  },
+  {
+   "pc": 529,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -11,
+    -9,
+    9,
+    -9,
+    1
+   ],
+   "text": "PALETTE -11 -9 9 -9 1"
+  },
+  {
+   "pc": 535,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -12,
+    -9,
+    9,
+    -9,
+    1
+   ],
+   "text": "PALETTE -12 -9 9 -9 1"
+  },
+  {
+   "pc": 541,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -13,
+    -9,
+    9,
+    -9,
+    1
+   ],
+   "text": "PALETTE -13 -9 9 -9 1"
+  },
+  {
+   "pc": 547,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -14,
+    -9,
+    9,
+    -9,
+    1
+   ],
+   "text": "PALETTE -14 -9 9 -9 1"
+  },
+  {
+   "pc": 553,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -15,
+    -9,
+    9,
+    -9,
+    1
+   ],
+   "text": "PALETTE -15 -9 9 -9 1"
+  },
+  {
+   "pc": 559,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -16,
+    -9,
+    9,
+    -9,
+    1
+   ],
+   "text": "PALETTE -16 -9 9 -9 1"
+  },
+  {
+   "pc": 565,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    21,
+    20,
+    40,
+    20,
+    1
+   ],
+   "text": "PALETTE 21 20 40 20 1"
+  },
+  {
+   "pc": 571,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    22,
+    10,
+    30,
+    10,
+    1
+   ],
+   "text": "PALETTE 22 10 30 10 1"
+  },
+  {
+   "pc": 577,
+   "op": 74,
+   "mnemonic": "AFTER2",
+   "args": [
+    10,
+    17
+   ],
+   "text": "AFTER2 10 17"
+  },
+  {
+   "pc": 580,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 581,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    65
+   ],
+   "text": "MSG #65"
+  },
+  {
+   "pc": 583,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 584,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 587,
+   "op": 9,
+   "mnemonic": "STAT_ADD",
+   "args": [
+    1,
+    1
+   ],
+   "text": "STAT_ADD 1 1"
+  },
+  {
+   "pc": 590,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    1,
+    10
+   ],
+   "text": "FX bit=1 val=10"
+  },
+  {
+   "pc": 593,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    7,
+    10
+   ],
+   "text": "FX bit=7 val=10"
+  },
+  {
+   "pc": 596,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    8,
+    4
+   ],
+   "text": "FX bit=8 val=4"
+  },
+  {
+   "pc": 599,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -5,
+    9,
+    -9,
+    -2,
+    1
+   ],
+   "text": "PALETTE -5 9 -9 -2 1"
+  },
+  {
+   "pc": 605,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -6,
+    9,
+    -9,
+    -2,
+    1
+   ],
+   "text": "PALETTE -6 9 -9 -2 1"
+  },
+  {
+   "pc": 611,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -7,
+    9,
+    -9,
+    -2,
+    1
+   ],
+   "text": "PALETTE -7 9 -9 -2 1"
+  },
+  {
+   "pc": 617,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -8,
+    9,
+    -9,
+    -2,
+    1
+   ],
+   "text": "PALETTE -8 9 -9 -2 1"
+  },
+  {
+   "pc": 623,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -9,
+    9,
+    -9,
+    -2,
+    1
+   ],
+   "text": "PALETTE -9 9 -9 -2 1"
+  },
+  {
+   "pc": 629,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -10,
+    9,
+    -9,
+    -2,
+    1
+   ],
+   "text": "PALETTE -10 9 -9 -2 1"
+  },
+  {
+   "pc": 635,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -11,
+    9,
+    -9,
+    -2,
+    1
+   ],
+   "text": "PALETTE -11 9 -9 -2 1"
+  },
+  {
+   "pc": 641,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -12,
+    9,
+    -9,
+    -2,
+    1
+   ],
+   "text": "PALETTE -12 9 -9 -2 1"
+  },
+  {
+   "pc": 647,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -13,
+    9,
+    -9,
+    -2,
+    1
+   ],
+   "text": "PALETTE -13 9 -9 -2 1"
+  },
+  {
+   "pc": 653,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -14,
+    9,
+    -9,
+    -2,
+    1
+   ],
+   "text": "PALETTE -14 9 -9 -2 1"
+  },
+  {
+   "pc": 659,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -15,
+    9,
+    -9,
+    -2,
+    1
+   ],
+   "text": "PALETTE -15 9 -9 -2 1"
+  },
+  {
+   "pc": 665,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    -16,
+    5,
+    -5,
+    -5,
+    1
+   ],
+   "text": "PALETTE -16 5 -5 -5 1"
+  },
+  {
+   "pc": 671,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    21,
+    40,
+    20,
+    20,
+    1
+   ],
+   "text": "PALETTE 21 40 20 20 1"
+  },
+  {
+   "pc": 677,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    22,
+    30,
+    10,
+    10,
+    1
+   ],
+   "text": "PALETTE 22 30 10 10 1"
+  },
+  {
+   "pc": 683,
+   "op": 74,
+   "mnemonic": "AFTER2",
+   "args": [
+    10,
+    17
+   ],
+   "text": "AFTER2 10 17"
+  },
+  {
+   "pc": 686,
+   "op": 3,
+   "mnemonic": "SOUND",
+   "args": [
+    104,
+    1,
+    0
+   ],
+   "text": "SOUND 104(5CHOC.SND) count=1 rate=0"
+  },
+  {
+   "pc": 691,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 692,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 695,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    8,
+    4
+   ],
+   "text": "FX bit=8 val=4"
+  },
+  {
+   "pc": 698,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    88
+   ],
+   "text": "CALL 88"
+  },
+  {
+   "pc": 700,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 701,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 704,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    6,
+    3
+   ],
+   "text": "FX bit=6 val=3"
+  },
+  {
+   "pc": 707,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    4,
+    3
+   ],
+   "text": "FX bit=4 val=3"
+  },
+  {
+   "pc": 710,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    5,
+    15
+   ],
+   "text": "AFTER 5 15"
+  },
+  {
+   "pc": 713,
+   "op": 3,
+   "mnemonic": "SOUND",
+   "args": [
+    104,
+    1,
+    0
+   ],
+   "text": "SOUND 104(5CHOC.SND) count=1 rate=0"
+  },
+  {
+   "pc": 718,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 719,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 722,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    9,
+    3
+   ],
+   "text": "FX bit=9 val=3"
+  },
+  {
+   "pc": 725,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    1,
+    3
+   ],
+   "text": "FX bit=1 val=3"
+  },
+  {
+   "pc": 728,
+   "op": 3,
+   "mnemonic": "SOUND",
+   "args": [
+    104,
+    1,
+    0
+   ],
+   "text": "SOUND 104(5CHOC.SND) count=1 rate=0"
+  },
+  {
+   "pc": 733,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 734,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    10,
+    99
+   ],
+   "text": "FX bit=10 val=99"
+  },
+  {
+   "pc": 737,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    16
+   ],
+   "text": "CALL 16"
+  },
+  {
+   "pc": 739,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 740,
+   "op": 3,
+   "mnemonic": "SOUND",
+   "args": [
+    104,
+    1,
+    0
+   ],
+   "text": "SOUND 104(5CHOC.SND) count=1 rate=0"
+  },
+  {
+   "pc": 745,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 746,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 749,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    81
+   ],
+   "text": "CALL 81"
+  },
+  {
+   "pc": 751,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 752,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 755,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    83
+   ],
+   "text": "CALL 83"
+  },
+  {
+   "pc": 757,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 758,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 761,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    85
+   ],
+   "text": "CALL 85"
+  },
+  {
+   "pc": 763,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 764,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 767,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    87
+   ],
+   "text": "CALL 87"
+  },
+  {
+   "pc": 769,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 770,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 773,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    88
+   ],
+   "text": "CALL 88"
+  },
+  {
+   "pc": 775,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 776,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 779,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    89
+   ],
+   "text": "CALL 89"
+  },
+  {
+   "pc": 781,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 782,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 785,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    92
+   ],
+   "text": "CALL 92"
+  },
+  {
+   "pc": 787,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 788,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 791,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    10,
+    99
+   ],
+   "text": "FX bit=10 val=99"
+  },
+  {
+   "pc": 794,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    16
+   ],
+   "text": "CALL 16"
+  },
+  {
+   "pc": 796,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 797,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    0,
+    10
+   ],
+   "text": "SET_VAR self 10"
+  },
+  {
+   "pc": 801,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    4
+   ],
+   "text": "MSG \"Robot guard\""
+  },
+  {
+   "pc": 803,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 804,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    0,
+    0
+   ],
+   "text": "SET_VAR self 0"
+  },
+  {
+   "pc": 808,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    10,
+    99
+   ],
+   "text": "FX bit=10 val=99"
+  },
+  {
+   "pc": 811,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    9,
+    99
+   ],
+   "text": "FX bit=9 val=99"
+  },
+  {
+   "pc": 814,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    16
+   ],
+   "text": "CALL 16"
+  },
+  {
+   "pc": 816,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 817,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    0,
+    0
+   ],
+   "text": "SET_VAR self 0"
+  },
+  {
+   "pc": 821,
+   "op": 29,
+   "mnemonic": "ACTOR_STOP",
+   "args": [
+    0
+   ],
+   "text": "ACTOR_STOP self"
+  },
+  {
+   "pc": 824,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    2
+   ],
+   "text": "MSG \"1BROBY.CMP\""
+  },
+  {
+   "pc": 826,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    81
+   ],
+   "text": "CALL 81"
+  },
+  {
+   "pc": 828,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 829,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    10,
+    99
+   ],
+   "text": "FX bit=10 val=99"
+  },
+  {
+   "pc": 832,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    0,
+    0
+   ],
+   "text": "SET_VAR self 0"
+  },
+  {
+   "pc": 836,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    16
+   ],
+   "text": "CALL 16"
+  },
+  {
+   "pc": 838,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 839,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    10,
+    99
+   ],
+   "text": "FX bit=10 val=99"
+  },
+  {
+   "pc": 842,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    88
+   ],
+   "text": "CALL 88"
+  },
+  {
+   "pc": 844,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 845,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 848,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    1,
+    99
+   ],
+   "text": "FX bit=1 val=99"
+  },
+  {
+   "pc": 851,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    6,
+    99
+   ],
+   "text": "FX bit=6 val=99"
+  },
+  {
+   "pc": 854,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 855,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 858,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    1,
+    4
+   ],
+   "text": "FX bit=1 val=4"
+  },
+  {
+   "pc": 861,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 862,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 865,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    1,
+    4
+   ],
+   "text": "FX bit=1 val=4"
+  },
+  {
+   "pc": 868,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    6,
+    4
+   ],
+   "text": "FX bit=6 val=4"
+  },
+  {
+   "pc": 871,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    12,
+    4
+   ],
+   "text": "FX bit=12 val=4"
+  },
+  {
+   "pc": 874,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    3,
+    4
+   ],
+   "text": "FX bit=3 val=4"
+  },
+  {
+   "pc": 877,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 878,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 881,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    1,
+    4
+   ],
+   "text": "FX bit=1 val=4"
+  },
+  {
+   "pc": 884,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    7,
+    99
+   ],
+   "text": "FX bit=7 val=99"
+  },
+  {
+   "pc": 887,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    8,
+    4
+   ],
+   "text": "FX bit=8 val=4"
+  },
+  {
+   "pc": 890,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 891,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 894,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    1,
+    2
+   ],
+   "text": "FX bit=1 val=2"
+  },
+  {
+   "pc": 897,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    12,
+    2
+   ],
+   "text": "FX bit=12 val=2"
+  },
+  {
+   "pc": 900,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    16
+   ],
+   "text": "CALL 16"
+  },
+  {
+   "pc": 902,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 903,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 906,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    6,
+    3
+   ],
+   "text": "FX bit=6 val=3"
+  },
+  {
+   "pc": 909,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 910,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 913,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    9,
+    3
+   ],
+   "text": "FX bit=9 val=3"
+  },
+  {
+   "pc": 916,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    1,
+    3
+   ],
+   "text": "FX bit=1 val=3"
+  },
+  {
+   "pc": 919,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 920,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    99,
+    99
+   ],
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 923,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    9,
+    3
+   ],
+   "text": "FX bit=9 val=3"
+  },
+  {
+   "pc": 926,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    1,
+    3
+   ],
+   "text": "FX bit=1 val=3"
+  },
+  {
+   "pc": 929,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 930,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    6,
+    12
+   ],
+   "text": "FX bit=6 val=12"
+  },
+  {
+   "pc": 933,
+   "op": 3,
+   "mnemonic": "SOUND",
+   "args": [
+    103,
+    1,
+    0
+   ],
+   "text": "SOUND 103(3CHOCMOU.SND) count=1 rate=0"
+  },
+  {
+   "pc": 938,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 939,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    1,
+    10
+   ],
+   "text": "FX bit=1 val=10"
+  },
+  {
+   "pc": 942,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    6,
+    10
+   ],
+   "text": "FX bit=6 val=10"
+  },
+  {
+   "pc": 945,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    3,
+    10
+   ],
+   "text": "FX bit=3 val=10"
+  },
+  {
+   "pc": 948,
+   "op": 3,
+   "mnemonic": "SOUND",
+   "args": [
+    103,
+    1,
+    0
+   ],
+   "text": "SOUND 103(3CHOCMOU.SND) count=1 rate=0"
+  },
+  {
+   "pc": 953,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 954,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    1,
+    10
+   ],
+   "text": "FX bit=1 val=10"
+  },
+  {
+   "pc": 957,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    7,
+    10
+   ],
+   "text": "FX bit=7 val=10"
+  },
+  {
+   "pc": 960,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    8,
+    10
+   ],
+   "text": "FX bit=8 val=10"
+  },
+  {
+   "pc": 963,
+   "op": 3,
+   "mnemonic": "SOUND",
+   "args": [
+    103,
+    1,
+    0
+   ],
+   "text": "SOUND 103(3CHOCMOU.SND) count=1 rate=0"
+  },
+  {
+   "pc": 968,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 969,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    9,
+    4
+   ],
+   "text": "FX bit=9 val=4"
+  },
+  {
+   "pc": 972,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    16
+   ],
+   "text": "CALL 16"
+  },
+  {
+   "pc": 974,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 975,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    9,
+    4
+   ],
+   "text": "FX bit=9 val=4"
+  },
+  {
+   "pc": 978,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    16
+   ],
+   "text": "CALL 16"
+  },
+  {
+   "pc": 980,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 981,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    1,
+    9
+   ],
+   "text": "FX bit=1 val=9"
+  },
+  {
+   "pc": 984,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    6,
+    9
+   ],
+   "text": "FX bit=6 val=9"
+  },
+  {
+   "pc": 987,
+   "op": 3,
+   "mnemonic": "SOUND",
+   "args": [
+    103,
+    1,
+    0
+   ],
+   "text": "SOUND 103(3CHOCMOU.SND) count=1 rate=0"
+  },
+  {
+   "pc": 992,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 993,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    9,
+    3
+   ],
+   "text": "FX bit=9 val=3"
+  },
+  {
+   "pc": 996,
+   "op": 17,
+   "mnemonic": "FX",
+   "args": [
+    1,
+    3
+   ],
+   "text": "FX bit=1 val=3"
+  },
+  {
+   "pc": 999,
+   "op": 3,
+   "mnemonic": "SOUND",
+   "args": [
+    103,
+    1,
+    0
+   ],
+   "text": "SOUND 103(3CHOCMOU.SND) count=1 rate=0"
+  },
+  {
+   "pc": 1004,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  }
+ ],
+ "messages": {
+  "A": [
+   "Text Error",
+   "1HROBOBM.CMP",
+   "1BROBY.CMP",
+   "1MOND2.CMP",
+   "Robot guard",
+   "Combat robot",
+   "Robot berserk",
+   "U.B. 42",
+   "╚ D.A.R.C Operation successfull! Greets!Ã"
+  ],
+  "B": [
+   "Text Error",
+   "1HROBOBM.CMP",
+   "1BROBY.CMP",
+   "1MOND2.CMP",
+   "Robot de chasse",
+   "Robot de combat",
+   "Robot Berserk",
+   "U.B. 42",
+   "╚ Opération D.A.R.C réussie! Bravo!Ã"
+  ],
+  "C": [
+   "Text Error",
+   "1HROBOBM.CMP",
+   "1BROBY.CMP",
+   "1MOND2.CMP",
+   "Robot inseguitore",
+   "Robot",
+   "Robot impazzito",
+   "U.B. 42",
+   "╚ L'operazione D.A.R.C. è riuscita! Bravo!Ã"
+  ],
+  "D": [
+   "Text Error",
+   "1HROBOBM.CMP",
+   "1BROBY.CMP",
+   "1MOND2.CMP",
+   "Robot de caza",
+   "Robot de combate",
+   "Robot Berserk",
+   "U.B. 42",
+   "╚ Operación D.A.R.C conseguida.¡Bravo!Ã"
+  ],
+  "E": [
+   "Text Error",
+   "1HROBOBM.CMP",
+   "1BROBY.CMP",
+   "1MOND2.CMP",
+   "Sicherungsroboter",
+   "Kampfroboter",
+   "Berserko-Roboter",
+   "U.B. 42",
+   "╚ Prima! KYRO-Aktion geglückt!Ã"
+  ]
+ },
+ "_consumed": 2596,
+ "messages_trailing_bytes": {
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "D": 0,
+  "E": 0
+ },
+ "extern_calls": [
+  {
+   "pc": 50,
+   "sub": 5,
+   "a": 5,
+   "b": 0,
+   "meaning": "goto_level"
+  }
+ ]
+}

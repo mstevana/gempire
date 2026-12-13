@@ -1,0 +1,22 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/prop_glass.gdshader" id="1_4ncss"]
+[ext_resource type="Texture2D" path="res://textures/noise_rgba.res" id="2_64d3r"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_4ncss")
+shader_parameter/noise_tex = ExtResource("2_64d3r")
+shader_parameter/albedo = null
+shader_parameter/inner_col = null
+shader_parameter/inner_amount = null
+shader_parameter/reflect_tint = null
+shader_parameter/sky_col = null
+shader_parameter/horizon_col = null
+shader_parameter/ground_col = null
+shader_parameter/reflect_amount = null
+shader_parameter/dust_col = null
+shader_parameter/dust_amount = null
+shader_parameter/dust_scale = null
+shader_parameter/roughness = null
+shader_parameter/specular = null

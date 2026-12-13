@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_sprite.gd" id="1_v1r3l"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cristau_body.res" id="2_uspux"]
+
+[node name="CRISTAU" type="Node3D" unique_id=255039141]
+script = ExtResource("1_v1r3l")
+art_model = "CRISTAU"
+rig = "static"
+metadata/art_replacement = true
+metadata/morph_mode = "static"
+
+[node name="Detail" type="Node3D" parent="." unique_id=1337778066]
+
+[node name="Body" type="MeshInstance3D" parent="Detail" unique_id=1815856461]
+mesh = ExtResource("2_uspux")

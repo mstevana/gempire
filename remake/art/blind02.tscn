@@ -1,0 +1,63 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/blind02_hull.res" id="1_6t74s"]
+[ext_resource type="Script" path="res://scripts/art/morph_art.gd" id="2_8oio7"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/blind02.res" id="3_q5867"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/blind_shield1.res" id="4_ncwd6"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/blind_shield2.res" id="5_te88i"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/blind02_fine.res" id="6_pvwax"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/blind02_ground.res" id="7_m5eek"]
+[ext_resource type="Script" path="res://scripts/art/ground_tint.gd" id="8_142hi"]
+
+[node name="BLIND02" type="MeshInstance3D" unique_id=1228293880]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_6t74s")
+script = ExtResource("2_8oio7")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/morph_pair = ["BLIND01", "BLIND02"]
+metadata/morph_rest = 1.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=370049867]
+visibility_range_end = 250.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_q5867")
+
+[node name="Shield1" type="MeshInstance3D" parent="Detail" unique_id=543482851]
+mesh = ExtResource("4_ncwd6")
+metadata/morph = {
+"angle": 1.4197809787495133,
+"axis": Vector3(1, 0, 0),
+"ease": 1.3,
+"frame": Basis(1, 0, 0, 0, 0.150442, 0.98861885, 0, -0.98861885, 0.150442),
+"pivot": Vector3(0, 0.06, 3.125),
+"scale": Vector3(1, 0.53729284, 1)
+}
+
+[node name="Shield2" type="MeshInstance3D" parent="Detail" unique_id=1307500470]
+mesh = ExtResource("5_te88i")
+metadata/morph = {
+"angle": -1.4909663366265475,
+"axis": Vector3(1, 0, 0),
+"ease": 1.3,
+"frame": Basis(-1, 0, 0, 0, 0.079745226, 0.99681526, 0, 0.99681526, -0.079745226),
+"pivot": Vector3(0, 0.06, -3.125),
+"scale": Vector3(1, 0.49840763, 1)
+}
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1276347623]
+cast_shadow = 0
+visibility_range_end = 50.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_pvwax")
+
+[node name="Ground" type="MeshInstance3D" parent="Detail" unique_id=1450671132]
+cast_shadow = 0
+visibility_range_end = 180.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("7_m5eek")
+script = ExtResource("8_142hi")

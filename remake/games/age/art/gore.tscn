@@ -1,0 +1,174 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_sprite.gd" id="1_dlfb5"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/gore_torso.res" id="2_rooc5"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/gore_head.res" id="3_lyu20"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/gore_eyes.res" id="4_0dj7p"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/gore_jaw.res" id="5_fijxs"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/gore_arml.res" id="6_86pfa"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/gore_forel.res" id="7_ksmtf"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/gore_arm2l.res" id="8_65sx3"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/gore_armr.res" id="9_aq0ej"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/gore_forer.res" id="10_5eii0"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/gore_arm2r.res" id="11_2hdh2"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/gore_legl.res" id="12_wc4iy"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/gore_shinl.res" id="13_ofw6i"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/gore_legr.res" id="14_e7old"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/gore_shinr.res" id="15_jecg1"]
+
+[node name="GORE" type="Node3D" unique_id=1342178469]
+script = ExtResource("1_dlfb5")
+art_model = "GORE"
+metadata/sprite = true
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "GORE"
+metadata/morph_mode = "blockout"
+metadata/being = "humanoid"
+
+[node name="Detail" type="Node3D" parent="." unique_id=270746528]
+
+[node name="Rig" type="Node3D" parent="Detail" unique_id=501327032]
+metadata/role = "rig"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Torso" type="MeshInstance3D" parent="Detail/Rig" unique_id=1933424631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_rooc5")
+metadata/role = "torso"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Head" type="MeshInstance3D" parent="Detail/Rig/Torso" unique_id=694138226]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, 0)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_lyu20")
+metadata/role = "head"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Eyes" type="MeshInstance3D" parent="Detail/Rig/Torso/Head" unique_id=1141113955]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06999999, -0.2)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_0dj7p")
+metadata/role = "glow"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Jaw" type="MeshInstance3D" parent="Detail/Rig/Torso/Head" unique_id=682338835]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.060000002, -0.18)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_fijxs")
+metadata/role = "jaw"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="ArmL" type="MeshInstance3D" parent="Detail/Rig/Torso" unique_id=1777844901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.31, 0.43999997, 0)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_86pfa")
+metadata/role = "arm"
+metadata/phase = 0.0
+metadata/side = -1.0
+
+[node name="ForeL" type="MeshInstance3D" parent="Detail/Rig/Torso/ArmL" unique_id=1135928832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19999999, -0.13, -0.05)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("7_ksmtf")
+metadata/role = "fore"
+metadata/phase = 0.0
+metadata/side = -1.0
+
+[node name="Arm2L" type="MeshInstance3D" parent="Detail/Rig/Torso" unique_id=1176998480]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25, 0.22, -0.06)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("8_65sx3")
+metadata/role = "arm"
+metadata/phase = 1.6
+metadata/side = -1.0
+
+[node name="ArmR" type="MeshInstance3D" parent="Detail/Rig/Torso" unique_id=982858459]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.31, 0.43999997, 0)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("9_aq0ej")
+metadata/role = "arm"
+metadata/phase = 0.0
+metadata/side = 1.0
+
+[node name="ForeR" type="MeshInstance3D" parent="Detail/Rig/Torso/ArmR" unique_id=1272851134]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.19999999, -0.13, -0.05)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("10_5eii0")
+metadata/role = "fore"
+metadata/phase = 0.0
+metadata/side = 1.0
+
+[node name="Arm2R" type="MeshInstance3D" parent="Detail/Rig/Torso" unique_id=1689173706]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 0.22, -0.06)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("11_2hdh2")
+metadata/role = "arm"
+metadata/phase = 1.6
+metadata/side = 1.0
+
+[node name="LegL" type="MeshInstance3D" parent="Detail/Rig" unique_id=1863885310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15, 0.38, 0.02)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("12_wc4iy")
+metadata/role = "leg"
+metadata/phase = 0.0
+metadata/side = -1.0
+
+[node name="ShinL" type="MeshInstance3D" parent="Detail/Rig/LegL" unique_id=841567391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.06999999, -0.16, -0.06)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("13_ofw6i")
+metadata/role = "shin"
+metadata/phase = 0.0
+metadata/side = -1.0
+
+[node name="LegR" type="MeshInstance3D" parent="Detail/Rig" unique_id=1298176523]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15, 0.38, 0.02)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("14_e7old")
+metadata/role = "leg"
+metadata/phase = 0.0
+metadata/side = 1.0
+
+[node name="ShinR" type="MeshInstance3D" parent="Detail/Rig/LegR" unique_id=553191118]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06999999, -0.16, -0.06)
+visibility_range_end = 160.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("15_jecg1")
+metadata/role = "shin"
+metadata/phase = 0.0
+metadata/side = 1.0

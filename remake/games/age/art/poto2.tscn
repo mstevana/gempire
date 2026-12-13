@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_sprite_prop.gd" id="1_gagp6"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/poto2_base.res" id="2_veh57"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/poto2_fine.res" id="3_p467v"]
+
+[node name="POTO2" type="Node3D" unique_id=290739385]
+script = ExtResource("1_gagp6")
+art_model = "POTO2"
+idle_style = 2
+metadata/art_replacement = true
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="Node3D" parent="." unique_id=568512013]
+
+[node name="Base" type="MeshInstance3D" parent="Detail" unique_id=445105626]
+visibility_range_end = 70.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_veh57")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1840126238]
+cast_shadow = 0
+visibility_range_end = 25.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_p467v")

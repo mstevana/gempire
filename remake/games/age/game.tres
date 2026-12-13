@@ -1,0 +1,182 @@
+[gd_resource type="Resource" script_class="GameDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/game/game_definition.gd" id="1_def"]
+
+[resource]
+script = ExtResource("1_def")
+id = "age"
+title = "Advanced Galactic Empire"
+year = 1991
+subtitle = "Coktel Vision, 1991. The sequel: a new planet, 14 levels, 2D rooms and a day/night clock."
+order = 1
+playable = true
+status = "Early access: the 3D levels (free walk)"
+main_scene = "res://games/age/scenes/age_main.tscn"
+data_dir = "res://games/age/data/"
+art_dir = "res://games/age/art/"
+music = ""
+languages = PackedStringArray("en", "fr", "de", "it", "es")
+default_language = "en"
+data_versions = {
+"de": "E",
+"en": "A",
+"es": "D",
+"fr": "B",
+"it": "C"
+}
+levels = {
+"M1_00": {
+"kind": "3d",
+"logic": "levels/M1_00.json",
+"name": "Shade, the capital city",
+"world": "worlds/M1_00.json"
+},
+"M1_01": {
+"kind": "3d",
+"logic": "levels/M1_01.json",
+"name": "The prison block",
+"world": "worlds/M1_01.json"
+},
+"M2_00": {
+"kind": "3d",
+"logic": "levels/M2_00.json",
+"name": "The general's fortress area",
+"world": "worlds/M2_00.json"
+},
+"M2_01": {
+"kind": "2d",
+"logic": "levels/M2_01.json",
+"name": "The ending",
+"world": "worlds/M2_01.json"
+},
+"M3_00": {
+"kind": "2d",
+"logic": "levels/M3_00.json",
+"name": "The arrival",
+"world": "worlds/M3_00.json"
+},
+"M4_00": {
+"kind": "3d",
+"logic": "levels/M4_00.json",
+"name": "The desert island",
+"world": "worlds/M4_00.json"
+},
+"M4_01": {
+"kind": "3d",
+"logic": "levels/M4_01.json",
+"name": "The robot complex",
+"world": "worlds/M4_01.json"
+},
+"M5_00": {
+"kind": "2d",
+"logic": "levels/M5_00.json",
+"name": "The transport ship",
+"world": "worlds/M5_00.json"
+},
+"M6_00": {
+"kind": "2d",
+"logic": "levels/M6_00.json",
+"name": "The bar",
+"world": "worlds/M6_00.json"
+},
+"M6_01": {
+"kind": "2d",
+"logic": "levels/M6_01.json",
+"name": "The Tekno district",
+"world": "worlds/M6_01.json"
+},
+"M6_02": {
+"kind": "2d",
+"logic": "levels/M6_02.json",
+"name": "The governor's palace",
+"world": "worlds/M6_02.json"
+},
+"M6_03": {
+"kind": "2d",
+"logic": "levels/M6_03.json",
+"name": "The interrogation room",
+"world": "worlds/M6_03.json"
+},
+"M6_04": {
+"kind": "2d",
+"logic": "levels/M6_04.json",
+"name": "The church",
+"world": "worlds/M6_04.json"
+},
+"M9_00": {
+"kind": "2d",
+"logic": "levels/M9_00.json",
+"name": "Death",
+"world": "worlds/M9_00.json"
+}
+}
+start_level = 300
+level_order = ["M3_00", "M1_00", "M6_00", "M6_02", "M6_01", "M6_04", "M5_00", "M4_00", "M4_01", "M5_00", "M1_00", "M6_01", "M5_00", "M2_00", "M2_01"]
+formats = {
+"actor_ops": 38,
+"event_ops": 75,
+"model_version": 5,
+"trigger_size": 10,
+"world_version": 15
+}
+event_ops_extra = {
+39: 8,
+43: 3,
+44: 2,
+45: 4,
+46: 5,
+48: 2,
+49: 0,
+50: 2,
+51: 3,
+52: 3,
+53: 1,
+54: 1,
+55: 2,
+56: 2,
+57: 1,
+58: 1,
+59: 3,
+60: 1,
+61: 1,
+62: 1,
+63: 4,
+64: 0,
+65: 2,
+66: 3,
+67: 2,
+68: 2,
+69: 1,
+70: 2,
+71: 0,
+72: 4,
+74: 2
+}
+systems = {
+"host": "res://games/age/scripts/age_main.gd",
+"rooms": "res://games/age/scenes/age_room_host.tscn",
+"intro": "res://games/age/scenes/age_intro.tscn",
+"interlude": "res://games/age/scenes/age_interlude.tscn",
+"hud": "res://games/age/scripts/shell/age_shell.gd",
+"save": "res://games/age/scripts/shell/age_save.gd",
+"state": "res://games/age/scripts/age_state.gd"
+}
+classic = {
+"cockpit": "res://games/age/scripts/shell/age_classic_hud.gd",
+"pointer": "res://games/age/data/rooms/scene/pointer.json"
+}
+game_settings = {
+"display": ["cockpit"],
+"game": ["language"]
+}
+art_map = {
+"sprites": "billboard"
+}
+rules = {
+"eye_units": 15,
+"max_speed_units": 12,
+"solid_id_max": 600,
+"strafe_units": 4,
+"tick_s": 0.07,
+"turn_deg": 6
+}

@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/derrik2_hull.res" id="1_p56r0"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_art.gd" id="2_8hdvf"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/derrik2.res" id="3_wddyp"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/derrik2_fine.res" id="4_3bj7x"]
+
+[node name="DERRIK2" type="MeshInstance3D" unique_id=85530101]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_p56r0")
+script = ExtResource("2_8hdvf")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1953383043]
+visibility_range_end = 400.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_wddyp")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=634487962]
+cast_shadow = 0
+visibility_range_end = 55.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_3bj7x")

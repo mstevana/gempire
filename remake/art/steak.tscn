@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/steak_hull.res" id="1_upu22"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/steak.res" id="2_dv43q"]
+
+[node name="STEAK" type="MeshInstance3D" unique_id=1320029863]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_upu22")
+metadata/art_replacement = true
+metadata/morph_mode = "static"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1463214693]
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_dv43q")

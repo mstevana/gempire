@@ -1,0 +1,201 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone_hull.res" id="1_76t6k"]
+[ext_resource type="Script" path="res://scripts/art/morph_art.gd" id="2_4syk7"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone.res" id="3_m7hnp"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone_frond0.res" id="4_nhqgo"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone_tendril0_3.res" id="5_jy8u2"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone_tendril0_5.res" id="6_p3i6t"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone_tendril0_7.res" id="7_so6gp"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone_tendril0_9.res" id="8_ja4lc"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone_tendril0_11.res" id="9_fukhf"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone_frond1.res" id="10_d4ebr"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone_tendril1_3.res" id="11_leq3b"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone_tendril1_5.res" id="12_bdkpi"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone_tendril1_7.res" id="13_kyf16"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone_tendril1_9.res" id="14_aqqec"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone_tendril1_11.res" id="15_yecrc"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone_frond2.res" id="16_qtpkd"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone_tendril2_3.res" id="17_gjets"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone_tendril2_5.res" id="18_dycpb"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone_tendril2_7.res" id="19_akwx5"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone_tendril2_9.res" id="20_fixlj"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/anemone_tendril2_11.res" id="21_r0hrq"]
+
+[node name="ANEMONE" type="MeshInstance3D" unique_id=1372400804]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_76t6k")
+script = ExtResource("2_4syk7")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/morph_pair = ["ANEMONE", "ANEMONE1"]
+metadata/morph_rest = 0.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1356690912]
+visibility_range_end = 400.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_m7hnp")
+
+[node name="Frond0" type="MeshInstance3D" parent="Detail" unique_id=460553539]
+mesh = ExtResource("4_nhqgo")
+metadata/morph = {
+"angle": 1.2,
+"axis": Vector3(0.5010363, 0, 0.8654263),
+"ease": 1.3,
+"pivot": Vector3(0, 7.1, 0.1)
+}
+
+[node name="Tendril3" type="MeshInstance3D" parent="Detail/Frond0" unique_id=99975816]
+mesh = ExtResource("5_jy8u2")
+metadata/morph = {
+"angle": -1.2,
+"axis": Vector3(0.5010363, 0, 0.8654263),
+"ease": 1.3,
+"pivot": Vector3(1.02125, 6.9875, -0.535)
+}
+
+[node name="Tendril5" type="MeshInstance3D" parent="Detail/Frond0" unique_id=814965876]
+mesh = ExtResource("6_p3i6t")
+metadata/morph = {
+"angle": -1.2,
+"axis": Vector3(0.5010363, 0, 0.8654263),
+"ease": 1.3,
+"pivot": Vector3(1.6756942, 6.398611, -0.93611115)
+}
+
+[node name="Tendril7" type="MeshInstance3D" parent="Detail/Frond0" unique_id=120587409]
+mesh = ExtResource("7_so6gp")
+metadata/morph = {
+"angle": -1.2,
+"axis": Vector3(0.5010363, 0, 0.8654263),
+"ease": 1.3,
+"pivot": Vector3(2.3090277, 5.398611, -1.3194444)
+}
+
+[node name="Tendril9" type="MeshInstance3D" parent="Detail/Frond0" unique_id=503372927]
+mesh = ExtResource("8_ja4lc")
+metadata/morph = {
+"angle": -1.2,
+"axis": Vector3(0.5010363, 0, 0.8654263),
+"ease": 1.3,
+"pivot": Vector3(2.9212499, 3.9875002, -1.6850001)
+}
+
+[node name="Tendril11" type="MeshInstance3D" parent="Detail/Frond0" unique_id=359300719]
+mesh = ExtResource("9_fukhf")
+metadata/morph = {
+"angle": -1.2,
+"axis": Vector3(0.5010363, 0, 0.8654263),
+"ease": 1.3,
+"pivot": Vector3(3.512361, 2.1652775, -2.0327778)
+}
+
+[node name="Frond1" type="MeshInstance3D" parent="Detail" unique_id=148859851]
+mesh = ExtResource("10_d4ebr")
+metadata/morph = {
+"angle": 1.2,
+"axis": Vector3(0.64894664, 0, -0.760834),
+"ease": 1.3,
+"pivot": Vector3(0, 7.1, 0.1)
+}
+
+[node name="Tendril3" type="MeshInstance3D" parent="Detail/Frond1" unique_id=399195199]
+mesh = ExtResource("11_leq3b")
+metadata/morph = {
+"angle": -1.2,
+"axis": Vector3(0.64894664, 0, -0.760834),
+"ease": 1.3,
+"pivot": Vector3(-0.91375005, 7.0062504, -0.72312504)
+}
+
+[node name="Tendril5" type="MeshInstance3D" parent="Detail/Frond1" unique_id=1047156692]
+mesh = ExtResource("12_bdkpi")
+metadata/morph = {
+"angle": -1.2,
+"axis": Vector3(0.64894664, 0, -0.760834),
+"ease": 1.3,
+"pivot": Vector3(-1.4993055, 6.4506946, -1.2447916)
+}
+
+[node name="Tendril7" type="MeshInstance3D" parent="Detail/Frond1" unique_id=573079038]
+mesh = ExtResource("13_kyf16")
+metadata/morph = {
+"angle": -1.2,
+"axis": Vector3(0.64894664, 0, -0.760834),
+"ease": 1.3,
+"pivot": Vector3(-2.0659723, 5.5006943, -1.7447916)
+}
+
+[node name="Tendril9" type="MeshInstance3D" parent="Detail/Frond1" unique_id=1246337280]
+mesh = ExtResource("14_aqqec")
+metadata/morph = {
+"angle": -1.2,
+"axis": Vector3(0.64894664, 0, -0.760834),
+"ease": 1.3,
+"pivot": Vector3(-2.61375, 4.15625, -2.223125)
+}
+
+[node name="Tendril11" type="MeshInstance3D" parent="Detail/Frond1" unique_id=588473149]
+mesh = ExtResource("15_yecrc")
+metadata/morph = {
+"angle": -1.2,
+"axis": Vector3(0.64894664, 0, -0.760834),
+"ease": 1.3,
+"pivot": Vector3(-3.142639, 2.4173613, -2.679792)
+}
+
+[node name="Frond2" type="MeshInstance3D" parent="Detail" unique_id=693114219]
+mesh = ExtResource("16_qtpkd")
+metadata/morph = {
+"angle": 1.2,
+"axis": Vector3(-1, 0, 0),
+"ease": 1.3,
+"pivot": Vector3(0, 7.1, 0.1)
+}
+
+[node name="Tendril3" type="MeshInstance3D" parent="Detail/Frond2" unique_id=839351245]
+mesh = ExtResource("17_gjets")
+metadata/morph = {
+"angle": -1.2,
+"axis": Vector3(-1, 0, 0),
+"ease": 1.3,
+"pivot": Vector3(0, 7.0062504, 1.2118751)
+}
+
+[node name="Tendril5" type="MeshInstance3D" parent="Detail/Frond2" unique_id=1421352735]
+mesh = ExtResource("18_dycpb")
+metadata/morph = {
+"angle": -1.2,
+"axis": Vector3(-1, 0, 0),
+"ease": 1.3,
+"pivot": Vector3(0, 6.4506946, 1.9302084)
+}
+
+[node name="Tendril7" type="MeshInstance3D" parent="Detail/Frond2" unique_id=210181083]
+mesh = ExtResource("19_akwx5")
+metadata/morph = {
+"angle": -1.2,
+"axis": Vector3(-1, 0, 0),
+"ease": 1.3,
+"pivot": Vector3(0, 5.5006943, 2.6302085)
+}
+
+[node name="Tendril9" type="MeshInstance3D" parent="Detail/Frond2" unique_id=828902958]
+mesh = ExtResource("20_fixlj")
+metadata/morph = {
+"angle": -1.2,
+"axis": Vector3(-1, 0, 0),
+"ease": 1.3,
+"pivot": Vector3(0, 4.15625, 3.3118749)
+}
+
+[node name="Tendril11" type="MeshInstance3D" parent="Detail/Frond2" unique_id=655948669]
+mesh = ExtResource("21_r0hrq")
+metadata/morph = {
+"angle": -1.2,
+"axis": Vector3(-1, 0, 0),
+"ease": 1.3,
+"pivot": Vector3(0, 2.4173613, 3.9752083)
+}

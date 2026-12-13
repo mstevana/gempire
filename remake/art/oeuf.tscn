@@ -1,0 +1,34 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/oeuf_hull.res" id="1_vvnqb"]
+[ext_resource type="Script" path="res://scripts/art/egg_art.gd" id="2_2yx5i"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/oeuf.res" id="3_hyrhj"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/oeuf_crack1.res" id="4_gsila"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/oeuf_crack2.res" id="5_jb0nf"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/oeuf_crack3.res" id="6_4qr7k"]
+
+[node name="OEUF" type="MeshInstance3D" unique_id=1799462850]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_vvnqb")
+script = ExtResource("2_2yx5i")
+metadata/art_replacement = true
+metadata/morph_mode = "static"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=653004277]
+mesh = ExtResource("3_hyrhj")
+
+[node name="Crack1" type="MeshInstance3D" parent="Detail" unique_id=204177235]
+visible = false
+cast_shadow = 0
+mesh = ExtResource("4_gsila")
+
+[node name="Crack2" type="MeshInstance3D" parent="Detail" unique_id=1897427656]
+visible = false
+cast_shadow = 0
+mesh = ExtResource("5_jb0nf")
+
+[node name="Crack3" type="MeshInstance3D" parent="Detail" unique_id=434222019]
+visible = false
+cast_shadow = 0
+mesh = ExtResource("6_4qr7k")

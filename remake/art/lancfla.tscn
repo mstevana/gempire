@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/lancfla_hull.res" id="1_u1ge2"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/lancfla.res" id="2_20snr"]
+
+[node name="LANCFLA" type="MeshInstance3D" unique_id=1714654965]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_u1ge2")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1413481481]
+visibility_range_end = 70.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_20snr")

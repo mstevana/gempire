@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/lunet_hull.res" id="1_jvtnr"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_art.gd" id="2_pg68s"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/lunet.res" id="3_nowtq"]
+
+[node name="LUNET" type="MeshInstance3D" unique_id=844438127]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_jvtnr")
+script = ExtResource("2_pg68s")
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "LUNET"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=266943074]
+visibility_range_end = 70.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_nowtq")

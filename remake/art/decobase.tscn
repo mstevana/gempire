@@ -1,0 +1,44 @@
+[gd_scene format=4]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/decobase_hull.res" id="1_2or1a"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/decobase.res" id="2_wa07n"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/decobase_fine.res" id="3_ap4vs"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/decobase_ground.res" id="4_pn2q0"]
+[ext_resource type="Script" path="res://scripts/art/ground_tint.gd" id="5_s7nbi"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/decobase_scatter.res" id="6_hhaye"]
+
+[node name="DECOBASE" type="MeshInstance3D" unique_id=164761474]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_2or1a")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=559836477]
+visibility_range_end = 400.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_wa07n")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1330181025]
+cast_shadow = 0
+visibility_range_end = 50.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_ap4vs")
+
+[node name="Ground" type="MeshInstance3D" parent="Detail" unique_id=1096803177]
+cast_shadow = 0
+visibility_range_end = 180.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_pn2q0")
+script = ExtResource("5_s7nbi")
+
+[node name="Scatter" type="MeshInstance3D" parent="Detail" unique_id=2039361382]
+cast_shadow = 0
+visibility_range_end = 150.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_hhaye")
+metadata/scatter_pieces = PackedVector4Array(0.3439588, 0.019612337, 1.6058438, 0.078449346, 0.49807858, 0.014030818, -0.03496617, 0.05612327, -0.49499202, 0.03410565, -0.7129844, 0.1364226, -0.36850488, 0.027126733, 0.037000388, 0.10850693, -0.39994282, 0.019905794, -0.19741978, 0.07962318, 0.49773788, 0.015534682, -1.2953839, 0.06213873)

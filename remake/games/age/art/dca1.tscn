@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_sprite.gd" id="1_qdu6m"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/dca1_burstfire.res" id="2_m7w16"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/dca1_burstsmoke.res" id="3_yyh1v"]
+
+[node name="DCA1" type="Node3D" unique_id=1090708711]
+script = ExtResource("1_qdu6m")
+art_model = "DCA1"
+rig = "flak"
+metadata/art_replacement = true
+metadata/morph_mode = "static"
+
+[node name="Detail" type="Node3D" parent="." unique_id=314274640]
+
+[node name="BurstFire" type="MeshInstance3D" parent="Detail" unique_id=162854109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+cast_shadow = 0
+mesh = ExtResource("2_m7w16")
+metadata/burst = "fire"
+
+[node name="BurstSmoke" type="MeshInstance3D" parent="Detail" unique_id=1826386172]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+cast_shadow = 0
+mesh = ExtResource("3_yyh1v")
+metadata/burst = "smoke"

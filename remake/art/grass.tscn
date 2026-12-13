@@ -1,0 +1,42 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/grass_hull.res" id="1_gycqi"]
+[ext_resource type="Script" path="res://scripts/art/morph_art.gd" id="2_fnhsu"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/grass.res" id="3_k6g4i"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/grass_tuft.res" id="4_0k65g"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/grass_stalks.res" id="5_cvnqg"]
+
+[node name="GRASS" type="MeshInstance3D" unique_id=1395740790]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_gycqi")
+script = ExtResource("2_fnhsu")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/morph_pair = ["GRASS", "GRASS1"]
+metadata/morph_rest = 0.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=919911128]
+cast_shadow = 0
+visibility_range_end = 90.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_k6g4i")
+
+[node name="Tuft" type="MeshInstance3D" parent="Detail" unique_id=913227050]
+cast_shadow = 0
+mesh = ExtResource("4_0k65g")
+metadata/morph = {
+"ease": 1.4,
+"pivot": Vector3(-0.2, 0, 0),
+"scale": Vector3(0.9, 3.2, 0.9)
+}
+
+[node name="Stalks" type="MeshInstance3D" parent="Detail" unique_id=970440406]
+cast_shadow = 0
+mesh = ExtResource("5_cvnqg")
+metadata/morph = {
+"ease": 1.4,
+"pivot": Vector3(-0.2, 0, 0),
+"scale": Vector3(1, 5, 1)
+}

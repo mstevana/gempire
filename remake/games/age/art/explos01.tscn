@@ -1,0 +1,74 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/explos01_hull.res" id="1_3giyj"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_explos.gd" id="2_0ap4b"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/explos01.res" id="3_6kym1"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/explos01_shard0.res" id="4_w08nj"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/explos01_shard1.res" id="5_xa3l6"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/explos01_shard2.res" id="6_cstgk"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/explos01_shard3.res" id="7_guq7j"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/explos01_shard4.res" id="8_c8l7y"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/explos01_shard5.res" id="9_102a8"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/explos01_shard6.res" id="10_5tssf"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/explos01_shard7.res" id="11_d5thw"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/explos01_core.res" id="12_qphds"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/explos01_smoke.res" id="13_sbqcg"]
+
+[node name="EXPLOS01" type="MeshInstance3D" unique_id=2035161603]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_3giyj")
+script = ExtResource("2_0ap4b")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/fixed_t = 0.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1447952942]
+cast_shadow = 0
+mesh = ExtResource("3_6kym1")
+
+[node name="Shard0" type="MeshInstance3D" parent="Detail" unique_id=1762391679]
+cast_shadow = 0
+mesh = ExtResource("4_w08nj")
+
+[node name="Shard1" type="MeshInstance3D" parent="Detail" unique_id=512018878]
+cast_shadow = 0
+mesh = ExtResource("5_xa3l6")
+
+[node name="Shard2" type="MeshInstance3D" parent="Detail" unique_id=950202740]
+cast_shadow = 0
+mesh = ExtResource("6_cstgk")
+
+[node name="Shard3" type="MeshInstance3D" parent="Detail" unique_id=1821674253]
+cast_shadow = 0
+mesh = ExtResource("7_guq7j")
+
+[node name="Shard4" type="MeshInstance3D" parent="Detail" unique_id=1794523281]
+cast_shadow = 0
+mesh = ExtResource("8_c8l7y")
+
+[node name="Shard5" type="MeshInstance3D" parent="Detail" unique_id=1839338010]
+cast_shadow = 0
+mesh = ExtResource("9_102a8")
+
+[node name="Shard6" type="MeshInstance3D" parent="Detail" unique_id=1006203140]
+cast_shadow = 0
+mesh = ExtResource("10_5tssf")
+
+[node name="Shard7" type="MeshInstance3D" parent="Detail" unique_id=140158392]
+cast_shadow = 0
+mesh = ExtResource("11_d5thw")
+
+[node name="Core" type="MeshInstance3D" parent="Detail" unique_id=1947301680]
+cast_shadow = 0
+mesh = ExtResource("12_qphds")
+
+[node name="Smoke" type="MeshInstance3D" parent="Detail" unique_id=791590531]
+cast_shadow = 0
+mesh = ExtResource("13_sbqcg")
+
+[node name="Flash" type="OmniLight3D" parent="." unique_id=1958630872]
+light_color = Color(1, 0.6, 0.3, 1)
+light_energy = 0.0
+omni_range = 12.0
+metadata/art_part = true

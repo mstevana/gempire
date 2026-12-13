@@ -1,0 +1,47 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_sprite.gd" id="1_6hkys"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/escargo_body.res" id="2_ljfuu"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/escargo_hover.res" id="3_m34pq"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/escargo_head.res" id="4_rxro7"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/escargo_stalkl.res" id="5_0rbaa"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/escargo_tentl.res" id="6_28gif"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/escargo_stalkr.res" id="7_lg6gg"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/escargo_tentr.res" id="8_0uq1h"]
+
+[node name="ESCARGO" type="Node3D" unique_id=521330466]
+script = ExtResource("1_6hkys")
+art_model = "ESCARGO"
+ground_lock = true
+metadata/art_replacement = true
+metadata/morph_mode = "static"
+
+[node name="Detail" type="Node3D" parent="." unique_id=1734698287]
+
+[node name="Body" type="MeshInstance3D" parent="Detail" unique_id=1013484426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+mesh = ExtResource("2_ljfuu")
+
+[node name="Hover" type="MeshInstance3D" parent="Detail" unique_id=1163332371]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0.05)
+mesh = ExtResource("3_m34pq")
+
+[node name="Head" type="MeshInstance3D" parent="Detail" unique_id=701244631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.56, -0.28)
+mesh = ExtResource("4_rxro7")
+
+[node name="StalkL" type="MeshInstance3D" parent="Detail/Head" unique_id=1154441536]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.14, 0.100000024, 0)
+mesh = ExtResource("5_0rbaa")
+
+[node name="TentL" type="MeshInstance3D" parent="Detail/Head" unique_id=1991401137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.06, -0.13999999, -0.060000002)
+mesh = ExtResource("6_28gif")
+
+[node name="StalkR" type="MeshInstance3D" parent="Detail/Head" unique_id=1570368370]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14, 0.100000024, 0)
+mesh = ExtResource("7_lg6gg")
+
+[node name="TentR" type="MeshInstance3D" parent="Detail/Head" unique_id=1673600843]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, -0.13999999, -0.060000002)
+mesh = ExtResource("8_0uq1h")

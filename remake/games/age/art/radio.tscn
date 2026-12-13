@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/radio_hull.res" id="1_p4hgv"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_r4sdn"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/radio.res" id="3_pea5l"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/radio_fine.res" id="4_nnauw"]
+
+[node name="RADIO" type="MeshInstance3D" unique_id=2032943864]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_p4hgv")
+script = ExtResource("2_r4sdn")
+metadata/art_replacement = true
+metadata/model = "RADIO"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1985963493]
+cast_shadow = 0
+visibility_range_end = 70.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_pea5l")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1784024031]
+cast_shadow = 0
+visibility_range_end = 25.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_nnauw")

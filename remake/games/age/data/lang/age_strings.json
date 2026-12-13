@@ -1,0 +1,582 @@
+{
+ "note": "AGE remake texts (objective, journal, hints, level names): key -> {en, fr, de, it, es}. Written for the remake (no original text); read by AgeText. Source: this generator (scratchpad make_age_strings.py; edit the JSON directly from now on).",
+ "stages": [
+  "arrival",
+  "bar",
+  "factory",
+  "bar_again",
+  "church",
+  "hermit",
+  "back_church",
+  "palace",
+  "prison",
+  "freed",
+  "monh",
+  "robots",
+  "darc_back",
+  "to_fortress",
+  "fortress",
+  "fortress_arm",
+  "fortress_drop"
+ ],
+ "hints": {
+  "arrival": 1,
+  "bar": 2,
+  "factory": 2,
+  "bar_again": 2,
+  "church": 2,
+  "palace": 2,
+  "prison": 2,
+  "monh": 2,
+  "robots": 2,
+  "darc_back": 2,
+  "to_fortress": 1,
+  "fortress": 2,
+  "fortress_arm": 1,
+  "fortress_drop": 1,
+  "hermit": 2,
+  "back_church": 1,
+  "freed": 1
+ },
+ "strings": {
+  "journal_title": {
+   "en": "Journal",
+   "fr": "Journal",
+   "de": "Tagebuch",
+   "it": "Diario",
+   "es": "Diario"
+  },
+  "journal_objective": {
+   "en": "Current objective",
+   "fr": "Objectif en cours",
+   "de": "Aktuelles Ziel",
+   "it": "Obiettivo attuale",
+   "es": "Objetivo actual"
+  },
+  "journal_hints": {
+   "en": "Show hints (spoilers)",
+   "fr": "Afficher les aides (révélations)",
+   "de": "Tipps zeigen (Spoiler)",
+   "it": "Mostra suggerimenti (spoiler)",
+   "es": "Mostrar pistas (spoilers)"
+  },
+  "journal_hints_note": {
+   "en": "Hints are the remake's own and are revealed one at a time.",
+   "fr": "Les aides sont propres au remake et se dévoilent une par une.",
+   "de": "Die Tipps stammen vom Remake und werden einzeln aufgedeckt.",
+   "it": "I suggerimenti sono del remake e si rivelano uno alla volta.",
+   "es": "Las pistas son del remake y se revelan de una en una."
+  },
+  "journal_no_hints": {
+   "en": "No hint for this step.",
+   "fr": "Pas d'aide pour cette étape.",
+   "de": "Kein Tipp für diesen Schritt.",
+   "it": "Nessun suggerimento per questo passo.",
+   "es": "No hay pistas para este paso."
+  },
+  "journal_hint_next": {
+   "en": "Show hint %d of %d",
+   "fr": "Afficher l'aide %d sur %d",
+   "de": "Tipp %d von %d zeigen",
+   "it": "Mostra il suggerimento %d di %d",
+   "es": "Mostrar la pista %d de %d"
+  },
+  "journal_clues": {
+   "en": "What you have heard",
+   "fr": "Ce que vous avez entendu",
+   "de": "Was Sie gehört haben",
+   "it": "Ciò che hai sentito",
+   "es": "Lo que has oído"
+  },
+  "journal_no_clues": {
+   "en": "Nothing yet.",
+   "fr": "Rien pour l'instant.",
+   "de": "Noch nichts.",
+   "it": "Ancora niente.",
+   "es": "Nada todavía."
+  },
+  "journal_back": {
+   "en": "Back",
+   "fr": "Retour",
+   "de": "Zurück",
+   "it": "Indietro",
+   "es": "Volver"
+  },
+  "menu_objective": {
+   "en": "Objective: %s",
+   "fr": "Objectif : %s",
+   "de": "Ziel: %s",
+   "it": "Obiettivo: %s",
+   "es": "Objetivo: %s"
+  },
+  "lvl_M1_00": {
+   "en": "Shade, the capital",
+   "fr": "Shade, la capitale",
+   "de": "Shade, die Hauptstadt",
+   "it": "Shade, la capitale",
+   "es": "Shade, la capital"
+  },
+  "lvl_M1_01": {
+   "en": "The prison block",
+   "fr": "La prison",
+   "de": "Das Gefängnis",
+   "it": "La prigione",
+   "es": "La prisión"
+  },
+  "lvl_M2_00": {
+   "en": "General Massadeh's fortress",
+   "fr": "La forteresse du général Massadeh",
+   "de": "Die Festung von General Massadeh",
+   "it": "La fortezza del generale Massadeh",
+   "es": "La fortaleza del general Massadeh"
+  },
+  "lvl_M2_01": {
+   "en": "The ending",
+   "fr": "La fin",
+   "de": "Das Ende",
+   "it": "Il finale",
+   "es": "El final"
+  },
+  "lvl_M3_00": {
+   "en": "The arrival",
+   "fr": "L'arrivée",
+   "de": "Die Ankunft",
+   "it": "L'arrivo",
+   "es": "La llegada"
+  },
+  "lvl_M4_00": {
+   "en": "The desert island",
+   "fr": "L'île du désert",
+   "de": "Die Wüsteninsel",
+   "it": "L'isola nel deserto",
+   "es": "La isla del desierto"
+  },
+  "lvl_M4_01": {
+   "en": "The robot complex",
+   "fr": "Le complexe des robots",
+   "de": "Der Roboterkomplex",
+   "it": "Il complesso dei robot",
+   "es": "El complejo de los robots"
+  },
+  "lvl_M5_00": {
+   "en": "The transport ship",
+   "fr": "Le vaisseau de transport",
+   "de": "Das Transportschiff",
+   "it": "La nave da trasporto",
+   "es": "La nave de transporte"
+  },
+  "lvl_M6_00": {
+   "en": "The bar",
+   "fr": "Le bar",
+   "de": "Die Bar",
+   "it": "Il bar",
+   "es": "El bar"
+  },
+  "lvl_M6_01": {
+   "en": "The Tekno district",
+   "fr": "Le quartier tekno",
+   "de": "Das Tekno-Viertel",
+   "it": "Il quartiere tekno",
+   "es": "El barrio tekno"
+  },
+  "lvl_M6_02": {
+   "en": "The governor's palace",
+   "fr": "Le palais du gouverneur",
+   "de": "Der Palast des Gouverneurs",
+   "it": "Il palazzo del governatore",
+   "es": "El palacio del gobernador"
+  },
+  "lvl_M6_03": {
+   "en": "The interrogation",
+   "fr": "L'interrogatoire",
+   "de": "Das Verhör",
+   "it": "L'interrogatorio",
+   "es": "El interrogatorio"
+  },
+  "lvl_M6_04": {
+   "en": "The Rachnou church",
+   "fr": "L'église de Rachnou",
+   "de": "Die Kirche von Rachnou",
+   "it": "La chiesa di Rachnou",
+   "es": "La iglesia de Rachnou"
+  },
+  "lvl_M9_00": {
+   "en": "The epitaph",
+   "fr": "L'épitaphe",
+   "de": "Die Grabinschrift",
+   "it": "L'epitaffio",
+   "es": "El epitafio"
+  },
+  "obj_arrival": {
+   "en": "Reach Shade, the capital of Kaiser.",
+   "fr": "Rejoindre Shade, la capitale de Kaiser.",
+   "de": "Shade erreichen, die Hauptstadt von Kaiser.",
+   "it": "Raggiungere Shade, la capitale di Kaiser.",
+   "es": "Llegar a Shade, la capital de Kaiser."
+  },
+  "hint_arrival_1": {
+   "en": "The ship lands you by itself; Esc skips the arrival.",
+   "fr": "Le vaisseau vous dépose tout seul ; Échap passe l'arrivée.",
+   "de": "Das Schiff setzt Sie von selbst ab; Esc überspringt die Ankunft.",
+   "it": "La nave ti fa scendere da sola; Esc salta l'arrivo.",
+   "es": "La nave te deja sola; Esc salta la llegada."
+  },
+  "obj_bar": {
+   "en": "Find your contact in Shade: start with the bar.",
+   "fr": "Retrouver votre contact à Shade : commencer par le bar.",
+   "de": "Ihren Kontakt in Shade finden: zuerst in die Bar.",
+   "it": "Trovare il tuo contatto a Shade: comincia dal bar.",
+   "es": "Encontrar a tu contacto en Shade: empieza por el bar."
+  },
+  "hint_bar_1": {
+   "en": "Bars have a door you can use: walk around the streets near the start.",
+   "fr": "Les bars ont une porte qu'on peut utiliser : parcourez les rues près du départ.",
+   "de": "Bars haben eine Tür, die man benutzen kann: Sehen Sie sich in den Straßen nahe dem Start um.",
+   "it": "I bar hanno una porta che si può usare: gira per le strade vicino alla partenza.",
+   "es": "Los bares tienen una puerta que se puede usar: recorre las calles cerca del inicio."
+  },
+  "hint_bar_2": {
+   "en": "Use the bar's door (E), then click the people inside to talk; your contact and her strange neighbour know what happened.",
+   "fr": "Utilisez la porte du bar (E), puis cliquez sur les clients pour leur parler ; votre contact et son étrange voisin savent ce qui s'est passé.",
+   "de": "Benutzen Sie die Tür der Bar (E) und klicken Sie dann die Gäste an; Ihr Kontakt und ihr seltsamer Nachbar wissen, was geschehen ist.",
+   "it": "Usa la porta del bar (E), poi clicca sulle persone per parlare; il tuo contatto e il suo strano vicino sanno cosa è successo.",
+   "es": "Usa la puerta del bar (E) y luego haz clic en la gente para hablar; tu contacto y su extraño vecino saben lo que pasó."
+  },
+  "obj_factory": {
+   "en": "Dale has been taken and only a Gravitik bomb will buy her back: go to the Tekno factory with the pass.",
+   "fr": "Dale a été enlevée et seule une bombe Gravitik peut la racheter : allez à l'usine tekno avec le laissez-passer.",
+   "de": "Dale wurde entführt, nur eine Gravitik-Bombe kann sie freikaufen: Gehen Sie mit dem Passierschein zur Tekno-Fabrik.",
+   "it": "Dale è stata rapita e solo una bomba Gravitik può riscattarla: vai alla fabbrica tekno con il lasciapassare.",
+   "es": "Dale ha sido secuestrada y solo una bomba Gravitik puede rescatarla: ve a la fábrica tekno con el pase."
+  },
+  "hint_factory_1": {
+   "en": "The pass from the bar opens the guarded door of the Tekno district.",
+   "fr": "Le laissez-passer du bar ouvre la porte gardée du quartier tekno.",
+   "de": "Der Passierschein aus der Bar öffnet die bewachte Tür des Tekno-Viertels.",
+   "it": "Il lasciapassare del bar apre la porta sorvegliata del quartiere tekno.",
+   "es": "El pase del bar abre la puerta vigilada del barrio tekno."
+  },
+  "hint_factory_2": {
+   "en": "Put the pass in the selector and use it (F) on that door.",
+   "fr": "Mettez le laissez-passer dans le sélecteur et utilisez-le (F) sur cette porte.",
+   "de": "Legen Sie den Passierschein in den Selektor und benutzen Sie ihn (F) an dieser Tür.",
+   "it": "Metti il lasciapassare nel selettore e usalo (F) su quella porta.",
+   "es": "Pon el pase en el selector y úsalo (F) en esa puerta."
+  },
+  "obj_bar_again": {
+   "en": "The Teknos will trade a Gravitik bomb for a DARC, and they say Saar Soufi has one. Ask around in the bar.",
+   "fr": "Les Teknos échangeront une bombe Gravitik contre un DARC, et Saar Soufi en aurait un. Renseignez-vous au bar.",
+   "de": "Die Teknos tauschen eine Gravitik-Bombe gegen einen DARC, und Saar Soufi soll einen haben. Hören Sie sich in der Bar um.",
+   "it": "I Tekno scambieranno una bomba Gravitik con un DARC, e pare che Saar Soufi ne abbia uno. Informati al bar.",
+   "es": "Los Teknos cambiarán una bomba Gravitik por un DARC, y dicen que Saar Soufi tiene uno. Pregunta en el bar."
+  },
+  "hint_bar_again_1": {
+   "en": "Go back to the bar: people there know more than they said.",
+   "fr": "Retournez au bar : on y en sait plus qu'on ne l'a dit.",
+   "de": "Gehen Sie zurück in die Bar: Dort weiß man mehr, als man gesagt hat.",
+   "it": "Torna al bar: lì sanno più di quanto hanno detto.",
+   "es": "Vuelve al bar: allí saben más de lo que dijeron."
+  },
+  "hint_bar_again_2": {
+   "en": "A priestess in the bar will send you to her church.",
+   "fr": "Une prêtresse au bar vous enverra à son église.",
+   "de": "Eine Priesterin in der Bar schickt Sie zu ihrer Kirche.",
+   "it": "Una sacerdotessa al bar ti manderà alla sua chiesa.",
+   "es": "Una sacerdotisa del bar te enviará a su iglesia."
+  },
+  "obj_church": {
+   "en": "Go to the Rachnou church and ask the priests about the DARC.",
+   "fr": "Aller à l'église de Rachnou et interroger les prêtres sur le DARC.",
+   "de": "Zur Kirche von Rachnou gehen und die Priester nach dem DARC fragen.",
+   "it": "Andare alla chiesa di Rachnou e chiedere ai sacerdoti del DARC.",
+   "es": "Ir a la iglesia de Rachnou y preguntar a los sacerdotes por el DARC."
+  },
+  "hint_church_1": {
+   "en": "The church lies south-west of the town, beyond the trees.",
+   "fr": "L'église est au sud-ouest de la ville, après les arbres.",
+   "de": "Die Kirche liegt südwestlich der Stadt, hinter den Bäumen.",
+   "it": "La chiesa si trova a sud-ovest della città, oltre gli alberi.",
+   "es": "La iglesia está al suroeste de la ciudad, tras los árboles."
+  },
+  "hint_church_2": {
+   "en": "Use the church pass on its door.",
+   "fr": "Utilisez le laissez-passer de l'église sur sa porte.",
+   "de": "Benutzen Sie den Kirchenpass an ihrer Tür.",
+   "it": "Usa il lasciapassare della chiesa sulla sua porta.",
+   "es": "Usa el pase de la iglesia en su puerta."
+  },
+  "obj_palace": {
+   "en": "The priests' leader is held by the governor: go to Lonasi's palace in the west.",
+   "fr": "Le chef des prêtres est retenu par le gouverneur : allez au palais de Lonasi, à l'ouest.",
+   "de": "Der Anführer der Priester wird vom Gouverneur festgehalten: Gehen Sie zu Lonasis Palast im Westen.",
+   "it": "Il capo dei sacerdoti è prigioniero del governatore: vai al palazzo di Lonasi a ovest.",
+   "es": "El jefe de los sacerdotes está retenido por el gobernador: ve al palacio de Lonasi, al oeste."
+  },
+  "hint_palace_1": {
+   "en": "The palace guards will not let you through peacefully.",
+   "fr": "Les gardes du palais ne vous laisseront pas passer gentiment.",
+   "de": "Die Palastwachen lassen Sie nicht friedlich durch.",
+   "it": "Le guardie del palazzo non ti faranno passare con le buone.",
+   "es": "Los guardias del palacio no te dejarán pasar por las buenas."
+  },
+  "hint_palace_2": {
+   "en": "Once you reach Lonasi, listen to his proposition.",
+   "fr": "Une fois devant Lonasi, écoutez sa proposition.",
+   "de": "Wenn Sie bei Lonasi sind, hören Sie sich sein Angebot an.",
+   "it": "Una volta da Lonasi, ascolta la sua proposta.",
+   "es": "Cuando llegues ante Lonasi, escucha su propuesta."
+  },
+  "obj_prison": {
+   "en": "Free Saar Soufi: find the imprisoned priest.",
+   "fr": "Libérer Saar Soufi : trouver le prêtre emprisonné.",
+   "de": "Saar Soufi befreien: den gefangenen Priester finden.",
+   "it": "Liberare Saar Soufi: trova il sacerdote imprigionato.",
+   "es": "Liberar a Saar Soufi: encuentra al sacerdote encarcelado."
+  },
+  "hint_prison_1": {
+   "en": "He is in the prison block.",
+   "fr": "Il est dans la prison.",
+   "de": "Er ist im Gefängnis.",
+   "it": "È nella prigione.",
+   "es": "Está en la prisión."
+  },
+  "hint_prison_2": {
+   "en": "Talk to him (E) in his cell.",
+   "fr": "Parlez-lui (E) dans sa cellule.",
+   "de": "Sprechen Sie ihn (E) in seiner Zelle an.",
+   "it": "Parlagli (E) nella sua cella.",
+   "es": "Habla con él (E) en su celda."
+  },
+  "obj_monh": {
+   "en": "Saar Soufi is free. Find Monh the hermit on the desert island: he controls the DARC.",
+   "fr": "Saar Soufi est libre. Trouvez Monh l'ermite sur l'île du désert : c'est lui qui contrôle le DARC.",
+   "de": "Saar Soufi ist frei. Finden Sie den Eremiten Monh auf der Wüsteninsel: Er verwaltet den DARC.",
+   "it": "Saar Soufi è libero. Trova Monh l'eremita sull'isola nel deserto: è lui a controllare il DARC.",
+   "es": "Saar Soufi es libre. Encuentra a Monh el ermitaño en la isla del desierto: él controla el DARC."
+  },
+  "hint_monh_1": {
+   "en": "The transport ship takes you to the desert.",
+   "fr": "Le vaisseau de transport vous emmène au désert.",
+   "de": "Das Transportschiff bringt Sie in die Wüste.",
+   "it": "La nave da trasporto ti porta nel deserto.",
+   "es": "La nave de transporte te lleva al desierto."
+  },
+  "hint_monh_2": {
+   "en": "Mind the octopuses around the hermit; talk to Monh (E).",
+   "fr": "Attention aux pieuvres autour de l'ermite ; parlez à Monh (E).",
+   "de": "Vorsicht vor den Kraken um den Eremiten; sprechen Sie mit Monh (E).",
+   "it": "Attento alle piovre attorno all'eremita; parla con Monh (E).",
+   "es": "Cuidado con los pulpos alrededor del ermitaño; habla con Monh (E)."
+  },
+  "obj_robots": {
+   "en": "Monh gave you the DARC: take it east to the Teknotour and use it on the robots.",
+   "fr": "Monh vous a donné le DARC : portez-le à l'est, à la Teknotour, et utilisez-le contre les robots.",
+   "de": "Monh hat Ihnen den DARC gegeben: Bringen Sie ihn nach Osten zum Teknotour und setzen Sie ihn gegen die Roboter ein.",
+   "it": "Monh ti ha dato il DARC: portalo a est, alla Teknotour, e usalo contro i robot.",
+   "es": "Monh te ha dado el DARC: llévalo al este, a la Teknotour, y úsalo contra los robots."
+  },
+  "hint_robots_1": {
+   "en": "Keep walking east from Monh to the central tower; its door leads inside.",
+   "fr": "Marchez vers l'est depuis Monh jusqu'à la tour centrale ; sa porte mène à l'intérieur.",
+   "de": "Gehen Sie von Monh aus nach Osten zum zentralen Turm; seine Tür führt hinein.",
+   "it": "Cammina verso est da Monh fino alla torre centrale; la sua porta porta all'interno.",
+   "es": "Camina hacia el este desde Monh hasta la torre central; su puerta lleva al interior."
+  },
+  "hint_robots_2": {
+   "en": "The sentry robot CERBER is the target: keep your screen and combat dose up and hit it until the DARC does its work.",
+   "fr": "Le robot sentinelle CERBER est la cible : gardez votre écran et votre dose de combat et frappez-le jusqu'à ce que le DARC agisse.",
+   "de": "Der Wachroboter CERBER ist das Ziel: Halten Sie Schirm und Kampfdosis hoch und treffen Sie ihn, bis der DARC wirkt.",
+   "it": "Il robot sentinella CERBER è il bersaglio: tieni alti schermo e dose di combattimento e colpiscilo finché il DARC agisce.",
+   "es": "El robot centinela CERBER es el objetivo: mantén la pantalla y la dosis de combate y golpéalo hasta que el DARC actúe."
+  },
+  "obj_darc_back": {
+   "en": "You have the DARC: take it back to the Teknos in Shade.",
+   "fr": "Vous avez le DARC : rapportez-le aux Teknos à Shade.",
+   "de": "Sie haben den DARC: Bringen Sie ihn zu den Teknos in Shade.",
+   "it": "Hai il DARC: riportalo ai Tekno a Shade.",
+   "es": "Tienes el DARC: llévalo a los Teknos de Shade."
+  },
+  "hint_darc_back_1": {
+   "en": "The transport ship takes you back to the city.",
+   "fr": "Le vaisseau de transport vous ramène en ville.",
+   "de": "Das Transportschiff bringt Sie zurück in die Stadt.",
+   "it": "La nave da trasporto ti riporta in città.",
+   "es": "La nave de transporte te devuelve a la ciudad."
+  },
+  "hint_darc_back_2": {
+   "en": "In the Tekno district the Teknopopesse trades the DARC for the Gravitik bomb.",
+   "fr": "Dans le quartier tekno, la Teknopopesse échange le DARC contre la bombe Gravitik.",
+   "de": "Im Tekno-Viertel tauscht die Teknopopesse den DARC gegen die Gravitik-Bombe.",
+   "it": "Nel quartiere tekno la Teknopopessa scambia il DARC con la bomba Gravitik.",
+   "es": "En el barrio tekno la Teknopopesa cambia el DARC por la bomba Gravitik."
+  },
+  "obj_to_fortress": {
+   "en": "You have the Gravitik bomb: go to General Massadeh's fortress.",
+   "fr": "Vous avez la bombe Gravitik : allez à la forteresse du général Massadeh.",
+   "de": "Sie haben die Gravitik-Bombe: Gehen Sie zur Festung von General Massadeh.",
+   "it": "Hai la bomba Gravitik: vai alla fortezza del generale Massadeh.",
+   "es": "Tienes la bomba Gravitik: ve a la fortaleza del general Massadeh."
+  },
+  "hint_to_fortress_1": {
+   "en": "The transport ship drops you near the fortress.",
+   "fr": "Le vaisseau de transport vous dépose près de la forteresse.",
+   "de": "Das Transportschiff setzt Sie nahe der Festung ab.",
+   "it": "La nave da trasporto ti lascia vicino alla fortezza.",
+   "es": "La nave de transporte te deja cerca de la fortaleza."
+  },
+  "obj_fortress": {
+   "en": "Get the Gravitik bomb into Massadeh's bunker.",
+   "fr": "Amener la bombe Gravitik dans le bunker de Massadeh.",
+   "de": "Die Gravitik-Bombe in Massadehs Bunker bringen.",
+   "it": "Portare la bomba Gravitik nel bunker di Massadeh.",
+   "es": "Llevar la bomba Gravitik al búnker de Massadeh."
+  },
+  "hint_fortress_1": {
+   "en": "The bunker is deep inside the fortress; expect heavy resistance.",
+   "fr": "Le bunker est au cœur de la forteresse ; attendez-vous à une forte résistance.",
+   "de": "Der Bunker liegt tief in der Festung; rechnen Sie mit starkem Widerstand.",
+   "it": "Il bunker è nel cuore della fortezza; aspettati una forte resistenza.",
+   "es": "El búnker está en el corazón de la fortaleza; espera una fuerte resistencia."
+  },
+  "hint_fortress_2": {
+   "en": "When you are asked to connect the bomb, you are in the right place.",
+   "fr": "Quand on vous demande de brancher la bombe, vous êtes au bon endroit.",
+   "de": "Wenn Sie aufgefordert werden, die Bombe anzuschließen, sind Sie am richtigen Ort.",
+   "it": "Quando ti chiedono di collegare la bomba, sei nel posto giusto.",
+   "es": "Cuando te pidan conectar la bomba, estás en el lugar correcto."
+  },
+  "obj_fortress_arm": {
+   "en": "Switch the Gravitik bomb on.",
+   "fr": "Activer la bombe Gravitik.",
+   "de": "Die Gravitik-Bombe einschalten.",
+   "it": "Attivare la bomba Gravitik.",
+   "es": "Activar la bomba Gravitik."
+  },
+  "hint_fortress_arm_1": {
+   "en": "Put the bomb in the selector and switch it on (F with nothing aimed, or the selector screen).",
+   "fr": "Mettez la bombe dans le sélecteur et activez-la (F sans rien viser, ou l'écran du sélecteur).",
+   "de": "Legen Sie die Bombe in den Selektor und schalten Sie sie ein (F ohne Ziel oder der Selektorbildschirm).",
+   "it": "Metti la bomba nel selettore e attivala (F senza mirare nulla, o lo schermo del selettore).",
+   "es": "Pon la bomba en el selector y actívala (F sin apuntar a nada, o la pantalla del selector)."
+  },
+  "obj_fortress_drop": {
+   "en": "The bomb is armed: put it down and get away.",
+   "fr": "La bombe est armée : posez-la et partez.",
+   "de": "Die Bombe ist scharf: Legen Sie sie ab und verschwinden Sie.",
+   "it": "La bomba è innescata: posala e allontanati.",
+   "es": "La bomba está armada: déjala y vete."
+  },
+  "hint_fortress_drop_1": {
+   "en": "Throw the bomb from the selector (X) to set it down.",
+   "fr": "Lancez la bombe depuis le sélecteur (X) pour la poser.",
+   "de": "Werfen Sie die Bombe aus dem Selektor (X), um sie abzulegen.",
+   "it": "Lancia la bomba dal selettore (X) per posarla.",
+   "es": "Lanza la bomba desde el selector (X) para dejarla."
+  },
+  "obj_hermit": {
+   "en": "The priests say only Monh the hermit controls the DARC: find him on his island in the desert.",
+   "fr": "Les prêtres disent que seul Monh l'ermite contrôle le DARC : trouvez-le sur son île, dans le désert.",
+   "de": "Die Priester sagen, nur Monh der Eremit kontrolliert den DARC: Finden Sie ihn auf seiner Insel in der Wüste.",
+   "it": "I sacerdoti dicono che solo Monh l'eremita controlla il DARC: trovalo sulla sua isola nel deserto.",
+   "es": "Los sacerdotes dicen que solo Monh el ermitaño controla el DARC: búscalo en su isla del desierto."
+  },
+  "hint_hermit_1": {
+   "en": "The transport ship leaves you in the desert by itself; look for the island of the octopuses.",
+   "fr": "Le vaisseau de transport vous dépose dans le désert ; cherchez l'île des pieuvres.",
+   "de": "Das Transportschiff setzt Sie in der Wüste ab; suchen Sie die Insel der Kraken.",
+   "it": "La nave da trasporto ti lascia nel deserto; cerca l'isola delle piovre.",
+   "es": "La nave de transporte te deja en el desierto; busca la isla de los pulpos."
+  },
+  "hint_hermit_2": {
+   "en": "A priest in the desert gives you a tracer; talk to Monh (E) when you reach him.",
+   "fr": "Un prêtre du désert vous donne un traceur ; parlez à Monh (E) quand vous l'atteignez.",
+   "de": "Ein Priester in der Wüste gibt Ihnen einen Peilsender; sprechen Sie mit Monh (E), wenn Sie ihn erreichen.",
+   "it": "Un sacerdote nel deserto ti dà un tracciante; parla con Monh (E) quando lo raggiungi.",
+   "es": "Un sacerdote del desierto te da un rastreador; habla con Monh (E) cuando llegues a él."
+  },
+  "obj_back_church": {
+   "en": "Monh wants Saar Soufi back in his church before he parts with the DARC: return to the Rachnou church.",
+   "fr": "Monh veut que Saar Soufi retrouve son église avant de céder le DARC : retournez à l'église des Rachnous.",
+   "de": "Monh will Saar Soufi zurück in seiner Kirche sehen, bevor er den DARC hergibt: Kehren Sie zur Rachnou-Kirche zurück.",
+   "it": "Monh vuole Saar Soufi di nuovo nella sua chiesa prima di cedere il DARC: torna alla chiesa dei Rachnou.",
+   "es": "Monh quiere a Saar Soufi de vuelta en su iglesia antes de ceder el DARC: regresa a la iglesia rachnou."
+  },
+  "hint_back_church_1": {
+   "en": "The ship takes you back to Shade; talk to the priests.",
+   "fr": "Le vaisseau vous ramène à Shade ; parlez aux prêtres.",
+   "de": "Das Schiff bringt Sie nach Shade zurück; sprechen Sie mit den Priestern.",
+   "it": "La nave ti riporta a Shade; parla con i sacerdoti.",
+   "es": "La nave te lleva de vuelta a Shade; habla con los sacerdotes."
+  },
+  "obj_freed": {
+   "en": "Saar Soufi is back in his church: talk to the priests.",
+   "fr": "Saar Soufi est de retour dans son église : parlez aux prêtres.",
+   "de": "Saar Soufi ist zurück in seiner Kirche: Sprechen Sie mit den Priestern.",
+   "it": "Saar Soufi è tornato nella sua chiesa: parla con i sacerdoti.",
+   "es": "Saar Soufi ha vuelto a su iglesia: habla con los sacerdotes."
+  },
+  "hint_freed_1": {
+   "en": "Not the old man himself: the priests have the message for Monh.",
+   "fr": "Pas au vieil homme lui-même : ce sont les prêtres qui ont le message pour Monh.",
+   "de": "Nicht mit dem alten Mann selbst: Die Priester haben die Botschaft für Monh.",
+   "it": "Non il vecchio in persona: sono i sacerdoti ad avere il messaggio per Monh.",
+   "es": "No al anciano en persona: los sacerdotes tienen el mensaje para Monh."
+  },
+  "inv_title": {
+   "en": "Inventory",
+   "fr": "Inventaire",
+   "de": "Inventar",
+   "it": "Inventario",
+   "es": "Inventario"
+  },
+  "inv_selector": {
+   "en": "Selector",
+   "fr": "Sélecteur",
+   "de": "Wähler",
+   "it": "Selettore",
+   "es": "Selector"
+  },
+  "inv_pre1": {
+   "en": "Preselected 1",
+   "fr": "Présélection 1",
+   "de": "Vorwahl 1",
+   "it": "Preselezione 1",
+   "es": "Preselección 1"
+  },
+  "inv_pre2": {
+   "en": "Preselected 2",
+   "fr": "Présélection 2",
+   "de": "Vorwahl 2",
+   "it": "Preselezione 2",
+   "es": "Preselección 2"
+  },
+  "inv_help": {
+   "en": "Drag or click to move an item  ·  arrows + Enter / pad A  ·  I / Esc to close",
+   "fr": "Glisser ou cliquer pour déplacer un objet  ·  flèches + Entrée / A  ·  I / Échap pour fermer",
+   "de": "Ziehen oder klicken, um einen Gegenstand zu bewegen  ·  Pfeile + Enter / A  ·  I / Esc schließt",
+   "it": "Trascina o clicca per spostare un oggetto  ·  frecce + Invio / A  ·  I / Esc per chiudere",
+   "es": "Arrastra o haz clic para mover un objeto  ·  flechas + Intro / A  ·  I / Esc para cerrar"
+  },
+  "yesno_yes": {
+   "en": "Yes",
+   "fr": "Oui",
+   "de": "Ja",
+   "it": "Sì",
+   "es": "Sí"
+  },
+  "yesno_no": {
+   "en": "No",
+   "fr": "Non",
+   "de": "Nein",
+   "it": "No",
+   "es": "No"
+  },
+  "yesno_hint": {
+   "en": "%s / Enter / pad A: yes      N / Esc / pad B: no",
+   "fr": "%s / Entrée / manette A : oui      N / Échap / manette B : non",
+   "de": "%s / Enter / Pad A: ja      N / Esc / Pad B: nein",
+   "it": "%s / Invio / pad A: sì      N / Esc / pad B: no",
+   "es": "%s / Intro / mando A: sí      N / Esc / mando B: no"
+  }
+ }
+}

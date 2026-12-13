@@ -1,0 +1,647 @@
+{
+ "palettes": {
+  "pres1": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    4,
+    14
+   ],
+   [
+    0,
+    11,
+    22
+   ],
+   [
+    0,
+    0,
+    8
+   ],
+   [
+    0,
+    0,
+    4
+   ],
+   [
+    0,
+    0,
+    12
+   ],
+   [
+    19,
+    0,
+    0
+   ],
+   [
+    26,
+    0,
+    0
+   ],
+   [
+    33,
+    0,
+    0
+   ],
+   [
+    63,
+    63,
+    0
+   ],
+   [
+    63,
+    38,
+    0
+   ],
+   [
+    56,
+    12,
+    0
+   ],
+   [
+    63,
+    0,
+    0
+   ],
+   [
+    30,
+    0,
+    0
+   ],
+   [
+    0,
+    20,
+    63
+   ],
+   [
+    63,
+    63,
+    63
+   ]
+  ],
+  "pres3": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    6,
+    12
+   ],
+   [
+    0,
+    11,
+    20
+   ],
+   [
+    0,
+    18,
+    28
+   ],
+   [
+    0,
+    25,
+    36
+   ],
+   [
+    0,
+    33,
+    45
+   ],
+   [
+    0,
+    2,
+    5
+   ],
+   [
+    63,
+    0,
+    0
+   ],
+   [
+    63,
+    63,
+    0
+   ],
+   [
+    63,
+    55,
+    0
+   ],
+   [
+    63,
+    31,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    30
+   ],
+   [
+    63,
+    63,
+    63
+   ]
+  ]
+ },
+ "logo": {
+  "file": "logo.png",
+  "x": 45,
+  "y": 58
+ },
+ "pres1": [
+  {
+   "name": "LAS1",
+   "frames": [
+    {
+     "file": "pres1_L0_F00.png",
+     "x": -8,
+     "y": 133
+    },
+    {
+     "file": "pres1_L0_F01.png",
+     "x": 104,
+     "y": 119
+    },
+    {
+     "file": "pres1_L0_F02.png",
+     "x": 97,
+     "y": 122
+    },
+    {
+     "file": "pres1_L0_F03.png",
+     "x": 160,
+     "y": 129
+    },
+    {
+     "file": "pres1_L0_F04.png",
+     "x": 223,
+     "y": 137
+    }
+   ],
+   "deltaX": 0,
+   "deltaY": 0
+  },
+  {
+   "name": "LAS2",
+   "frames": [
+    {
+     "file": "pres1_L1_F00.png",
+     "x": -19,
+     "y": 67
+    },
+    {
+     "file": "pres1_L1_F01.png",
+     "x": 46,
+     "y": 60
+    },
+    {
+     "file": "pres1_L1_F02.png",
+     "x": 43,
+     "y": 55
+    },
+    {
+     "file": "pres1_L1_F03.png",
+     "x": 31,
+     "y": 54
+    },
+    {
+     "file": "pres1_L1_F04.png",
+     "x": 22,
+     "y": 45
+    },
+    {
+     "file": "pres1_L1_F05.png",
+     "x": 203,
+     "y": 141
+    },
+    {
+     "file": "pres1_L1_F06.png",
+     "x": 192,
+     "y": 149
+    }
+   ],
+   "deltaX": 0,
+   "deltaY": 0
+  },
+  {
+   "name": "LAS3",
+   "frames": [
+    {
+     "file": "pres1_L2_F00.png",
+     "x": 127,
+     "y": 131
+    },
+    {
+     "file": "pres1_L2_F01.png",
+     "x": 187,
+     "y": 137
+    },
+    {
+     "file": "pres1_L2_F02.png",
+     "x": 265,
+     "y": 87
+    },
+    {
+     "file": "pres1_L2_F03.png",
+     "x": 256,
+     "y": 114
+    }
+   ],
+   "deltaX": 0,
+   "deltaY": 0
+  },
+  {
+   "name": "LAS4",
+   "frames": [
+    {
+     "file": "pres1_L3_F00.png",
+     "x": 4,
+     "y": 54
+    },
+    {
+     "file": "pres1_L3_F01.png",
+     "x": 66,
+     "y": 54
+    },
+    {
+     "file": "pres1_L3_F02.png",
+     "x": 0,
+     "y": 35
+    },
+    {
+     "file": "pres1_L3_F03.png",
+     "x": 73,
+     "y": 30
+    },
+    {
+     "file": "pres1_L3_F04.png",
+     "x": 187,
+     "y": 15
+    },
+    {
+     "file": "pres1_L3_F05.png",
+     "x": 197,
+     "y": -1
+    }
+   ],
+   "deltaX": 0,
+   "deltaY": 0
+  },
+  {
+   "name": "LAS5",
+   "frames": [
+    {
+     "file": "pres1_L4_F00.png",
+     "x": 111,
+     "y": 106
+    },
+    {
+     "file": "pres1_L4_F01.png",
+     "x": 107,
+     "y": 101
+    },
+    {
+     "file": "pres1_L4_F02.png",
+     "x": 99,
+     "y": 98
+    },
+    {
+     "file": "pres1_L4_F03.png",
+     "x": 95,
+     "y": 83
+    }
+   ],
+   "deltaX": 0,
+   "deltaY": 0
+  },
+  {
+   "name": "FORMEC",
+   "frames": [
+    {
+     "file": "pres1_L5_F00.png",
+     "x": 244,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F01.png",
+     "x": 242,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F02.png",
+     "x": 240,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F03.png",
+     "x": 238,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F04.png",
+     "x": 236,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F05.png",
+     "x": 234,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F06.png",
+     "x": 232,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F07.png",
+     "x": 230,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F08.png",
+     "x": 228,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F09.png",
+     "x": 226,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F10.png",
+     "x": 224,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F11.png",
+     "x": 222,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F12.png",
+     "x": 220,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F13.png",
+     "x": 218,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F14.png",
+     "x": 216,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F15.png",
+     "x": 214,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F16.png",
+     "x": 212,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F17.png",
+     "x": 210,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F18.png",
+     "x": 208,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F19.png",
+     "x": 206,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F20.png",
+     "x": 204,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F21.png",
+     "x": 202,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F22.png",
+     "x": 200,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F23.png",
+     "x": 198,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F24.png",
+     "x": 196,
+     "y": 116
+    },
+    {
+     "file": "pres1_L5_F25.png",
+     "x": 194,
+     "y": 116
+    }
+   ],
+   "deltaX": -52,
+   "deltaY": 0
+  }
+ ],
+ "pres3": [
+  {
+   "name": "LASER",
+   "frames": [
+    {
+     "file": "pres3_L0_F00.png",
+     "x": 121,
+     "y": 129
+    },
+    {
+     "file": "pres3_L0_F01.png",
+     "x": 120,
+     "y": 129
+    },
+    {
+     "file": "pres3_L0_F02.png",
+     "x": 119,
+     "y": 129
+    },
+    {
+     "file": "pres3_L0_F03.png",
+     "x": 118,
+     "y": 127
+    },
+    {
+     "file": "pres3_L0_F04.png",
+     "x": 118,
+     "y": 127
+    },
+    {
+     "file": "pres3_L0_F05.png",
+     "x": 120,
+     "y": 129
+    },
+    {
+     "file": "pres3_L0_F06.png",
+     "x": 113,
+     "y": 122
+    }
+   ],
+   "deltaX": 0,
+   "deltaY": 0
+  },
+  {
+   "name": "TIR1",
+   "frames": [
+    {
+     "file": "pres3_L1_F00.png",
+     "x": -49,
+     "y": 59
+    },
+    {
+     "file": "pres3_L1_F01.png",
+     "x": -34,
+     "y": 65
+    },
+    {
+     "file": "pres3_L1_F02.png",
+     "x": 1,
+     "y": 63
+    },
+    {
+     "file": "pres3_L1_F03.png",
+     "x": 92,
+     "y": 62
+    },
+    {
+     "file": "pres3_L1_F04.png",
+     "x": 126,
+     "y": 56
+    }
+   ],
+   "deltaX": 0,
+   "deltaY": 0
+  },
+  {
+   "name": "TIR2",
+   "frames": [
+    {
+     "file": "pres3_L2_F00.png",
+     "x": 168,
+     "y": 45
+    },
+    {
+     "file": "pres3_L2_F01.png",
+     "x": 169,
+     "y": 43
+    },
+    {
+     "file": "pres3_L2_F02.png",
+     "x": 169,
+     "y": 35
+    },
+    {
+     "file": "pres3_L2_F03.png",
+     "x": 168,
+     "y": 150
+    }
+   ],
+   "deltaX": 0,
+   "deltaY": 0
+  },
+  {
+   "name": "TIR3",
+   "frames": [
+    {
+     "file": "pres3_L3_F00.png",
+     "x": -82,
+     "y": 142
+    },
+    {
+     "file": "pres3_L3_F01.png",
+     "x": 1,
+     "y": 67
+    },
+    {
+     "file": "pres3_L3_F02.png",
+     "x": 32,
+     "y": 69
+    },
+    {
+     "file": "pres3_L3_F03.png",
+     "x": 54,
+     "y": 75
+    },
+    {
+     "file": "pres3_L3_F04.png",
+     "x": 192,
+     "y": 149
+    },
+    {
+     "file": "pres3_L3_F05.png",
+     "x": 187,
+     "y": 68
+    },
+    {
+     "file": "pres3_L3_F06.png",
+     "x": 187,
+     "y": 63
+    }
+   ],
+   "deltaX": 0,
+   "deltaY": 0
+  }
+ ],
+ "credits": [
+  "credits_0.png",
+  "credits_1.png",
+  "credits_2.png",
+  "credits_3.png",
+  "credits_4.png"
+ ],
+ "jingle": [
+  "SEQ1",
+  "SEQ2",
+  "SEQ1",
+  "SEQ1",
+  "SEQ1",
+  "SEQ2",
+  "SEQ1",
+  "SEQ1",
+  "SEQ3",
+  "SEQ1",
+  "SEQ1",
+  "SEQ3",
+  "SEQ1",
+  "SEQ1",
+  "SEQ4",
+  "SEQ4"
+ ]
+}

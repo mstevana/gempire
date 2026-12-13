@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tunnel2_hull.res" id="1_80ovy"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_0bay3"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tunnel2.res" id="3_38kbj"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tunnel2_fine.res" id="4_41isq"]
+
+[node name="TUNNEL2" type="MeshInstance3D" unique_id=896217515]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_80ovy")
+script = ExtResource("2_0bay3")
+metadata/art_replacement = true
+metadata/model = "TUNNEL2"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=49532888]
+visibility_range_end = 250.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_38kbj")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1426864446]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_41isq")

@@ -1,0 +1,876 @@
+{
+ "version": 15,
+ "game": "age",
+ "format": "age-3dw-15",
+ "scripts": [],
+ "header": {
+  "view_range": 10000,
+  "w2A": 20000,
+  "w2C": 10,
+  "w2E": 7,
+  "w30": 3,
+  "w32": 14,
+  "w34": 29,
+  "colour_38": 10,
+  "colour_36": 11,
+  "w3A": 0,
+  "w3C": 200
+ },
+ "header_meaning": {
+  "view_range": "world+0x28; AGE 400..20000 (GE 190..300); /3 at load in 3D levels with low detail (116C:1F9C)",
+  "w3A": "view pitch (world+0x3A): Up/Down keys +-16, clamped -100..400, recentres by 5/tick to [0x25F6] (07B9:08C3, 0B3D, 0D52)",
+  "w3C": "focal length (2C81:0247 arg)",
+  "colour_36/colour_38": "GE EGA fade colours; AGE values 0..11, reader not traced"
+ },
+ "models": [
+  "NULOS.3D",
+  "VEHIC01.3D"
+ ],
+ "objects": [
+  {
+   "index": 0,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 0,
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 1,
+   "model_index": 1,
+   "model": "VEHIC01.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 1,
+   "pos": [
+    4096,
+    0,
+    0
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 2,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 2,
+   "pos": [
+    0,
+    0,
+    4608
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 3,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 3,
+   "pos": [
+    0,
+    0,
+    8704
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 4,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 4,
+   "pos": [
+    0,
+    0,
+    13312
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 5,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 5,
+   "pos": [
+    1024,
+    0,
+    18944
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 6,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 6,
+   "pos": [
+    6144,
+    0,
+    18944
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 7,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 7,
+   "pos": [
+    11776,
+    0,
+    18944
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 8,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 8,
+   "pos": [
+    12800,
+    0,
+    15872
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 9,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 9,
+   "pos": [
+    12800,
+    0,
+    15360
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 10,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 10,
+   "pos": [
+    12800,
+    0,
+    10752
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 11,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 11,
+   "pos": [
+    12800,
+    0,
+    5632
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 12,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 12,
+   "pos": [
+    12800,
+    0,
+    1536
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 13,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 13,
+   "pos": [
+    12800,
+    0,
+    -3072
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 14,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 14,
+   "pos": [
+    10752,
+    0,
+    -6656
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 15,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 15,
+   "pos": [
+    10240,
+    0,
+    -6656
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 16,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 16,
+   "pos": [
+    5632,
+    0,
+    -6656
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 17,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 846,
+   "pos": [
+    -4096,
+    0,
+    8704
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ],
+   "item_model": "BADGTECH.3D"
+  },
+  {
+   "index": 18,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 845,
+   "pos": [
+    -4096,
+    0,
+    4608
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ],
+   "item_model": "BADGRACH.3D"
+  },
+  {
+   "index": 19,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 843,
+   "pos": [
+    -4096,
+    0,
+    512
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ],
+   "item_model": "BADGKUKR.3D"
+  },
+  {
+   "index": 20,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 242,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 4,
+   "pos": [
+    -2048,
+    0,
+    13312
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "boxes": [],
+ "editor_path": "",
+ "editor_path_raw_hex": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+ "zones": [],
+ "section7": [],
+ "polylines": [],
+ "segments": [],
+ "sequences": [],
+ "keyframes": [],
+ "trailing_bytes": [
+  1,
+  1,
+  0,
+  1
+ ],
+ "_raw": {
+  "model_name_slots_hex": [
+   "4e554c4f532e33440020fcce06",
+   "564548494330312e33440020ba"
+  ],
+  "name_terminator_hex": "0000",
+  "script_list_flag": 0,
+  "script_end_byte": 0
+ },
+ "_consumed": 1036,
+ "_size": 1040,
+ "_name": "M6_00",
+ "_source": "WORLD/M6_00.3DW",
+ "_missing_models": [],
+ "_sprite_models": [],
+ "sprite_sheets": [],
+ "palette": null,
+ "player_start": {
+  "obj_index": 1,
+  "model": "VEHIC01.3D",
+  "pos": [
+   4096,
+   0,
+   0
+  ],
+  "matrix": [
+   [
+    16384,
+    0,
+    0
+   ],
+   [
+    0,
+    16384,
+    0
+   ],
+   [
+    0,
+    0,
+    16384
+   ]
+  ],
+  "angles": [
+   0,
+   0,
+   0
+  ],
+  "eye_height_units": 0,
+  "source": "first .3DW object with id 1 (\"Moi introuvable.\" if none): hidden (flags &= 0x7FFF), camera placed at its position (116C:1E2C..1F5C, 07B9:0DD6); GE used id 99"
+ }
+}

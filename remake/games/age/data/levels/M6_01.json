@@ -1,0 +1,2616 @@
+{
+ "game": "age",
+ "format": "age-level-1",
+ "file": "M6_01.DAT",
+ "level": "M6_01",
+ "size": 1379,
+ "planet": 6,
+ "sublevel": 1,
+ "level_code": 601,
+ "header_bytes": [
+  142,
+  142
+ ],
+ "kind": "2d",
+ "view_height_2d": 142,
+ "world_json": "M6_01.json",
+ "species_raw_hex": "00000000000000000000000000000000000000000000000000000000260000041a00320d0300100f0f001700040028000f14030f2f310f001b0004f61e00140f030836380f001300020046001423030f363805001a0005005000192803082f311400220005fb3c000f1e030a040c0100240005f618000a0c0300040c0a00140004003c00191e030f36380f00150005005a00192d03122f3105001600040064001932031236381900260004001600320b03000b0d0f000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+ "creature_species": [
+  {
+   "id": 2,
+   "name_str": 38,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 0,
+   "b03": 4,
+   "hp": 26,
+   "b06_attack_period": 50,
+   "b07_attack_power": 13,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 16,
+   "b0B_anim": 15,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "260000041a00320d0300100f0f00"
+  },
+  {
+   "id": 3,
+   "name_str": 23,
+   "names": {
+    "A": "«Many thanks!»",
+    "B": "«Merci beaucoup!»",
+    "C": "«Grazie mille!»",
+    "D": "«¡Muchas gracias!»",
+    "E": "«Vielen herzlichen Dank!»"
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 40,
+   "b06_attack_period": 15,
+   "b07_attack_power": 20,
+   "b08_attack_type": 3,
+   "b09_protection": 15,
+   "b0A_aggressive": 47,
+   "b0B_anim": 49,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "1700040028000f14030f2f310f00"
+  },
+  {
+   "id": 4,
+   "name_str": 27,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 246,
+   "hp": 30,
+   "b06_attack_period": 20,
+   "b07_attack_power": 15,
+   "b08_attack_type": 3,
+   "b09_protection": 8,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "1b0004f61e00140f030836380f00"
+  },
+  {
+   "id": 5,
+   "name_str": 19,
+   "names": {
+    "A": "«The Teknopopesse won't like it...»",
+    "B": "«La Technopapesse sera très déçue...»",
+    "C": "«La Tecknopapessa sarà molto delusa...»",
+    "D": "«La Technopapista estará muy decepcionada...»",
+    "E": "«Die Technopäpstin wird entäuscht sein...»"
+   },
+   "b02_speed": 2,
+   "b03": 0,
+   "hp": 70,
+   "b06_attack_period": 20,
+   "b07_attack_power": 35,
+   "b08_attack_type": 3,
+   "b09_protection": 15,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 5,
+   "b0D": 0,
+   "raw": "1300020046001423030f36380500"
+  },
+  {
+   "id": 6,
+   "name_str": 26,
+   "names": {
+    "A": "«Thanks again, and Good luck»\\«with your friend Dale!...»",
+    "B": "«Encore merci et bonne chance»\\«pour votre amie Dale!...»",
+    "C": "«Ancora grazie, e buona fortuna»\\«per la vostra amica Dale!...»",
+    "D": "«¡Gracias y buena suerte»\\«para tu amiga Dale!»",
+    "E": "«Nochmals vielen Dank und Viel Glück»\\«für Ihre Freundin Dale!...»"
+   },
+   "b02_speed": 5,
+   "b03": 0,
+   "hp": 80,
+   "b06_attack_period": 25,
+   "b07_attack_power": 40,
+   "b08_attack_type": 3,
+   "b09_protection": 8,
+   "b0A_aggressive": 47,
+   "b0B_anim": 49,
+   "b0C_anim": 20,
+   "b0D": 0,
+   "raw": "1a0005005000192803082f311400"
+  },
+  {
+   "id": 7,
+   "name_str": 34,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 251,
+   "hp": 60,
+   "b06_attack_period": 15,
+   "b07_attack_power": 30,
+   "b08_attack_type": 3,
+   "b09_protection": 10,
+   "b0A_aggressive": 4,
+   "b0B_anim": 12,
+   "b0C_anim": 1,
+   "b0D": 0,
+   "raw": "220005fb3c000f1e030a040c0100"
+  },
+  {
+   "id": 8,
+   "name_str": 36,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 246,
+   "hp": 24,
+   "b06_attack_period": 10,
+   "b07_attack_power": 12,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 4,
+   "b0B_anim": 12,
+   "b0C_anim": 10,
+   "b0D": 0,
+   "raw": "240005f618000a0c0300040c0a00"
+  },
+  {
+   "id": 9,
+   "name_str": 20,
+   "names": {
+    "A": "«Bring us a DARC to Tekno city»\\«and save us from the robots!»",
+    "B": "«Apportez nous un D.A.R.C à la cité Techno»\\«et délivrez-nous des robots!»",
+    "C": "«Portateci un D.A.R.C alla Teckno»\\«e liberateci dai robot!»",
+    "D": "«Traenos un D.A.R.C a la ciudad Techno»\\«¡y liberanos de los robots!»",
+    "E": "«Bring uns einen KYRO nach Techno-City»\\«und erlös uns von den Robotern!»"
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 60,
+   "b06_attack_period": 25,
+   "b07_attack_power": 30,
+   "b08_attack_type": 3,
+   "b09_protection": 15,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "140004003c00191e030f36380f00"
+  },
+  {
+   "id": 10,
+   "name_str": 21,
+   "names": {
+    "A": "«Don't stay there!»\\«They'll find you!»",
+    "B": "«Allons ne restez pas là!»\\«Ils vont vous repérer!»",
+    "C": "«Forza, non restate la!»\\«Vi troveranno!»",
+    "D": "«¡Vamos no te quedes ahí!»\\«¡Quieren localizarte!»",
+    "E": "«Nichts wie weg hier!»\\«Die spüren uns sonst auf!»"
+   },
+   "b02_speed": 5,
+   "b03": 0,
+   "hp": 90,
+   "b06_attack_period": 25,
+   "b07_attack_power": 45,
+   "b08_attack_type": 3,
+   "b09_protection": 18,
+   "b0A_aggressive": 47,
+   "b0B_anim": 49,
+   "b0C_anim": 5,
+   "b0D": 0,
+   "raw": "150005005a00192d03122f310500"
+  },
+  {
+   "id": 11,
+   "name_str": 22,
+   "names": {
+    "A": "«Wow, great! We've won!»",
+    "B": "«Bravo! Nous avons gagné!»",
+    "C": "«Bravo! Abbiamo vinto!»",
+    "D": "«¡Bravo! ¡Hemos ganado!»",
+    "E": "«Hurra! Bravo! Wir haben gewonnen!»"
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 100,
+   "b06_attack_period": 25,
+   "b07_attack_power": 50,
+   "b08_attack_type": 3,
+   "b09_protection": 18,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 25,
+   "b0D": 0,
+   "raw": "1600040064001932031236381900"
+  },
+  {
+   "id": 12,
+   "name_str": 38,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 22,
+   "b06_attack_period": 50,
+   "b07_attack_power": 11,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 11,
+   "b0B_anim": 13,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "260004001600320b03000b0d0f00"
+  }
+ ],
+ "segment_repeaters_raw": [
+  [
+   -1,
+   250,
+   50,
+   100
+  ],
+  [
+   -1,
+   250,
+   100,
+   150
+  ],
+  [
+   -1,
+   250,
+   50,
+   100
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ]
+ ],
+ "segment_repeaters": [],
+ "list_a": [],
+ "list_b": [],
+ "horizon_word": 1525,
+ "params": [
+  900,
+  25,
+  20,
+  10,
+  575,
+  75,
+  580,
+  30,
+  200,
+  100,
+  10,
+  100,
+  700,
+  10,
+  10,
+  5,
+  120,
+  60,
+  45,
+  90,
+  48,
+  224,
+  1,
+  0,
+  256,
+  70,
+  25,
+  100,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "params_named": {
+  "reach_range": 75,
+  "npc_stop_distance": 580,
+  "npc_fire_range": 30,
+  "oxygen_drain_period": 200,
+  "bump_margin": 10,
+  "screen_drain_factor": 100,
+  "npc_wake_range": 700,
+  "inventory_capacity": 10,
+  "stun_time_spherogel": 120,
+  "stun_time_kind2": 60,
+  "stun_time_kind4": 45,
+  "stun_time_stunner": 90,
+  "stun_time_kind10": 48,
+  "combat_dose_bonus_on_load": 224,
+  "p2C": 1,
+  "p2E": 0,
+  "repeater_cadence": 70,
+  "p34_player": 25,
+  "p36_player": 100
+ },
+ "entities": [],
+ "sounds": [],
+ "triggers": [
+  {
+   "index": 0,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 99,
+   "script_offset": 0,
+   "param_meaning": "fresh entry (high detail) / use",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  FX_OBJ self bit=99 val=99",
+    "0005  VIEW_MODE 1",
+    "0007  SET_VAR obj#1 0",
+    "0011  SET_VAR obj#2 0",
+    "0015  SET_CLICK_ACTION gvar21+50",
+    "0018  HOTSPOT 2 0",
+    "0021  ANIM_START 0 1 0",
+    "0025  ANIM_START 1 1 0",
+    "0029  ANIM_START 5 1 0",
+    "0033  ANIM_START 6 1 0",
+    "0037  ANIM_START 7 0 0",
+    "0041  ANIM_START 8 1 0",
+    "0045  SET_GLOBAL_TIMERS 0",
+    "0047  IF_VAR gvar21 == 2",
+    "0051  SKIP 1",
+    "0053  END",
+    "0054  ANIM_START 9 4 10",
+    "0058  HOTSPOT 2 1",
+    "0061  END"
+   ]
+  },
+  {
+   "index": 1,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 98,
+   "script_offset": 0,
+   "param_meaning": "fresh entry (low detail)",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  FX_OBJ self bit=99 val=99",
+    "0005  VIEW_MODE 1",
+    "0007  SET_VAR obj#1 0",
+    "0011  SET_VAR obj#2 0",
+    "0015  SET_CLICK_ACTION gvar21+50",
+    "0018  HOTSPOT 2 0",
+    "0021  ANIM_START 0 1 0",
+    "0025  ANIM_START 1 1 0",
+    "0029  ANIM_START 5 1 0",
+    "0033  ANIM_START 6 1 0",
+    "0037  ANIM_START 7 0 0",
+    "0041  ANIM_START 8 1 0",
+    "0045  SET_GLOBAL_TIMERS 0",
+    "0047  IF_VAR gvar21 == 2",
+    "0051  SKIP 1",
+    "0053  END",
+    "0054  ANIM_START 9 4 10",
+    "0058  HOTSPOT 2 1",
+    "0061  END"
+   ]
+  },
+  {
+   "index": 2,
+   "key": 100,
+   "w2": 10,
+   "w4": 10,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 62,
+   "param_meaning": "",
+   "key_meaning": "label 100",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0062  ANIM_START 3 2 7",
+    "0066  MSG \"«You can't enter here!»\\«If a robot sees you...»\"",
+    "0068  END"
+   ]
+  },
+  {
+   "index": 3,
+   "key": 101,
+   "w2": 12,
+   "w4": 12,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 69,
+   "param_meaning": "",
+   "key_meaning": "label 101",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0069  ANIM_START 3 2 7",
+    "0073  MSG \"«Here the robots are»\\«in control...»\"",
+    "0075  VIEW_MODE 0",
+    "0077  ANIM_STOP 1",
+    "0079  ANIM_START 2 1 0",
+    "0083  SET_GLOBAL_TIMERS 1",
+    "0085  END"
+   ]
+  },
+  {
+   "index": 4,
+   "key": 102,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 86,
+   "param_meaning": "",
+   "key_meaning": "label 102",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0086  ANIM_START 3 2 7",
+    "0090  MSG \"«They took over 3 months ago...»\"",
+    "0092  END"
+   ]
+  },
+  {
+   "index": 5,
+   "key": 103,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 93,
+   "param_meaning": "",
+   "key_meaning": "label 103",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0093  ANIM_START 3 2 7",
+    "0097  MSG \"«Since then, the robots force us»\\«to work like animals!»\"",
+    "0099  SET_GLOBAL_TIMERS 1",
+    "0101  VIEW_MODE 0",
+    "0103  END"
+   ]
+  },
+  {
+   "index": 6,
+   "key": -1000,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 50,
+   "script_offset": 104,
+   "param_meaning": "action 50",
+   "key_meaning": "2D hotspot 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0104  ANIM_STOP 7",
+    "0106  CALL_VAR label(obj#1.var + 100)",
+    "0110  INC_VAR obj#1",
+    "0113  END"
+   ]
+  },
+  {
+   "index": 7,
+   "key": 1,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 114,
+   "param_meaning": "",
+   "key_meaning": "label 1",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0114  IF_VAR obj#2.var == 0",
+    "0118  MSG \"«The Teknopopesse will see you!»\\«Activate the monitor!»\"",
+    "0120  ANIM_SET 7 1 0",
+    "0124  END"
+   ]
+  },
+  {
+   "index": 8,
+   "key": 110,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 125,
+   "param_meaning": "",
+   "key_meaning": "label 110",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0125  MSG \"«I'm Karin Gestalt, Teknopopesse.»\"",
+    "0127  SET_VAR obj#2 1",
+    "0131  END"
+   ]
+  },
+  {
+   "index": 9,
+   "key": 111,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 132,
+   "param_meaning": "",
+   "key_meaning": "label 111",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0132  MSG \"«You want a Gravitik bomb»\\«to get back your friend?»\"",
+    "0134  END"
+   ]
+  },
+  {
+   "index": 10,
+   "key": 112,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 135,
+   "param_meaning": "",
+   "key_meaning": "label 112",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0135  MSG \"«I'd be delighted»\\«to give you one...»\"",
+    "0137  END"
+   ]
+  },
+  {
+   "index": 11,
+   "key": 113,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 138,
+   "param_meaning": "",
+   "key_meaning": "label 113",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0138  MSG \"«A Teckno gift for the Empire...»\\«But...»\"",
+    "0140  END"
+   ]
+  },
+  {
+   "index": 12,
+   "key": 114,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 141,
+   "param_meaning": "",
+   "key_meaning": "label 114",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0141  MSG \"«In return, you must help us»\\«to fix the robots!»\"",
+    "0143  END"
+   ]
+  },
+  {
+   "index": 13,
+   "key": 115,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 144,
+   "param_meaning": "",
+   "key_meaning": "label 115",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0144  MSG \"«It seems that Saar Soufi»\\«has got a DARC!»\"",
+    "0146  END"
+   ]
+  },
+  {
+   "index": 14,
+   "key": 116,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 147,
+   "param_meaning": "",
+   "key_meaning": "label 116",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0147  MSG \"«It's an anti-robot disruptor!»\"",
+    "0149  END"
+   ]
+  },
+  {
+   "index": 15,
+   "key": 117,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 150,
+   "param_meaning": "",
+   "key_meaning": "label 117",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0150  MSG \"«Bring us the DARC»\\«and I'll give you a Gravitik bomb...»\"",
+    "0152  END"
+   ]
+  },
+  {
+   "index": 16,
+   "key": 118,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 153,
+   "param_meaning": "",
+   "key_meaning": "label 118",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0153  MSG \"«You understand the terms»\\«of the bargain?» (Yes/No)\"",
+    "0155  IF_YESNO 1",
+    "0157  SKIP 3",
+    "0159  SET_VAR obj#1 5",
+    "0163  MSG \"«It seems that Saar Soufi»\\«has got a DARC!»\"",
+    "0165  END",
+    "0166  MSG \"«As soon as you get the DARC,»\\«go to Tekno city!»\"",
+    "0168  END"
+   ]
+  },
+  {
+   "index": 17,
+   "key": 119,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 169,
+   "param_meaning": "",
+   "key_meaning": "label 119",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0169  MSG \"«Here's a fusion gun!...»\\«Good luck, may the science guide you...»\"",
+    "0171  ITEM_PUT item9",
+    "0173  VIEW_MODE 0",
+    "0175  AFTER 4 120",
+    "0178  END"
+   ]
+  },
+  {
+   "index": 18,
+   "key": 120,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 179,
+   "param_meaning": "",
+   "key_meaning": "label 120",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0179  MSG <clear>",
+    "0181  SET_GVAR gvar21 = 1",
+    "0184  SET_GVAR gvar20 = 2",
+    "0187  SET_GVAR gvar90 = 1",
+    "0190  SET_GVAR gvar24 = 0",
+    "0193  EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+   ]
+  },
+  {
+   "index": 19,
+   "key": -1002,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 50,
+   "script_offset": 201,
+   "param_meaning": "action 50",
+   "key_meaning": "2D hotspot 2",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0201  CALL_VAR label(obj#1.var + 110)",
+    "0205  INC_VAR obj#1",
+    "0208  END"
+   ]
+  },
+  {
+   "index": 20,
+   "key": 130,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 209,
+   "param_meaning": "",
+   "key_meaning": "label 130",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0209  MSG \"«You again!»\\«You haven't got the DARC..»\"",
+    "0211  END"
+   ]
+  },
+  {
+   "index": 21,
+   "key": 131,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 212,
+   "param_meaning": "",
+   "key_meaning": "label 131",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0212  MSG \"«The Teknopopesse won't like it...»\"",
+    "0214  END"
+   ]
+  },
+  {
+   "index": 22,
+   "key": 132,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 215,
+   "param_meaning": "",
+   "key_meaning": "label 132",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0215  MSG \"«Bring us a DARC to Tekno city»\\«and save us from the robots!»\"",
+    "0217  END"
+   ]
+  },
+  {
+   "index": 23,
+   "key": 133,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 218,
+   "param_meaning": "",
+   "key_meaning": "label 133",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0218  MSG \"«Don't stay there!»\\«They'll find you!»\"",
+    "0220  VIEW_MODE 0",
+    "0222  AFTER 4 120",
+    "0225  END"
+   ]
+  },
+  {
+   "index": 24,
+   "key": -1000,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 51,
+   "script_offset": 226,
+   "param_meaning": "action 51",
+   "key_meaning": "2D hotspot 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0226  ANIM_STOP 7",
+    "0228  ANIM_START 3 2 7",
+    "0232  CALL_VAR label(obj#1.var + 130)",
+    "0236  INC_VAR obj#1",
+    "0239  END"
+   ]
+  },
+  {
+   "index": 25,
+   "key": 150,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 240,
+   "param_meaning": "",
+   "key_meaning": "label 150",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0240  MSG \"«Wow, great! We've won!»\"",
+    "0242  END"
+   ]
+  },
+  {
+   "index": 26,
+   "key": 151,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 243,
+   "param_meaning": "",
+   "key_meaning": "label 151",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0243  MSG \"«Many thanks!»\"",
+    "0245  END"
+   ]
+  },
+  {
+   "index": 27,
+   "key": 160,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 246,
+   "param_meaning": "",
+   "key_meaning": "label 160",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0246  MSG \"«Dear Friend, what a victory!»\"",
+    "0248  END"
+   ]
+  },
+  {
+   "index": 28,
+   "key": 161,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 249,
+   "param_meaning": "",
+   "key_meaning": "label 161",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0249  MSG \"«I took the DARC and the Gravitik»\\«is in your inventory...»\"",
+    "0251  ITEM_TAKE item5",
+    "0253  ITEM_PUT item22",
+    "0255  END"
+   ]
+  },
+  {
+   "index": 29,
+   "key": 162,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 256,
+   "param_meaning": "",
+   "key_meaning": "label 162",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0256  MSG \"«Thanks again, and Good luck»\\«with your friend Dale!...»\"",
+    "0258  VIEW_MODE 0",
+    "0260  SET_GVAR gvar21 = 3",
+    "0263  AFTER 4 170",
+    "0266  END"
+   ]
+  },
+  {
+   "index": 30,
+   "key": 170,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 267,
+   "param_meaning": "",
+   "key_meaning": "label 170",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0267  EXTERN 5 5 0   ; goto_level(p=a,n=b)"
+   ]
+  },
+  {
+   "index": 31,
+   "key": -1000,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 52,
+   "script_offset": 275,
+   "param_meaning": "action 52",
+   "key_meaning": "2D hotspot 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0275  IF_VAR obj#1.var == 2",
+    "0279  SKIP 2",
+    "0281  CALL_VAR label(obj#1.var + 150)",
+    "0285  INC_VAR obj#1",
+    "0288  END"
+   ]
+  },
+  {
+   "index": 32,
+   "key": -1002,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 52,
+   "script_offset": 289,
+   "param_meaning": "action 52",
+   "key_meaning": "2D hotspot 2",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0289  CALL_VAR label(obj#2.var + 160)",
+    "0293  INC_VAR obj#2",
+    "0296  END"
+   ]
+  },
+  {
+   "index": 33,
+   "key": 0,
+   "w2": 4,
+   "w4": 4,
+   "event": "near_repeat",
+   "event_code": 41,
+   "param": 0,
+   "script_offset": 297,
+   "param_meaning": "",
+   "key_meaning": "global",
+   "w2_meaning": "frames to count (EV) / reload (AT)",
+   "w4_meaning": "counter",
+   "script": [
+    "0297  SET_GLOBAL_TIMERS 0",
+    "0299  IF_VAR obj#1.var == 4",
+    "0303  SKIP 7",
+    "0305  ANIM_STOP 7",
+    "0307  ANIM_STOP 2",
+    "0309  ANIM_START 1 1 0",
+    "0313  ANIM_START 3 2 7",
+    "0317  MSG \"«Careful, I can see one!»\"",
+    "0319  VIEW_MODE 1",
+    "0321  END",
+    "0322  ANIM_START 9 6 3",
+    "0326  ANIM_SET 3 2 7",
+    "0330  ANIM_SET 7 9 1",
+    "0334  HOTSPOT 0 0",
+    "0337  HOTSPOT 2 1",
+    "0340  VIEW_MODE 1",
+    "0342  SET_VAR obj#1 0",
+    "0346  END"
+   ]
+  }
+ ],
+ "script_bytes": 347,
+ "script_code_hex": "12000063633c0123ffff0023feff004415003702003300010033010100330501003306010033070000330801004500241500022501003309040a37020100330302070201003303020702023c003501330201004501003303020702040033030207020545013c0000350742ffff6443ffff0024feff0002063407010000020723feff0100020800020900020a00020b00020c00020d00020e00020f2601250323ffff05020c00021000021116093c00460478000200411501411402415a01411800140500010000000042ffff6e43ffff0002120002130002140002153c004604780035073303020742ffff8243ffff0002160002170002180002191705161600021a3c004115034604aa00140500050000000024ffff02250242ffff9643ffff0042feffa043feff00450024ffff04250735073502330101003303020702033c01003309060334030207340709013700003702013c0123ffff0000",
+ "disassembly": [
+  {
+   "pc": 0,
+   "op": 18,
+   "mnemonic": "FX_OBJ",
+   "args": [
+    0,
+    99,
+    99
+   ],
+   "text": "FX_OBJ self bit=99 val=99"
+  },
+  {
+   "pc": 5,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    1
+   ],
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 7,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -1,
+    0
+   ],
+   "text": "SET_VAR obj#1 0"
+  },
+  {
+   "pc": 11,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -2,
+    0
+   ],
+   "text": "SET_VAR obj#2 0"
+  },
+  {
+   "pc": 15,
+   "op": 68,
+   "mnemonic": "SET_CLICK_ACTION",
+   "args": [
+    21
+   ],
+   "text": "SET_CLICK_ACTION gvar21+50"
+  },
+  {
+   "pc": 18,
+   "op": 55,
+   "mnemonic": "HOTSPOT",
+   "args": [
+    2,
+    0
+   ],
+   "text": "HOTSPOT 2 0"
+  },
+  {
+   "pc": 21,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    0,
+    1,
+    0
+   ],
+   "text": "ANIM_START 0 1 0"
+  },
+  {
+   "pc": 25,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    1,
+    1,
+    0
+   ],
+   "text": "ANIM_START 1 1 0"
+  },
+  {
+   "pc": 29,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    5,
+    1,
+    0
+   ],
+   "text": "ANIM_START 5 1 0"
+  },
+  {
+   "pc": 33,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    1,
+    0
+   ],
+   "text": "ANIM_START 6 1 0"
+  },
+  {
+   "pc": 37,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    7,
+    0,
+    0
+   ],
+   "text": "ANIM_START 7 0 0"
+  },
+  {
+   "pc": 41,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    8,
+    1,
+    0
+   ],
+   "text": "ANIM_START 8 1 0"
+  },
+  {
+   "pc": 45,
+   "op": 69,
+   "mnemonic": "SET_GLOBAL_TIMERS",
+   "args": [
+    0
+   ],
+   "text": "SET_GLOBAL_TIMERS 0"
+  },
+  {
+   "pc": 47,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    21,
+    2
+   ],
+   "text": "IF_VAR gvar21 == 2"
+  },
+  {
+   "pc": 51,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    1
+   ],
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 53,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 54,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    9,
+    4,
+    10
+   ],
+   "text": "ANIM_START 9 4 10"
+  },
+  {
+   "pc": 58,
+   "op": 55,
+   "mnemonic": "HOTSPOT",
+   "args": [
+    2,
+    1
+   ],
+   "text": "HOTSPOT 2 1"
+  },
+  {
+   "pc": 61,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 62,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    3,
+    2,
+    7
+   ],
+   "text": "ANIM_START 3 2 7"
+  },
+  {
+   "pc": 66,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    1
+   ],
+   "text": "MSG \"«You can't enter here!»\\«If a robot sees you...»\""
+  },
+  {
+   "pc": 68,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 69,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    3,
+    2,
+    7
+   ],
+   "text": "ANIM_START 3 2 7"
+  },
+  {
+   "pc": 73,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    2
+   ],
+   "text": "MSG \"«Here the robots are»\\«in control...»\""
+  },
+  {
+   "pc": 75,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    0
+   ],
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 77,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    1
+   ],
+   "text": "ANIM_STOP 1"
+  },
+  {
+   "pc": 79,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    2,
+    1,
+    0
+   ],
+   "text": "ANIM_START 2 1 0"
+  },
+  {
+   "pc": 83,
+   "op": 69,
+   "mnemonic": "SET_GLOBAL_TIMERS",
+   "args": [
+    1
+   ],
+   "text": "SET_GLOBAL_TIMERS 1"
+  },
+  {
+   "pc": 85,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 86,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    3,
+    2,
+    7
+   ],
+   "text": "ANIM_START 3 2 7"
+  },
+  {
+   "pc": 90,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    4
+   ],
+   "text": "MSG \"«They took over 3 months ago...»\""
+  },
+  {
+   "pc": 92,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 93,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    3,
+    2,
+    7
+   ],
+   "text": "ANIM_START 3 2 7"
+  },
+  {
+   "pc": 97,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    5
+   ],
+   "text": "MSG \"«Since then, the robots force us»\\«to work like animals!»\""
+  },
+  {
+   "pc": 99,
+   "op": 69,
+   "mnemonic": "SET_GLOBAL_TIMERS",
+   "args": [
+    1
+   ],
+   "text": "SET_GLOBAL_TIMERS 1"
+  },
+  {
+   "pc": 101,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    0
+   ],
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 103,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 104,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    7
+   ],
+   "text": "ANIM_STOP 7"
+  },
+  {
+   "pc": 106,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -1,
+    100
+   ],
+   "text": "CALL_VAR label(obj#1.var + 100)"
+  },
+  {
+   "pc": 110,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -1
+   ],
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 113,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 114,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    -2,
+    0
+   ],
+   "text": "IF_VAR obj#2.var == 0"
+  },
+  {
+   "pc": 118,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    6
+   ],
+   "text": "MSG \"«The Teknopopesse will see you!»\\«Activate the monitor!»\""
+  },
+  {
+   "pc": 120,
+   "op": 52,
+   "mnemonic": "ANIM_SET",
+   "args": [
+    7,
+    1,
+    0
+   ],
+   "text": "ANIM_SET 7 1 0"
+  },
+  {
+   "pc": 124,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 125,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    7
+   ],
+   "text": "MSG \"«I'm Karin Gestalt, Teknopopesse.»\""
+  },
+  {
+   "pc": 127,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -2,
+    1
+   ],
+   "text": "SET_VAR obj#2 1"
+  },
+  {
+   "pc": 131,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 132,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    8
+   ],
+   "text": "MSG \"«You want a Gravitik bomb»\\«to get back your friend?»\""
+  },
+  {
+   "pc": 134,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 135,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    9
+   ],
+   "text": "MSG \"«I'd be delighted»\\«to give you one...»\""
+  },
+  {
+   "pc": 137,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 138,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    10
+   ],
+   "text": "MSG \"«A Teckno gift for the Empire...»\\«But...»\""
+  },
+  {
+   "pc": 140,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 141,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    11
+   ],
+   "text": "MSG \"«In return, you must help us»\\«to fix the robots!»\""
+  },
+  {
+   "pc": 143,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 144,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    12
+   ],
+   "text": "MSG \"«It seems that Saar Soufi»\\«has got a DARC!»\""
+  },
+  {
+   "pc": 146,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 147,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    13
+   ],
+   "text": "MSG \"«It's an anti-robot disruptor!»\""
+  },
+  {
+   "pc": 149,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 150,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    14
+   ],
+   "text": "MSG \"«Bring us the DARC»\\«and I'll give you a Gravitik bomb...»\""
+  },
+  {
+   "pc": 152,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 153,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    15
+   ],
+   "text": "MSG \"«You understand the terms»\\«of the bargain?» (Yes/No)\""
+  },
+  {
+   "pc": 155,
+   "op": 38,
+   "mnemonic": "IF_YESNO",
+   "args": [
+    1
+   ],
+   "text": "IF_YESNO 1"
+  },
+  {
+   "pc": 157,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    3
+   ],
+   "text": "SKIP 3"
+  },
+  {
+   "pc": 159,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -1,
+    5
+   ],
+   "text": "SET_VAR obj#1 5"
+  },
+  {
+   "pc": 163,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    12
+   ],
+   "text": "MSG \"«It seems that Saar Soufi»\\«has got a DARC!»\""
+  },
+  {
+   "pc": 165,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 166,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    16
+   ],
+   "text": "MSG \"«As soon as you get the DARC,»\\«go to Tekno city!»\""
+  },
+  {
+   "pc": 168,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 169,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    17
+   ],
+   "text": "MSG \"«Here's a fusion gun!...»\\«Good luck, may the science guide you...»\""
+  },
+  {
+   "pc": 171,
+   "op": 22,
+   "mnemonic": "ITEM_PUT",
+   "args": [
+    9
+   ],
+   "text": "ITEM_PUT item9"
+  },
+  {
+   "pc": 173,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    0
+   ],
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 175,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    4,
+    120
+   ],
+   "text": "AFTER 4 120"
+  },
+  {
+   "pc": 178,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 179,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    0
+   ],
+   "text": "MSG <clear>"
+  },
+  {
+   "pc": 181,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    21,
+    1
+   ],
+   "text": "SET_GVAR gvar21 = 1"
+  },
+  {
+   "pc": 184,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    20,
+    2
+   ],
+   "text": "SET_GVAR gvar20 = 2"
+  },
+  {
+   "pc": 187,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    90,
+    1
+   ],
+   "text": "SET_GVAR gvar90 = 1"
+  },
+  {
+   "pc": 190,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    24,
+    0
+   ],
+   "text": "SET_GVAR gvar24 = 0"
+  },
+  {
+   "pc": 193,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    5,
+    1,
+    0
+   ],
+   "text": "EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 200,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 201,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -1,
+    110
+   ],
+   "text": "CALL_VAR label(obj#1.var + 110)"
+  },
+  {
+   "pc": 205,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -1
+   ],
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 208,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 209,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    18
+   ],
+   "text": "MSG \"«You again!»\\«You haven't got the DARC..»\""
+  },
+  {
+   "pc": 211,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 212,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    19
+   ],
+   "text": "MSG \"«The Teknopopesse won't like it...»\""
+  },
+  {
+   "pc": 214,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 215,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    20
+   ],
+   "text": "MSG \"«Bring us a DARC to Tekno city»\\«and save us from the robots!»\""
+  },
+  {
+   "pc": 217,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 218,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    21
+   ],
+   "text": "MSG \"«Don't stay there!»\\«They'll find you!»\""
+  },
+  {
+   "pc": 220,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    0
+   ],
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 222,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    4,
+    120
+   ],
+   "text": "AFTER 4 120"
+  },
+  {
+   "pc": 225,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 226,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    7
+   ],
+   "text": "ANIM_STOP 7"
+  },
+  {
+   "pc": 228,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    3,
+    2,
+    7
+   ],
+   "text": "ANIM_START 3 2 7"
+  },
+  {
+   "pc": 232,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -1,
+    130
+   ],
+   "text": "CALL_VAR label(obj#1.var + 130)"
+  },
+  {
+   "pc": 236,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -1
+   ],
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 239,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 240,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    22
+   ],
+   "text": "MSG \"«Wow, great! We've won!»\""
+  },
+  {
+   "pc": 242,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 243,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    23
+   ],
+   "text": "MSG \"«Many thanks!»\""
+  },
+  {
+   "pc": 245,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 246,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    24
+   ],
+   "text": "MSG \"«Dear Friend, what a victory!»\""
+  },
+  {
+   "pc": 248,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 249,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    25
+   ],
+   "text": "MSG \"«I took the DARC and the Gravitik»\\«is in your inventory...»\""
+  },
+  {
+   "pc": 251,
+   "op": 23,
+   "mnemonic": "ITEM_TAKE",
+   "args": [
+    5
+   ],
+   "text": "ITEM_TAKE item5"
+  },
+  {
+   "pc": 253,
+   "op": 22,
+   "mnemonic": "ITEM_PUT",
+   "args": [
+    22
+   ],
+   "text": "ITEM_PUT item22"
+  },
+  {
+   "pc": 255,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 256,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    26
+   ],
+   "text": "MSG \"«Thanks again, and Good luck»\\«with your friend Dale!...»\""
+  },
+  {
+   "pc": 258,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    0
+   ],
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 260,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    21,
+    3
+   ],
+   "text": "SET_GVAR gvar21 = 3"
+  },
+  {
+   "pc": 263,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    4,
+    170
+   ],
+   "text": "AFTER 4 170"
+  },
+  {
+   "pc": 266,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 267,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    5,
+    5,
+    0
+   ],
+   "text": "EXTERN 5 5 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 274,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 275,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    -1,
+    2
+   ],
+   "text": "IF_VAR obj#1.var == 2"
+  },
+  {
+   "pc": 279,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    2
+   ],
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 281,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -1,
+    150
+   ],
+   "text": "CALL_VAR label(obj#1.var + 150)"
+  },
+  {
+   "pc": 285,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -1
+   ],
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 288,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 289,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -2,
+    160
+   ],
+   "text": "CALL_VAR label(obj#2.var + 160)"
+  },
+  {
+   "pc": 293,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -2
+   ],
+   "text": "INC_VAR obj#2"
+  },
+  {
+   "pc": 296,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 297,
+   "op": 69,
+   "mnemonic": "SET_GLOBAL_TIMERS",
+   "args": [
+    0
+   ],
+   "text": "SET_GLOBAL_TIMERS 0"
+  },
+  {
+   "pc": 299,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    -1,
+    4
+   ],
+   "text": "IF_VAR obj#1.var == 4"
+  },
+  {
+   "pc": 303,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    7
+   ],
+   "text": "SKIP 7"
+  },
+  {
+   "pc": 305,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    7
+   ],
+   "text": "ANIM_STOP 7"
+  },
+  {
+   "pc": 307,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    2
+   ],
+   "text": "ANIM_STOP 2"
+  },
+  {
+   "pc": 309,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    1,
+    1,
+    0
+   ],
+   "text": "ANIM_START 1 1 0"
+  },
+  {
+   "pc": 313,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    3,
+    2,
+    7
+   ],
+   "text": "ANIM_START 3 2 7"
+  },
+  {
+   "pc": 317,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    3
+   ],
+   "text": "MSG \"«Careful, I can see one!»\""
+  },
+  {
+   "pc": 319,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    1
+   ],
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 321,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 322,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    9,
+    6,
+    3
+   ],
+   "text": "ANIM_START 9 6 3"
+  },
+  {
+   "pc": 326,
+   "op": 52,
+   "mnemonic": "ANIM_SET",
+   "args": [
+    3,
+    2,
+    7
+   ],
+   "text": "ANIM_SET 3 2 7"
+  },
+  {
+   "pc": 330,
+   "op": 52,
+   "mnemonic": "ANIM_SET",
+   "args": [
+    7,
+    9,
+    1
+   ],
+   "text": "ANIM_SET 7 9 1"
+  },
+  {
+   "pc": 334,
+   "op": 55,
+   "mnemonic": "HOTSPOT",
+   "args": [
+    0,
+    0
+   ],
+   "text": "HOTSPOT 0 0"
+  },
+  {
+   "pc": 337,
+   "op": 55,
+   "mnemonic": "HOTSPOT",
+   "args": [
+    2,
+    1
+   ],
+   "text": "HOTSPOT 2 1"
+  },
+  {
+   "pc": 340,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    1
+   ],
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 342,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -1,
+    0
+   ],
+   "text": "SET_VAR obj#1 0"
+  },
+  {
+   "pc": 346,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  }
+ ],
+ "messages": {
+  "A": [
+   "Text Error",
+   "«You can't enter here!»\\«If a robot sees you...»",
+   "«Here the robots are»\\«in control...»",
+   "«Careful, I can see one!»",
+   "«They took over 3 months ago...»",
+   "«Since then, the robots force us»\\«to work like animals!»",
+   "«The Teknopopesse will see you!»\\«Activate the monitor!»",
+   "«I'm Karin Gestalt, Teknopopesse.»",
+   "«You want a Gravitik bomb»\\«to get back your friend?»",
+   "«I'd be delighted»\\«to give you one...»",
+   "«A Teckno gift for the Empire...»\\«But...»",
+   "«In return, you must help us»\\«to fix the robots!»",
+   "«It seems that Saar Soufi»\\«has got a DARC!»",
+   "«It's an anti-robot disruptor!»",
+   "«Bring us the DARC»\\«and I'll give you a Gravitik bomb...»",
+   "«You understand the terms»\\«of the bargain?» (Yes/No)",
+   "«As soon as you get the DARC,»\\«go to Tekno city!»",
+   "«Here's a fusion gun!...»\\«Good luck, may the science guide you...»",
+   "«You again!»\\«You haven't got the DARC..»",
+   "«The Teknopopesse won't like it...»",
+   "«Bring us a DARC to Tekno city»\\«and save us from the robots!»",
+   "«Don't stay there!»\\«They'll find you!»",
+   "«Wow, great! We've won!»",
+   "«Many thanks!»",
+   "«Dear Friend, what a victory!»",
+   "«I took the DARC and the Gravitik»\\«is in your inventory...»",
+   "«Thanks again, and Good luck»\\«with your friend Dale!...»"
+  ],
+  "B": [
+   "Text Error",
+   "«Vous n'avez pas le droit d'être ici!»\\«Si un robot vous repère...»",
+   "«Ici ce sont les robots»\\«qui commandent...»",
+   "«Attention, j'en vois un!»",
+   "«Ils ont pris le pouvoir, il y a 3 mois...»",
+   "«Depuis les robots nous font»\\«travailler comme des bêtes!»",
+   "«Ciel! La Technopapesse veut vous parler!»\\«Activez le moniteur!»",
+   "«Je suis Karin Gestalt, la Technopapesse...»",
+   "«Vous désirez une bombe Gravitik»\\«pour récupérer votre amie?»",
+   "«Je serais heureuse»\\«de vous en fournir une...»",
+   "«Un cadeau de la loge Techno à l'Empire...»\\«Mais...»",
+   "«En échange, il faudrait nous aider»\\«à remettre les robots au pas!»",
+   "«Il paraît que le Saar Soufi»\\«possède un D.A.R.C!»",
+   "«Il s'agit d'un disrupteur anti-robot!»",
+   "«Rapportez nous le D.A.R.C»\\«et je vous remets une bombe Gravitik...»",
+   "«Avez vous compris les termes»\\«du marché?» (Oui/Non)",
+   "«Dès que vous aurez le D.A.R.C,»\\«rendez-vous à la cité Techno!»",
+   "«Je vous donne un fusil à fusion!...»\\«Bonne chance, que la science soit avec vous...»",
+   "«Encore vous!»\\«Vous n'avez pas le D.A.R.C...»",
+   "«La Technopapesse sera très déçue...»",
+   "«Apportez nous un D.A.R.C à la cité Techno»\\«et délivrez-nous des robots!»",
+   "«Allons ne restez pas là!»\\«Ils vont vous repérer!»",
+   "«Bravo! Nous avons gagné!»",
+   "«Merci beaucoup!»",
+   "«Cher Ami, votre victoire fût éclatante!»",
+   "«J'ai pris le D.A.R.C et la bombe Gravitik»\\«est dans votre inventaire...»",
+   "«Encore merci et bonne chance»\\«pour votre amie Dale!...»"
+  ],
+  "C": [
+   "Text Error",
+   "«Non avete il diritto di stare qui»\\«Se un robot vi scova...»",
+   "«Qui sono i robots»\\«a comandare...»",
+   "«Attenzione ne vedo uno!»",
+   "«Hanno preso il potere tre mesi fa...»",
+   "«Da allora i robot ci fanno» \\«lavorare come bestie!»",
+   "«Cielo! La Tecknopapessa vuole parlarci!»\\«Attivate il monitor!»",
+   "«Sono Karin Gestalt, la Tecknopapessa...»",
+   "«Volete una bomba Gravitik»\\«per riavere la vostra amica?»",
+   "«Sarei contenta»\\«di fornirvene una...»",
+   "«Un regalo della loggia Teckno all'Impero...»\\«Ma...»",
+   "«In cambio dovrete aiutarci»\\«a rimettere i robot al loro posto!»",
+   "«Sembra che il Saar Soufi»\\«possieda un D.A.R.C!»",
+   "«Si tratta di un distruttore anti-robot!»",
+   "«Portateci il D.A.R.C»\\«e noi vi daremo una bomba  Gravitik...»",
+   "«Avete capito i termini»\\«dello scambio?» (Sì/No)",
+   "«Non appena avrete il D.A.R.C,»\\«Ci vediamo alla Teckno!»",
+   "«Vi do un fucile a fusione!...»\\«Buona fortuna, che la scienza sia con voi...»",
+   "«Ancora voi!»\\«Non avete il D.A.R.C...»",
+   "«La Tecknopapessa sarà molto delusa...»",
+   "«Portateci un D.A.R.C alla Teckno»\\«e liberateci dai robot!»",
+   "«Forza, non restate la!»\\«Vi troveranno!»",
+   "«Bravo! Abbiamo vinto!»",
+   "«Grazie mille!»",
+   "«Caro amico, la vostra vittoria fu totale!»",
+   "«Ho preso il D.A.R.C e la bomba Gravitik»\\«è nel vostro inventario...»",
+   "«Ancora grazie, e buona fortuna»\\«per la vostra amica Dale!...»"
+  ],
+  "D": [
+   "Text Error",
+   "«¡No tienes derecho a estar aquí!»\\«Si un robot te localiza...»",
+   "«Aquí son los robots»\\«quienes mandan...»",
+   "«¡Atención, veo uno!»",
+   "«Tomaron el poder, hace ya 3 meses...»",
+   "«Desde entonces los robots nos hacen»\\«¡trabajar como bestias!»",
+   "«¡Cielos La Technopapista quiere hablarnos!»\\«¡Activa el monitor!»",
+   "«Soy Karin Gestalt, la Technopapiisa...»",
+   "«Deseas una bomba Gravitik»\\«¿para recuperar a tu amiga?»",
+   "«Sería feliz»\\«proporcionándote una...»",
+   "«Un regalo de la logia del Imperio...»\\«Pero...»",
+   "«En cambio, deberás ayudarnos»\\«¡a poner los robots al paso!»",
+   "«¡Parece que el Saar Soufi»\\«posee un D.A.R.C!»",
+   "«¡Se trata de un disruptor anti-robot!»",
+   "«Danos el D.A.R.C»\\«y yo te doy una bomba Gravitik...»",
+   "«¿Has comprendido los términos»\\«del mercado?» (Si/No)",
+   "«¡Cuando tengas el D.A.R.C,»\\«vete a la ciudad Techno!»",
+   "«¡Te doy un fusil de fusión..!»\\«Buena suerte que la ciencia esté contigo...»",
+   "«¡Otra vez tú!»\\«No tienes el D.A.R.C...»",
+   "«La Technopapista estará muy decepcionada...»",
+   "«Traenos un D.A.R.C a la ciudad Techno»\\«¡y liberanos de los robots!»",
+   "«¡Vamos no te quedes ahí!»\\«¡Quieren localizarte!»",
+   "«¡Bravo! ¡Hemos ganado!»",
+   "«¡Muchas gracias!»",
+   "«Querido amigo, ¡tu victoria fue brillante!»",
+   "«He cogido el D.A.R.C y la bomba Gravitik»\\«está en tu inventario...»",
+   "«¡Gracias y buena suerte»\\«para tu amiga Dale!»"
+  ],
+  "E": [
+   "Text Error",
+   "«Sie haben kein Recht, hier rumzutrödeln!»\\«Wenn ein Roboter Sie aufstöbert...»",
+   "«Hier haben die Roboter das Kommando...»",
+   "«Vorsicht, da sehe ich einen!»",
+   "«Die haben seit 3 Monaten die Macht...»",
+   "«Seitdem lassen die uns wie Sklaven»\\«schuften - oder schlimmer...!»",
+   "«Himmel! Die Technopäpstin möchte...»\\«Sie sprechen! Monitor anschalten!»",
+   "«Ich bin Karin Gestalt, die Technopäpstin...»",
+   "«Sie möchten eine Gravitik-Bombe»\\«um Ihre Freundin wiederzubekommen?»",
+   "«Wird mir ein Vergnügen sein,»\\«Ihnen eine zur Verfügung zu stellen...»",
+   "«Ein Geschenk der Techno-Loge ans Imperium...»\\«Aber...»",
+   "«dafür müssen Sie uns helfen»\\«die Roboter unter Kontrolle zu bringen!»",
+   "«Es sieht so aus, als habe der Saa Sufi»\\«ein KYRO!»",
+   "«Das ist ein Roboter-Kybernetik-Störgerät!»",
+   "«Bring er uns den KYRO»\\«dann erhält er eine Gravitik-Bombe...»",
+   "«Hat er die Bedingungen verstanden?»\\«» (Ja/Nein)",
+   "«Wenn er das KYRO hat,»\\«komme er sofort nach Techno-City!»",
+   "«Ich geb Ihnen ein Fusionsgewehr!»\\«Viel Glück, die Wissenschaft helfe Ihnen...»",
+   "«Sie schon wieder!»\\«Haben Sie den KYRO noch nicht...»",
+   "«Die Technopäpstin wird entäuscht sein...»",
+   "«Bring uns einen KYRO nach Techno-City»\\«und erlös uns von den Robotern!»",
+   "«Nichts wie weg hier!»\\«Die spüren uns sonst auf!»",
+   "«Hurra! Bravo! Wir haben gewonnen!»",
+   "«Vielen herzlichen Dank!»",
+   "«Lieber Freund, das war ein brillanter Sieg!»",
+   "«Ich habe den KYRO genommen und die »\\«Gravitik-Bombe ist in Ihrem Inventar...»",
+   "«Nochmals vielen Dank und Viel Glück»\\«für Ihre Freundin Dale!...»"
+  ]
+ },
+ "_consumed": 1379,
+ "messages_trailing_bytes": {
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "D": 0,
+  "E": 0
+ },
+ "extern_calls": [
+  {
+   "pc": 193,
+   "sub": 5,
+   "a": 1,
+   "b": 0,
+   "meaning": "goto_level"
+  },
+  {
+   "pc": 267,
+   "sub": 5,
+   "a": 5,
+   "b": 0,
+   "meaning": "goto_level"
+  }
+ ]
+}

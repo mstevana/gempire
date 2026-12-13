@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_sprite.gd" id="1_lyb5v"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/fourbe_hover.res" id="2_doffh"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/fourbe_body.res" id="3_2cvhq"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/fourbe_head.res" id="4_7x1sg"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/fourbe_arml.res" id="5_oq3mk"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/fourbe_armr.res" id="6_njmd7"]
+
+[node name="FOURBE" type="Node3D" unique_id=1996052230]
+script = ExtResource("1_lyb5v")
+art_model = "FOURBE"
+idle_style = 1
+metadata/art_replacement = true
+metadata/morph_mode = "static"
+
+[node name="Detail" type="Node3D" parent="." unique_id=993452822]
+
+[node name="Hover" type="MeshInstance3D" parent="Detail" unique_id=1875279843]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
+mesh = ExtResource("2_doffh")
+
+[node name="Body" type="MeshInstance3D" parent="Detail" unique_id=992948137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0.05)
+mesh = ExtResource("3_2cvhq")
+
+[node name="Head" type="MeshInstance3D" parent="Detail" unique_id=1296590583]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+mesh = ExtResource("4_7x1sg")
+
+[node name="ArmL" type="MeshInstance3D" parent="Detail" unique_id=793587335]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0.76, 0.02)
+mesh = ExtResource("5_oq3mk")
+
+[node name="ArmR" type="MeshInstance3D" parent="Detail" unique_id=1106275194]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.76, 0.02)
+mesh = ExtResource("6_njmd7")

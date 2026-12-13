@@ -1,0 +1,44 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/distribu_hull.res" id="1_sx7jf"]
+[ext_resource type="Script" path="res://scripts/art/prop_dispenser.gd" id="2_grsfr"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/distribu.res" id="3_addrs"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/distribu_o2.res" id="4_ag5g4"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/distribu_charge.res" id="5_owca3"]
+
+[node name="DISTRIBU" type="MeshInstance3D" unique_id=1085687101]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_sx7jf")
+script = ExtResource("2_grsfr")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1464156346]
+visibility_range_end = 150.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_addrs")
+
+[node name="Oxygen" type="MeshInstance3D" parent="Detail" unique_id=190723656]
+cast_shadow = 0
+visibility_range_end = 70.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_ag5g4")
+
+[node name="Charge" type="MeshInstance3D" parent="Detail" unique_id=353301222]
+cast_shadow = 0
+visibility_range_end = 70.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_owca3")
+
+[node name="StatusLight" type="OmniLight3D" parent="Detail" unique_id=1331833004]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -0.85)
+light_color = Color(0.35, 0.7, 1, 1)
+light_energy = 0.45
+distance_fade_enabled = true
+distance_fade_begin = 24.0
+distance_fade_length = 8.0
+omni_range = 1.6

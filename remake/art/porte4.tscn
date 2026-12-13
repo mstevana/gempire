@@ -1,0 +1,65 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/porte4_hull.res" id="1_x7npv"]
+[ext_resource type="Script" path="res://scripts/art/morph_art.gd" id="2_pc550"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/porte4.res" id="3_t5i24"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/porte3_bottom.res" id="4_rg23y"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/porte3_top.res" id="5_e1xhj"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/porte3_right.res" id="6_5rdnj"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/porte3_left.res" id="7_sylgc"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/porte4_fine.res" id="8_w2s3q"]
+
+[node name="PORTE4" type="MeshInstance3D" unique_id=1094385273]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_x7npv")
+script = ExtResource("2_pc550")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/morph_pair = ["PORTE3", "PORTE4"]
+metadata/morph_rest = 1.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=574260374]
+visibility_range_end = 250.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_t5i24")
+
+[node name="Bottom" type="MeshInstance3D" parent="Detail" unique_id=88362653]
+mesh = ExtResource("4_rg23y")
+metadata/morph = {
+"ease": 0.8,
+"pivot": Vector3(0, 0, -0.2),
+"scale": Vector3(1, 0.03, 1)
+}
+
+[node name="Top" type="MeshInstance3D" parent="Detail" unique_id=2133395237]
+mesh = ExtResource("5_e1xhj")
+metadata/morph = {
+"ease": 0.8,
+"pivot": Vector3(0, 1.875, -0.2),
+"scale": Vector3(1, 0.03, 1)
+}
+
+[node name="Right" type="MeshInstance3D" parent="Detail" unique_id=927542041]
+mesh = ExtResource("6_5rdnj")
+metadata/morph = {
+"ease": 0.8,
+"pivot": Vector3(0.9375, 0, -0.155),
+"scale": Vector3(0.03, 1, 1)
+}
+
+[node name="Left" type="MeshInstance3D" parent="Detail" unique_id=1543047825]
+mesh = ExtResource("7_sylgc")
+metadata/morph = {
+"ease": 0.8,
+"pivot": Vector3(-0.9375, 0, -0.155),
+"scale": Vector3(0.03, 1, 1)
+}
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1351308131]
+cast_shadow = 0
+visibility_range_end = 50.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("8_w2s3q")

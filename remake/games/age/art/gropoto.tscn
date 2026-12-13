@@ -1,0 +1,19 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_sprite.gd" id="1_i5jve"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/gropoto.res" id="2_4g62c"]
+
+[node name="GROPOTO" type="Node3D" unique_id=2140746549]
+script = ExtResource("1_i5jve")
+art_model = "GROPOTO"
+metadata/sprite = true
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "GROPOTO"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=428421469]
+visibility_range_end = 200.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_4g62c")

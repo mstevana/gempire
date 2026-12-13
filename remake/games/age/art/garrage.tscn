@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/garrage_hull.res" id="1_jo3rm"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_art.gd" id="2_vjor5"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/garrage.res" id="3_55wjc"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/garrage_fine.res" id="4_dl371"]
+
+[node name="GARRAGE" type="MeshInstance3D" unique_id=1500141626]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_jo3rm")
+script = ExtResource("2_vjor5")
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "GARRAGE"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=40926419]
+visibility_range_end = 600.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_55wjc")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=789981349]
+cast_shadow = 0
+visibility_range_end = 70.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_dl371")

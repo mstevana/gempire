@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_sprite.gd" id="1_6vy1h"]
+
+[node name="NBC3" type="Node3D" unique_id=269293291]
+script = ExtResource("1_6vy1h")
+art_model = "NBC3"
+metadata/sprite = true
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "NBC3"
+metadata/morph_mode = "blockout"
+metadata/hidden_marker = true
+
+[node name="Detail" type="Node3D" parent="." unique_id=1574704676]

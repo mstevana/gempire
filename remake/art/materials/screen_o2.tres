@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/prop_screen.gdshader" id="1_lt01s"]
+[ext_resource type="Texture2D" path="res://textures/noise_rgba.res" id="2_ecg87"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_lt01s")
+shader_parameter/noise_tex = ExtResource("2_ecg87")
+shader_parameter/screen_color = Color(0.3, 0.75, 1, 1)
+shader_parameter/energy = null
+shader_parameter/layout_seed = 2.0
+shader_parameter/layout = 1
+shader_parameter/dust_col = null
+shader_parameter/dust_amount = null

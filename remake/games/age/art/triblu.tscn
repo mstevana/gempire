@@ -1,0 +1,39 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/triblu_hull.res" id="1_mgas2"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_587y1"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/triblu.res" id="3_4dub5"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/triblu_fine.res" id="4_k6r3o"]
+
+[node name="TRIBLU" type="MeshInstance3D" unique_id=1874250361]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_mgas2")
+script = ExtResource("2_587y1")
+metadata/art_replacement = true
+metadata/model = "TRIBLU"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1639426190]
+cast_shadow = 0
+visibility_range_end = 80.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_4dub5")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=63970084]
+cast_shadow = 0
+visibility_range_end = 30.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_k6r3o")
+
+[node name="Light" type="OmniLight3D" parent="." unique_id=673113981]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, -0.188)
+light_color = Color(0.3, 0.5, 1, 1)
+light_energy = 0.25
+distance_fade_enabled = true
+distance_fade_begin = 30.0
+omni_range = 1.6
+metadata/remake_only = true

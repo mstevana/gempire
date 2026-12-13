@@ -1,0 +1,35 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/plater_hull.res" id="1_e54lj"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/plater.res" id="2_wv44r"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/plater_fine.res" id="3_771rw"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/plater_ground.res" id="4_rwsoi"]
+[ext_resource type="Script" path="res://scripts/art/ground_tint.gd" id="5_u6q82"]
+
+[node name="PLATER" type="MeshInstance3D" unique_id=603962120]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_e54lj")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=306682994]
+visibility_range_end = 200.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_wv44r")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=260394133]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_771rw")
+
+[node name="Ground" type="MeshInstance3D" parent="Detail" unique_id=1136675976]
+cast_shadow = 0
+visibility_range_end = 180.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_rwsoi")
+script = ExtResource("5_u6q82")

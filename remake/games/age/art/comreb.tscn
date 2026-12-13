@@ -1,0 +1,121 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_sprite.gd" id="1_8wfdu"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/comreb_body.res" id="2_hx7uy"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/comreb_seg0on.res" id="3_q04a1"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/comreb_seg0off.res" id="4_cu5sw"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/comreb_seg1on.res" id="5_6h3nb"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/comreb_seg1off.res" id="6_se4br"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/comreb_seg2on.res" id="7_acyk1"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/comreb_seg2off.res" id="8_dlnvr"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/comreb_seg3on.res" id="9_rkum7"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/comreb_seg3off.res" id="10_8dyhb"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/comreb_seg4on.res" id="11_hk82q"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/comreb_seg4off.res" id="12_15j71"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/comreb_seg5on.res" id="13_qtmbq"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/comreb_seg5off.res" id="14_gf5gr"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/comreb_seg6on.res" id="15_j17vq"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/comreb_seg6off.res" id="16_uwfs6"]
+
+[node name="COMREB" type="Node3D" unique_id=532402405]
+script = ExtResource("1_8wfdu")
+art_model = "COMREB"
+rig = "digit"
+metadata/art_replacement = true
+metadata/morph_mode = "static"
+
+[node name="Detail" type="Node3D" parent="." unique_id=395295044]
+
+[node name="Body" type="MeshInstance3D" parent="Detail" unique_id=1101812807]
+mesh = ExtResource("2_hx7uy")
+
+[node name="Seg0on" type="MeshInstance3D" parent="Detail" unique_id=12026459]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, -0.02)
+cast_shadow = 0
+mesh = ExtResource("3_q04a1")
+metadata/seg = 0
+metadata/lit = true
+
+[node name="Seg0off" type="MeshInstance3D" parent="Detail" unique_id=2137810052]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, -0.02)
+cast_shadow = 0
+mesh = ExtResource("4_cu5sw")
+metadata/seg = 0
+
+[node name="Seg1on" type="MeshInstance3D" parent="Detail" unique_id=1563856956]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.21, 0.585, -0.02)
+cast_shadow = 0
+mesh = ExtResource("5_6h3nb")
+metadata/seg = 1
+metadata/lit = true
+
+[node name="Seg1off" type="MeshInstance3D" parent="Detail" unique_id=682370587]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.21, 0.585, -0.02)
+cast_shadow = 0
+mesh = ExtResource("6_se4br")
+metadata/seg = 1
+
+[node name="Seg2on" type="MeshInstance3D" parent="Detail" unique_id=1719865001]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.21, 0.255, -0.02)
+cast_shadow = 0
+mesh = ExtResource("7_acyk1")
+metadata/seg = 2
+metadata/lit = true
+
+[node name="Seg2off" type="MeshInstance3D" parent="Detail" unique_id=1752844600]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.21, 0.255, -0.02)
+cast_shadow = 0
+mesh = ExtResource("8_dlnvr")
+metadata/seg = 2
+
+[node name="Seg3on" type="MeshInstance3D" parent="Detail" unique_id=266106299]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09, -0.02)
+cast_shadow = 0
+mesh = ExtResource("9_rkum7")
+metadata/seg = 3
+metadata/lit = true
+
+[node name="Seg3off" type="MeshInstance3D" parent="Detail" unique_id=1947002619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09, -0.02)
+cast_shadow = 0
+mesh = ExtResource("10_8dyhb")
+metadata/seg = 3
+
+[node name="Seg4on" type="MeshInstance3D" parent="Detail" unique_id=1122231149]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21, 0.255, -0.02)
+cast_shadow = 0
+mesh = ExtResource("11_hk82q")
+metadata/seg = 4
+metadata/lit = true
+
+[node name="Seg4off" type="MeshInstance3D" parent="Detail" unique_id=384323628]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21, 0.255, -0.02)
+cast_shadow = 0
+mesh = ExtResource("12_15j71")
+metadata/seg = 4
+
+[node name="Seg5on" type="MeshInstance3D" parent="Detail" unique_id=136204034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21, 0.585, -0.02)
+cast_shadow = 0
+mesh = ExtResource("13_qtmbq")
+metadata/seg = 5
+metadata/lit = true
+
+[node name="Seg5off" type="MeshInstance3D" parent="Detail" unique_id=1821437377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21, 0.585, -0.02)
+cast_shadow = 0
+mesh = ExtResource("14_gf5gr")
+metadata/seg = 5
+
+[node name="Seg6on" type="MeshInstance3D" parent="Detail" unique_id=1578145523]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42, -0.02)
+cast_shadow = 0
+mesh = ExtResource("15_j17vq")
+metadata/seg = 6
+metadata/lit = true
+
+[node name="Seg6off" type="MeshInstance3D" parent="Detail" unique_id=975136517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42, -0.02)
+cast_shadow = 0
+mesh = ExtResource("16_uwfs6")
+metadata/seg = 6

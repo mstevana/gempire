@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/fleche_hull.res" id="1_3ikta"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/fleche.res" id="2_hkfn4"]
+
+[node name="FLECHE" type="MeshInstance3D" unique_id=1447297195]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_3ikta")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=833813274]
+cast_shadow = 0
+visibility_range_end = 150.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_hkfn4")

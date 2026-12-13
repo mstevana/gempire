@@ -1,0 +1,117 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/grille01_hull.res" id="1_xepvs"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_art.gd" id="2_1u5eg"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/grille01.res" id="3_2t5uq"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/grille01_fine.res" id="4_uh32v"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/grille01_ledopenf.res" id="5_k3b61"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/grille01_ledopenb.res" id="6_pt3uo"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/grille01_rail62.res" id="7_s28cw"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/grille01_rail156.res" id="8_cs3wq"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/grille01_bar6.res" id="9_ywl0i"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/grille01_bar69.res" id="10_12ysk"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/grille01_bar131.res" id="11_jjuga"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/grille01_bar194.res" id="12_gtk52"]
+
+[node name="GRILLE01" type="MeshInstance3D" unique_id=1252444803]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_xepvs")
+script = ExtResource("2_1u5eg")
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "GRILLE01"
+metadata/morph_mode = "static"
+metadata/morph_pair = ["GRILLE01", "GRILLE02"]
+metadata/morph_rest = 0.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=206751549]
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_2t5uq")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=2038437345]
+cast_shadow = 0
+visibility_range_end = 40.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_uh32v")
+
+[node name="LedOpenF" type="MeshInstance3D" parent="Detail" unique_id=2135788187]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 1.04, -0.151)
+cast_shadow = 0
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_k3b61")
+metadata/role = "morph_glow"
+
+[node name="LedOpenB" type="MeshInstance3D" parent="Detail" unique_id=14555254]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 1.04, 0.151)
+cast_shadow = 0
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_pt3uo")
+metadata/role = "morph_glow"
+
+[node name="Rail62" type="MeshInstance3D" parent="Detail" unique_id=2085979563]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0)
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("7_s28cw")
+metadata/morph = {
+"move": Vector3(0, 1.46, 0)
+}
+
+[node name="Rail156" type="MeshInstance3D" parent="Detail" unique_id=450538619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.56, 0)
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("8_cs3wq")
+metadata/morph = {
+"move": Vector3(0, 0.59, 0)
+}
+
+[node name="Bar6" type="MeshInstance3D" parent="Detail" unique_id=1970321891]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.94, 0, 0)
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("9_ywl0i")
+metadata/morph = {
+"move": Vector3(-0.56, 0, 0)
+}
+
+[node name="Bar69" type="MeshInstance3D" parent="Detail" unique_id=544940172]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.31, 0, 0)
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("10_12ysk")
+metadata/morph = {
+"move": Vector3(-1.19, 0, 0)
+}
+
+[node name="Bar131" type="MeshInstance3D" parent="Detail" unique_id=2003842304]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.31, 0, 0)
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("11_jjuga")
+metadata/morph = {
+"move": Vector3(1.19, 0, 0)
+}
+
+[node name="Bar194" type="MeshInstance3D" parent="Detail" unique_id=2043135983]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.94, 0, 0)
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("12_gtk52")
+metadata/morph = {
+"move": Vector3(0.56, 0, 0)
+}

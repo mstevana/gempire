@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/fusionp_hull.res" id="1_wtxv0"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/fusionp.res" id="2_rorpu"]
+
+[node name="FUSIONP" type="MeshInstance3D" unique_id=1747252284]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_wtxv0")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1104918294]
+cast_shadow = 0
+visibility_range_end = 90.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_rorpu")

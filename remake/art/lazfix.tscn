@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/lazfix_hull.res" id="1_vsq06"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/lazfix.res" id="2_q5dbg"]
+
+[node name="LAZFIX" type="MeshInstance3D" unique_id=1045517708]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_vsq06")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1930884610]
+visibility_range_end = 150.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_q5dbg")

@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/project_hull.res" id="1_dphj5"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_g3hyu"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/project.res" id="3_dy74r"]
+
+[node name="PROJECT" type="MeshInstance3D" unique_id=204915645]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_dphj5")
+script = ExtResource("2_g3hyu")
+metadata/art_replacement = true
+metadata/model = "PROJECT"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1855621396]
+cast_shadow = 0
+visibility_range_end = 120.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_dy74r")

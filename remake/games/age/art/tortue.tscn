@@ -1,0 +1,91 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g1_being.gd" id="1_kufba"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tortue_body.res" id="2_o8jg0"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tortue_head.res" id="3_1jfq1"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tortue_jaw.res" id="4_avlhy"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tortue_tent0.res" id="5_17a46"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tortue_tent1.res" id="6_jxht4"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tortue_tent2.res" id="7_fxlim"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tortue_tent3.res" id="8_lhq83"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tortue_tent4.res" id="9_ox2ev"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tortue_tent5.res" id="10_nhs7j"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tortue_fine.res" id="11_m6pjg"]
+
+[node name="TORTUE" type="Node3D" unique_id=573568597]
+script = ExtResource("1_kufba")
+art_model = "TORTUE"
+metadata/art_replacement = true
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="Node3D" parent="." unique_id=579517048]
+
+[node name="Body" type="MeshInstance3D" parent="Detail" unique_id=553492293]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0.05)
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_o8jg0")
+
+[node name="Head" type="MeshInstance3D" parent="Detail" unique_id=1860810904]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, -0.6)
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_1jfq1")
+
+[node name="Jaw" type="MeshInstance3D" parent="Detail/Head" unique_id=910527218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25, -0.01999998)
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_avlhy")
+
+[node name="Tent0" type="MeshInstance3D" parent="Detail" unique_id=1594033997]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0.45, -0.25)
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_17a46")
+
+[node name="Tent1" type="MeshInstance3D" parent="Detail" unique_id=1389818211]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.32, 0.45, 0)
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_jxht4")
+
+[node name="Tent2" type="MeshInstance3D" parent="Detail" unique_id=752115691]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.44, 0.45, 0.25)
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("7_fxlim")
+
+[node name="Tent3" type="MeshInstance3D" parent="Detail" unique_id=355780005]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0.45, -0.25)
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("8_lhq83")
+
+[node name="Tent4" type="MeshInstance3D" parent="Detail" unique_id=2014318069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32, 0.45, 0)
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("9_ox2ev")
+
+[node name="Tent5" type="MeshInstance3D" parent="Detail" unique_id=605328031]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.44, 0.45, 0.25)
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("10_nhs7j")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=193887379]
+cast_shadow = 0
+visibility_range_end = 40.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("11_m6pjg")

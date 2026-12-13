@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/laserlou_hull.res" id="1_rwf3d"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/laserlou.res" id="2_v3spv"]
+
+[node name="LASERLOU" type="MeshInstance3D" unique_id=1460880525]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_rwf3d")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1723618992]
+visibility_range_end = 70.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_v3spv")

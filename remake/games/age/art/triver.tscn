@@ -1,0 +1,39 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/triver_hull.res" id="1_0dyk0"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_84fp6"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/triver.res" id="3_03yhd"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/triver_fine.res" id="4_6kqje"]
+
+[node name="TRIVER" type="MeshInstance3D" unique_id=685068546]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_0dyk0")
+script = ExtResource("2_84fp6")
+metadata/art_replacement = true
+metadata/model = "TRIVER"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=2082009249]
+cast_shadow = 0
+visibility_range_end = 80.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_03yhd")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1172473025]
+cast_shadow = 0
+visibility_range_end = 30.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_6kqje")
+
+[node name="Light" type="OmniLight3D" parent="." unique_id=1827391599]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, -0.188)
+light_color = Color(0.3, 1, 0.4, 1)
+light_energy = 0.25
+distance_fade_enabled = true
+distance_fade_begin = 30.0
+omni_range = 1.6
+metadata/remake_only = true

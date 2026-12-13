@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/porcel01_hull.res" id="1_sxxeo"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_eix8j"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/porcel01.res" id="3_uoiwr"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/porcel01_fine.res" id="4_3kylt"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/porcel01_gate.res" id="5_a7jg0"]
+
+[node name="PORCEL01" type="MeshInstance3D" unique_id=1800358064]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_sxxeo")
+script = ExtResource("2_eix8j")
+metadata/art_replacement = true
+metadata/model = "PORCEL01"
+metadata/morph_mode = "art"
+metadata/art_group = "age_g4"
+metadata/morph_pair = ["PORCEL01", "PORCEL02"]
+metadata/morph_rest = 0.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=987344259]
+visibility_range_end = 120.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_uoiwr")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=802667432]
+cast_shadow = 0
+visibility_range_end = 40.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_3kylt")
+
+[node name="Gate" type="MeshInstance3D" parent="Detail" unique_id=2097463377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+visibility_range_end = 220.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_a7jg0")
+metadata/morph = {
+"ease": -1.4,
+"scale": Vector3(1, 0.04, 1)
+}

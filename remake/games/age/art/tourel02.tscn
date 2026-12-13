@@ -1,0 +1,54 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tourel02_hull.res" id="1_x38lr"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_7n1xy"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tourel02.res" id="3_lp8tb"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tourel02_head.res" id="4_uvmou"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tourel02_muzzle.res" id="5_l32em"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tourel02_fine.res" id="6_bk4q5"]
+
+[node name="TOUREL02" type="MeshInstance3D" unique_id=1655437283]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_x38lr")
+script = ExtResource("2_7n1xy")
+metadata/art_replacement = true
+metadata/model = "TOUREL02"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+metadata/being = true
+metadata/anim_scale = 0.6
+metadata/death_axis = Vector3(1, 0, 0)
+metadata/death_angle = 0.5
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=436991661]
+visibility_range_end = 120.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_lp8tb")
+
+[node name="Rig" type="Node3D" parent="Detail" unique_id=92280625]
+
+[node name="Head" type="MeshInstance3D" parent="Detail/Rig" unique_id=1962964604]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.19, 0)
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_uvmou")
+metadata/role = "gun"
+metadata/phase = 0.0
+
+[node name="Muzzle" type="MeshInstance3D" parent="Detail/Rig/Head" unique_id=1586707029]
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_l32em")
+metadata/role = "glow"
+metadata/phase = 0.0
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1439407633]
+cast_shadow = 0
+visibility_range_end = 40.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_bk4q5")

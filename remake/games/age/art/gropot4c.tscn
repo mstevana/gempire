@@ -1,0 +1,19 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_sprite.gd" id="1_0rw18"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/gropot4c.res" id="2_8p37w"]
+
+[node name="GROPOT4C" type="Node3D" unique_id=735454584]
+script = ExtResource("1_0rw18")
+art_model = "GROPOT4C"
+metadata/sprite = true
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "GROPOT4C"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=2074932112]
+visibility_range_end = 220.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_8p37w")

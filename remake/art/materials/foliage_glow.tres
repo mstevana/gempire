@@ -1,0 +1,20 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/foliage.gdshader" id="1_vicls"]
+[ext_resource type="Texture2D" path="res://textures/noise_rgba.res" id="2_ghexq"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_vicls")
+shader_parameter/sway = null
+shader_parameter/sway_speed = null
+shader_parameter/noise_tex = ExtResource("2_ghexq")
+shader_parameter/base_tint = null
+shader_parameter/tip_color = null
+shader_parameter/tip_amount = null
+shader_parameter/vein_color = null
+shader_parameter/vein_amount = null
+shader_parameter/roughness_base = null
+shader_parameter/backlight_amount = null
+shader_parameter/glow = 1.5
+shader_parameter/glow_color = null

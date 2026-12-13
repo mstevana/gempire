@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/platint_hull.res" id="1_xrj0f"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_pcklr"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/platint.res" id="3_13vdu"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/platint_fine.res" id="4_4wlci"]
+
+[node name="PLATINT" type="MeshInstance3D" unique_id=1012047780]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_xrj0f")
+script = ExtResource("2_pcklr")
+metadata/art_replacement = true
+metadata/model = "PLATINT"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=966592458]
+visibility_range_end = 120.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_13vdu")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1186664874]
+cast_shadow = 0
+visibility_range_end = 40.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_4wlci")

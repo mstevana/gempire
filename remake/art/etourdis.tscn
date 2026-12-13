@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/etourdis_hull.res" id="1_kfg8n"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/etourdis.res" id="2_elr7a"]
+
+[node name="ETOURDIS" type="MeshInstance3D" unique_id=415517631]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_kfg8n")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1099720251]
+visibility_range_end = 70.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_elr7a")

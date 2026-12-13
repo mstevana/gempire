@@ -1,0 +1,55 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/gener02_hull.res" id="1_hw3xn"]
+[ext_resource type="Script" path="res://scripts/art/morph_art.gd" id="2_1ee0t"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/gener02.res" id="3_kur14"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/gener_mast.res" id="4_o01k3"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/gener_emitters.res" id="5_xmli7"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/gener_hum.res" id="6_oodd5"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/gener02_fine.res" id="7_2udvf"]
+
+[node name="GENER02" type="MeshInstance3D" unique_id=894552875]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_hw3xn")
+script = ExtResource("2_1ee0t")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/morph_pair = ["GENER01", "GENER02"]
+metadata/morph_rest = 1.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=781142090]
+visibility_range_end = 200.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_kur14")
+
+[node name="Mast" type="MeshInstance3D" parent="Detail" unique_id=1632167583]
+mesh = ExtResource("4_o01k3")
+metadata/morph = {
+"ease": 0.7,
+"move": Vector3(0, -0.375, 0)
+}
+
+[node name="Emitters" type="MeshInstance3D" parent="Detail/Mast" unique_id=155587532]
+cast_shadow = 0
+mesh = ExtResource("5_xmli7")
+metadata/morph = {
+"show": Vector2(0, 0.5)
+}
+metadata/glow = true
+
+[node name="Hum" type="MeshInstance3D" parent="Detail" unique_id=940413851]
+cast_shadow = 0
+mesh = ExtResource("6_oodd5")
+metadata/morph = {
+"show": Vector2(0, 0.5)
+}
+metadata/glow = true
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=774232713]
+cast_shadow = 0
+visibility_range_end = 45.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("7_2udvf")

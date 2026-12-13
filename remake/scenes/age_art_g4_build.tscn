@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_build.gd" id="1"]
+
+[node name="AgeArtG4Build" type="Node"]
+script = ExtResource("1")

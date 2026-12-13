@@ -1,0 +1,110 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/verdur_hull.res" id="1_lic1c"]
+[ext_resource type="Script" path="res://scripts/art/morph_art.gd" id="2_1dajt"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/verdur.res" id="3_6w08n"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/verdur_leaf0.res" id="4_4v08t"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/verdur_side0.res" id="5_mwkjj"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/verdur_leaf1.res" id="6_xx0x4"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/verdur_side1.res" id="7_shctr"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/verdur_leaf2.res" id="8_yt2t4"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/verdur_side2.res" id="9_n2teg"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/verdur_leaf3.res" id="10_ukkgs"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/verdur_side3.res" id="11_dmpem"]
+
+[node name="VERDUR" type="MeshInstance3D" unique_id=787525147]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_lic1c")
+script = ExtResource("2_1dajt")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/morph_pair = ["VERDUR", "VERDUR1"]
+metadata/morph_rest = 0.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=916312101]
+cast_shadow = 0
+visibility_range_end = 110.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_6w08n")
+
+[node name="Leaf0" type="MeshInstance3D" parent="Detail" unique_id=63775252]
+cast_shadow = 0
+mesh = ExtResource("4_4v08t")
+metadata/morph = {
+"angle": 1.25,
+"axis": Vector3(0.70710677, 0, 0.70710677),
+"ease": 1.2,
+"pivot": Vector3(0, 0.03, 0)
+}
+
+[node name="Side0" type="MeshInstance3D" parent="Detail" unique_id=441359487]
+cast_shadow = 0
+mesh = ExtResource("5_mwkjj")
+metadata/morph = {
+"angle": 1.1,
+"axis": Vector3(0.90670216, 0, 0.4217714),
+"ease": 1.2,
+"pivot": Vector3(0, 0.02, 0)
+}
+
+[node name="Leaf1" type="MeshInstance3D" parent="Detail" unique_id=1377741817]
+cast_shadow = 0
+mesh = ExtResource("6_xx0x4")
+metadata/morph = {
+"angle": 1.25,
+"axis": Vector3(-0.79923207, 0, 0.6010225),
+"ease": 1.2,
+"pivot": Vector3(0, 0.03, 0)
+}
+
+[node name="Side1" type="MeshInstance3D" parent="Detail" unique_id=2143101947]
+cast_shadow = 0
+mesh = ExtResource("7_shctr")
+metadata/morph = {
+"angle": 1.1,
+"axis": Vector3(-0.5446875, 0, 0.838639),
+"ease": 1.2,
+"pivot": Vector3(0, 0.02, 0)
+}
+
+[node name="Leaf2" type="MeshInstance3D" parent="Detail" unique_id=334458316]
+cast_shadow = 0
+mesh = ExtResource("8_yt2t4")
+metadata/morph = {
+"angle": 1.25,
+"axis": Vector3(0.4472136, 0, -0.8944272),
+"ease": 1.2,
+"pivot": Vector3(0, 0.03, 0)
+}
+
+[node name="Side2" type="MeshInstance3D" parent="Detail" unique_id=377638188]
+cast_shadow = 0
+mesh = ExtResource("9_n2teg")
+metadata/morph = {
+"angle": 1.1,
+"axis": Vector3(0.11340314, 0, -0.99354905),
+"ease": 1.2,
+"pivot": Vector3(0, 0.02, 0)
+}
+
+[node name="Leaf3" type="MeshInstance3D" parent="Detail" unique_id=323632156]
+cast_shadow = 0
+mesh = ExtResource("10_ukkgs")
+metadata/morph = {
+"angle": 1.25,
+"axis": Vector3(-0.70710677, 0, -0.70710677),
+"ease": 1.2,
+"pivot": Vector3(0, 0.03, 0)
+}
+
+[node name="Side3" type="MeshInstance3D" parent="Detail" unique_id=352477869]
+cast_shadow = 0
+mesh = ExtResource("11_dmpem")
+metadata/morph = {
+"angle": 1.1,
+"axis": Vector3(-0.90670216, 0, -0.4217714),
+"ease": 1.2,
+"pivot": Vector3(0, 0.02, 0)
+}

@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cel01_hull.res" id="1_jyrx0"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g1_art.gd" id="2_r7biw"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cel01.res" id="3_xwbkc"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cel01_fine.res" id="4_1v3sq"]
+
+[node name="CEL01" type="MeshInstance3D" unique_id=82650536]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_jyrx0")
+script = ExtResource("2_r7biw")
+metadata/art_replacement = true
+metadata/age_art = "g1"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=757783624]
+visibility_range_end = 120.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_xwbkc")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1001968803]
+cast_shadow = 0
+visibility_range_end = 30.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_1v3sq")

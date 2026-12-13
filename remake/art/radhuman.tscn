@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/radhuman_hull.res" id="1_vhoum"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/radhuman.res" id="2_t8vf2"]
+
+[node name="RADHUMAN" type="MeshInstance3D" unique_id=1134638970]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_vhoum")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=589512649]
+visibility_range_end = 100.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_t8vf2")

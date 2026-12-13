@@ -1,0 +1,53 @@
+[gd_scene format=4]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/maisnew_hull.res" id="1_hhdfp"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/maisnew.res" id="2_lqn3e"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/maisnew_fine.res" id="3_c8wqh"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/maisnew_ground.res" id="4_rqpt2"]
+[ext_resource type="Script" path="res://scripts/art/ground_tint.gd" id="5_rk8xo"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/maisnew_scatter.res" id="6_wv7kh"]
+
+[node name="MAISNEW" type="MeshInstance3D" unique_id=470066828]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_hhdfp")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=550092241]
+visibility_range_end = 400.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_lqn3e")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=646607444]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_c8wqh")
+
+[node name="Ground" type="MeshInstance3D" parent="Detail" unique_id=960289107]
+cast_shadow = 0
+visibility_range_end = 180.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_rqpt2")
+script = ExtResource("5_rk8xo")
+
+[node name="Scatter" type="MeshInstance3D" parent="Detail" unique_id=1536822611]
+cast_shadow = 0
+visibility_range_end = 150.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_wv7kh")
+metadata/scatter_pieces = PackedVector4Array(0.27220607, 0, 4.4919004, 0.2, 4.144197, 0, 0.6485156, 0.2, -4.595904, 0, -0.59677947, 0.2, -3.8893187, 0, 2.6746054, 0.2, 4.1149607, 0, -3.233526, 0.2, -4.325049, 0, -1.4520192, 0.2, 4.821399, 0, -0.7424937, 0.2, -4.97698, 0, 0.07485484, 0.2, -2.0270298, 0, -4.714186, 0.2, -1.7072889, 0, -3.3529475, 0.2, 4.0993347, 0, -2.2309635, 0.2, 3.9099429, 0, -0.39463145, 0.2)
+
+[node name="RoomLight" type="OmniLight3D" parent="." unique_id=1703196523]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.7375, 0.2)
+light_color = Color(1, 0.86, 0.66, 1)
+light_energy = 0.7
+distance_fade_enabled = true
+distance_fade_begin = 30.0
+omni_range = 5.5
+omni_attenuation = 1.3

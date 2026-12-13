@@ -1,0 +1,36 @@
+[gd_scene format=4]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/murm2_hull.res" id="1_3wuw5"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/murm2.res" id="2_0jsht"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/murm2_ground.res" id="3_mn7b5"]
+[ext_resource type="Script" path="res://scripts/art/ground_tint.gd" id="4_jon2v"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/murm2_scatter.res" id="5_01voj"]
+
+[node name="MURM2" type="MeshInstance3D" unique_id=2082083892]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_3wuw5")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1376330090]
+visibility_range_end = 160.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_0jsht")
+
+[node name="Ground" type="MeshInstance3D" parent="Detail" unique_id=899317466]
+cast_shadow = 0
+visibility_range_end = 180.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_mn7b5")
+script = ExtResource("4_jon2v")
+
+[node name="Scatter" type="MeshInstance3D" parent="Detail" unique_id=1305163307]
+cast_shadow = 0
+visibility_range_end = 150.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_01voj")
+metadata/scatter_pieces = PackedVector4Array(-0.49434528, 0.03371596, -0.92952883, 0.13486384, -0.883198, 0.014075075, 1.0925409, 0.0563003, 0.10645636, 0.0218286, -0.45243418, 0.0873144, -0.42938837, 0.03235636, -0.14419429, 0.12942544, -0.13628928, 0.012918976, 1.3316827, 0.051675905, -0.9262316, 0.03246061, -0.46494874, 0.12984245)

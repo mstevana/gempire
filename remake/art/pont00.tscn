@@ -1,0 +1,58 @@
+[gd_scene format=4]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/pont00_hull.res" id="1_0wfx1"]
+[ext_resource type="Script" path="res://scripts/art/morph_art.gd" id="2_vdvrc"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/pont00.res" id="3_c10sp"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/pont_deck.res" id="4_xkerc"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/pont00_fine.res" id="5_cjkio"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/pont00_ground.res" id="6_dgkjs"]
+[ext_resource type="Script" path="res://scripts/art/ground_tint.gd" id="7_vry78"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/pont00_scatter.res" id="8_ynjui"]
+
+[node name="PONT00" type="MeshInstance3D" unique_id=1410630239]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_0wfx1")
+script = ExtResource("2_vdvrc")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/morph_pair = ["PONT00", "PONT01"]
+metadata/morph_rest = 0.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1166742811]
+visibility_range_end = 350.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_c10sp")
+
+[node name="Deck" type="MeshInstance3D" parent="Detail" unique_id=1329127865]
+mesh = ExtResource("4_xkerc")
+metadata/morph = {
+"angle": 0.6884805356030853,
+"axis": Vector3(1, 0, 0),
+"ease": 1.4,
+"pivot": Vector3(0, 0, 0)
+}
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1009381005]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_cjkio")
+
+[node name="Ground" type="MeshInstance3D" parent="Detail" unique_id=344520732]
+cast_shadow = 0
+visibility_range_end = 180.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_dgkjs")
+script = ExtResource("7_vry78")
+
+[node name="Scatter" type="MeshInstance3D" parent="Detail" unique_id=1447268720]
+cast_shadow = 0
+visibility_range_end = 150.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("8_ynjui")
+metadata/scatter_pieces = PackedVector4Array(-0.25565326, 0, -2.2059855, 0.2, -0.18220466, 0, -1.4713795, 0.2, 1.0975618, 0, -1.2106962, 0.2, 0.45123354, 0, -1.6998105, 0.2, 0.29077795, 0, -2.2417612, 0.2, 0.1348285, 0, -1.5113354, 0.2)

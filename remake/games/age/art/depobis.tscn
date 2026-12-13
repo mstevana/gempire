@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/depobis_hull.res" id="1_eh7s5"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_art.gd" id="2_8pqgd"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/depobis.res" id="3_4r1vi"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/depobis_fine.res" id="4_up7li"]
+
+[node name="DEPOBIS" type="MeshInstance3D" unique_id=1612842358]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_eh7s5")
+script = ExtResource("2_8pqgd")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1714056905]
+visibility_range_end = 260.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_4r1vi")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1849086204]
+cast_shadow = 0
+visibility_range_end = 40.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_up7li")

@@ -1,0 +1,45 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/planca01_hull.res" id="1_5yykw"]
+[ext_resource type="Script" path="res://scripts/art/morph_art.gd" id="2_w0u72"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/planca01.res" id="3_iosmy"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/planca_lobe_f.res" id="4_6m2c8"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/planca_lobe_b.res" id="5_y1rrf"]
+
+[node name="PLANCA01" type="MeshInstance3D" unique_id=1091318396]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_5yykw")
+script = ExtResource("2_w0u72")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/morph_pair = ["PLANCA02", "PLANCA01"]
+metadata/morph_rest = 1.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=879546179]
+visibility_range_end = 200.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_iosmy")
+
+[node name="LobeF" type="MeshInstance3D" parent="Detail" unique_id=1641604023]
+mesh = ExtResource("4_6m2c8")
+metadata/morph = {
+"angle": -1.1843878259742733,
+"axis": Vector3(1, 0, 0),
+"ease": 0.6,
+"frame": Basis(1, 0, 0, 0, 0.09480909, -0.9954955, 0, 0.9954955, 0.09480909),
+"pivot": Vector3(0, 0.06, 0),
+"scale": Vector3(1, 0.7457362, 1)
+}
+
+[node name="LobeB" type="MeshInstance3D" parent="Detail" unique_id=1550100785]
+mesh = ExtResource("5_y1rrf")
+metadata/morph = {
+"angle": 1.1843878259742733,
+"axis": Vector3(1, 0, 0),
+"ease": 0.6,
+"frame": Basis(1, 0, 0, 0, 0.09480909, 0.9954955, 0, -0.9954955, 0.09480909),
+"pivot": Vector3(0, 0.06, 0),
+"scale": Vector3(1, 0.7457362, 1)
+}

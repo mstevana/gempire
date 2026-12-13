@@ -1,0 +1,19 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g1_being.gd" id="1_j3fm8"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cactus_base.res" id="2_xn02j"]
+
+[node name="CACTUS" type="Node3D" unique_id=825136447]
+script = ExtResource("1_j3fm8")
+art_model = "CACTUS"
+idle_style = 2
+metadata/art_replacement = true
+metadata/age_art = "g1"
+
+[node name="Detail" type="Node3D" parent="." unique_id=1243407580]
+
+[node name="Base" type="MeshInstance3D" parent="Detail" unique_id=533540189]
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_xn02j")

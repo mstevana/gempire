@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/grotte_hull.res" id="1_0j2el"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/grotte.res" id="2_0lsw7"]
+
+[node name="GROTTE" type="MeshInstance3D" unique_id=1706866400]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_0j2el")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/mural_relief = ["ROBOT", "TETE03"]
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=12054568]
+visibility_range_end = 80.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_0lsw7")

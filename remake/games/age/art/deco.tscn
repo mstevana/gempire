@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/deco_hull.res" id="1_8nbi5"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_art.gd" id="2_1nj27"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/deco.res" id="3_53lib"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/deco_fine.res" id="4_21tcw"]
+
+[node name="DECO" type="MeshInstance3D" unique_id=1965781004]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_8nbi5")
+script = ExtResource("2_1nj27")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1614638420]
+visibility_range_end = 300.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_53lib")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=459786954]
+cast_shadow = 0
+visibility_range_end = 50.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_21tcw")

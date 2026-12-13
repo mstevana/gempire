@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/jarb1_hull.res" id="1_dbpme"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/jarb1.res" id="2_47icf"]
+
+[node name="JARB1" type="MeshInstance3D" unique_id=897267770]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_dbpme")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=497013599]
+visibility_range_end = 450.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_47icf")

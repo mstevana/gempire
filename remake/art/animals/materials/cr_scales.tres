@@ -1,0 +1,39 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/creature.gdshader" id="1_17tdl"]
+[ext_resource type="Texture2D" path="res://textures/noise_rgba.res" id="2_f8y2a"]
+[ext_resource type="Texture2D" path="res://textures/normal_packed.res" id="3_cvgcd"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_17tdl")
+shader_parameter/noise_tex = ExtResource("2_f8y2a")
+shader_parameter/normal_tex = ExtResource("3_cvgcd")
+shader_parameter/tex_scale = 1.8
+shader_parameter/var_amount = 0.15
+shader_parameter/macro_amount = 0.15
+shader_parameter/grain_amount = 0.06
+shader_parameter/spot_amount = 0.05
+shader_parameter/scale_amount = 0.75
+shader_parameter/mottle_amount = 0.3
+shader_parameter/mottle_color = Color(0.25, 0.18, 0.2, 1)
+shader_parameter/roughness_base = 0.48
+shader_parameter/roughness_var = 0.2
+shader_parameter/metallic_base = 0.0
+shader_parameter/specular_level = 0.5
+shader_parameter/normal_fine = 0.3
+shader_parameter/normal_coarse = 0.35
+shader_parameter/bump_cells = 0.7
+shader_parameter/bump_wrinkle = 0.15
+shader_parameter/stretch_y = 1.0
+shader_parameter/iridescence = 0.0
+shader_parameter/backlight_amount = 0.0
+shader_parameter/sheen = 0.0
+shader_parameter/clearcoat_amount = 0.0
+shader_parameter/glow_energy = 0.0
+shader_parameter/glow_pulse = 0.0
+shader_parameter/dirt_amount = 0.35
+shader_parameter/dirt_height = 0.25
+shader_parameter/dirt_color = Color(0.24, 0.2, 0.15, 1)
+shader_parameter/neck_pivot = Vector3(-0.4375, 1.3125, 0)
+shader_parameter/hip_pivot = Vector3(0, 0.75, 0.40625)

@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/etour_hull.res" id="1_pm0xq"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/etour.res" id="2_mpnye"]
+
+[node name="ETOUR" type="MeshInstance3D" unique_id=1937261774]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_pm0xq")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=3349987]
+cast_shadow = 0
+visibility_range_end = 90.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_mpnye")

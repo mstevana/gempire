@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/aiguil_hull.res" id="1_857ox"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/aiguil.res" id="2_aaqt6"]
+
+[node name="AIGUIL" type="MeshInstance3D" unique_id=1140957722]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_857ox")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1752157924]
+cast_shadow = 0
+visibility_range_end = 90.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_aaqt6")

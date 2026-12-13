@@ -1,0 +1,44 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/vehic01_hull.res" id="1_mo4ce"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_c5h8l"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/vehic01.res" id="3_qwkr1"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/vehic01_fine.res" id="4_dc52g"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/vehic01_jets.res" id="5_qcdxt"]
+
+[node name="VEHIC01" type="MeshInstance3D" unique_id=505419380]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_mo4ce")
+script = ExtResource("2_c5h8l")
+metadata/art_replacement = true
+metadata/model = "VEHIC01"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1026759407]
+visibility_range_end = 260.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_qwkr1")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=77934241]
+cast_shadow = 0
+visibility_range_end = 40.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_dc52g")
+
+[node name="Jets" type="MeshInstance3D" parent="Detail" unique_id=105963662]
+cast_shadow = 0
+visibility_range_end = 120.0
+mesh = ExtResource("5_qcdxt")
+metadata/glow = true
+
+[node name="HoverLight" type="OmniLight3D" parent="." unique_id=1129193338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.75, 0.15)
+light_color = Color(1, 0.62, 0.32, 1)
+light_energy = 0.6
+distance_fade_enabled = true
+omni_range = 1.6
+metadata/remake_only = true

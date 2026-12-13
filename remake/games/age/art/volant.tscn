@@ -1,0 +1,36 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/volant_hull.res" id="1_jho3u"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_y1v3t"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/volant.res" id="3_n5u77"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/volant_fine.res" id="4_0ykav"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/volant_jets.res" id="5_givut"]
+
+[node name="VOLANT" type="MeshInstance3D" unique_id=298452171]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_jho3u")
+script = ExtResource("2_y1v3t")
+metadata/art_replacement = true
+metadata/model = "VOLANT"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1937302968]
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_n5u77")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1448568573]
+cast_shadow = 0
+visibility_range_end = 50.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_0ykav")
+
+[node name="Jets" type="MeshInstance3D" parent="Detail" unique_id=1934498275]
+cast_shadow = 0
+visibility_range_end = 180.0
+mesh = ExtResource("5_givut")
+metadata/glow = true

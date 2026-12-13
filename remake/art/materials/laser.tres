@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/laser.gdshader" id="1_h2ya5"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_h2ya5")
+shader_parameter/beam_color = null
+shader_parameter/energy = null
+shader_parameter/speed = null

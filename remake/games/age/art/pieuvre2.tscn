@@ -1,0 +1,240 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_sprite.gd" id="1_a0os5"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_body.res" id="2_a4fs1"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_head.res" id="3_4jpw1"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_eyes.res" id="4_q4y0p"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_fangs.res" id="5_nq0qr"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_leg0.res" id="6_635m6"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_knee0.res" id="7_yqf0o"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_leg1.res" id="8_04uhf"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_knee1.res" id="9_t8653"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_leg2.res" id="10_i3wkv"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_knee2.res" id="11_wmpr0"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_leg3.res" id="12_ypoua"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_knee3.res" id="13_q4037"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_leg4.res" id="14_mx6qg"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_knee4.res" id="15_6euff"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_leg5.res" id="16_us50v"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_knee5.res" id="17_618o2"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_leg6.res" id="18_srqau"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_knee6.res" id="19_5wrvb"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_leg7.res" id="20_cbh5c"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pieuvre2_knee7.res" id="21_kavt7"]
+
+[node name="PIEUVRE2" type="Node3D" unique_id=641213577]
+script = ExtResource("1_a0os5")
+art_model = "PIEUVRE2"
+metadata/sprite = true
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "PIEUVRE2"
+metadata/morph_mode = "blockout"
+metadata/being = "spider"
+
+[node name="Detail" type="Node3D" parent="." unique_id=73276254]
+
+[node name="Rig" type="Node3D" parent="Detail" unique_id=1236888884]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.88, 0)
+metadata/role = "rig"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Body" type="MeshInstance3D" parent="Detail/Rig" unique_id=302607090]
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_a4fs1")
+metadata/role = ""
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Head" type="MeshInstance3D" parent="Detail/Rig/Body" unique_id=1173598476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.15)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_4jpw1")
+metadata/role = "head"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Eyes" type="MeshInstance3D" parent="Detail/Rig/Body/Head" unique_id=532192206]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.030000001)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_q4y0p")
+metadata/role = "glow"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Fangs" type="MeshInstance3D" parent="Detail/Rig/Body/Head" unique_id=1188324604]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.120000005, 0.030000009)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_nq0qr")
+metadata/role = "jaw"
+metadata/phase = 0.0
+metadata/side = 0.0
+
+[node name="Leg0" type="MeshInstance3D" parent="Detail/Rig/Body" unique_id=1576558246]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12, -0.100000024, -0.12)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_635m6")
+metadata/role = "sleg"
+metadata/phase = 0.0
+metadata/side = -1.0
+
+[node name="Knee0" type="MeshInstance3D" parent="Detail/Rig/Body/Leg0" unique_id=1933543047]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.20689654, 0.01999998, -0.21724138)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("7_yqf0o")
+metadata/role = "knee"
+metadata/phase = 0.0
+metadata/side = -1.0
+
+[node name="Leg1" type="MeshInstance3D" parent="Detail/Rig/Body" unique_id=2023434447]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12, -0.100000024, -0.04)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("8_04uhf")
+metadata/role = "sleg"
+metadata/phase = 1.5707963267948966
+metadata/side = -1.0
+
+[node name="Knee1" type="MeshInstance3D" parent="Detail/Rig/Body/Leg1" unique_id=349287688]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24540314, 0, -0.08589109)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("9_t8653")
+metadata/role = "knee"
+metadata/phase = 1.5707963267948966
+metadata/side = -1.0
+
+[node name="Leg2" type="MeshInstance3D" parent="Detail/Rig/Body" unique_id=725156879]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12, -0.100000024, 0.04)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("10_i3wkv")
+metadata/role = "sleg"
+metadata/phase = 3.141592653589793
+metadata/side = -1.0
+
+[node name="Knee2" type="MeshInstance3D" parent="Detail/Rig/Body/Leg2" unique_id=332435500]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24540314, -0.01999998, 0.08589109)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("11_wmpr0")
+metadata/role = "knee"
+metadata/phase = 3.141592653589793
+metadata/side = -1.0
+
+[node name="Leg3" type="MeshInstance3D" parent="Detail/Rig/Body" unique_id=1167930578]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12, -0.100000024, 0.12)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("12_ypoua")
+metadata/role = "sleg"
+metadata/phase = 4.71238898038469
+metadata/side = -1.0
+
+[node name="Knee3" type="MeshInstance3D" parent="Detail/Rig/Body/Leg3" unique_id=2110039514]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.20689654, -0.04000002, 0.21724138)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("13_q4037")
+metadata/role = "knee"
+metadata/phase = 4.71238898038469
+metadata/side = -1.0
+
+[node name="Leg4" type="MeshInstance3D" parent="Detail/Rig/Body" unique_id=1816824659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12, -0.100000024, -0.12)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("14_mx6qg")
+metadata/role = "sleg"
+metadata/phase = 1.5707963267948966
+metadata/side = 1.0
+
+[node name="Knee4" type="MeshInstance3D" parent="Detail/Rig/Body/Leg4" unique_id=752775631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20689654, 0.01999998, -0.21724138)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("15_6euff")
+metadata/role = "knee"
+metadata/phase = 0.0
+metadata/side = 1.0
+
+[node name="Leg5" type="MeshInstance3D" parent="Detail/Rig/Body" unique_id=1155862437]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12, -0.100000024, -0.04)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("16_us50v")
+metadata/role = "sleg"
+metadata/phase = 3.141592653589793
+metadata/side = 1.0
+
+[node name="Knee5" type="MeshInstance3D" parent="Detail/Rig/Body/Leg5" unique_id=1667171800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24540314, 0, -0.08589109)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("17_618o2")
+metadata/role = "knee"
+metadata/phase = 1.5707963267948966
+metadata/side = 1.0
+
+[node name="Leg6" type="MeshInstance3D" parent="Detail/Rig/Body" unique_id=509768879]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12, -0.100000024, 0.04)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("18_srqau")
+metadata/role = "sleg"
+metadata/phase = 4.71238898038469
+metadata/side = 1.0
+
+[node name="Knee6" type="MeshInstance3D" parent="Detail/Rig/Body/Leg6" unique_id=439133391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24540314, -0.01999998, 0.08589109)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("19_5wrvb")
+metadata/role = "knee"
+metadata/phase = 3.141592653589793
+metadata/side = 1.0
+
+[node name="Leg7" type="MeshInstance3D" parent="Detail/Rig/Body" unique_id=498230157]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12, -0.100000024, 0.12)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("20_cbh5c")
+metadata/role = "sleg"
+metadata/phase = 6.283185307179586
+metadata/side = 1.0
+
+[node name="Knee7" type="MeshInstance3D" parent="Detail/Rig/Body/Leg7" unique_id=2024306641]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20689654, -0.04000002, 0.21724138)
+visibility_range_end = 140.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("21_kavt7")
+metadata/role = "knee"
+metadata/phase = 4.71238898038469
+metadata/side = 1.0

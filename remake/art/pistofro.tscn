@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/pistofro_hull.res" id="1_t77aw"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/pistofro.res" id="2_eax6u"]
+
+[node name="PISTOFRO" type="MeshInstance3D" unique_id=1880381225]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_t77aw")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1208912837]
+visibility_range_end = 70.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_eax6u")

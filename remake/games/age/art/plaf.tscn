@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/plaf_hull.res" id="1_ebda8"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_wfkm7"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/plaf.res" id="3_3hmwi"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/plaf_fine.res" id="4_bjxyn"]
+
+[node name="PLAF" type="MeshInstance3D" unique_id=359699603]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_ebda8")
+script = ExtResource("2_wfkm7")
+metadata/art_replacement = true
+metadata/model = "PLAF"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=690640963]
+cast_shadow = 0
+visibility_range_end = 180.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_3hmwi")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=782562902]
+cast_shadow = 0
+visibility_range_end = 45.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_bjxyn")

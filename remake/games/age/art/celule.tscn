@@ -1,0 +1,36 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/celule_hull.res" id="1_5gnh4"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_art.gd" id="2_3jov2"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/celule.res" id="3_ixwhl"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/celule_fine.res" id="4_h85jp"]
+
+[node name="CELULE" type="MeshInstance3D" unique_id=864947237]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_5gnh4")
+script = ExtResource("2_3jov2")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=678504326]
+visibility_range_end = 220.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_ixwhl")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=962869189]
+cast_shadow = 0
+visibility_range_end = 45.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_h85jp")
+
+[node name="CellLight" type="OmniLight3D" parent="." unique_id=560487850]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.825, 0.1)
+light_color = Color(1, 0.86, 0.66, 1)
+light_energy = 0.7
+distance_fade_enabled = true
+distance_fade_begin = 35.0
+omni_range = 3.6
+metadata/art_part = true

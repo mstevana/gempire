@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/clipont_hull.res" id="1_2ksvl"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_art.gd" id="2_68isv"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/clipont.res" id="3_dufpx"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/clipont_fine.res" id="4_ujkt5"]
+
+[node name="CLIPONT" type="MeshInstance3D" unique_id=452742712]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_2ksvl")
+script = ExtResource("2_68isv")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=145985990]
+visibility_range_end = 200.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_dufpx")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1180428849]
+cast_shadow = 0
+visibility_range_end = 40.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_ujkt5")

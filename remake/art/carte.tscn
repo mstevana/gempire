@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/carte_hull.res" id="1_khoib"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/carte.res" id="2_vwtvb"]
+
+[node name="CARTE" type="MeshInstance3D" unique_id=1111118321]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_khoib")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=187863390]
+visibility_range_end = 80.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_vwtvb")

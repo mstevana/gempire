@@ -1,0 +1,82 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g1_being.gd" id="1_1761t"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bossu_hover.res" id="2_nd75p"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bossu_spin.res" id="3_xb6gc"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bossu_glowdisc.res" id="4_w7t4x"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bossu_charge.res" id="5_tv61m"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bossu_body.res" id="6_o7vh5"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bossu_head.res" id="7_kt4ob"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bossu_glow.res" id="8_iqm2a"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bossu_armr.res" id="9_t4r0a"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bossu_arml.res" id="10_s6kba"]
+
+[node name="BOSSU" type="Node3D" unique_id=1565952876]
+script = ExtResource("1_1761t")
+art_model = "BOSSU"
+idle_style = 1
+metadata/art_replacement = true
+metadata/age_art = "g1"
+
+[node name="Detail" type="Node3D" parent="." unique_id=918595990]
+
+[node name="Hover" type="MeshInstance3D" parent="Detail" unique_id=1906776060]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_nd75p")
+
+[node name="Spin" type="MeshInstance3D" parent="Detail/Hover" unique_id=1562676023]
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_xb6gc")
+
+[node name="GlowDisc" type="MeshInstance3D" parent="Detail/Hover" unique_id=217296238]
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_w7t4x")
+
+[node name="Charge" type="MeshInstance3D" parent="Detail/Hover" unique_id=1828198156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.00999999, -0.69)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_tv61m")
+
+[node name="Body" type="MeshInstance3D" parent="Detail/Hover" unique_id=593760724]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0.05)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_o7vh5")
+
+[node name="Head" type="MeshInstance3D" parent="Detail/Hover/Body" unique_id=1981082185]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, -0.17)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("7_kt4ob")
+
+[node name="Glow" type="MeshInstance3D" parent="Detail/Hover/Body/Head" unique_id=2073588461]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.059999943, -0.25)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("8_iqm2a")
+
+[node name="ArmR" type="MeshInstance3D" parent="Detail/Hover/Body" unique_id=978818493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27, 0.62, -0.030000001)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("9_t4r0a")
+
+[node name="ArmL" type="MeshInstance3D" parent="Detail/Hover/Body" unique_id=1497365650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.28, 0.72, 0.009999998)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("10_s6kba")

@@ -1,0 +1,1670 @@
+{
+ "game": "age",
+ "note": "global variables 1..100 ([0x24EB+n]): every SET_GVAR, IF_VAR, INC_VAR, CALL_VAR and EXTERN 6 on them",
+ "gvars": {
+  "11": [
+   {
+    "level": "M1_00",
+    "pc": 4694,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M1_00",
+    "pc": 4699,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M1_00",
+    "pc": 4705,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 4711,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 4717,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M1_00",
+    "pc": 5115,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M2_00",
+    "pc": 1527,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M2_00",
+    "pc": 3697,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M2_00",
+    "pc": 3702,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M2_00",
+    "pc": 3708,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M2_00",
+    "pc": 3714,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M2_00",
+    "pc": 3720,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M2_00",
+    "pc": 4155,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 2048,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 2053,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 2059,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 2065,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 2071,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 2464,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_01",
+    "pc": 76,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M4_01",
+    "pc": 81,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M4_01",
+    "pc": 85,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_01",
+    "pc": 91,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M4_01",
+    "pc": 95,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M4_01",
+    "pc": 484,
+    "kind": "test",
+    "value": 1
+   }
+  ],
+  "12": [
+   {
+    "level": "M1_00",
+    "pc": 92,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M1_00",
+    "pc": 559,
+    "kind": "test",
+    "value": 3
+   },
+   {
+    "level": "M1_00",
+    "pc": 563,
+    "kind": "set",
+    "value": 4
+   },
+   {
+    "level": "M1_00",
+    "pc": 566,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M1_00",
+    "pc": 570,
+    "kind": "set",
+    "value": 3
+   },
+   {
+    "level": "M1_00",
+    "pc": 573,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 577,
+    "kind": "set",
+    "value": 2
+   },
+   {
+    "level": "M1_00",
+    "pc": 652,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 726,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 1616,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 1628,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 1821,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 1841,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 1912,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 1929,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 1946,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 3721,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M1_00",
+    "pc": 4531,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M1_00",
+    "pc": 4574,
+    "kind": "set",
+    "value": 2
+   }
+  ],
+  "13": [
+   {
+    "level": "M1_00",
+    "pc": 311,
+    "kind": "inc",
+    "value": null
+   },
+   {
+    "level": "M1_00",
+    "pc": 405,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 412,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M1_00",
+    "pc": 419,
+    "kind": "test",
+    "value": 3
+   },
+   {
+    "level": "M1_00",
+    "pc": 426,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M2_00",
+    "pc": 259,
+    "kind": "inc",
+    "value": null
+   },
+   {
+    "level": "M2_00",
+    "pc": 353,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M2_00",
+    "pc": 360,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M2_00",
+    "pc": 367,
+    "kind": "test",
+    "value": 3
+   },
+   {
+    "level": "M2_00",
+    "pc": 374,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 185,
+    "kind": "inc",
+    "value": null
+   },
+   {
+    "level": "M4_00",
+    "pc": 279,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 286,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M4_00",
+    "pc": 293,
+    "kind": "test",
+    "value": 3
+   },
+   {
+    "level": "M4_00",
+    "pc": 300,
+    "kind": "set",
+    "value": 0
+   }
+  ],
+  "14": [
+   {
+    "level": "M1_00",
+    "pc": 83,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M6_04",
+    "pc": 213,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "15": [
+   {
+    "level": "M1_00",
+    "pc": 184,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 188,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M1_00",
+    "pc": 199,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M2_00",
+    "pc": 127,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M2_00",
+    "pc": 131,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M2_00",
+    "pc": 145,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 53,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 57,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 71,
+    "kind": "test",
+    "value": 0
+   }
+  ],
+  "18": [
+   {
+    "level": "M2_00",
+    "pc": 3323,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M2_00",
+    "pc": 3329,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M2_00",
+    "pc": 3336,
+    "kind": "set",
+    "value": 2
+   },
+   {
+    "level": "M2_00",
+    "pc": 3340,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M2_00",
+    "pc": 3346,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M2_00",
+    "pc": 3351,
+    "kind": "test",
+    "value": 1
+   }
+  ],
+  "20": [
+   {
+    "level": "M1_00",
+    "pc": 0,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M6_00",
+    "pc": 8,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M6_00",
+    "pc": 41,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M6_00",
+    "pc": 70,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M6_00",
+    "pc": 119,
+    "kind": "test",
+    "value": 3
+   },
+   {
+    "level": "M6_00",
+    "pc": 148,
+    "kind": "test",
+    "value": 4
+   },
+   {
+    "level": "M6_00",
+    "pc": 457,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M6_00",
+    "pc": 465,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M6_00",
+    "pc": 533,
+    "kind": "set",
+    "value": 3
+   },
+   {
+    "level": "M6_01",
+    "pc": 184,
+    "kind": "set",
+    "value": 2
+   },
+   {
+    "level": "M6_04",
+    "pc": 210,
+    "kind": "set",
+    "value": 4
+   }
+  ],
+  "21": [
+   {
+    "level": "M4_00",
+    "pc": 1897,
+    "kind": "set",
+    "value": 2
+   },
+   {
+    "level": "M5_00",
+    "pc": 6,
+    "kind": "test",
+    "value": 3
+   },
+   {
+    "level": "M5_00",
+    "pc": 12,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M6_01",
+    "pc": 47,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M6_01",
+    "pc": 181,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M6_01",
+    "pc": 260,
+    "kind": "set",
+    "value": 3
+   }
+  ],
+  "22": [
+   {
+    "level": "M1_00",
+    "pc": 5734,
+    "kind": "set",
+    "value": 6
+   },
+   {
+    "level": "M1_00",
+    "pc": 5741,
+    "kind": "set",
+    "value": 3
+   },
+   {
+    "level": "M6_00",
+    "pc": 468,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M6_02",
+    "pc": 15,
+    "kind": "test",
+    "value": 4
+   },
+   {
+    "level": "M6_02",
+    "pc": 116,
+    "kind": "set",
+    "value": 2
+   },
+   {
+    "level": "M6_02",
+    "pc": 188,
+    "kind": "test",
+    "value": 3
+   },
+   {
+    "level": "M6_02",
+    "pc": 195,
+    "kind": "set",
+    "value": 2
+   },
+   {
+    "level": "M6_02",
+    "pc": 206,
+    "kind": "test",
+    "value": 3
+   },
+   {
+    "level": "M6_02",
+    "pc": 221,
+    "kind": "test",
+    "value": 4
+   },
+   {
+    "level": "M6_02",
+    "pc": 235,
+    "kind": "test",
+    "value": 3
+   },
+   {
+    "level": "M6_04",
+    "pc": 207,
+    "kind": "set",
+    "value": 4
+   }
+  ],
+  "23": [
+   {
+    "level": "M1_00",
+    "pc": 4613,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M1_01",
+    "pc": 183,
+    "kind": "set",
+    "value": 3
+   },
+   {
+    "level": "M4_00",
+    "pc": 1876,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M5_00",
+    "pc": 18,
+    "kind": "test",
+    "value": 3
+   },
+   {
+    "level": "M5_00",
+    "pc": 24,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M5_00",
+    "pc": 30,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M6_02",
+    "pc": 369,
+    "kind": "set",
+    "value": 3
+   },
+   {
+    "level": "M6_04",
+    "pc": 22,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M6_04",
+    "pc": 35,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M6_04",
+    "pc": 46,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M6_04",
+    "pc": 59,
+    "kind": "test",
+    "value": 3
+   },
+   {
+    "level": "M6_04",
+    "pc": 201,
+    "kind": "set",
+    "value": 2
+   },
+   {
+    "level": "M6_04",
+    "pc": 339,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M6_04",
+    "pc": 350,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M6_04",
+    "pc": 361,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M6_04",
+    "pc": 372,
+    "kind": "test",
+    "value": 3
+   }
+  ],
+  "24": [
+   {
+    "level": "M1_00",
+    "pc": 112,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M1_01",
+    "pc": 36,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M1_01",
+    "pc": 70,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M1_01",
+    "pc": 126,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M1_01",
+    "pc": 167,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M6_00",
+    "pc": 432,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M6_01",
+    "pc": 190,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M6_02",
+    "pc": 211,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M6_02",
+    "pc": 372,
+    "kind": "set",
+    "value": 2
+   },
+   {
+    "level": "M6_03",
+    "pc": 9,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M6_03",
+    "pc": 26,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M6_03",
+    "pc": 153,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M6_03",
+    "pc": 291,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M6_04",
+    "pc": 0,
+    "kind": "set",
+    "value": 0
+   }
+  ],
+  "25": [
+   {
+    "level": "M4_00",
+    "pc": 0,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M4_00",
+    "pc": 1858,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M6_04",
+    "pc": 204,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M6_04",
+    "pc": 304,
+    "kind": "set",
+    "value": 2
+   },
+   {
+    "level": "M6_04",
+    "pc": 335,
+    "kind": "set",
+    "value": 2
+   }
+  ],
+  "27": [
+   {
+    "level": "M4_00",
+    "pc": 390,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 396,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 402,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M4_00",
+    "pc": 433,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 439,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 445,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M4_00",
+    "pc": 476,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 482,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 488,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M4_00",
+    "pc": 519,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 525,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 531,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M4_00",
+    "pc": 1091,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 1099,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1107,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M4_00",
+    "pc": 1119,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 1127,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1135,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M4_00",
+    "pc": 1160,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 1166,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1172,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M4_00",
+    "pc": 1255,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 1261,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1267,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M4_00",
+    "pc": 1350,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 1356,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1362,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M4_00",
+    "pc": 1445,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 1451,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1457,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M4_00",
+    "pc": 1540,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 1546,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1552,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M4_00",
+    "pc": 1981,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1987,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M4_00",
+    "pc": 1993,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 2018,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 2022,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 2026,
+    "kind": "set",
+    "value": 2
+   }
+  ],
+  "28": [
+   {
+    "level": "M4_00",
+    "pc": 49,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1056,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M4_00",
+    "pc": 1062,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1068,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 1074,
+    "kind": "set",
+    "value": 2
+   },
+   {
+    "level": "M4_00",
+    "pc": 1078,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1082,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 1900,
+    "kind": "set",
+    "value": 2
+   },
+   {
+    "level": "M4_00",
+    "pc": 2000,
+    "kind": "test",
+    "value": 2
+   },
+   {
+    "level": "M4_00",
+    "pc": 2006,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 2012,
+    "kind": "test",
+    "value": 0
+   }
+  ],
+  "29": [
+   {
+    "level": "M1_00",
+    "pc": 5737,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M6_02",
+    "pc": 436,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "30": [
+   {
+    "level": "M4_00",
+    "pc": 20,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 46,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1115,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1659,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 1718,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "40": [
+   {
+    "level": "M1_00",
+    "pc": 100,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 157,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M1_00",
+    "pc": 679,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 5744,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M6_03",
+    "pc": 156,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M6_03",
+    "pc": 294,
+    "kind": "set",
+    "value": 0
+   }
+  ],
+  "41": [
+   {
+    "level": "M1_00",
+    "pc": 106,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 180,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M1_00",
+    "pc": 2231,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "42": [
+   {
+    "level": "M1_00",
+    "pc": 4619,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 4666,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "43": [
+   {
+    "level": "M4_00",
+    "pc": 1799,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1847,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "45": [
+   {
+    "level": "M4_01",
+    "pc": 47,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M5_00",
+    "pc": 0,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M5_00",
+    "pc": 76,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M5_00",
+    "pc": 90,
+    "kind": "set",
+    "value": 0
+   }
+  ],
+  "70": [
+   {
+    "level": "M1_00",
+    "pc": 5655,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 5663,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M1_00",
+    "pc": 5667,
+    "kind": "test",
+    "value": 1
+   }
+  ],
+  "71": [
+   {
+    "level": "M4_00",
+    "pc": 1179,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1192,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "72": [
+   {
+    "level": "M4_00",
+    "pc": 1199,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1212,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "73": [
+   {
+    "level": "M4_00",
+    "pc": 1219,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1232,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "74": [
+   {
+    "level": "M1_00",
+    "pc": 1606,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 2291,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 4081,
+    "kind": "test",
+    "value": 0
+   },
+   {
+    "level": "M1_00",
+    "pc": 4130,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 4138,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M1_00",
+    "pc": 4142,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 4170,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M1_00",
+    "pc": 4209,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M1_00",
+    "pc": 5723,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M1_01",
+    "pc": 198,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M1_01",
+    "pc": 202,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "75": [
+   {
+    "level": "M4_00",
+    "pc": 1274,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1287,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "76": [
+   {
+    "level": "M4_00",
+    "pc": 1294,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1307,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "77": [
+   {
+    "level": "M4_00",
+    "pc": 1314,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1327,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "79": [
+   {
+    "level": "M4_00",
+    "pc": 1369,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1382,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "80": [
+   {
+    "level": "M4_00",
+    "pc": 1389,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1402,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "81": [
+   {
+    "level": "M4_00",
+    "pc": 1409,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1422,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "83": [
+   {
+    "level": "M4_00",
+    "pc": 1464,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1477,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "84": [
+   {
+    "level": "M4_00",
+    "pc": 1484,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1497,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "85": [
+   {
+    "level": "M4_00",
+    "pc": 1504,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1517,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "87": [
+   {
+    "level": "M4_00",
+    "pc": 1559,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1572,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "88": [
+   {
+    "level": "M4_00",
+    "pc": 1579,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1592,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "89": [
+   {
+    "level": "M4_00",
+    "pc": 1599,
+    "kind": "test",
+    "value": 1
+   },
+   {
+    "level": "M4_00",
+    "pc": 1612,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "90": [
+   {
+    "level": "M1_00",
+    "pc": 128,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M2_00",
+    "pc": 46,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M4_00",
+    "pc": 10,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M4_01",
+    "pc": 0,
+    "kind": "set",
+    "value": 0
+   },
+   {
+    "level": "M6_00",
+    "pc": 429,
+    "kind": "set",
+    "value": 1
+   },
+   {
+    "level": "M6_01",
+    "pc": 187,
+    "kind": "set",
+    "value": 1
+   }
+  ],
+  "100": [
+   {
+    "level": "M5_00",
+    "pc": 103,
+    "kind": "set",
+    "value": 1
+   }
+  ]
+ }
+}

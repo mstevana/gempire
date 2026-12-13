@@ -1,0 +1,176 @@
+{
+ "game": "age",
+ "note": "WORLD sounds (in-game) at the top level as GE data/sounds/NAME.wav; INTRO sounds in intro/. Level sound tables name them \"<priority digit><NAME>.SND\" (ALL.DAT + level DAT)",
+ "sounds": {
+  "intro/AGE1.wav": {
+   "source": "INTRO/AGE1.SND",
+   "flags": 136,
+   "volume_shift": 8,
+   "rate": 6500,
+   "samples": 35166,
+   "seconds": 5.41,
+   "size": 35172,
+   "exact": true
+  },
+  "intro/AGE2.wav": {
+   "source": "INTRO/AGE2.SND",
+   "flags": 136,
+   "volume_shift": 8,
+   "rate": 6500,
+   "samples": 35150,
+   "seconds": 5.408,
+   "size": 35156,
+   "exact": true
+  },
+  "intro/AGE3.wav": {
+   "source": "INTRO/AGE3.SND",
+   "flags": 136,
+   "volume_shift": 8,
+   "rate": 6500,
+   "samples": 35234,
+   "seconds": 5.421,
+   "size": 35240,
+   "exact": true
+  },
+  "intro/CLIK.wav": {
+   "source": "INTRO/CLIK.SND",
+   "flags": 136,
+   "volume_shift": 8,
+   "rate": 5000,
+   "samples": 3936,
+   "seconds": 0.787,
+   "size": 3942,
+   "exact": true
+  },
+  "intro/COME.wav": {
+   "source": "INTRO/COME.SND",
+   "flags": 136,
+   "volume_shift": 8,
+   "rate": 5500,
+   "samples": 13566,
+   "seconds": 2.467,
+   "size": 13572,
+   "exact": true
+  },
+  "intro/DEBUT.wav": {
+   "source": "INTRO/DEBUT.SND",
+   "flags": 136,
+   "volume_shift": 8,
+   "rate": 6954,
+   "samples": 16640,
+   "seconds": 2.393,
+   "size": 16646,
+   "exact": true
+  },
+  "intro/EXPLO.wav": {
+   "source": "INTRO/EXPLO.SND",
+   "flags": 136,
+   "volume_shift": 8,
+   "rate": 6500,
+   "samples": 8308,
+   "seconds": 1.278,
+   "size": 8314,
+   "exact": true
+  },
+  "intro/FUSEE.wav": {
+   "source": "INTRO/FUSEE.SND",
+   "flags": 136,
+   "volume_shift": 8,
+   "rate": 5952,
+   "samples": 12456,
+   "seconds": 2.093,
+   "size": 12462,
+   "exact": true
+  },
+  "CHOC.wav": {
+   "source": "WORLD/CHOC.SND",
+   "flags": 136,
+   "volume_shift": 8,
+   "rate": 2500,
+   "samples": 784,
+   "seconds": 0.314,
+   "size": 790,
+   "exact": true
+  },
+  "CHOC1.wav": {
+   "source": "WORLD/CHOC1.SND",
+   "flags": 136,
+   "volume_shift": 8,
+   "rate": 3502,
+   "samples": 1825,
+   "seconds": 0.521,
+   "size": 1831,
+   "exact": true
+  },
+  "CHOCMOU.wav": {
+   "source": "WORLD/CHOCMOU.SND",
+   "flags": 136,
+   "volume_shift": 8,
+   "rate": 3500,
+   "samples": 817,
+   "seconds": 0.233,
+   "size": 823,
+   "exact": true
+  },
+  "CLIK1.wav": {
+   "source": "WORLD/CLIK1.SND",
+   "flags": 136,
+   "volume_shift": 8,
+   "rate": 1500,
+   "samples": 544,
+   "seconds": 0.363,
+   "size": 550,
+   "exact": true
+  },
+  "ETOU.wav": {
+   "source": "WORLD/ETOU.SND",
+   "flags": 136,
+   "volume_shift": 8,
+   "rate": 3500,
+   "samples": 554,
+   "seconds": 0.158,
+   "size": 560,
+   "exact": true
+  },
+  "EXPLO.wav": {
+   "source": "WORLD/EXPLO.SND",
+   "flags": 136,
+   "volume_shift": 8,
+   "rate": 1742,
+   "samples": 2089,
+   "seconds": 1.199,
+   "size": 2095,
+   "exact": true
+  },
+  "LASER5.wav": {
+   "source": "WORLD/LASER5.SND",
+   "flags": 136,
+   "volume_shift": 8,
+   "rate": 5195,
+   "samples": 1596,
+   "seconds": 0.307,
+   "size": 1602,
+   "exact": true
+  },
+  "LERT.wav": {
+   "source": "WORLD/LERT.SND",
+   "flags": 136,
+   "volume_shift": 8,
+   "rate": 5000,
+   "samples": 1209,
+   "seconds": 0.242,
+   "size": 1215,
+   "exact": true
+  },
+  "REAC2.wav": {
+   "source": "WORLD/REAC2.SND",
+   "flags": 136,
+   "volume_shift": 8,
+   "rate": 1000,
+   "samples": 3060,
+   "seconds": 3.06,
+   "size": 3066,
+   "exact": true
+  }
+ }
+}

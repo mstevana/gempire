@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_art.gd" id="1_qodvh"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/merdos.res" id="2_xaey7"]
+
+[node name="MERDOS" type="Node3D" unique_id=1397716477]
+script = ExtResource("1_qodvh")
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "MERDOS"
+metadata/morph_mode = "blockout"
+metadata/item_only = true
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=294367469]
+visibility_range_end = 60.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_xaey7")

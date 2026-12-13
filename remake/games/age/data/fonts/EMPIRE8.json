@@ -1,0 +1,14 @@
+{
+ "file": "EMPIRE8.LET",
+ "glyph_w": 6,
+ "glyph_h": 8,
+ "first": 32,
+ "last": 225,
+ "format": "u8 w, u8 h, u8 first, u8 last, then h bytes per glyph (GE .LET)",
+ "special_glyphs": {
+  "0x23 #": "degree sign",
+  "0xAE/0xAF": "NPC speech marks",
+  "0xC7/0xC8": "computer face",
+  "0xCB/0xCC": "computer alert"
+ }
+}

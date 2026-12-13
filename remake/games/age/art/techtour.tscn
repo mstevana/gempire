@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/techtour_hull.res" id="1_mgtbw"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_oq7gw"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/techtour.res" id="3_ti2bq"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/techtour_fine.res" id="4_hcdyw"]
+
+[node name="TECHTOUR" type="MeshInstance3D" unique_id=1563491467]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_mgtbw")
+script = ExtResource("2_oq7gw")
+metadata/art_replacement = true
+metadata/model = "TECHTOUR"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1960177005]
+visibility_range_end = 600.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_ti2bq")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1528969616]
+cast_shadow = 0
+visibility_range_end = 90.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_hcdyw")
+
+[node name="Light" type="OmniLight3D" parent="." unique_id=943594534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, -7)
+light_color = Color(1, 0.85, 0.6, 1)
+distance_fade_enabled = true
+distance_fade_begin = 90.0
+omni_range = 6.0
+metadata/remake_only = true

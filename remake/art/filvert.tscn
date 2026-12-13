@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/filvert_hull.res" id="1_3ecvj"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/filvert.res" id="2_jfquv"]
+
+[node name="FILVERT" type="MeshInstance3D" unique_id=548071198]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_3ecvj")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=941042404]
+cast_shadow = 0
+visibility_range_end = 180.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_jfquv")

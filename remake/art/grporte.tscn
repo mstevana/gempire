@@ -1,0 +1,205 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/grporte_hull.res" id="1_fqkf4"]
+[ext_resource type="Script" path="res://scripts/art/morph_art.gd" id="2_lhypp"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/grporte.res" id="3_86msi"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/grporte_slat0.res" id="4_ugguy"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/grporte_slat1.res" id="5_lw88s"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/grporte_slat2.res" id="6_drdlp"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/grporte_slat3.res" id="7_tvj8b"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/grporte_slat4.res" id="8_x1ppq"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/grporte_slat5.res" id="9_vwj1q"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/grporte_slat6.res" id="10_nqca0"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/grporte_slat7.res" id="11_mamhe"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/grporte_slat8.res" id="12_7jlb3"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/grporte_slat9.res" id="13_0xiwl"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/grporte_slat10.res" id="14_8w7ya"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/grporte_fine.res" id="15_7yvby"]
+
+[node name="GRPORTE" type="MeshInstance3D" unique_id=887115445]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_fqkf4")
+script = ExtResource("2_lhypp")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/morph_pair = ["GRPORTE", "GRPORTE1"]
+metadata/morph_rest = 0.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=2123564672]
+visibility_range_end = 300.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_86msi")
+
+[node name="Slat0" type="Node3D" parent="Detail" unique_id=349229564]
+metadata/morph = {
+"move": Vector3(0, 0.5130682, 0),
+"span": Vector2(0, 0.20404935)
+}
+
+[node name="Plate" type="MeshInstance3D" parent="Detail/Slat0" unique_id=817386826]
+mesh = ExtResource("4_ugguy")
+metadata/morph = {
+"angle": -1.5707963267948966,
+"axis": Vector3(1, 0, 0),
+"pivot": Vector3(0, 2.4369318, -0.2),
+"span": Vector2(0.15632485, 0.20404935)
+}
+
+[node name="Slat1" type="Node3D" parent="Detail" unique_id=1787604048]
+metadata/morph = {
+"move": Vector3(0, 0.71320456, 0),
+"span": Vector2(0, 0.2836444)
+}
+
+[node name="Plate" type="MeshInstance3D" parent="Detail/Slat1" unique_id=1409001003]
+mesh = ExtResource("5_lw88s")
+metadata/morph = {
+"angle": -1.5707963267948966,
+"axis": Vector3(1, 0, 0),
+"pivot": Vector3(0, 2.2107954, -0.2),
+"span": Vector2(0.23591992, 0.2836444)
+}
+
+[node name="Slat2" type="Node3D" parent="Detail" unique_id=1907496452]
+metadata/morph = {
+"move": Vector3(0, 0.9133409, 0),
+"span": Vector2(0, 0.36323947)
+}
+
+[node name="Plate" type="MeshInstance3D" parent="Detail/Slat2" unique_id=809791316]
+mesh = ExtResource("6_drdlp")
+metadata/morph = {
+"angle": -1.5707963267948966,
+"axis": Vector3(1, 0, 0),
+"pivot": Vector3(0, 1.9846591, -0.2),
+"span": Vector2(0.31551498, 0.36323947)
+}
+
+[node name="Slat3" type="Node3D" parent="Detail" unique_id=793069654]
+metadata/morph = {
+"move": Vector3(0, 1.1134772, 0),
+"span": Vector2(0, 0.44283456)
+}
+
+[node name="Plate" type="MeshInstance3D" parent="Detail/Slat3" unique_id=1712888921]
+mesh = ExtResource("7_tvj8b")
+metadata/morph = {
+"angle": -1.5707963267948966,
+"axis": Vector3(1, 0, 0),
+"pivot": Vector3(0, 1.7585227, -0.2),
+"span": Vector2(0.39511004, 0.44283456)
+}
+
+[node name="Slat4" type="Node3D" parent="Detail" unique_id=695537975]
+metadata/morph = {
+"move": Vector3(0, 1.3136137, 0),
+"span": Vector2(0, 0.5224296)
+}
+
+[node name="Plate" type="MeshInstance3D" parent="Detail/Slat4" unique_id=1911042999]
+mesh = ExtResource("8_x1ppq")
+metadata/morph = {
+"angle": -1.5707963267948966,
+"axis": Vector3(1, 0, 0),
+"pivot": Vector3(0, 1.5323864, -0.2),
+"span": Vector2(0.4747051, 0.5224296)
+}
+
+[node name="Slat5" type="Node3D" parent="Detail" unique_id=1184779153]
+metadata/morph = {
+"move": Vector3(0, 1.51375, 0),
+"span": Vector2(0, 0.6020247)
+}
+
+[node name="Plate" type="MeshInstance3D" parent="Detail/Slat5" unique_id=858657747]
+mesh = ExtResource("9_vwj1q")
+metadata/morph = {
+"angle": -1.5707963267948966,
+"axis": Vector3(1, 0, 0),
+"pivot": Vector3(0, 1.30625, -0.2),
+"span": Vector2(0.5543002, 0.6020247)
+}
+
+[node name="Slat6" type="Node3D" parent="Detail" unique_id=760767720]
+metadata/morph = {
+"move": Vector3(0, 1.7138864, 0),
+"span": Vector2(0, 0.68161976)
+}
+
+[node name="Plate" type="MeshInstance3D" parent="Detail/Slat6" unique_id=1125439094]
+mesh = ExtResource("10_nqca0")
+metadata/morph = {
+"angle": -1.5707963267948966,
+"axis": Vector3(1, 0, 0),
+"pivot": Vector3(0, 1.0801136, -0.2),
+"span": Vector2(0.6338952, 0.68161976)
+}
+
+[node name="Slat7" type="Node3D" parent="Detail" unique_id=2015687810]
+metadata/morph = {
+"move": Vector3(0, 1.9140227, 0),
+"span": Vector2(0, 0.7612148)
+}
+
+[node name="Plate" type="MeshInstance3D" parent="Detail/Slat7" unique_id=1302803899]
+mesh = ExtResource("11_mamhe")
+metadata/morph = {
+"angle": -1.5707963267948966,
+"axis": Vector3(1, 0, 0),
+"pivot": Vector3(0, 0.85397726, -0.2),
+"span": Vector2(0.7134903, 0.7612148)
+}
+
+[node name="Slat8" type="Node3D" parent="Detail" unique_id=1855210164]
+metadata/morph = {
+"move": Vector3(0, 2.114159, 0),
+"span": Vector2(0, 0.8408099)
+}
+
+[node name="Plate" type="MeshInstance3D" parent="Detail/Slat8" unique_id=1782384324]
+mesh = ExtResource("12_7jlb3")
+metadata/morph = {
+"angle": -1.5707963267948966,
+"axis": Vector3(1, 0, 0),
+"pivot": Vector3(0, 0.62784094, -0.2),
+"span": Vector2(0.7930854, 0.8408099)
+}
+
+[node name="Slat9" type="Node3D" parent="Detail" unique_id=847545506]
+metadata/morph = {
+"move": Vector3(0, 2.3142955, 0),
+"span": Vector2(0, 0.9204049)
+}
+
+[node name="Plate" type="MeshInstance3D" parent="Detail/Slat9" unique_id=189066139]
+mesh = ExtResource("13_0xiwl")
+metadata/morph = {
+"angle": -1.5707963267948966,
+"axis": Vector3(1, 0, 0),
+"pivot": Vector3(0, 0.40170455, -0.2),
+"span": Vector2(0.8726804, 0.9204049)
+}
+
+[node name="Slat10" type="Node3D" parent="Detail" unique_id=1555441914]
+metadata/morph = {
+"move": Vector3(0, 2.5144317, 0),
+"span": Vector2(0, 1)
+}
+
+[node name="Plate" type="MeshInstance3D" parent="Detail/Slat10" unique_id=1877201442]
+mesh = ExtResource("14_8w7ya")
+metadata/morph = {
+"angle": -1.5707963267948966,
+"axis": Vector3(1, 0, 0),
+"pivot": Vector3(0, 0.17556818, -0.2),
+"span": Vector2(0.9522755, 1)
+}
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=903872238]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("15_7yvby")

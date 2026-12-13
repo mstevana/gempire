@@ -1,0 +1,48 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_sprite.gd" id="1_fojrc"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/douanier_legl.res" id="2_sg6jg"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/douanier_legr.res" id="3_yie1l"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/douanier_body.res" id="4_aoeai"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/douanier_head.res" id="5_vk1j3"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/douanier_arml.res" id="6_iflmx"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/douanier_armr.res" id="7_gmx2n"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/douanier_charge.res" id="8_8c7i6"]
+
+[node name="DOUANIER" type="Node3D" unique_id=470689040]
+script = ExtResource("1_fojrc")
+art_model = "DOUANIER"
+ground_lock = true
+metadata/art_replacement = true
+metadata/morph_mode = "static"
+
+[node name="Detail" type="Node3D" parent="." unique_id=1730790321]
+
+[node name="LegL" type="MeshInstance3D" parent="Detail" unique_id=831898860]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22, 0.62, 0.02)
+mesh = ExtResource("2_sg6jg")
+
+[node name="LegR" type="MeshInstance3D" parent="Detail" unique_id=1743128912]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22, 0.62, 0.02)
+mesh = ExtResource("3_yie1l")
+
+[node name="Body" type="MeshInstance3D" parent="Detail" unique_id=1633557200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.66, 0)
+mesh = ExtResource("4_aoeai")
+
+[node name="Head" type="MeshInstance3D" parent="Detail" unique_id=19494659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.12, 0)
+mesh = ExtResource("5_vk1j3")
+
+[node name="ArmL" type="MeshInstance3D" parent="Detail" unique_id=1144887947]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46, 1.06, 0)
+mesh = ExtResource("6_iflmx")
+
+[node name="ArmR" type="MeshInstance3D" parent="Detail" unique_id=490733196]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.46, 1.06, 0)
+mesh = ExtResource("7_gmx2n")
+
+[node name="Charge" type="MeshInstance3D" parent="Detail" unique_id=514391260]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.54, -0.44)
+cast_shadow = 0
+mesh = ExtResource("8_8c7i6")

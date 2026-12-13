@@ -1,0 +1,129 @@
+{
+ "source": "2OM.IMS + 2OM.RXY (EMPIRE.STK), rects DS:048E; 8x8 surfaces, colour 0 transparent",
+ "hot": [
+  4,
+  4
+ ],
+ "step_ms": 100,
+ "cycle": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "held_frame": 8,
+ "frames": [
+  {
+   "rect": 20,
+   "size": [
+    8,
+    7
+   ],
+   "pixels": "AAAAAAQAAAAAAAACBQQAAAAABAUBBQQAAAQFAQYBBQQAAAQFAQUEAAAAAAQFBAAAAAAAAAQAAAAAAAAAAAAAAA=="
+  },
+  {
+   "rect": 21,
+   "size": [
+    8,
+    7
+   ],
+   "pixels": "AAIAAAUAAAAAAAAEBgQAAAAABAYFBgQAAAUGBQUFBgUAAAQGBQYEAAAAAAQGBAAAAAAAAAUAAAAAAAAAAAAAAA=="
+  },
+  {
+   "rect": 22,
+   "size": [
+    8,
+    7
+   ],
+   "pixels": "AAAAAAYAAAAAAAAFAQUAAAAAAgQBBAUAAAYBAQUBAQYAAAUEAQQFAAAAAAUBBQAAAAAAAAYAAAAAAAAAAAAAAA=="
+  },
+  {
+   "rect": 23,
+   "size": [
+    8,
+    7
+   ],
+   "pixels": "AAAAAAYAAAAAAAAEBQQAAAAABAUBBQQAAAYFAQYBBQYAAAQCAQUEAAAAAAQFBAAAAAAAAAYAAAAAAAAAAAAAAA=="
+  },
+  {
+   "rect": 27,
+   "size": [
+    8,
+    7
+   ],
+   "pixels": "AAAAAAUAAAAAAAAEBgQAAAAABAUBBQQAAAUGAQUBBgUAAAQFAQUEAAAAAAQGAgAAAAAAAAUAAAAAAAAAAAAAAA=="
+  },
+  {
+   "rect": 26,
+   "size": [
+    8,
+    7
+   ],
+   "pixels": "AAAAAAYAAAAAAAAFAQUAAAAABQQBBAUAAAYBAQQBAQYAAAUEAQQFAAAAAAUBBQAAAAAAAAYAAAIAAAAAAAAAAA=="
+  },
+  {
+   "rect": 25,
+   "size": [
+    8,
+    7
+   ],
+   "pixels": "AAAAAAUAAAAAAAAEBgQAAAAABAYFBgQAAAUGBQUFBgUAAAQGBQYCAAAAAAQGBAAAAAAAAAUAAAAAAAAAAAAAAA=="
+  },
+  {
+   "rect": 16,
+   "size": [
+    8,
+    7
+   ],
+   "pixels": "AAAAAAUAAAAAAAAEBgQAAAAABAUBBQQAAAUGAQQBBgUAAAQFAQUEAAAAAAQGBAAAAAAAAAUAAAAAAAAAAAAAAA=="
+  },
+  {
+   "rect": 17,
+   "size": [
+    8,
+    7
+   ],
+   "pixels": "AAAAAAYAAAAAAAAFAQUAAAAABQQEBAUAAAYBBAQEAQYAAAUEBAQFAAAAAAUBBQAAAAAAAAYAAAAAAAAAAAAAAA=="
+  },
+  {
+   "rect": 18,
+   "size": [
+    8,
+    7
+   ],
+   "pixels": "AAAAAAEAAAAAAAAGBAYAAAAABgQEBAYAAAEEBAQEBAEAAAYEBAQGAAAAAAYEBgAAAAAAAAEAAAAAAAAAAAAAAA=="
+  },
+  {
+   "rect": 19,
+   "size": [
+    8,
+    7
+   ],
+   "pixels": "AAAAAAQAAAAAAAAFBQUAAAAABQUGBQUAAAQFBgEGBQQAAAUFBgUFAAAAAAUFBQAAAAAAAAQAAAAAAAAAAAAAAA=="
+  },
+  {
+   "rect": 24,
+   "size": [
+    8,
+    5
+   ],
+   "pixels": "AAAAAAUAAAAAAAAFBgUAAAAABQYCBgUAAAAABQYFAAAAAAAABQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+  },
+  {
+   "rect": 15,
+   "size": [
+    8,
+    8
+   ],
+   "pixels": "AAEHBwcHAAABBwAAAAEHAAEHAAAAAQcAAAAAAAEHAAAAAAABBwAAAAAAAAEHAAAAAAAAAAAAAAAAAAABBwAAAA=="
+  }
+ ]
+}

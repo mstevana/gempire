@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/lazer02r_hull.res" id="1_crcqb"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/lazer02r.res" id="2_efiaf"]
+
+[node name="LAZER02R" type="MeshInstance3D" unique_id=1675344397]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_crcqb")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=2083697131]
+cast_shadow = 0
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_efiaf")

@@ -1,0 +1,72 @@
+[gd_scene format=4]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/maimaire_hull.res" id="1_w2gl1"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/maimaire.res" id="2_15c6t"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/maimaire_fine.res" id="3_cgfii"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/maimaire_ground.res" id="4_kkyel"]
+[ext_resource type="Script" path="res://scripts/art/ground_tint.gd" id="5_57mwp"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/maimaire_scatter.res" id="6_lhctl"]
+
+[node name="MAIMAIRE" type="MeshInstance3D" unique_id=24697288]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_w2gl1")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1702939129]
+visibility_range_end = 600.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_15c6t")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=528174276]
+cast_shadow = 0
+visibility_range_end = 70.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_cgfii")
+
+[node name="Ground" type="MeshInstance3D" parent="Detail" unique_id=2058476900]
+cast_shadow = 0
+visibility_range_end = 180.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_kkyel")
+script = ExtResource("5_57mwp")
+
+[node name="Scatter" type="MeshInstance3D" parent="Detail" unique_id=1755179271]
+cast_shadow = 0
+visibility_range_end = 150.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_lhctl")
+metadata/scatter_pieces = PackedVector4Array(-0.98621994, 0.016161598, -7.095208, 0.06464639, -1.7419747, 0.036904596, -8.615948, 0.14761838, -0.153336, 0.025080625, -9.481623, 0.1003225, -0.5386506, 0.019733604, -7.2706738, 0.078934416, -0.66844714, 0.039804265, -6.7339134, 0.15921706, -0.3502465, 0.021759095, -8.079953, 0.08703638, 0.3262236, 0.013458404, -9.171103, 0.053833615, -1.1532258, 0.037453037, -8.244671, 0.14981215, 1.0271527, 0.017705947, -8.182754, 0.07082379, -0.69973516, 0.03958813, -8.24972, 0.15835252)
+
+[node name="HallLight1" type="OmniLight3D" parent="." unique_id=1677288106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.2, -2.5)
+light_color = Color(0.85, 0.92, 1, 1)
+light_energy = 1.3
+distance_fade_enabled = true
+distance_fade_begin = 60.0
+distance_fade_length = 20.0
+omni_range = 9.0
+omni_attenuation = 1.2
+
+[node name="HallLight2" type="OmniLight3D" parent="." unique_id=2007677265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.2, 2.5)
+light_color = Color(0.85, 0.92, 1, 1)
+light_energy = 1.3
+distance_fade_enabled = true
+distance_fade_begin = 60.0
+distance_fade_length = 20.0
+omni_range = 9.0
+omni_attenuation = 1.2
+
+[node name="PendantLight" type="OmniLight3D" parent="." unique_id=291303001]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.0375, -1.125)
+light_color = Color(1, 0.94, 0.84, 1)
+light_energy = 0.7
+distance_fade_enabled = true
+distance_fade_length = 15.0
+omni_range = 6.0

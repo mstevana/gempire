@@ -1,0 +1,46 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/table_hull.res" id="1_fcf7i"]
+[ext_resource type="Script" path="res://scripts/art/morph_art.gd" id="2_lkigo"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/table.res" id="3_uk6qv"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/table_base.res" id="4_nrckk"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/table_hood.res" id="5_glg8g"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/table_fine.res" id="6_ce32v"]
+
+[node name="TABLE" type="MeshInstance3D" unique_id=1850852450]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_fcf7i")
+script = ExtResource("2_lkigo")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/morph_pair = ["TABLE", "TABLE01"]
+metadata/morph_rest = 0.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=215113060]
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_uk6qv")
+
+[node name="Base" type="MeshInstance3D" parent="Detail" unique_id=747308657]
+mesh = ExtResource("4_nrckk")
+metadata/morph = {
+"pivot": Vector3(0, 0, 0),
+"scale": Vector3(1, 0.4, 1)
+}
+
+[node name="Hood" type="MeshInstance3D" parent="Detail" unique_id=531578054]
+mesh = ExtResource("5_glg8g")
+metadata/morph = {
+"move": Vector3(0, -0.1875, 0),
+"pivot": Vector3(0, 0.3125, 0),
+"scale": Vector3(1, 0.02, 1)
+}
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=506808498]
+cast_shadow = 0
+visibility_range_end = 40.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_ce32v")

@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/fil_hull.res" id="1_rl04r"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/fil.res" id="2_ywlw5"]
+
+[node name="FIL" type="MeshInstance3D" unique_id=1388017015]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_rl04r")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=972716161]
+cast_shadow = 0
+visibility_range_end = 180.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_ywlw5")

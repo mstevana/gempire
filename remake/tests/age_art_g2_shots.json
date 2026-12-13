@@ -1,0 +1,1171 @@
+[
+ {
+  "name": "CELULE",
+  "level": "M1_01",
+  "obj": 5,
+  "tag": "",
+  "dist": 5,
+  "h": 1.3,
+  "yaw": 30,
+  "aim": 1.2,
+  "fov": 65,
+  "hide": [
+   22
+  ]
+ },
+ {
+  "name": "CELULE",
+  "level": "M1_01",
+  "obj": 5,
+  "tag": "_close",
+  "dist": 2.9,
+  "h": 1.2,
+  "yaw": 5,
+  "aim": 1.0,
+  "fov": 75,
+  "hide": [
+   22
+  ]
+ },
+ {
+  "name": "CENTRE",
+  "level": "M1_00",
+  "obj": 25,
+  "tag": "",
+  "dist": 12,
+  "h": 2,
+  "yaw": 200,
+  "aim": 1.0,
+  "fov": 55
+ },
+ {
+  "name": "CENTRE",
+  "level": "M1_00",
+  "obj": 25,
+  "tag": "_close",
+  "dist": 6,
+  "h": 1.6,
+  "yaw": 200,
+  "aim": 1.0,
+  "fov": 50
+ },
+ {
+  "name": "CENTRIF",
+  "level": "M1_00",
+  "obj": 71,
+  "tag": "",
+  "dist": 19.12,
+  "h": 1.2,
+  "yaw": 25,
+  "aim": 0.7,
+  "fov": 55
+ },
+ {
+  "name": "CENTRIF",
+  "level": "M1_00",
+  "obj": 71,
+  "tag": "_close",
+  "dist": 10.62,
+  "h": 1.17,
+  "yaw": -35,
+  "aim": 0.7,
+  "fov": 50
+ },
+ {
+  "name": "CLIKFLIC",
+  "level": "M2_00",
+  "obj": 151,
+  "tag": "",
+  "dist": 3,
+  "h": 0.8,
+  "yaw": 20,
+  "aim": 0.3,
+  "fov": 55
+ },
+ {
+  "name": "CLIKFLIC",
+  "level": "M2_00",
+  "obj": 151,
+  "tag": "_close",
+  "dist": 1.0,
+  "h": 0.5,
+  "yaw": -20,
+  "aim": 0.3,
+  "fov": 50
+ },
+ {
+  "name": "CLIPONT",
+  "level": "M1_00",
+  "obj": 72,
+  "tag": "",
+  "dist": 5.74,
+  "h": 1.2,
+  "yaw": 25,
+  "aim": 0.0,
+  "fov": 55
+ },
+ {
+  "name": "CLIPONT",
+  "level": "M1_00",
+  "obj": 72,
+  "tag": "_close",
+  "dist": 3.19,
+  "h": 0.8,
+  "yaw": -35,
+  "aim": 0.0,
+  "fov": 50
+ },
+ {
+  "name": "CLIPRIS",
+  "level": "M1_00",
+  "obj": 235,
+  "tag": "",
+  "dist": 5,
+  "h": 1.2,
+  "yaw": 180,
+  "aim": 0.6,
+  "fov": 55
+ },
+ {
+  "name": "CLIPRIS",
+  "level": "M1_00",
+  "obj": 235,
+  "tag": "_close",
+  "dist": 2.6,
+  "h": 1.2,
+  "yaw": 160,
+  "aim": 0.6,
+  "fov": 50
+ },
+ {
+  "name": "COIN",
+  "level": "M4_01",
+  "obj": 32,
+  "tag": "",
+  "dist": 8,
+  "h": -2.0,
+  "yaw": 60,
+  "aim": 0.0,
+  "fov": 55,
+  "aim_x": 2.5
+ },
+ {
+  "name": "COIN",
+  "level": "M4_01",
+  "obj": 32,
+  "tag": "_close",
+  "dist": 3.5,
+  "h": -1.6,
+  "yaw": 80,
+  "aim": 0.0,
+  "fov": 50,
+  "aim_x": 2.5
+ },
+ {
+  "name": "COLONE",
+  "level": "M4_01",
+  "obj": 3,
+  "tag": "",
+  "dist": 14,
+  "h": 2,
+  "yaw": 25,
+  "aim": 5,
+  "fov": 55
+ },
+ {
+  "name": "COLONE",
+  "level": "M4_01",
+  "obj": 3,
+  "tag": "_close",
+  "dist": 4.5,
+  "h": 1.5,
+  "yaw": -30,
+  "aim": 1.6,
+  "fov": 50
+ },
+ {
+  "name": "CONSI",
+  "level": "M1_00",
+  "obj": 155,
+  "tag": "",
+  "dist": 19.12,
+  "h": 1.5,
+  "yaw": 25,
+  "aim": 1.12,
+  "fov": 55
+ },
+ {
+  "name": "CONSI",
+  "level": "M1_00",
+  "obj": 155,
+  "tag": "_close",
+  "dist": 10.62,
+  "h": 1.88,
+  "yaw": -35,
+  "aim": 1.12,
+  "fov": 50
+ },
+ {
+  "name": "CUBE",
+  "level": "M2_00",
+  "obj": 67,
+  "tag": "",
+  "dist": 6.5,
+  "h": 1.2,
+  "yaw": 25,
+  "aim": 0.65,
+  "fov": 55
+ },
+ {
+  "name": "CUBE",
+  "level": "M2_00",
+  "obj": 67,
+  "tag": "_close",
+  "dist": 3.61,
+  "h": 1.08,
+  "yaw": -35,
+  "aim": 0.65,
+  "fov": 50
+ },
+ {
+  "name": "DECO",
+  "level": "M1_00",
+  "obj": 45,
+  "tag": "",
+  "dist": 10,
+  "h": 2,
+  "yaw": 90,
+  "aim": 2.8,
+  "fov": 55
+ },
+ {
+  "name": "DECO",
+  "level": "M1_00",
+  "obj": 45,
+  "tag": "_close",
+  "dist": 4,
+  "h": 1.5,
+  "yaw": 60,
+  "aim": 2.5,
+  "fov": 50
+ },
+ {
+  "name": "DECOBASE",
+  "level": "M1_00",
+  "obj": 44,
+  "tag": "",
+  "dist": 10,
+  "h": 2,
+  "yaw": 30,
+  "aim": 3,
+  "fov": 55
+ },
+ {
+  "name": "DECOBASE",
+  "level": "M1_00",
+  "obj": 44,
+  "tag": "_close",
+  "dist": 4.5,
+  "h": 2.5,
+  "yaw": -30,
+  "aim": 3.5,
+  "fov": 50
+ },
+ {
+  "name": "DEPOBIS",
+  "level": "M2_00",
+  "obj": 73,
+  "tag": "",
+  "dist": 6,
+  "h": 1.5,
+  "yaw": 90,
+  "aim": 0.7,
+  "fov": 55
+ },
+ {
+  "name": "DEPOBIS",
+  "level": "M2_00",
+  "obj": 73,
+  "tag": "_close",
+  "dist": 3,
+  "h": 1.3,
+  "yaw": 60,
+  "aim": 0.7,
+  "fov": 50
+ },
+ {
+  "name": "DEPOT",
+  "level": "M2_00",
+  "obj": 61,
+  "tag": "",
+  "dist": 14,
+  "h": 2,
+  "yaw": 180,
+  "aim": 1.5,
+  "fov": 55
+ },
+ {
+  "name": "DEPOT",
+  "level": "M2_00",
+  "obj": 61,
+  "tag": "_close",
+  "dist": 7,
+  "h": 1.6,
+  "yaw": 160,
+  "aim": 1.3,
+  "fov": 50
+ },
+ {
+  "name": "DEPOTDIS",
+  "level": "M2_00",
+  "obj": 74,
+  "tag": "",
+  "dist": 6,
+  "h": 1.5,
+  "yaw": 90,
+  "aim": 0.7,
+  "fov": 55
+ },
+ {
+  "name": "DEPOTDIS",
+  "level": "M2_00",
+  "obj": 74,
+  "tag": "_close",
+  "dist": 3,
+  "h": 1.3,
+  "yaw": 60,
+  "aim": 0.7,
+  "fov": 50
+ },
+ {
+  "name": "DERRIK",
+  "level": "M4_00",
+  "obj": 94,
+  "tag": "",
+  "dist": 9.56,
+  "h": 1.2,
+  "yaw": 25,
+  "aim": 0.84,
+  "fov": 55
+ },
+ {
+  "name": "DERRIK",
+  "level": "M4_00",
+  "obj": 94,
+  "tag": "_close",
+  "dist": 5.31,
+  "h": 1.41,
+  "yaw": -35,
+  "aim": 0.84,
+  "fov": 50
+ },
+ {
+  "name": "DERRIK2",
+  "level": "M4_00",
+  "obj": 115,
+  "tag": "",
+  "dist": 9.56,
+  "h": 1.2,
+  "yaw": 25,
+  "aim": 0.84,
+  "fov": 55
+ },
+ {
+  "name": "DERRIK2",
+  "level": "M4_00",
+  "obj": 115,
+  "tag": "_close",
+  "dist": 5.31,
+  "h": 1.41,
+  "yaw": -35,
+  "aim": 0.84,
+  "fov": 50
+ },
+ {
+  "name": "DISBLU1",
+  "level": "M1_00",
+  "obj": 38,
+  "tag": "",
+  "dist": 11.47,
+  "h": 1.2,
+  "yaw": 25,
+  "aim": 0.56,
+  "fov": 55
+ },
+ {
+  "name": "DISBLU1",
+  "level": "M1_00",
+  "obj": 38,
+  "tag": "_close",
+  "dist": 6.38,
+  "h": 0.94,
+  "yaw": -35,
+  "aim": 0.56,
+  "fov": 50
+ },
+ {
+  "name": "DISROU1",
+  "level": "M1_00",
+  "obj": 37,
+  "tag": "",
+  "dist": 11.47,
+  "h": 1.2,
+  "yaw": 25,
+  "aim": 0.56,
+  "fov": 55
+ },
+ {
+  "name": "DISROU1",
+  "level": "M1_00",
+  "obj": 37,
+  "tag": "_close",
+  "dist": 6.38,
+  "h": 0.94,
+  "yaw": -35,
+  "aim": 0.56,
+  "fov": 50
+ },
+ {
+  "name": "DISVER1",
+  "level": "M1_00",
+  "obj": 39,
+  "tag": "",
+  "dist": 11.47,
+  "h": 1.2,
+  "yaw": 25,
+  "aim": 0.56,
+  "fov": 55
+ },
+ {
+  "name": "DISVER1",
+  "level": "M1_00",
+  "obj": 39,
+  "tag": "_close",
+  "dist": 6.38,
+  "h": 0.94,
+  "yaw": -35,
+  "aim": 0.56,
+  "fov": 50
+ },
+ {
+  "name": "EGLISE",
+  "level": "M1_00",
+  "obj": 4,
+  "tag": "",
+  "dist": 24,
+  "h": 2,
+  "yaw": 180,
+  "aim": 4,
+  "fov": 55
+ },
+ {
+  "name": "EGLISE",
+  "level": "M1_00",
+  "obj": 4,
+  "tag": "_close",
+  "dist": 9,
+  "h": 1.5,
+  "yaw": 160,
+  "aim": 3,
+  "fov": 50
+ },
+ {
+  "name": "EXPRESS",
+  "level": "M1_00",
+  "obj": 29,
+  "tag": "",
+  "dist": 16.06,
+  "h": 1.5,
+  "yaw": 25,
+  "aim": 1.12,
+  "fov": 55
+ },
+ {
+  "name": "EXPRESS",
+  "level": "M1_00",
+  "obj": 29,
+  "tag": "_close",
+  "dist": 8.92,
+  "h": 1.88,
+  "yaw": -35,
+  "aim": 1.12,
+  "fov": 50
+ },
+ {
+  "name": "CERBER",
+  "level": "M4_01",
+  "obj": 52,
+  "tag": "",
+  "dist": 4,
+  "h": 1.3,
+  "yaw": 20,
+  "aim": 0.6,
+  "fov": 55
+ },
+ {
+  "name": "CERBER",
+  "level": "M4_01",
+  "obj": 52,
+  "tag": "_close",
+  "dist": 2.2,
+  "h": 1.1,
+  "yaw": -30,
+  "aim": 0.7,
+  "fov": 50
+ },
+ {
+  "name": "CHARDON",
+  "level": "M1_00",
+  "obj": 174,
+  "tag": "",
+  "dist": 3,
+  "h": 1.2,
+  "yaw": 20,
+  "aim": 0.2,
+  "fov": 55
+ },
+ {
+  "name": "CHARDON",
+  "level": "M1_00",
+  "obj": 174,
+  "tag": "_close",
+  "dist": 1.5,
+  "h": 0.9,
+  "yaw": -30,
+  "aim": 0.2,
+  "fov": 50
+ },
+ {
+  "name": "CHEFSOLD",
+  "level": "M2_00",
+  "obj": 12,
+  "tag": "",
+  "dist": 4.5,
+  "h": 1.3,
+  "yaw": 20,
+  "aim": 0.7,
+  "fov": 55
+ },
+ {
+  "name": "CHEFSOLD",
+  "level": "M2_00",
+  "obj": 12,
+  "tag": "_close",
+  "dist": 2.4,
+  "h": 1.1,
+  "yaw": -30,
+  "aim": 0.7,
+  "fov": 50
+ },
+ {
+  "name": "CLOPORT",
+  "level": "M4_00",
+  "obj": 237,
+  "tag": "",
+  "dist": 4.5,
+  "h": 1.3,
+  "yaw": 20,
+  "aim": 0.7,
+  "fov": 55
+ },
+ {
+  "name": "CLOPORT",
+  "level": "M4_00",
+  "obj": 237,
+  "tag": "_close",
+  "dist": 2.4,
+  "h": 1.1,
+  "yaw": -30,
+  "aim": 0.7,
+  "fov": 50
+ },
+ {
+  "name": "COMREB",
+  "level": "M2_00",
+  "obj": 85,
+  "tag": "",
+  "dist": 3,
+  "h": 0.4,
+  "yaw": 0,
+  "aim": 0.4,
+  "fov": 55
+ },
+ {
+  "name": "COMREB",
+  "level": "M2_00",
+  "obj": 85,
+  "tag": "_close",
+  "dist": 1.5,
+  "h": 0.5,
+  "yaw": -25,
+  "aim": 0.4,
+  "fov": 50
+ },
+ {
+  "name": "CRABE",
+  "level": "M1_00",
+  "obj": 35,
+  "tag": "",
+  "dist": 4.5,
+  "h": 1.3,
+  "yaw": 20,
+  "aim": 0.7,
+  "fov": 55
+ },
+ {
+  "name": "CRABE",
+  "level": "M1_00",
+  "obj": 35,
+  "tag": "_close",
+  "dist": 2.4,
+  "h": 1.1,
+  "yaw": -30,
+  "aim": 0.7,
+  "fov": 50
+ },
+ {
+  "name": "CRABE2",
+  "level": "M4_00",
+  "obj": 240,
+  "tag": "",
+  "dist": 4.5,
+  "h": 1.3,
+  "yaw": 20,
+  "aim": 0.7,
+  "fov": 55
+ },
+ {
+  "name": "CRABE2",
+  "level": "M4_00",
+  "obj": 240,
+  "tag": "_close",
+  "dist": 2.4,
+  "h": 1.1,
+  "yaw": -30,
+  "aim": 0.7,
+  "fov": 50
+ },
+ {
+  "name": "CRAPAUD",
+  "level": "M4_00",
+  "obj": 236,
+  "tag": "",
+  "dist": 4.5,
+  "h": 1.3,
+  "yaw": 20,
+  "aim": 0.7,
+  "fov": 55
+ },
+ {
+  "name": "CRAPAUD",
+  "level": "M4_00",
+  "obj": 236,
+  "tag": "_close",
+  "dist": 2.4,
+  "h": 1.1,
+  "yaw": -30,
+  "aim": 0.7,
+  "fov": 50
+ },
+ {
+  "name": "CRISTAU",
+  "level": "M2_00",
+  "obj": 159,
+  "tag": "",
+  "dist": 3.5,
+  "h": 1.2,
+  "yaw": 20,
+  "aim": 0.2,
+  "fov": 55
+ },
+ {
+  "name": "CRISTAU",
+  "level": "M2_00",
+  "obj": 159,
+  "tag": "_close",
+  "dist": 1.8,
+  "h": 0.8,
+  "yaw": -30,
+  "aim": 0.2,
+  "fov": 50
+ },
+ {
+  "name": "DCA1",
+  "level": "M2_00",
+  "obj": 124,
+  "tag": "",
+  "dist": 6,
+  "h": 0.5,
+  "yaw": 20,
+  "aim": 0.75,
+  "fov": 55,
+  "frame": 7
+ },
+ {
+  "name": "DCA1",
+  "level": "M2_00",
+  "obj": 124,
+  "tag": "_close",
+  "dist": 3,
+  "h": 0.7,
+  "yaw": -30,
+  "aim": 0.75,
+  "fov": 50,
+  "frame": 8
+ },
+ {
+  "name": "DELTA",
+  "level": "M2_00",
+  "obj": 128,
+  "tag": "",
+  "dist": 7,
+  "h": 1.5,
+  "yaw": 150,
+  "aim": 0.3,
+  "fov": 55
+ },
+ {
+  "name": "DELTA",
+  "level": "M2_00",
+  "obj": 128,
+  "tag": "_close",
+  "dist": 4,
+  "h": 1.2,
+  "yaw": 200,
+  "aim": 0.3,
+  "fov": 50
+ },
+ {
+  "name": "DOUANE2",
+  "level": "M1_00",
+  "obj": 152,
+  "tag": "",
+  "dist": 4.5,
+  "h": 1.3,
+  "yaw": 20,
+  "aim": 0.7,
+  "fov": 55
+ },
+ {
+  "name": "DOUANE2",
+  "level": "M1_00",
+  "obj": 152,
+  "tag": "_close",
+  "dist": 2.4,
+  "h": 1.1,
+  "yaw": -30,
+  "aim": 0.7,
+  "fov": 50
+ },
+ {
+  "name": "DOUANIER",
+  "level": "M2_00",
+  "obj": 20,
+  "tag": "",
+  "dist": 4.5,
+  "h": 1.3,
+  "yaw": 20,
+  "aim": 0.7,
+  "fov": 55
+ },
+ {
+  "name": "DOUANIER",
+  "level": "M2_00",
+  "obj": 20,
+  "tag": "_close",
+  "dist": 2.4,
+  "h": 1.1,
+  "yaw": -30,
+  "aim": 0.7,
+  "fov": 50
+ },
+ {
+  "name": "ESCARGO",
+  "level": "M4_00",
+  "obj": 93,
+  "tag": "",
+  "dist": 4.5,
+  "h": 1.3,
+  "yaw": 20,
+  "aim": 0.7,
+  "fov": 55
+ },
+ {
+  "name": "ESCARGO",
+  "level": "M4_00",
+  "obj": 93,
+  "tag": "_close",
+  "dist": 2.4,
+  "h": 1.1,
+  "yaw": -30,
+  "aim": 0.7,
+  "fov": 50
+ },
+ {
+  "name": "FISH",
+  "level": "M2_00",
+  "obj": 86,
+  "tag": "",
+  "dist": 3,
+  "h": 0.9,
+  "yaw": 20,
+  "aim": 0.4,
+  "fov": 55
+ },
+ {
+  "name": "FISH",
+  "level": "M2_00",
+  "obj": 86,
+  "tag": "_close",
+  "dist": 1.6,
+  "h": 0.7,
+  "yaw": -30,
+  "aim": 0.4,
+  "fov": 50
+ },
+ {
+  "name": "FISH2",
+  "level": "M1_00",
+  "obj": 191,
+  "tag": "",
+  "dist": 3,
+  "h": 0.9,
+  "yaw": 20,
+  "aim": 0.4,
+  "fov": 55
+ },
+ {
+  "name": "FISH2",
+  "level": "M1_00",
+  "obj": 191,
+  "tag": "_close",
+  "dist": 1.6,
+  "h": 0.7,
+  "yaw": -30,
+  "aim": 0.4,
+  "fov": 50
+ },
+ {
+  "name": "FLYMEC01",
+  "level": "M2_09",
+  "obj": 8,
+  "tag": "",
+  "dist": 6,
+  "h": 1.5,
+  "yaw": 30,
+  "aim": 0.2,
+  "fov": 55
+ },
+ {
+  "name": "FLYMEC01",
+  "level": "M2_09",
+  "obj": 8,
+  "tag": "_close",
+  "dist": 3.5,
+  "h": 1.2,
+  "yaw": -30,
+  "aim": 0.2,
+  "fov": 50
+ },
+ {
+  "name": "FLYMEC02",
+  "level": "M2_09",
+  "obj": 10,
+  "tag": "",
+  "dist": 10,
+  "h": 2,
+  "yaw": 30,
+  "aim": 0.2,
+  "fov": 55
+ },
+ {
+  "name": "FLYMEC02",
+  "level": "M2_09",
+  "obj": 10,
+  "tag": "_close",
+  "dist": 6,
+  "h": 1.5,
+  "yaw": -30,
+  "aim": 0.2,
+  "fov": 50
+ },
+ {
+  "name": "FOND01",
+  "level": "M2_09",
+  "obj": 6,
+  "tag": "",
+  "dist": 1,
+  "h": 0.3,
+  "yaw": 0,
+  "aim": 0,
+  "fov": 55
+ },
+ {
+  "name": "FOND01",
+  "level": "M2_09",
+  "obj": 6,
+  "tag": "_close",
+  "dist": 0.6,
+  "h": 0.2,
+  "yaw": -30,
+  "aim": 0,
+  "fov": 50
+ },
+ {
+  "name": "FOURBE",
+  "level": "M2_00",
+  "obj": 166,
+  "tag": "",
+  "dist": 4.5,
+  "h": 1.3,
+  "yaw": 20,
+  "aim": 0.7,
+  "fov": 55
+ },
+ {
+  "name": "FOURBE",
+  "level": "M2_00",
+  "obj": 166,
+  "tag": "_close",
+  "dist": 2.4,
+  "h": 1.1,
+  "yaw": -30,
+  "aim": 0.7,
+  "fov": 50
+ },
+ {
+  "name": "FOURBE2",
+  "level": "M1_00",
+  "obj": 186,
+  "tag": "",
+  "dist": 4.5,
+  "h": 1.3,
+  "yaw": 20,
+  "aim": 0.7,
+  "fov": 55
+ },
+ {
+  "name": "FOURBE2",
+  "level": "M1_00",
+  "obj": 186,
+  "tag": "_close",
+  "dist": 2.4,
+  "h": 1.1,
+  "yaw": -30,
+  "aim": 0.7,
+  "fov": 50
+ },
+ {
+  "name": "CONSIGNE",
+  "level": "M1_00",
+  "spawn": {
+   "model": "CONSIGNE"
+  },
+  "tag": "",
+  "dist": 1.8,
+  "h": 0.6,
+  "yaw": 10,
+  "aim": 0.3,
+  "fov": 55
+ },
+ {
+  "name": "CONSIGNE",
+  "level": "M1_00",
+  "spawn": {
+   "model": "CONSIGNE"
+  },
+  "tag": "_close",
+  "dist": 1.0,
+  "h": 0.5,
+  "yaw": -30,
+  "aim": 0.3,
+  "fov": 50
+ },
+ {
+  "name": "ETOURDIS",
+  "level": "M1_00",
+  "spawn": {
+   "model": "ETOURDIS"
+  },
+  "tag": "",
+  "dist": 1.8,
+  "h": 0.7,
+  "yaw": 10,
+  "aim": 0.3,
+  "fov": 55
+ },
+ {
+  "name": "ETOURDIS",
+  "level": "M1_00",
+  "spawn": {
+   "model": "ETOURDIS"
+  },
+  "tag": "_close",
+  "dist": 1.0,
+  "h": 0.6,
+  "yaw": -30,
+  "aim": 0.3,
+  "fov": 50
+ },
+ {
+  "name": "EXPLOS01",
+  "tag": "_t30",
+  "level": "M1_00",
+  "spawn": {
+   "model": "EXPLOS01",
+   "at": [
+    -1300,
+    -60,
+    -3400
+   ]
+  },
+  "dist": 18,
+  "h": 1,
+  "yaw": 0,
+  "aim": 0,
+  "morph": 0.3,
+  "fov": 60
+ },
+ {
+  "name": "EXPLOS01",
+  "tag": "_t70",
+  "level": "M1_00",
+  "spawn": {
+   "model": "EXPLOS01",
+   "at": [
+    -1300,
+    -60,
+    -3400
+   ]
+  },
+  "dist": 18,
+  "h": 1,
+  "yaw": 0,
+  "aim": 0,
+  "morph": 0.7,
+  "fov": 60
+ },
+ {
+  "name": "EXPLOS02",
+  "tag": "",
+  "level": "M1_00",
+  "spawn": {
+   "model": "EXPLOS02",
+   "at": [
+    -1300,
+    -60,
+    -3400
+   ]
+  },
+  "dist": 18,
+  "h": 1,
+  "yaw": 0,
+  "aim": 0,
+  "fov": 60
+ },
+ {
+  "name": "CRABE",
+  "level": "M1_00",
+  "obj": 35,
+  "tag": "_move",
+  "dist": 2.4,
+  "h": 1.1,
+  "yaw": -30,
+  "aim": 0.7,
+  "fov": 50,
+  "anim": {
+   "move": 1,
+   "t": 0.3
+  }
+ },
+ {
+  "name": "CRABE",
+  "level": "M1_00",
+  "obj": 35,
+  "tag": "_wind",
+  "dist": 2.4,
+  "h": 1.1,
+  "yaw": -30,
+  "aim": 0.7,
+  "fov": 50,
+  "anim": {
+   "wind": 1,
+   "t": 1
+  }
+ },
+ {
+  "name": "CRABE",
+  "level": "M1_00",
+  "obj": 35,
+  "tag": "_hit",
+  "dist": 2.4,
+  "h": 1.1,
+  "yaw": -30,
+  "aim": 0.7,
+  "fov": 50,
+  "anim": {
+   "hit": 0.5,
+   "t": 1
+  }
+ },
+ {
+  "name": "CRABE",
+  "level": "M1_00",
+  "obj": 35,
+  "tag": "_dead",
+  "dist": 2.4,
+  "h": 1.1,
+  "yaw": -30,
+  "aim": 0.7,
+  "fov": 50,
+  "anim": {
+   "dead": 1,
+   "t": 1
+  }
+ },
+ {
+  "name": "DOUANE2",
+  "level": "M1_00",
+  "obj": 152,
+  "tag": "_move",
+  "dist": 2.4,
+  "h": 1.1,
+  "yaw": -30,
+  "aim": 0.7,
+  "fov": 50,
+  "anim": {
+   "move": 1,
+   "t": 0.4
+  }
+ },
+ {
+  "name": "DOUANE2",
+  "level": "M1_00",
+  "obj": 152,
+  "tag": "_wind",
+  "dist": 2.4,
+  "h": 1.1,
+  "yaw": -30,
+  "aim": 0.7,
+  "fov": 50,
+  "anim": {
+   "wind": 1,
+   "t": 1
+  }
+ },
+ {
+  "name": "DOUANE2",
+  "level": "M1_00",
+  "obj": 152,
+  "tag": "_dead",
+  "dist": 2.4,
+  "h": 1.1,
+  "yaw": -30,
+  "aim": 0.7,
+  "fov": 50,
+  "anim": {
+   "dead": 1,
+   "t": 1
+  }
+ }
+]

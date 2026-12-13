@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://tests/test_age_gates.gd" id="1"]
+
+[node name="TestAgeGates" type="Node"]
+script = ExtResource("1")

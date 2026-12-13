@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/usine_hull.res" id="1_8qx1y"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_atsvr"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/usine.res" id="3_rshas"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/usine_fine.res" id="4_tahrf"]
+
+[node name="USINE" type="MeshInstance3D" unique_id=1869433191]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_8qx1y")
+script = ExtResource("2_atsvr")
+metadata/art_replacement = true
+metadata/model = "USINE"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=293788777]
+visibility_range_end = 500.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_rshas")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1023725569]
+cast_shadow = 0
+visibility_range_end = 80.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_tahrf")

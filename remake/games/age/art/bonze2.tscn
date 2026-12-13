@@ -1,0 +1,83 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g1_being.gd" id="1_7acqx"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bonze2_base.res" id="2_6objg"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bonze2_tent0.res" id="3_ir1vb"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bonze2_tent1.res" id="4_7bmtf"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bonze2_tent2.res" id="5_g7w3c"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bonze2_tent3.res" id="6_omfyh"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bonze2_body.res" id="7_gnohn"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bonze2_head.res" id="8_ta3n6"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bonze2_glow.res" id="9_7l6xi"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bonze2_charge.res" id="10_42hbn"]
+
+[node name="BONZE2" type="Node3D" unique_id=882368209]
+script = ExtResource("1_7acqx")
+art_model = "BONZE2"
+idle_style = 1
+metadata/art_replacement = true
+metadata/age_art = "g1"
+
+[node name="Detail" type="Node3D" parent="." unique_id=1999343423]
+
+[node name="Base" type="MeshInstance3D" parent="Detail" unique_id=1825102996]
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_6objg")
+
+[node name="Tent0" type="MeshInstance3D" parent="Detail" unique_id=117817448]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.38133475, 0.48, -0.3522682)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_ir1vb")
+
+[node name="Tent1" type="MeshInstance3D" parent="Detail" unique_id=435526609]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.38153726, 0.48, -0.34594083)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_7bmtf")
+
+[node name="Tent2" type="MeshInstance3D" parent="Detail" unique_id=472818659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.37182146, 0.48, 0.19704114)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_g7w3c")
+
+[node name="Tent3" type="MeshInstance3D" parent="Detail" unique_id=1281384918]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.38206044, 0.48, 0.18456328)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_omfyh")
+
+[node name="Body" type="MeshInstance3D" parent="Detail" unique_id=290491383]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("7_gnohn")
+
+[node name="Head" type="MeshInstance3D" parent="Detail/Body" unique_id=382763591]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, -0.03)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("8_ta3n6")
+
+[node name="Glow" type="MeshInstance3D" parent="Detail/Body/Head" unique_id=2027361620]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17999995, -0.142)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("9_7l6xi")
+
+[node name="Charge" type="MeshInstance3D" parent="Detail/Body" unique_id=750655836]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.120000005, -0.44)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("10_42hbn")

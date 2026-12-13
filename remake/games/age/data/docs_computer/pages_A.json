@@ -1,0 +1,505 @@
+{
+ "language": "en",
+ "letter": "A",
+ "menu": [
+  "Formec",
+  "Weapons",
+  "Maps",
+  "Systems",
+  "Initiation"
+ ],
+ "welcome": [
+  "",
+  "YOU'RE INTO THE DOCUMENTATION SERVICE",
+  "",
+  "Click on the menu to choose",
+  "",
+  "Click on the arrow to quit",
+  "",
+  "."
+ ],
+ "formec_menu": [
+  "AntiGrav",
+  "Protection",
+  "Life maintenance",
+  "Motor block",
+  "Controls",
+  "Weapons"
+ ],
+ "formec": {
+  "ANTIGRAV": [
+   "ANTIGRAV GENERATOR",
+   "Repulsor of medium",
+   "power gravity field",
+   "Fixed altitude =  120cm"
+  ],
+  "MOTEUR": [
+   "MOTOR BLOCK",
+   "Alternative electro-",
+   "magnetic modulator",
+   "with integrated",
+   "compensator",
+   "Speed = 20 m/s"
+  ],
+  "MAINTIEN": [
+   "LIFE MAINTENANCE",
+   "Correctly supplied",
+   "by life spheres,",
+   "this device provides",
+   "water, food,",
+   "and oxygen"
+  ],
+  "PROTECT": [
+   "PROTECTION",
+   "Adjustable stasis",
+   "screen using combat",
+   "energy",
+   "Protection against",
+   "all weapons"
+  ],
+  "TABLEAU": [
+   "CONTROLS",
+   ""
+  ]
+ },
+ "weapons_menu": [
+  "LASER",
+  "STUNNER",
+  "GAS PROJECTOR",
+  "FUSION GUN",
+  "SPHEROGEL",
+  "GRENADE",
+  "MINE"
+ ],
+ "weapons": {
+  "LASER": [
+   "LASER",
+   "Laser weapon",
+   "Energy expended: 10%",
+   "Use: destruction",
+   "N.B.: may set off",
+   "some traps"
+  ],
+  "ETOUR": [
+   "STUNNER",
+   "Sonic paralyzer",
+   "Energy expended: 10%",
+   "Use: immobilization",
+   "N.B.: very brief",
+   "effect"
+  ],
+  "GAZ": [
+   "GAS PROJECTOR",
+   "Fluo gas projector",
+   "Energy expended: 20%",
+   "Use: suffocation",
+   "N.B.: destroys nearby",
+   "oxygen"
+  ],
+  "FUSION": [
+   "FUSION GUN",
+   "Plasma launcher",
+   "Energy expended: 30%",
+   "Use: destruction",
+   "N.B.: increases the",
+   "internal temperature"
+  ],
+  "SPHEROGEL": [
+   "SPHEROGEL",
+   "Projector of  gas",
+   "Energy expended: 10%",
+   "Use: immobilization",
+   "N.B.: can freeze",
+   "fragile mechanisms"
+  ],
+  "GRENADE": [
+   "GRENADE",
+   "Throwable A bomb",
+   "Energy expended: 0%",
+   "Use: destruction",
+   "N.B.: ineffective",
+   "against Beta screens"
+  ],
+  "MINE": [
+   "MINE",
+   "Neutron bomb",
+   "Energy expended: 0%",
+   "Use: destruction",
+   "N.B.: triggered by",
+   "by proximity or by",
+   "programming"
+  ],
+  "TEST": [
+   "Action",
+   "Function"
+  ]
+ },
+ "planets_menu": [
+  "Dari",
+  "Kharma",
+  "Kaiser",
+  "Stix",
+  "Sabra",
+  "Falien",
+  "RAA IV"
+ ],
+ "planets": {
+  "PLANET0": [
+   "Dari",
+   "Planetoid",
+   "of no interest",
+   ""
+  ],
+  "PLANET1": [
+   "Kharma",
+   "Gassy giant",
+   "energy reserve",
+   "for the Methik system"
+  ],
+  "PLANET2": [
+   "Kaiser",
+   "Principal planet",
+   "aim of your mission",
+   "Governed by H.M.",
+   "Konrad Lonasi"
+  ],
+  "PLANET3": [
+   "Stix",
+   "Under-exploited",
+   "mining planet"
+  ],
+  "PLANET4": [
+   "Sabra",
+   "Ecological reserve"
+  ],
+  "PLANET5": [
+   "Falien",
+   "Prison world"
+  ],
+  "PLANET6": [
+   "RAA IV",
+   "Green star"
+  ],
+  "TEST": [
+   "Text",
+   "Video"
+  ]
+ },
+ "cities_menu": [
+  "Shade",
+  "Massad City",
+  "Teknopolis",
+  "Rachnou City"
+ ],
+ "antigrav": [
+  "ANTIGRAV GENERATOR",
+  "Repulser of medium",
+  "power gravity",
+  "fields.",
+  "Fixed altitude = 120cm"
+ ],
+ "dashboard_help": [
+  {
+   "help_rect": 0,
+   "title": "COMPASS",
+   "lines": [
+    "The compass is used to orientate",
+    "yourself in the world:",
+    "North = 0# East = 90# South = 180# West = 270#"
+   ]
+  },
+  {
+   "help_rect": 3,
+   "title": "HEAT COUNTER",
+   "lines": [
+    "It flashes if the temperature is",
+    "too HIGH in your formec",
+    "You must cool it with a REGUL'AIR"
+   ]
+  },
+  {
+   "help_rect": 2,
+   "title": "THERMOMETER",
+   "lines": [
+    "Cursor in centre = ideal temperature",
+    "Red dominant = the heat is rising",
+    "Blue dominant = the cold is increasing"
+   ]
+  },
+  {
+   "help_rect": 1,
+   "title": "COLD COUNTER",
+   "lines": [
+    "It flashes if the temperature is",
+    "too LOW in your formec",
+    "You must heat it with a REGUL'AIR"
+   ]
+  },
+  {
+   "help_rect": 4,
+   "title": "OXYGEN COUNTER",
+   "lines": [
+    "It flashes when you lack oxygen",
+    "You must quickly find",
+    "an oxygen sphere or a medibloc"
+   ]
+  },
+  {
+   "help_rect": 5,
+   "title": "OXYGEN LEVEL",
+   "lines": [
+    "It  indicates your oxygen level",
+    "CAREFUL: consumption varies according",
+    "to where you are at"
+   ]
+  },
+  {
+   "help_rect": 6,
+   "title": "COMBAT DOSE COUNTER",
+   "lines": [
+    "It flashes when your offensive or",
+    "defensive capacity",
+    "is too low"
+   ]
+  },
+  {
+   "help_rect": 7,
+   "title": "COMBAT DOSE LEVEL",
+   "lines": [
+    "It indicates your offensive or",
+    "defensive capacity. It drops when you",
+    "use your weapons or protective screen"
+   ]
+  },
+  {
+   "help_rect": 8,
+   "title": "SURVIVAL COUNTER",
+   "lines": [
+    "CAREFUL! It flashes",
+    "when your vital energy is too low",
+    "You must quickly increase it!"
+   ]
+  },
+  {
+   "help_rect": 9,
+   "title": "SURVIVAL LEVEL",
+   "lines": [
+    "The green level shows your vital energy",
+    "VERY IMPORTANT! Watch it closely!"
+   ]
+  },
+  {
+   "help_rect": 10,
+   "title": "MESAGE COUNTER",
+   "lines": [
+    "It flashes when someone wants to",
+    "talk to you",
+    "Click on the COMMUNICATION key"
+   ]
+  },
+  {
+   "help_rect": 11,
+   "title": "MESSAGE COUNTER",
+   "lines": [
+    "It flashes when someone wants to",
+    "talk to you",
+    "Click on the COMMUNICATION key"
+   ]
+  },
+  {
+   "help_rect": 12,
+   "title": "COMMUNICATION WINDOW",
+   "lines": [
+    "Here the messages come from your",
+    "vessel's biocomputer",
+    "Some outside messages also"
+   ]
+  },
+  {
+   "help_rect": 13,
+   "title": "EXPLANATIONS OF CONTROL PANEL",
+   "lines": [
+    "Walk the MOUSE over the different",
+    "parts of your CONTROL PANEL:",
+    "you'll receive all useful information"
+   ]
+  },
+  {
+   "help_rect": 14,
+   "title": "RADAR",
+   "lines": [
+    "You are the red spot in the centre",
+    "Blue = Being   Green = Animal",
+    "White = Oxygen in orbit"
+   ]
+  },
+  {
+   "help_rect": 15,
+   "title": "PRESELECTED OBJECT",
+   "lines": [
+    "You can select this object",
+    "by clicking on it. It will appear in",
+    "the principal selector"
+   ]
+  },
+  {
+   "help_rect": 16,
+   "title": "PRESELECTED OBJECT",
+   "lines": [
+    "You can select this object",
+    "by clicking on it. It will appear in",
+    "the principal selector"
+   ]
+  },
+  {
+   "help_rect": 17,
+   "title": "PRINCIPAL SELECTOR OF OBJECT",
+   "lines": [
+    "You must click on this screen",
+    "to activate the object it contains",
+    "To de-activate it, click again"
+   ]
+  },
+  {
+   "help_rect": 18,
+   "title": "TO PLACE AN OBJECT IN THE INVENTORY",
+   "lines": [
+    "When you hold it, click HERE??",
+    "To use it immediately,",
+    "click on the principal selector"
+   ]
+  },
+  {
+   "help_rect": 19,
+   "title": "TO THROW OUT AN OBJECT",
+   "lines": [
+    "Place it in the principal selector",
+    "then click HERE"
+   ]
+  },
+  {
+   "help_rect": 20,
+   "title": "MISSILE MODE",
+   "lines": [
+    "To recover the oxygen in orbit",
+    "Select a laser and click HERE",
+    "To quit this mode, click mouse right"
+   ]
+  },
+  {
+   "help_rect": 24,
+   "title": "DOCUMENTATION",
+   "lines": [
+    "You're in the documentation service",
+    "To access to it throughout game",
+    "Click HERE"
+   ]
+  },
+  {
+   "help_rect": 22,
+   "title": "GAME MENU",
+   "lines": [
+    "NEW = new game",
+    "LOAD = load a saved game",
+    "SAVE = save current game",
+    "QUIT = quit the game",
+    "ABOUT = information",
+    "PAUSE = temporary interruption"
+   ]
+  },
+  {
+   "help_rect": 23,
+   "title": "OUTSIDE VIEW",
+   "lines": [
+    "Use the arrows to change",
+    "your camera's point of view"
+   ]
+  },
+  {
+   "help_rect": 21,
+   "title": "ACCES TO THE INVENTORY",
+   "lines": [
+    "Click on an object  to move it",
+    "in the inventory or on the selectors",
+    "Click on right to return to game"
+   ]
+  },
+  {
+   "help_rect": 25,
+   "title": "COMMUNICATION",
+   "lines": [
+    "To speak to someone",
+    "Click on him and activate this key"
+   ]
+  },
+  {
+   "help_rect": 26,
+   "title": "INCREASE SCREEN PROTECTION",
+   "lines": [
+    "Careful! The stronger your screen, the",
+    "less effective your weapons will be...",
+    "AND, watch your consumption!"
+   ]
+  },
+  {
+   "help_rect": 27,
+   "title": "DIMINISH SCREEN PROTECTION",
+   "lines": [
+    "Careful! The weaker the screen, the",
+    "more effective your weapons will be.",
+    "But you'll be more vulnerable!"
+   ]
+  },
+  {
+   "help_rect": 29,
+   "title": "INCREASE THE POWER OF THE WEAPONS",
+   "lines": [
+    "Careful! The more powerful your weapon",
+    "the less you are protected. Moreover",
+    "the consumption varies with the weapon!"
+   ]
+  },
+  {
+   "help_rect": 28,
+   "title": "REDUCE THE POWER OF THE WEAPONS",
+   "lines": [
+    "Careful! The weaker your weapon",
+    "the more you are protected. Moreover",
+    "the consumption varies with the weapon!"
+   ]
+  },
+  {
+   "help_rect": 30,
+   "title": "LEVEL OF SCREEN PROTECTION",
+   "lines": [
+    "This level (in blue) is linked",
+    "to the weapon level (in red)"
+   ]
+  },
+  {
+   "help_rect": 31,
+   "title": "",
+   "lines": [
+    "LEVEL OF WEAPON POWER",
+    "This level (in red) is linked",
+    "to the armor level (in blue)"
+   ]
+  },
+  {
+   "help_rect": 32,
+   "title": "INFORMATION",
+   "lines": [
+    "In this window appears the name",
+    "of the object you have selected"
+   ]
+  },
+  {
+   "help_rect": 33,
+   "title": "RADAR",
+   "lines": [
+    "On this screen appear",
+    "the objects surrounding you"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1779 @@
+{
+ "game": "age",
+ "format": "age-level-1",
+ "file": "M1_01.DAT",
+ "level": "M1_01",
+ "size": 1266,
+ "planet": 1,
+ "sublevel": 1,
+ "level_code": 101,
+ "header_bytes": [
+  0,
+  0
+ ],
+ "kind": "3d",
+ "view_height_2d": null,
+ "world_json": "M1_01.json",
+ "species_raw_hex": "00000000000000000000000000000000000000000000000000000000260000041a00320d0300100f0f000000000000000000000000000000250004001e001e0f0308100f0a000000000000000000000000000000270004fc50001e2803080b0d0f0000000000000000000000000000001e0005f618001e0c03000b0d0a00000000000000000000000000000000000000000000000000000000000000000000000000000000000000260004001600320b03000b0d0f000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+ "creature_species": [
+  {
+   "id": 2,
+   "name_str": 38,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 0,
+   "b03": 4,
+   "hp": 26,
+   "b06_attack_period": 50,
+   "b07_attack_power": 13,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 16,
+   "b0B_anim": 15,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "260000041a00320d0300100f0f00"
+  },
+  {
+   "id": 4,
+   "name_str": 37,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 30,
+   "b06_attack_period": 30,
+   "b07_attack_power": 15,
+   "b08_attack_type": 3,
+   "b09_protection": 8,
+   "b0A_aggressive": 16,
+   "b0B_anim": 15,
+   "b0C_anim": 10,
+   "b0D": 0,
+   "raw": "250004001e001e0f0308100f0a00"
+  },
+  {
+   "id": 6,
+   "name_str": 39,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 252,
+   "hp": 80,
+   "b06_attack_period": 30,
+   "b07_attack_power": 40,
+   "b08_attack_type": 3,
+   "b09_protection": 8,
+   "b0A_aggressive": 11,
+   "b0B_anim": 13,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "270004fc50001e2803080b0d0f00"
+  },
+  {
+   "id": 8,
+   "name_str": 30,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 246,
+   "hp": 24,
+   "b06_attack_period": 30,
+   "b07_attack_power": 12,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 11,
+   "b0B_anim": 13,
+   "b0C_anim": 10,
+   "b0D": 0,
+   "raw": "1e0005f618001e0c03000b0d0a00"
+  },
+  {
+   "id": 12,
+   "name_str": 38,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 22,
+   "b06_attack_period": 50,
+   "b07_attack_power": 11,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 11,
+   "b0B_anim": 13,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "260004001600320b03000b0d0f00"
+  }
+ ],
+ "segment_repeaters_raw": [
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   250,
+   50,
+   100
+  ],
+  [
+   -1,
+   250,
+   50,
+   100
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ]
+ ],
+ "segment_repeaters": [],
+ "list_a": [],
+ "list_b": [],
+ "horizon_word": 1525,
+ "params": [
+  0,
+  100,
+  7,
+  10,
+  575,
+  100,
+  12,
+  30,
+  2400,
+  100,
+  50,
+  100,
+  250,
+  15,
+  20,
+  20,
+  120,
+  60,
+  45,
+  90,
+  48,
+  224,
+  1,
+  1,
+  256,
+  10,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "params_named": {
+  "reach_range": 100,
+  "npc_stop_distance": 12,
+  "npc_fire_range": 30,
+  "oxygen_drain_period": 2400,
+  "bump_margin": 50,
+  "screen_drain_factor": 100,
+  "npc_wake_range": 250,
+  "inventory_capacity": 15,
+  "stun_time_spherogel": 120,
+  "stun_time_kind2": 60,
+  "stun_time_kind4": 45,
+  "stun_time_stunner": 90,
+  "stun_time_kind10": 48,
+  "combat_dose_bonus_on_load": 224,
+  "p2C": 1,
+  "p2E": 1,
+  "repeater_cadence": 10,
+  "p34_player": 0,
+  "p36_player": 0
+ },
+ "entities": [
+  {
+   "index": 0,
+   "hp": 100,
+   "rt_bob": 0,
+   "rt_sway": 0,
+   "obj_index": 32,
+   "rt_dx32": 0,
+   "rt_dz32": 0,
+   "rt_heading": 0,
+   "sway_period": 0,
+   "rt_freeze": 0,
+   "rt_fire_count": 0,
+   "rt_fire_delay": 0,
+   "speed": 2,
+   "fire_period": 15,
+   "shot_param": 10,
+   "shot_type": 5,
+   "f1E": 0,
+   "f1F": 11,
+   "f20": 13,
+   "f21": 7,
+   "mode": 2,
+   "held_item": 99,
+   "rt_dormant": 0,
+   "name_str": 6,
+   "names": {
+    "A": "Kali Mercenary",
+    "B": "Mercenaire kaliste",
+    "C": "Kalista",
+    "D": "Mercenario",
+    "E": "Kalisto-Söldner"
+   },
+   "protection": 0,
+   "attitude": "friendly (static)",
+   "object_ref": "obj#32 GORE.3D id=50",
+   "model": "GORE.3D",
+   "pos": [
+    176,
+    -5,
+    200
+   ],
+   "raw": "6400000000000000000020000000000000000000000000000000020f0a05000b0d0702630006"
+  },
+  {
+   "index": 1,
+   "hp": 100,
+   "rt_bob": 0,
+   "rt_sway": 0,
+   "obj_index": 36,
+   "rt_dx32": 0,
+   "rt_dz32": 0,
+   "rt_heading": 0,
+   "sway_period": 0,
+   "rt_freeze": 0,
+   "rt_fire_count": 0,
+   "rt_fire_delay": 0,
+   "speed": 2,
+   "fire_period": 15,
+   "shot_param": 10,
+   "shot_type": 5,
+   "f1E": 0,
+   "f1F": 16,
+   "f20": 15,
+   "f21": 10,
+   "mode": 2,
+   "held_item": 99,
+   "rt_dormant": 0,
+   "name_str": 7,
+   "names": {
+    "A": "Saar Soufi",
+    "B": "Saar Soufi",
+    "C": "Saar Soufi",
+    "D": "Saar Soufi",
+    "E": "Saa Sufi"
+   },
+   "protection": 0,
+   "attitude": "friendly (static)",
+   "object_ref": "obj#36 BONZE2.3D id=41",
+   "model": "BONZE2.3D",
+   "pos": [
+    -144,
+    -5,
+    -96
+   ],
+   "raw": "6400000000000000000024000000000000000000000000000000020f0a0500100f0a02630007"
+  }
+ ],
+ "sounds": [
+  "",
+  "2ETOU.SND",
+  "1LASER5.SND"
+ ],
+ "triggers": [
+  {
+   "index": 0,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 98,
+   "script_offset": 0,
+   "param_meaning": "fresh entry (low detail)",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  VIEW_MODE 2",
+    "0002  PICTURE \"1MOND1.CMP\" y=0 h=200",
+    "0006  ACTION WORLD 100",
+    "0010  AFTER 5 2",
+    "0013  SET_VAR id90 0",
+    "0017  END"
+   ]
+  },
+  {
+   "index": 1,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 99,
+   "script_offset": 0,
+   "param_meaning": "fresh entry (high detail) / use",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  VIEW_MODE 2",
+    "0002  PICTURE \"1MOND1.CMP\" y=0 h=200",
+    "0006  ACTION WORLD 100",
+    "0010  AFTER 5 2",
+    "0013  SET_VAR id90 0",
+    "0017  END"
+   ]
+  },
+  {
+   "index": 2,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 88,
+   "script_offset": 0,
+   "param_meaning": "restored entry (low)",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  VIEW_MODE 2",
+    "0002  PICTURE \"1MOND1.CMP\" y=0 h=200",
+    "0006  ACTION WORLD 100",
+    "0010  AFTER 5 2",
+    "0013  SET_VAR id90 0",
+    "0017  END"
+   ]
+  },
+  {
+   "index": 3,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 89,
+   "script_offset": 0,
+   "param_meaning": "restored entry (high)",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  VIEW_MODE 2",
+    "0002  PICTURE \"1MOND1.CMP\" y=0 h=200",
+    "0006  ACTION WORLD 100",
+    "0010  AFTER 5 2",
+    "0013  SET_VAR id90 0",
+    "0017  END"
+   ]
+  },
+  {
+   "index": 4,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 100,
+   "script_offset": 18,
+   "param_meaning": "action 100",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0018  PICTURE \"1HGORE.CMP\" y=69 h=66",
+    "0022  PICTURE \"1BBONZE.CMP\" y=135 h=66",
+    "0026  SET_ENTRY 100",
+    "0028  END"
+   ]
+  },
+  {
+   "index": 5,
+   "key": 2,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 29,
+   "param_meaning": "",
+   "key_meaning": "label 2",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0029  ACTOR_GOTO id411 1",
+    "0033  SOLID_OFF id411",
+    "0036  IF_VAR gvar24 == 2",
+    "0040  SKIP 2",
+    "0042  MSG \"═ Prisoner, your cell's opening!╬\"",
+    "0044  END",
+    "0045  MSG \"═ One minute, Sir!╬\"",
+    "0047  END"
+   ]
+  },
+  {
+   "index": 6,
+   "key": -31,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 97,
+   "script_offset": 48,
+   "param_meaning": "bump",
+   "key_meaning": "obj#31 ROBOT1.3D id=641 @[50, 0, -384]",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0048  IF_VAR self.var == 1",
+    "0052  END",
+    "0053  ACTOR_STOP self",
+    "0056  MSG \"═ Robot guard: COMMUNICATION O.K.!╬\"",
+    "0058  AFTER 2 1",
+    "0061  SET_VAR self 1",
+    "0065  END"
+   ]
+  },
+  {
+   "index": 7,
+   "key": 1,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 66,
+   "param_meaning": "",
+   "key_meaning": "label 1",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0066  SAY_CLEAR",
+    "0067  AFTER 10 0",
+    "0070  IF_VAR gvar24 == 2",
+    "0074  SKIP 2",
+    "0076  SAY dlg100 radius=500",
+    "0081  END",
+    "0082  SAY dlg106 radius=500",
+    "0087  END"
+   ]
+  },
+  {
+   "index": 8,
+   "key": 0,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 88,
+   "param_meaning": "",
+   "key_meaning": "label 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0088  ACTOR_START obj#31",
+    "0091  MSG \"Hi there, folks\"",
+    "0093  END"
+   ]
+  },
+  {
+   "index": 9,
+   "key": -32,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 77,
+   "script_offset": 94,
+   "param_meaning": "communication (F6 twice on a Being)",
+   "key_meaning": "obj#32 GORE.3D id=50 @[176, -5, 200]",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0094  IF_VAR self.var == 1",
+    "0098  SKIP 4",
+    "0100  SAY dlg103 radius=200",
+    "0105  EXTERN 8 1 1   ; npc[a].mode=b after dialogue",
+    "0112  SET_VAR self 1",
+    "0116  END",
+    "0117  SAY dlg104 radius=200",
+    "0122  END"
+   ]
+  },
+  {
+   "index": 10,
+   "key": -36,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 77,
+   "script_offset": 123,
+   "param_meaning": "communication (F6 twice on a Being)",
+   "key_meaning": "obj#36 BONZE2.3D id=41 @[-144, -5, -96]",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0123  AFTER 20 3",
+    "0126  IF_VAR gvar24 == 2",
+    "0130  SKIP 8",
+    "0132  IF_VAR self.var == 1",
+    "0136  SKIP 4",
+    "0138  SAY dlg101 radius=200",
+    "0143  EXTERN 8 2 1   ; npc[a].mode=b after dialogue",
+    "0150  SET_VAR self 1",
+    "0154  END",
+    "0155  SAY dlg102 radius=200",
+    "0160  END",
+    "0161  SAY dlg105 radius=200",
+    "0166  END"
+   ]
+  },
+  {
+   "index": 11,
+   "key": 3,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 167,
+   "param_meaning": "",
+   "key_meaning": "label 3",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0167  IF_VAR gvar24 == 2",
+    "0171  SKIP 3",
+    "0173  MSG \"Go to the interrogation room!\"",
+    "0175  EXTERN 5 6 3   ; goto_level(p=a,n=b)",
+    "0183  SET_GVAR gvar23 = 3",
+    "0186  EXTERN 5 6 4   ; goto_level(p=a,n=b)"
+   ]
+  },
+  {
+   "index": 12,
+   "key": 0,
+   "w2": 0,
+   "w4": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 0,
+   "script_offset": 194,
+   "param_meaning": "damage kind (0 = any)",
+   "key_meaning": "self",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0194  SAY_CLEAR",
+    "0195  MSG \"Weapon disconnected!\"",
+    "0197  END"
+   ]
+  },
+  {
+   "index": 13,
+   "key": 23,
+   "w2": 0,
+   "w4": 0,
+   "event": "item",
+   "event_code": 21,
+   "param": 2,
+   "script_offset": 198,
+   "param_meaning": "item event (1 taken, 2 dropped, 3 used...)",
+   "key_meaning": "item 23 Received",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0198  SET_GVAR gvar74 = 0",
+    "0201  END"
+   ]
+  },
+  {
+   "index": 14,
+   "key": 23,
+   "w2": 0,
+   "w4": 0,
+   "event": "item",
+   "event_code": 21,
+   "param": 1,
+   "script_offset": 202,
+   "param_meaning": "item event (1 taken, 2 dropped, 3 used...)",
+   "key_meaning": "item 23 Received",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0202  SET_GVAR gvar74 = 1",
+    "0205  END"
+   ]
+  },
+  {
+   "index": 15,
+   "key": 838,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 84,
+   "script_offset": 206,
+   "param_meaning": "item activated",
+   "key_meaning": "id 838",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0206  IF_VAR self.var == 1",
+    "0210  END",
+    "0211  PALETTE 4 0 24 0 1",
+    "0217  PALETTE 5 0 28 0 1",
+    "0223  PALETTE 6 0 32 0 1",
+    "0229  PALETTE 7 0 36 0 1",
+    "0235  PALETTE 8 0 40 0 1",
+    "0241  PALETTE 9 0 44 0 1",
+    "0247  PALETTE 10 0 47 0 1",
+    "0253  PALETTE 11 0 51 0 1",
+    "0259  PALETTE 12 0 55 0 1",
+    "0265  PALETTE 13 0 59 0 1",
+    "0271  PALETTE 14 0 63 0 1",
+    "0277  PALETTE 21 0 59 0 1",
+    "0283  PALETTE 22 0 28 0 1",
+    "0289  SET_VAR self 1",
+    "0293  END"
+   ]
+  },
+  {
+   "index": 16,
+   "key": 838,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 85,
+   "script_offset": 294,
+   "param_meaning": "item deactivated",
+   "key_meaning": "id 838",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0294  PALETTE 20 1 1 1 1",
+    "0300  SET_VAR self 0",
+    "0304  END"
+   ]
+  }
+ ],
+ "script_bytes": 305,
+ "script_code_hex": "3c023b0400c80719fc64460502235a0000003b0145423b0287423e64001e9b0101209b01241800022502020800020b0024000001001d00000205460201230000010040460a002418000225023f6400f401003f6a00f401001ce1ff020a002400000125043f6700c8001408000100010023000001003f6800c800004614032418000225082400000125043f6500c8001408000200010023000001003f6600c800003f6900c8000024180002250302031405000600030000411703140500060004000040020900414a0000414a010024000001002e04001800012e05001c00012e06002000012e07002400012e08002800012e09002c00012e0a002f00012e0b003300012e0c003700012e0d003b00012e0e003f00012e15003b00012e16001c000123000001002e14010101012300000000",
+ "disassembly": [
+  {
+   "pc": 0,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    2
+   ],
+   "text": "VIEW_MODE 2"
+  },
+  {
+   "pc": 2,
+   "op": 59,
+   "mnemonic": "PICTURE",
+   "args": [
+    4,
+    0,
+    200
+   ],
+   "text": "PICTURE \"1MOND1.CMP\" y=0 h=200"
+  },
+  {
+   "pc": 6,
+   "op": 7,
+   "mnemonic": "ACTION",
+   "args": [
+    -999,
+    100
+   ],
+   "text": "ACTION WORLD 100"
+  },
+  {
+   "pc": 10,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    5,
+    2
+   ],
+   "text": "AFTER 5 2"
+  },
+  {
+   "pc": 13,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    90,
+    0
+   ],
+   "text": "SET_VAR id90 0"
+  },
+  {
+   "pc": 17,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 18,
+   "op": 59,
+   "mnemonic": "PICTURE",
+   "args": [
+    1,
+    69,
+    66
+   ],
+   "text": "PICTURE \"1HGORE.CMP\" y=69 h=66"
+  },
+  {
+   "pc": 22,
+   "op": 59,
+   "mnemonic": "PICTURE",
+   "args": [
+    2,
+    135,
+    66
+   ],
+   "text": "PICTURE \"1BBONZE.CMP\" y=135 h=66"
+  },
+  {
+   "pc": 26,
+   "op": 62,
+   "mnemonic": "SET_ENTRY",
+   "args": [
+    100
+   ],
+   "text": "SET_ENTRY 100"
+  },
+  {
+   "pc": 28,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 29,
+   "op": 30,
+   "mnemonic": "ACTOR_GOTO",
+   "args": [
+    411,
+    1
+   ],
+   "text": "ACTOR_GOTO id411 1"
+  },
+  {
+   "pc": 33,
+   "op": 32,
+   "mnemonic": "SOLID_OFF",
+   "args": [
+    411
+   ],
+   "text": "SOLID_OFF id411"
+  },
+  {
+   "pc": 36,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    24,
+    2
+   ],
+   "text": "IF_VAR gvar24 == 2"
+  },
+  {
+   "pc": 40,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    2
+   ],
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 42,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    8
+   ],
+   "text": "MSG \"═ Prisoner, your cell's opening!╬\""
+  },
+  {
+   "pc": 44,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 45,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    11
+   ],
+   "text": "MSG \"═ One minute, Sir!╬\""
+  },
+  {
+   "pc": 47,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 48,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    0,
+    1
+   ],
+   "text": "IF_VAR self.var == 1"
+  },
+  {
+   "pc": 52,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 53,
+   "op": 29,
+   "mnemonic": "ACTOR_STOP",
+   "args": [
+    0
+   ],
+   "text": "ACTOR_STOP self"
+  },
+  {
+   "pc": 56,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    5
+   ],
+   "text": "MSG \"═ Robot guard: COMMUNICATION O.K.!╬\""
+  },
+  {
+   "pc": 58,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    2,
+    1
+   ],
+   "text": "AFTER 2 1"
+  },
+  {
+   "pc": 61,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    0,
+    1
+   ],
+   "text": "SET_VAR self 1"
+  },
+  {
+   "pc": 65,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 66,
+   "op": 64,
+   "mnemonic": "SAY_CLEAR",
+   "args": [],
+   "text": "SAY_CLEAR"
+  },
+  {
+   "pc": 67,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    10,
+    0
+   ],
+   "text": "AFTER 10 0"
+  },
+  {
+   "pc": 70,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    24,
+    2
+   ],
+   "text": "IF_VAR gvar24 == 2"
+  },
+  {
+   "pc": 74,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    2
+   ],
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 76,
+   "op": 63,
+   "mnemonic": "SAY",
+   "args": [
+    100,
+    500
+   ],
+   "text": "SAY dlg100 radius=500"
+  },
+  {
+   "pc": 81,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 82,
+   "op": 63,
+   "mnemonic": "SAY",
+   "args": [
+    106,
+    500
+   ],
+   "text": "SAY dlg106 radius=500"
+  },
+  {
+   "pc": 87,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 88,
+   "op": 28,
+   "mnemonic": "ACTOR_START",
+   "args": [
+    -31
+   ],
+   "text": "ACTOR_START obj#31"
+  },
+  {
+   "pc": 91,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    10
+   ],
+   "text": "MSG \"Hi there, folks\""
+  },
+  {
+   "pc": 93,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 94,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    0,
+    1
+   ],
+   "text": "IF_VAR self.var == 1"
+  },
+  {
+   "pc": 98,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    4
+   ],
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 100,
+   "op": 63,
+   "mnemonic": "SAY",
+   "args": [
+    103,
+    200
+   ],
+   "text": "SAY dlg103 radius=200"
+  },
+  {
+   "pc": 105,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    8,
+    1,
+    1
+   ],
+   "text": "EXTERN 8 1 1   ; npc[a].mode=b after dialogue"
+  },
+  {
+   "pc": 112,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    0,
+    1
+   ],
+   "text": "SET_VAR self 1"
+  },
+  {
+   "pc": 116,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 117,
+   "op": 63,
+   "mnemonic": "SAY",
+   "args": [
+    104,
+    200
+   ],
+   "text": "SAY dlg104 radius=200"
+  },
+  {
+   "pc": 122,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 123,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    20,
+    3
+   ],
+   "text": "AFTER 20 3"
+  },
+  {
+   "pc": 126,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    24,
+    2
+   ],
+   "text": "IF_VAR gvar24 == 2"
+  },
+  {
+   "pc": 130,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    8
+   ],
+   "text": "SKIP 8"
+  },
+  {
+   "pc": 132,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    0,
+    1
+   ],
+   "text": "IF_VAR self.var == 1"
+  },
+  {
+   "pc": 136,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    4
+   ],
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 138,
+   "op": 63,
+   "mnemonic": "SAY",
+   "args": [
+    101,
+    200
+   ],
+   "text": "SAY dlg101 radius=200"
+  },
+  {
+   "pc": 143,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    8,
+    2,
+    1
+   ],
+   "text": "EXTERN 8 2 1   ; npc[a].mode=b after dialogue"
+  },
+  {
+   "pc": 150,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    0,
+    1
+   ],
+   "text": "SET_VAR self 1"
+  },
+  {
+   "pc": 154,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 155,
+   "op": 63,
+   "mnemonic": "SAY",
+   "args": [
+    102,
+    200
+   ],
+   "text": "SAY dlg102 radius=200"
+  },
+  {
+   "pc": 160,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 161,
+   "op": 63,
+   "mnemonic": "SAY",
+   "args": [
+    105,
+    200
+   ],
+   "text": "SAY dlg105 radius=200"
+  },
+  {
+   "pc": 166,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 167,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    24,
+    2
+   ],
+   "text": "IF_VAR gvar24 == 2"
+  },
+  {
+   "pc": 171,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    3
+   ],
+   "text": "SKIP 3"
+  },
+  {
+   "pc": 173,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    3
+   ],
+   "text": "MSG \"Go to the interrogation room!\""
+  },
+  {
+   "pc": 175,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    5,
+    6,
+    3
+   ],
+   "text": "EXTERN 5 6 3   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 182,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 183,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    23,
+    3
+   ],
+   "text": "SET_GVAR gvar23 = 3"
+  },
+  {
+   "pc": 186,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    5,
+    6,
+    4
+   ],
+   "text": "EXTERN 5 6 4   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 193,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 194,
+   "op": 64,
+   "mnemonic": "SAY_CLEAR",
+   "args": [],
+   "text": "SAY_CLEAR"
+  },
+  {
+   "pc": 195,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    9
+   ],
+   "text": "MSG \"Weapon disconnected!\""
+  },
+  {
+   "pc": 197,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 198,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    74,
+    0
+   ],
+   "text": "SET_GVAR gvar74 = 0"
+  },
+  {
+   "pc": 201,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 202,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    74,
+    1
+   ],
+   "text": "SET_GVAR gvar74 = 1"
+  },
+  {
+   "pc": 205,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 206,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    0,
+    1
+   ],
+   "text": "IF_VAR self.var == 1"
+  },
+  {
+   "pc": 210,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 211,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    4,
+    0,
+    24,
+    0,
+    1
+   ],
+   "text": "PALETTE 4 0 24 0 1"
+  },
+  {
+   "pc": 217,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    5,
+    0,
+    28,
+    0,
+    1
+   ],
+   "text": "PALETTE 5 0 28 0 1"
+  },
+  {
+   "pc": 223,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    6,
+    0,
+    32,
+    0,
+    1
+   ],
+   "text": "PALETTE 6 0 32 0 1"
+  },
+  {
+   "pc": 229,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    7,
+    0,
+    36,
+    0,
+    1
+   ],
+   "text": "PALETTE 7 0 36 0 1"
+  },
+  {
+   "pc": 235,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    8,
+    0,
+    40,
+    0,
+    1
+   ],
+   "text": "PALETTE 8 0 40 0 1"
+  },
+  {
+   "pc": 241,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    9,
+    0,
+    44,
+    0,
+    1
+   ],
+   "text": "PALETTE 9 0 44 0 1"
+  },
+  {
+   "pc": 247,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    10,
+    0,
+    47,
+    0,
+    1
+   ],
+   "text": "PALETTE 10 0 47 0 1"
+  },
+  {
+   "pc": 253,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    11,
+    0,
+    51,
+    0,
+    1
+   ],
+   "text": "PALETTE 11 0 51 0 1"
+  },
+  {
+   "pc": 259,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    12,
+    0,
+    55,
+    0,
+    1
+   ],
+   "text": "PALETTE 12 0 55 0 1"
+  },
+  {
+   "pc": 265,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    13,
+    0,
+    59,
+    0,
+    1
+   ],
+   "text": "PALETTE 13 0 59 0 1"
+  },
+  {
+   "pc": 271,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    14,
+    0,
+    63,
+    0,
+    1
+   ],
+   "text": "PALETTE 14 0 63 0 1"
+  },
+  {
+   "pc": 277,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    21,
+    0,
+    59,
+    0,
+    1
+   ],
+   "text": "PALETTE 21 0 59 0 1"
+  },
+  {
+   "pc": 283,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    22,
+    0,
+    28,
+    0,
+    1
+   ],
+   "text": "PALETTE 22 0 28 0 1"
+  },
+  {
+   "pc": 289,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    0,
+    1
+   ],
+   "text": "SET_VAR self 1"
+  },
+  {
+   "pc": 293,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 294,
+   "op": 46,
+   "mnemonic": "PALETTE",
+   "args": [
+    20,
+    1,
+    1,
+    1,
+    1
+   ],
+   "text": "PALETTE 20 1 1 1 1"
+  },
+  {
+   "pc": 300,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    0,
+    0
+   ],
+   "text": "SET_VAR self 0"
+  },
+  {
+   "pc": 304,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  }
+ ],
+ "messages": {
+  "A": [
+   "Text Error",
+   "1HGORE.CMP",
+   "1BBONZE.CMP",
+   "Go to the interrogation room!",
+   "1MOND1.CMP",
+   "═ Robot guard: COMMUNICATION O.K.!╬",
+   "Kali Mercenary",
+   "Saar Soufi",
+   "═ Prisoner, your cell's opening!╬",
+   "Weapon disconnected!",
+   "Hi there, folks",
+   "═ One minute, Sir!╬"
+  ],
+  "B": [
+   "Text Error",
+   "1HGORE.CMP",
+   "1BBONZE.CMP",
+   "Vous êtes convoqué à la salle d'interrogatoire!",
+   "1MOND1.CMP",
+   "═ Garde robot: COMMUNICATION ACCEPTEE!╬",
+   "Mercenaire kaliste",
+   "Saar Soufi",
+   "═ Prisonnier, on ouvre ta cellule!╬",
+   "Arme déconnectée!",
+   "Bonjour chez vous",
+   "═ Voilà, cher Monsieur!╬"
+  ],
+  "C": [
+   "Text Error",
+   "1HGORE.CMP",
+   "1BBONZE.CMP",
+   "Siete convocato nella sala-interrogatori!",
+   "1MOND1.CMP",
+   "═ Guardia robot: COMUNICAZIONE ACCETTATA!╬",
+   "Kalista",
+   "Saar Soufi",
+   "═ Prigioniero, apriamo la tua cellula!╬",
+   "Arma disinnescata!",
+   "Buongiorno a voi",
+   "═ Un istante, caro Signore!╬"
+  ],
+  "D": [
+   "Text Error",
+   "1HGORE.CMP",
+   "1BBONZE.CMP",
+   "¡Estás convocado en la sala de interrogatorios!",
+   "1MOND1.CMP",
+   "═ Guarda robot: ¡COMUNICACION ACEPTADA!╬",
+   "Mercenario",
+   "Saar Soufi",
+   "═ Prisionero, ¡abrimos tu célula!╬",
+   "¡Arma desconectada!",
+   "Buenos días",
+   "═ Un instante, ¡querido Señor!╬"
+  ],
+  "E": [
+   "Text Error",
+   "1HGORE.CMP",
+   "1BBONZE.CMP",
+   "Sie sind in den Vernehmungsraum vorgeladen!",
+   "1MOND1.CMP",
+   "═ Wachroboter: KOMMUNIKATION akzeptiert!╬",
+   "Kalisto-Söldner",
+   "Saa Sufi",
+   "═ Gefangener, Deine Zelle wird geöffnet!╬",
+   "Waffe ausgeschaltet!",
+   "Guten Tag allerseits",
+   "═ Moment mal, mein Lieber!╬"
+  ]
+ },
+ "_consumed": 1266,
+ "messages_trailing_bytes": {
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "D": 0,
+  "E": 0
+ },
+ "extern_calls": [
+  {
+   "pc": 105,
+   "sub": 8,
+   "a": 1,
+   "b": 1,
+   "meaning": "npc_mode_after_dialogue"
+  },
+  {
+   "pc": 143,
+   "sub": 8,
+   "a": 2,
+   "b": 1,
+   "meaning": "npc_mode_after_dialogue"
+  },
+  {
+   "pc": 175,
+   "sub": 5,
+   "a": 6,
+   "b": 3,
+   "meaning": "goto_level"
+  },
+  {
+   "pc": 186,
+   "sub": 5,
+   "a": 6,
+   "b": 4,
+   "meaning": "goto_level"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_sprite.gd" id="1_8njah"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/chefsold_legl.res" id="2_uvjg2"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/chefsold_legr.res" id="3_g55lh"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/chefsold_body.res" id="4_og1rl"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/chefsold_head.res" id="5_ht60b"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/chefsold_arml.res" id="6_rjbso"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/chefsold_armr.res" id="7_w46jx"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/chefsold_charge.res" id="8_gkay0"]
+
+[node name="CHEFSOLD" type="Node3D" unique_id=2065541300]
+script = ExtResource("1_8njah")
+art_model = "CHEFSOLD"
+ground_lock = true
+metadata/art_replacement = true
+metadata/morph_mode = "static"
+
+[node name="Detail" type="Node3D" parent="." unique_id=2080258669]
+
+[node name="LegL" type="MeshInstance3D" parent="Detail" unique_id=30211469]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15, 0.46, 0)
+mesh = ExtResource("2_uvjg2")
+
+[node name="LegR" type="MeshInstance3D" parent="Detail" unique_id=1398919935]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15, 0.46, 0)
+mesh = ExtResource("3_g55lh")
+
+[node name="Body" type="MeshInstance3D" parent="Detail" unique_id=1059320135]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = ExtResource("4_og1rl")
+
+[node name="Head" type="MeshInstance3D" parent="Detail" unique_id=1815139797]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.97, 0)
+mesh = ExtResource("5_ht60b")
+
+[node name="ArmL" type="MeshInstance3D" parent="Detail" unique_id=1024237577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34, 0.84, 0)
+mesh = ExtResource("6_rjbso")
+
+[node name="ArmR" type="MeshInstance3D" parent="Detail" unique_id=858475912]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.34, 0.84, 0)
+mesh = ExtResource("7_w46jx")
+
+[node name="Charge" type="MeshInstance3D" parent="Detail" unique_id=2031700910]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.55, 1.16, 0.06)
+cast_shadow = 0
+mesh = ExtResource("8_gkay0")

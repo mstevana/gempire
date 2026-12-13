@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/ecranson_hull.res" id="1_yxg3j"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/ecranson.res" id="2_gdgmf"]
+
+[node name="ECRANSON" type="MeshInstance3D" unique_id=213447668]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_yxg3j")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1305090829]
+visibility_range_end = 90.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_gdgmf")

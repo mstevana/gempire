@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/poid_hull.res" id="1_m1rc2"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/poid.res" id="2_uwk8b"]
+
+[node name="POID" type="MeshInstance3D" unique_id=1150342548]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_m1rc2")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=362599846]
+visibility_range_end = 90.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_uwk8b")

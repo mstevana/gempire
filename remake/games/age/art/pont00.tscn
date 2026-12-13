@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pont00_hull.res" id="1_vy6o7"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_5kli6"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pont00.res" id="3_ibysl"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pont00_fine.res" id="4_u58td"]
+
+[node name="PONT00" type="MeshInstance3D" unique_id=1496965729]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_vy6o7")
+script = ExtResource("2_5kli6")
+metadata/art_replacement = true
+metadata/model = "PONT00"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=523303829]
+visibility_range_end = 250.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_ibysl")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1748733180]
+cast_shadow = 0
+visibility_range_end = 70.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_u58td")
+
+[node name="Light" type="OmniLight3D" parent="." unique_id=1832535366]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+light_color = Color(1, 0.66, 0.32, 1)
+distance_fade_enabled = true
+distance_fade_begin = 80.0
+omni_range = 6.5
+metadata/remake_only = true

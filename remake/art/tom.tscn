@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/tom_hull.res" id="1_qekhp"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/tom.res" id="2_v2702"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/tom_fine.res" id="3_mbniu"]
+
+[node name="TOM" type="MeshInstance3D" unique_id=213642440]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_qekhp")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=325311509]
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_v2702")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1406791926]
+cast_shadow = 0
+visibility_range_end = 45.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_mbniu")

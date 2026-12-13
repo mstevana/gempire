@@ -1,0 +1,82 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g1_being.gd" id="1_ghrcv"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/alien_base.res" id="2_gtbx6"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/alien_body.res" id="3_4ceum"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/alien_head.res" id="4_qr3vk"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/alien_glow.res" id="5_dsl63"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/alien_charge.res" id="6_67pf1"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/alien_arml.res" id="7_v5e35"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/alien_armr.res" id="8_boe4l"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/alien_legl.res" id="9_ya3xl"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/alien_legr.res" id="10_k0mpp"]
+
+[node name="ALIEN" type="Node3D" unique_id=1275684268]
+script = ExtResource("1_ghrcv")
+art_model = "ALIEN"
+metadata/art_replacement = true
+metadata/age_art = "g1"
+
+[node name="Detail" type="Node3D" parent="." unique_id=889504291]
+
+[node name="Base" type="MeshInstance3D" parent="Detail" unique_id=2086082223]
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_gtbx6")
+
+[node name="Body" type="MeshInstance3D" parent="Detail" unique_id=824015993]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0.05)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_4ceum")
+
+[node name="Head" type="MeshInstance3D" parent="Detail/Body" unique_id=11610753]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42000002, -0.11)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_qr3vk")
+
+[node name="Glow" type="MeshInstance3D" parent="Detail/Body/Head" unique_id=736289997]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01999998, -0.32500002)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_dsl63")
+
+[node name="Charge" type="MeshInstance3D" parent="Detail/Body/Head" unique_id=622738168]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01999998, -0.41)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_67pf1")
+
+[node name="ArmL" type="MeshInstance3D" parent="Detail/Body" unique_id=1905447949]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46, 0.35999995, -0.010000002)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("7_v5e35")
+
+[node name="ArmR" type="MeshInstance3D" parent="Detail/Body" unique_id=1479290287]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.46, 0.35999995, -0.010000002)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("8_boe4l")
+
+[node name="LegL" type="MeshInstance3D" parent="Detail" unique_id=378091241]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19, 0.64, 0.06)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("9_ya3xl")
+
+[node name="LegR" type="MeshInstance3D" parent="Detail" unique_id=1098346125]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.19, 0.64, 0.06)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("10_k0mpp")

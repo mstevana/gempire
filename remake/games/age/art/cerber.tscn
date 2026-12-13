@@ -1,0 +1,50 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cerber_hull.res" id="1_aputq"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_anim.gd" id="2_u71ai"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cerber.res" id="3_dyryp"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cerber_fine.res" id="4_k13nu"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cerber_head.res" id="5_psdyv"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cerber_chargel.res" id="6_6s82i"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cerber_charger.res" id="7_mkl6u"]
+
+[node name="CERBER" type="MeshInstance3D" unique_id=1428878574]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_aputq")
+script = ExtResource("2_u71ai")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=795686235]
+visibility_range_end = 220.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_dyryp")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=2083920545]
+cast_shadow = 0
+visibility_range_end = 40.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_k13nu")
+
+[node name="Head" type="MeshInstance3D" parent="." unique_id=2022189407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9375, 0.03125)
+mesh = ExtResource("5_psdyv")
+metadata/anim = "scan"
+metadata/amp = 0.9
+metadata/speed = 0.6
+metadata/art_part = true
+
+[node name="ChargeL" type="MeshInstance3D" parent="Head" unique_id=595390940]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6875, -0.0625, -0.76375)
+cast_shadow = 0
+mesh = ExtResource("6_6s82i")
+metadata/wind = true
+
+[node name="ChargeR" type="MeshInstance3D" parent="Head" unique_id=1201592284]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6875, -0.0625, -0.76375)
+cast_shadow = 0
+mesh = ExtResource("7_mkl6u")
+metadata/wind = true

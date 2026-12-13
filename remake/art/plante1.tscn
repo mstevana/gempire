@@ -1,0 +1,52 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/plante1_hull.res" id="1_nfs0b"]
+[ext_resource type="Script" path="res://scripts/art/morph_art.gd" id="2_6qfpu"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/plante1.res" id="3_jmh5v"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/plante_fan_l.res" id="4_01c46"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/plante_fan_r.res" id="5_r7gdx"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/plante_spike.res" id="6_aj6tl"]
+
+[node name="PLANTE1" type="MeshInstance3D" unique_id=1566424915]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_nfs0b")
+script = ExtResource("2_6qfpu")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/morph_pair = ["PLANTE", "PLANTE1"]
+metadata/morph_rest = 1.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1243775548]
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_jmh5v")
+
+[node name="FanL" type="MeshInstance3D" parent="Detail" unique_id=501705397]
+mesh = ExtResource("4_01c46")
+metadata/morph = {
+"angle": -0.25,
+"axis": Vector3(0, 0, 1),
+"ease": 1.3,
+"pivot": Vector3(-0.2, 0.05, -0.28)
+}
+
+[node name="FanR" type="MeshInstance3D" parent="Detail" unique_id=1413725826]
+mesh = ExtResource("5_r7gdx")
+metadata/morph = {
+"angle": 0.42,
+"axis": Vector3(0, 0, 1),
+"ease": 1.3,
+"pivot": Vector3(0.2, 0.05, -0.28)
+}
+
+[node name="Spike" type="MeshInstance3D" parent="Detail" unique_id=474543286]
+mesh = ExtResource("6_aj6tl")
+metadata/morph = {
+"angle": -0.5,
+"axis": Vector3(0, 0, 1),
+"ease": 1.3,
+"pivot": Vector3(0, 0, -0.28),
+"scale": Vector3(1.35, 1.35, 1.35)
+}

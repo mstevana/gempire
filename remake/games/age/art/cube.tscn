@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cube_hull.res" id="1_hlcit"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_art.gd" id="2_li4rc"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cube.res" id="3_l6bwo"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cube_fine.res" id="4_i63ap"]
+
+[node name="CUBE" type="MeshInstance3D" unique_id=123456057]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_hlcit")
+script = ExtResource("2_li4rc")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=772688183]
+visibility_range_end = 260.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_l6bwo")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=127554285]
+cast_shadow = 0
+visibility_range_end = 40.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_i63ap")

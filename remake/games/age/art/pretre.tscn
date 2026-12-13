@@ -1,0 +1,69 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g1_being.gd" id="1_n08jg"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pretre_body.res" id="2_xa2hg"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pretre_head.res" id="3_kdr57"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pretre_arml.res" id="4_aygir"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pretre_armr.res" id="5_t3w0w"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pretre_glow.res" id="6_0acj2"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pretre_charge.res" id="7_803od"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pretre_fine.res" id="8_3ag62"]
+
+[node name="PRETRE" type="Node3D" unique_id=759947176]
+script = ExtResource("1_n08jg")
+art_model = "PRETRE"
+metadata/art_replacement = true
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="Node3D" parent="." unique_id=1295044963]
+
+[node name="Body" type="MeshInstance3D" parent="Detail" unique_id=2017641088]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_xa2hg")
+
+[node name="Head" type="MeshInstance3D" parent="Detail" unique_id=806072741]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.36, -0.02)
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_kdr57")
+
+[node name="ArmL" type="MeshInstance3D" parent="Detail" unique_id=927914925]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.32, 1.18, -0.02)
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_aygir")
+
+[node name="ArmR" type="MeshInstance3D" parent="Detail" unique_id=234572131]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32, 1.18, -0.02)
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_t3w0w")
+
+[node name="Glow" type="MeshInstance3D" parent="Detail/ArmR" unique_id=1499508029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.060000002, -0.36999995, -0.56)
+cast_shadow = 0
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_0acj2")
+
+[node name="Charge" type="MeshInstance3D" parent="Detail/ArmR" unique_id=1774690972]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.060000002, -0.36999995, -0.56)
+cast_shadow = 0
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("7_803od")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=786051243]
+cast_shadow = 0
+visibility_range_end = 40.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("8_3ag62")

@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/cle_hull.res" id="1_20a6s"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/cle.res" id="2_ior7a"]
+
+[node name="CLE" type="MeshInstance3D" unique_id=843584737]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_20a6s")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1676101469]
+visibility_range_end = 90.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_ior7a")

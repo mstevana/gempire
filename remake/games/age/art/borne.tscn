@@ -1,0 +1,38 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/borne_hull.res" id="1_ie776"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g1_art.gd" id="2_hdtex"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/borne.res" id="3_74dsh"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/borne_fine.res" id="4_xu0so"]
+
+[node name="BORNE" type="MeshInstance3D" unique_id=384064738]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_ie776")
+script = ExtResource("2_hdtex")
+metadata/art_replacement = true
+metadata/age_art = "g1"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1218709892]
+visibility_range_end = 200.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_74dsh")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=2008235208]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_xu0so")
+
+[node name="@OmniLight3D@11" type="OmniLight3D" parent="." unique_id=692736687]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+light_color = Color(1, 0.25, 0.15, 1)
+light_energy = 0.25
+distance_fade_enabled = true
+distance_fade_begin = 25.0
+distance_fade_length = 7.5
+omni_range = 1.6
+metadata/art_part = true

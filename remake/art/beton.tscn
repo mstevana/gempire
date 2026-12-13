@@ -1,0 +1,34 @@
+[gd_scene format=4]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/beton_hull.res" id="1_6mnrw"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/beton.res" id="2_8o7du"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/beton_fine.res" id="3_oj4vj"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/beton_scatter.res" id="4_wi66w"]
+
+[node name="BETON" type="MeshInstance3D" unique_id=1493934802]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_6mnrw")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=112805934]
+visibility_range_end = 220.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_8o7du")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=350293993]
+cast_shadow = 0
+visibility_range_end = 50.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_oj4vj")
+
+[node name="Scatter" type="MeshInstance3D" parent="Detail" unique_id=1518616463]
+cast_shadow = 0
+visibility_range_end = 150.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_wi66w")
+metadata/scatter_pieces = PackedVector4Array(-1.064278, 0.027224688, -1.6412299, 0.10889875, -0.5746999, 0.036687884, 1.5863038, 0.14675154, 1.2667086, 0.03641441, -2.4011705, 0.14565764, -0.4356356, 0.030620266, 0.71173775, 0.12248106, 1.9788982, 0.026193948, -1.4931598, 0.104775794, 2.1444259, 0.030603092, -0.4292535, 0.12241237, -2.118463, 0.019097574, 1.5535966, 0.076390296, -2.3951516, 0.012788769, -1.2215918, 0.051155075, -1.0920178, 0.020290963, 0.7918035, 0.08116385, -0.22098348, 0.018562185, -0.9006119, 0.07424874, -1.0923736, 0.034827527, 0.99982923, 0.1393101, 0.14780548, 0.031930845, 2.4044702, 0.12772338)

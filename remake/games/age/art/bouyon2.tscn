@@ -1,0 +1,148 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g1_being.gd" id="1_iiqr3"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bouyon2_body.res" id="2_1fbk3"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bouyon2_charge.res" id="3_1j5lv"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bouyon2_stalk0.res" id="4_eadxm"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bouyon2_glow0.res" id="5_eayj0"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bouyon2_stalk1.res" id="6_rii5q"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bouyon2_glow1.res" id="7_cefbd"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bouyon2_stalk2.res" id="8_7w8se"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bouyon2_glow2.res" id="9_hf8w4"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bouyon2_stalk3.res" id="10_xf0wv"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bouyon2_glow3.res" id="11_i4lab"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bouyon2_stalk4.res" id="12_chb0r"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bouyon2_glow4.res" id="13_lhnkx"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bouyon2_tent0.res" id="14_ehaat"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bouyon2_tent1.res" id="15_gjxpp"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bouyon2_tent2.res" id="16_8gvyh"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bouyon2_tent3.res" id="17_1jsur"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/bouyon2_jaw.res" id="18_tquty"]
+
+[node name="BOUYON2" type="Node3D" unique_id=1233890075]
+script = ExtResource("1_iiqr3")
+art_model = "BOUYON2"
+idle_style = 1
+metadata/art_replacement = true
+metadata/age_art = "g1"
+
+[node name="Detail" type="Node3D" parent="." unique_id=514693370]
+
+[node name="Body" type="MeshInstance3D" parent="Detail" unique_id=107352019]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.56, 0.02)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_1fbk3")
+
+[node name="Charge" type="MeshInstance3D" parent="Detail/Body" unique_id=1330972788]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.060000002, -0.38000003)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_1j5lv")
+
+[node name="Stalk0" type="MeshInstance3D" parent="Detail" unique_id=836056551]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.68, -0.24)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_eadxm")
+
+[node name="Glow0" type="MeshInstance3D" parent="Detail/Stalk0" unique_id=876846946]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06999999, -0.13000001)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_eayj0")
+
+[node name="Stalk1" type="MeshInstance3D" parent="Detail" unique_id=607989408]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22, 0.8, -0.14)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_rii5q")
+
+[node name="Glow1" type="MeshInstance3D" parent="Detail/Stalk1" unique_id=1672724908]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.19999999, 0.08499998, -0.040000007)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("7_cefbd")
+
+[node name="Stalk2" type="MeshInstance3D" parent="Detail" unique_id=466149798]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22, 0.8, -0.14)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("8_7w8se")
+
+[node name="Glow2" type="MeshInstance3D" parent="Detail/Stalk2" unique_id=405906489]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19999999, 0.08499998, -0.040000007)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("9_hf8w4")
+
+[node name="Stalk3" type="MeshInstance3D" parent="Detail" unique_id=1877562461]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.93, -0.1)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("10_xf0wv")
+
+[node name="Glow3" type="MeshInstance3D" parent="Detail/Stalk3" unique_id=1256386099]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.089999996, 0.089999974, -0.1)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("11_i4lab")
+
+[node name="Stalk4" type="MeshInstance3D" parent="Detail" unique_id=331972752]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05, 0.96, -0.04)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("12_chb0r")
+
+[node name="Glow4" type="MeshInstance3D" parent="Detail/Stalk4" unique_id=711891534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13000001, 0.20999998, -0.089999996)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("13_lhnkx")
+
+[node name="Tent0" type="MeshInstance3D" parent="Detail" unique_id=1358437628]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32, 0.7417602, -0.120000005)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("14_ehaat")
+
+[node name="Tent1" type="MeshInstance3D" parent="Detail" unique_id=550565963]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32, 0.6918112, 0.120000005)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("15_gjxpp")
+
+[node name="Tent2" type="MeshInstance3D" parent="Detail" unique_id=1817120117]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.32, 0.7478168, -0.120000005)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("16_8gvyh")
+
+[node name="Tent3" type="MeshInstance3D" parent="Detail" unique_id=73292884]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.32, 0.72017455, 0.120000005)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("17_1jsur")
+
+[node name="Jaw" type="MeshInstance3D" parent="Detail" unique_id=1540852262]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.49, -0.16)
+visibility_range_end = 160.0
+visibility_range_end_margin = 8.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("18_tquty")

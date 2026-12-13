@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/antenn_hull.res" id="1_v5chw"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g1_art.gd" id="2_oswd5"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/antenn.res" id="3_nvd0l"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/antenn_fine.res" id="4_30jrp"]
+
+[node name="ANTENN" type="MeshInstance3D" unique_id=1749704800]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_v5chw")
+script = ExtResource("2_oswd5")
+metadata/art_replacement = true
+metadata/age_art = "g1"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1788735497]
+visibility_range_end = 260.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_nvd0l")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=873877420]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_30jrp")

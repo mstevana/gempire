@@ -1,0 +1,147 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/medibl01_hull.res" id="1_imk23"]
+[ext_resource type="Script" path="res://scripts/art/morph_art.gd" id="2_sjqp5"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/medibl01.res" id="3_sjamh"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/medibl_wall_l.res" id="4_vgopl"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/medibl_treat_l.res" id="5_m7h8a"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/medibl_bellows_l.res" id="6_kqehk"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/medibl_hood_l.res" id="7_qs24k"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/medibl_hood_treat_l.res" id="8_r1gmw"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/medibl_gusset_l.res" id="9_wohel"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/medibl_wall_r.res" id="10_6b34a"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/medibl_treat_r.res" id="11_2qfwd"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/medibl_bellows_r.res" id="12_ktufg"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/medibl_hood_r.res" id="13_rxpjt"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/medibl_hood_treat_r.res" id="14_wdajq"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/medibl_gusset_r.res" id="15_38cxs"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/medibl01_fine.res" id="16_aem6n"]
+
+[node name="MEDIBL01" type="MeshInstance3D" unique_id=533244005]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_imk23")
+script = ExtResource("2_sjqp5")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/morph_pair = ["MEDIBL01", "MEDIBL02"]
+metadata/morph_rest = 0.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=740578582]
+visibility_range_end = 250.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_sjamh")
+
+[node name="WallL" type="MeshInstance3D" parent="Detail" unique_id=1792816113]
+mesh = ExtResource("4_vgopl")
+metadata/morph = {
+"move": Vector3(0.9375, 0, 0)
+}
+
+[node name="TreatL" type="MeshInstance3D" parent="Detail/WallL" unique_id=356519028]
+cast_shadow = 0
+mesh = ExtResource("5_m7h8a")
+metadata/morph = {
+"show": Vector2(0.3, 1)
+}
+metadata/glow = true
+
+[node name="BellowsL" type="MeshInstance3D" parent="Detail" unique_id=408374122]
+mesh = ExtResource("6_kqehk")
+metadata/morph = {
+"pivot": Vector3(-2.44, 0, 0),
+"scale": Vector3(20.736841, 1, 1)
+}
+
+[node name="HoodL" type="MeshInstance3D" parent="Detail" unique_id=1180686458]
+mesh = ExtResource("7_qs24k")
+metadata/morph = {
+"strut": [Vector3(-2.44, 2.1075, 0), Vector3(-2.3565, 1.5325, 0), Vector3(-1.419, 1.5325, 0)]
+}
+
+[node name="HoodTreatL" type="MeshInstance3D" parent="Detail/HoodL" unique_id=2092310767]
+cast_shadow = 0
+mesh = ExtResource("8_r1gmw")
+metadata/morph = {
+"show": Vector2(0.3, 1)
+}
+metadata/glow = true
+
+[node name="GussetL" type="MeshInstance3D" parent="Detail" unique_id=1896251064]
+mesh = ExtResource("9_wohel")
+metadata/morph = {
+"pivot": Vector3(-2.44, 0, 0),
+"scale": Vector3(12.227531, 1, 1)
+}
+
+[node name="WallR" type="MeshInstance3D" parent="Detail" unique_id=779337327]
+mesh = ExtResource("10_6b34a")
+metadata/morph = {
+"move": Vector3(-0.9375, 0, 0)
+}
+
+[node name="TreatR" type="MeshInstance3D" parent="Detail/WallR" unique_id=711673577]
+cast_shadow = 0
+mesh = ExtResource("11_2qfwd")
+metadata/morph = {
+"show": Vector2(0.3, 1)
+}
+metadata/glow = true
+
+[node name="BellowsR" type="MeshInstance3D" parent="Detail" unique_id=602465529]
+mesh = ExtResource("12_ktufg")
+metadata/morph = {
+"pivot": Vector3(2.44, 0, 0),
+"scale": Vector3(20.736841, 1, 1)
+}
+
+[node name="HoodR" type="MeshInstance3D" parent="Detail" unique_id=1997531706]
+mesh = ExtResource("13_rxpjt")
+metadata/morph = {
+"strut": [Vector3(2.44, 2.1075, 0), Vector3(2.3565, 1.5325, 0), Vector3(1.419, 1.5325, 0)]
+}
+
+[node name="HoodTreatR" type="MeshInstance3D" parent="Detail/HoodR" unique_id=1588179828]
+cast_shadow = 0
+mesh = ExtResource("14_wdajq")
+metadata/morph = {
+"show": Vector2(0.3, 1)
+}
+metadata/glow = true
+
+[node name="GussetR" type="MeshInstance3D" parent="Detail" unique_id=79289334]
+mesh = ExtResource("15_38cxs")
+metadata/morph = {
+"pivot": Vector3(2.44, 0, 0),
+"scale": Vector3(12.227531, 1, 1)
+}
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=72937753]
+cast_shadow = 0
+visibility_range_end = 50.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("16_aem6n")
+
+[node name="BayLight" type="OmniLight3D" parent="Detail" unique_id=1151894122]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8075, -0.1)
+light_color = Color(0.85, 0.93, 1, 1)
+light_energy = 0.55
+distance_fade_enabled = true
+distance_fade_begin = 30.0
+omni_range = 3.4
+omni_attenuation = 1.3
+
+[node name="TreatLight" type="OmniLight3D" parent="Detail" unique_id=558417353]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, -0.3)
+light_color = Color(1, 0.42, 0.92, 1)
+light_energy = 0.7
+distance_fade_enabled = true
+distance_fade_begin = 30.0
+omni_range = 2.6
+omni_attenuation = 1.3
+metadata/morph = {
+"show": Vector2(0.3, 1)
+}
+metadata/glow = true

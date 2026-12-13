@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/screen.gdshader" id="1_el68k"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_el68k")
+shader_parameter/screen_color = Color(1, 0.62, 0.2, 1)
+shader_parameter/energy = null
+shader_parameter/layout_seed = 3.0

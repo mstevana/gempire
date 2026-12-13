@@ -1,0 +1,101 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/plant1_hull.res" id="1_d02y7"]
+[ext_resource type="Script" path="res://scripts/art/morph_art.gd" id="2_xxysb"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/plant1.res" id="3_njjca"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/plant_leaf0.res" id="4_sebrn"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/plant_leaf1.res" id="5_6u0tu"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/plant_leaf2.res" id="6_4xude"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/plant_leaf3.res" id="7_657mm"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/plant_low0.res" id="8_sl1aa"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/plant_low1.res" id="9_j30hw"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/plant_low2.res" id="10_ln75n"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/plant_low3.res" id="11_h7dbf"]
+
+[node name="PLANT1" type="MeshInstance3D" unique_id=1117583258]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_d02y7")
+script = ExtResource("2_xxysb")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/morph_pair = ["PLANT", "PLANT1"]
+metadata/morph_rest = 1.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1845205839]
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_njjca")
+
+[node name="Leaf0" type="MeshInstance3D" parent="Detail" unique_id=715968051]
+mesh = ExtResource("4_sebrn")
+metadata/morph = {
+"angle": 0.5,
+"axis": Vector3(-0.70710677, 0, 0.70710677),
+"ease": 1.3,
+"pivot": Vector3(0.08485281, 0.62, 0.08485281)
+}
+
+[node name="Leaf1" type="MeshInstance3D" parent="Detail" unique_id=908394956]
+mesh = ExtResource("5_6u0tu")
+metadata/morph = {
+"angle": 0.5,
+"axis": Vector3(-0.70710677, 0, -0.70710677),
+"ease": 1.3,
+"pivot": Vector3(-0.08485281, 0.62, 0.08485281)
+}
+
+[node name="Leaf2" type="MeshInstance3D" parent="Detail" unique_id=1280481623]
+mesh = ExtResource("6_4xude")
+metadata/morph = {
+"angle": 0.5,
+"axis": Vector3(0.70710677, 0, -0.70710677),
+"ease": 1.3,
+"pivot": Vector3(-0.08485281, 0.62, -0.08485281)
+}
+
+[node name="Leaf3" type="MeshInstance3D" parent="Detail" unique_id=2041011818]
+mesh = ExtResource("7_657mm")
+metadata/morph = {
+"angle": 0.5,
+"axis": Vector3(0.70710677, 0, 0.70710677),
+"ease": 1.3,
+"pivot": Vector3(0.08485281, 0.62, -0.08485281)
+}
+
+[node name="Low0" type="MeshInstance3D" parent="Detail" unique_id=909899750]
+mesh = ExtResource("8_sl1aa")
+metadata/morph = {
+"angle": -0.45,
+"axis": Vector3(-0.19866933, 0, 0.9800666),
+"ease": 1.3,
+"pivot": Vector3(0.19601332, 0.4, 0.039733868)
+}
+
+[node name="Low1" type="MeshInstance3D" parent="Detail" unique_id=1263116389]
+mesh = ExtResource("9_j30hw")
+metadata/morph = {
+"angle": -0.45,
+"axis": Vector3(-0.9800666, 0, -0.19866933),
+"ease": 1.3,
+"pivot": Vector3(-0.039733868, 0.4, 0.19601332)
+}
+
+[node name="Low2" type="MeshInstance3D" parent="Detail" unique_id=1053705413]
+mesh = ExtResource("10_ln75n")
+metadata/morph = {
+"angle": -0.45,
+"axis": Vector3(0.19866933, 0, -0.9800666),
+"ease": 1.3,
+"pivot": Vector3(-0.19601332, 0.4, -0.039733868)
+}
+
+[node name="Low3" type="MeshInstance3D" parent="Detail" unique_id=1080357146]
+mesh = ExtResource("11_h7dbf")
+metadata/morph = {
+"angle": -0.45,
+"axis": Vector3(0.9800666, 0, 0.19866933),
+"ease": 1.3,
+"pivot": Vector3(0.039733868, 0.4, -0.19601332)
+}

@@ -1,0 +1,51 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/portai01_hull.res" id="1_jnbcy"]
+[ext_resource type="Script" path="res://scripts/art/morph_art.gd" id="2_bxrs7"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/portai01.res" id="3_inh1d"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/portai_leaf_l.res" id="4_bxnpu"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/portai_leaf_r.res" id="5_k1g8y"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/portai01_ground.res" id="6_8os0a"]
+[ext_resource type="Script" path="res://scripts/art/ground_tint.gd" id="7_d17we"]
+
+[node name="PORTAI01" type="MeshInstance3D" unique_id=2032406128]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_jnbcy")
+script = ExtResource("2_bxrs7")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/morph_pair = ["PORTAI01", "PORTAI02"]
+metadata/morph_rest = 0.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=85853146]
+visibility_range_end = 300.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_inh1d")
+
+[node name="LeafL" type="MeshInstance3D" parent="Detail" unique_id=2066686624]
+mesh = ExtResource("4_bxnpu")
+metadata/morph = {
+"angle": 1.5707963267948966,
+"axis": Vector3(0, 1, 0),
+"ease": 1.2,
+"pivot": Vector3(-3, 0, 0)
+}
+
+[node name="LeafR" type="MeshInstance3D" parent="Detail" unique_id=338565081]
+mesh = ExtResource("5_k1g8y")
+metadata/morph = {
+"angle": -1.5707963267948966,
+"axis": Vector3(0, 1, 0),
+"ease": 1.2,
+"pivot": Vector3(3, 0, 0)
+}
+
+[node name="Ground" type="MeshInstance3D" parent="Detail" unique_id=1132834180]
+cast_shadow = 0
+visibility_range_end = 180.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_8os0a")
+script = ExtResource("7_d17we")

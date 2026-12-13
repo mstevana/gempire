@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/screen.gdshader" id="1_48nel"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_48nel")
+shader_parameter/screen_color = null
+shader_parameter/energy = null
+shader_parameter/layout_seed = null

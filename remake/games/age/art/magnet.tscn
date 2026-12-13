@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/magnet_hull.res" id="1_ictm8"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_art.gd" id="2_0ykv1"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/magnet.res" id="3_iyf8e"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/magnet_fine.res" id="4_kgpd4"]
+
+[node name="MAGNET" type="MeshInstance3D" unique_id=203637655]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_ictm8")
+script = ExtResource("2_0ykv1")
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "MAGNET"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=803697936]
+visibility_range_end = 500.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_iyf8e")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=222932178]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_kgpd4")

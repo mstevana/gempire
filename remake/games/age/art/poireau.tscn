@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g1_being.gd" id="1_ysl62"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/poireau_base.res" id="2_52msi"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/poireau_fine.res" id="3_kfnve"]
+
+[node name="POIREAU" type="Node3D" unique_id=2107360329]
+script = ExtResource("1_ysl62")
+art_model = "POIREAU"
+idle_style = 2
+metadata/art_replacement = true
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="Node3D" parent="." unique_id=1456738494]
+
+[node name="Base" type="MeshInstance3D" parent="Detail" unique_id=1411061772]
+visibility_range_end = 70.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_52msi")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=2132772027]
+cast_shadow = 0
+visibility_range_end = 25.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_kfnve")

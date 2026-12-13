@@ -1,0 +1,44 @@
+[gd_scene format=4]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/lien_hull.res" id="1_mdijm"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/lien.res" id="2_b4dr0"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/lien_fine.res" id="3_4egt8"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/lien_ground.res" id="4_wjosp"]
+[ext_resource type="Script" path="res://scripts/art/ground_tint.gd" id="5_gim0e"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/lien_scatter.res" id="6_i0yvc"]
+
+[node name="LIEN" type="MeshInstance3D" unique_id=777036406]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_mdijm")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1453860871]
+visibility_range_end = 150.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_b4dr0")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1813519923]
+cast_shadow = 0
+visibility_range_end = 45.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_4egt8")
+
+[node name="Ground" type="MeshInstance3D" parent="Detail" unique_id=276416137]
+cast_shadow = 0
+visibility_range_end = 180.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_wjosp")
+script = ExtResource("5_gim0e")
+
+[node name="Scatter" type="MeshInstance3D" parent="Detail" unique_id=747247548]
+cast_shadow = 0
+visibility_range_end = 150.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_i0yvc")
+metadata/scatter_pieces = PackedVector4Array(1.0044142, 0.035063732, 0.23263574, 0.14025493, 1.9961288, 0.03880893, -0.39323565, 0.15523572, -1.5273316, 0.02695378, 1.1389399, 0.10781512, 0.18674463, 0.025748942, 2.3426924, 0.10299577, 1.2048435, 0.039934464, 2.1866677, 0.15973786, 0.16608344, 0.03636619, 2.5300987, 0.14546476)

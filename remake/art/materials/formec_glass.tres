@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/formec_glass.gdshader" id="1_3dukr"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_3dukr")
+shader_parameter/albedo = null
+shader_parameter/inner_col = null
+shader_parameter/inner_amount = null
+shader_parameter/reflect_tint = null
+shader_parameter/sky_col = null
+shader_parameter/horizon_col = null
+shader_parameter/ground_col = null
+shader_parameter/reflect_amount = null
+shader_parameter/glint_amount = null
+shader_parameter/roughness = null
+shader_parameter/specular = null

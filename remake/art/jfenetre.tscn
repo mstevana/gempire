@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/jfenetre_hull.res" id="1_mcypc"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/jfenetre.res" id="2_ynxhb"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/jfenetre_fine.res" id="3_mlk80"]
+
+[node name="JFENETRE" type="MeshInstance3D" unique_id=504309326]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_mcypc")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=168308689]
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_ynxhb")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1412996362]
+cast_shadow = 0
+visibility_range_end = 45.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_mlk80")

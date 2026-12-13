@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/herbe_hull.res" id="1_qbf2w"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/herbe.res" id="2_a3vwy"]
+
+[node name="HERBE" type="MeshInstance3D" unique_id=961035864]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_qbf2w")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1477015761]
+visibility_range_end = 170.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_a3vwy")

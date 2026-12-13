@@ -1,0 +1,79 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_sprite.gd" id="1_rrhun"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/crabe2_body.res" id="2_87wfp"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/crabe2_stalkl.res" id="3_exv18"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/crabe2_stalkr.res" id="4_rit18"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/crabe2_arml.res" id="5_xsqy7"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/crabe2_clawl.res" id="6_jk74p"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/crabe2_armr.res" id="7_d12ch"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/crabe2_clawr.res" id="8_ik26n"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/crabe2_legl0.res" id="9_04tl4"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/crabe2_legl1.res" id="10_pwtg5"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/crabe2_legr0.res" id="11_xd865"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/crabe2_legr1.res" id="12_wcr2c"]
+
+[node name="CRABE2" type="Node3D" unique_id=2087971246]
+script = ExtResource("1_rrhun")
+art_model = "CRABE2"
+ground_lock = true
+metadata/art_replacement = true
+metadata/morph_mode = "static"
+
+[node name="Detail" type="Node3D" parent="." unique_id=1471873752]
+
+[node name="Body" type="MeshInstance3D" parent="Detail" unique_id=252454125]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.88, 0)
+mesh = ExtResource("2_87wfp")
+
+[node name="StalkL" type="MeshInstance3D" parent="Detail" unique_id=2029530065]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.38, 0.98, -0.26)
+mesh = ExtResource("3_exv18")
+
+[node name="StalkR" type="MeshInstance3D" parent="Detail" unique_id=1921191708]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.38, 0.98, -0.26)
+mesh = ExtResource("4_rit18")
+
+[node name="ArmL" type="MeshInstance3D" parent="Detail" unique_id=2095497754]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.86, -0.2)
+mesh = ExtResource("5_xsqy7")
+
+[node name="ClawL" type="MeshInstance3D" parent="Detail/ArmL" unique_id=496297576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16, 0.6, -0.040000007)
+mesh = ExtResource("6_jk74p")
+metadata/side = 1.0
+metadata/phase = 0.2
+
+[node name="ArmR" type="MeshInstance3D" parent="Detail" unique_id=1112033410]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 0.86, -0.2)
+mesh = ExtResource("7_d12ch")
+
+[node name="ClawR" type="MeshInstance3D" parent="Detail/ArmR" unique_id=781385740]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.32000002, -0.38, -0.23)
+mesh = ExtResource("8_ik26n")
+metadata/side = -1.0
+metadata/phase = 0.8
+
+[node name="LegL0" type="MeshInstance3D" parent="Detail" unique_id=1794519443]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 0.78, 0.08)
+mesh = ExtResource("9_04tl4")
+metadata/phase = 0.5
+metadata/side = -1.0
+
+[node name="LegL1" type="MeshInstance3D" parent="Detail" unique_id=191206744]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 0.78, 0.08)
+mesh = ExtResource("10_pwtg5")
+metadata/phase = 0.0
+metadata/side = -1.0
+
+[node name="LegR0" type="MeshInstance3D" parent="Detail" unique_id=1759081067]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, 0.78, 0.08)
+mesh = ExtResource("11_xd865")
+metadata/phase = 0.0
+metadata/side = 1.0
+
+[node name="LegR1" type="MeshInstance3D" parent="Detail" unique_id=667073160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, 0.78, 0.08)
+mesh = ExtResource("12_wcr2c")
+metadata/phase = 0.5
+metadata/side = 1.0

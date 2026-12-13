@@ -1,0 +1,44 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/home2_hull.res" id="1_etpqg"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/home2.res" id="2_s2f6i"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/home2_fine.res" id="3_ucgmv"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/home2_ground.res" id="4_vq7v8"]
+[ext_resource type="Script" path="res://scripts/art/ground_tint.gd" id="5_jh4la"]
+
+[node name="HOME2" type="MeshInstance3D" unique_id=425047310]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_etpqg")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1113093977]
+visibility_range_end = 600.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_s2f6i")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=176313890]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_ucgmv")
+
+[node name="Ground" type="MeshInstance3D" parent="Detail" unique_id=1260842007]
+cast_shadow = 0
+visibility_range_end = 180.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_vq7v8")
+script = ExtResource("5_jh4la")
+
+[node name="RoomLight" type="OmniLight3D" parent="." unique_id=1119704369]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6375, 0.4)
+light_color = Color(1, 0.72, 0.45, 1)
+light_energy = 0.75
+distance_fade_enabled = true
+distance_fade_begin = 30.0
+omni_range = 5.5
+omni_attenuation = 1.3

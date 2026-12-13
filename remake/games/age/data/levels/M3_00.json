@@ -1,0 +1,589 @@
+{
+ "game": "age",
+ "format": "age-level-1",
+ "file": "M3_00.DAT",
+ "level": "M3_00",
+ "size": 780,
+ "planet": 3,
+ "sublevel": 0,
+ "level_code": 300,
+ "header_bytes": [
+  150,
+  150
+ ],
+ "kind": "2d",
+ "view_height_2d": 150,
+ "world_json": "M3_00.json",
+ "species_raw_hex": "00000000000000000000000000000000000000000000000000000000260000041a00320d0300100f0f00230004fb28000f14030a040c0f00250004001e001e0f0308100f0a000000000000000000000000000000270004fc50001e2803080b0d0f00220005fb3c000f1e030a040c0100240005f618000a0c0300040c0a00000000000000000000000000000000000000000000000000000000000000000000000000000000000000260004001600320b03000b0d0f000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+ "creature_species": [
+  {
+   "id": 2,
+   "name_str": 38,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 0,
+   "b03": 4,
+   "hp": 26,
+   "b06_attack_period": 50,
+   "b07_attack_power": 13,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 16,
+   "b0B_anim": 15,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "260000041a00320d0300100f0f00"
+  },
+  {
+   "id": 3,
+   "name_str": 35,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 251,
+   "hp": 40,
+   "b06_attack_period": 15,
+   "b07_attack_power": 20,
+   "b08_attack_type": 3,
+   "b09_protection": 10,
+   "b0A_aggressive": 4,
+   "b0B_anim": 12,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "230004fb28000f14030a040c0f00"
+  },
+  {
+   "id": 4,
+   "name_str": 37,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 30,
+   "b06_attack_period": 30,
+   "b07_attack_power": 15,
+   "b08_attack_type": 3,
+   "b09_protection": 8,
+   "b0A_aggressive": 16,
+   "b0B_anim": 15,
+   "b0C_anim": 10,
+   "b0D": 0,
+   "raw": "250004001e001e0f0308100f0a00"
+  },
+  {
+   "id": 6,
+   "name_str": 39,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 252,
+   "hp": 80,
+   "b06_attack_period": 30,
+   "b07_attack_power": 40,
+   "b08_attack_type": 3,
+   "b09_protection": 8,
+   "b0A_aggressive": 11,
+   "b0B_anim": 13,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "270004fc50001e2803080b0d0f00"
+  },
+  {
+   "id": 7,
+   "name_str": 34,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 251,
+   "hp": 60,
+   "b06_attack_period": 15,
+   "b07_attack_power": 30,
+   "b08_attack_type": 3,
+   "b09_protection": 10,
+   "b0A_aggressive": 4,
+   "b0B_anim": 12,
+   "b0C_anim": 1,
+   "b0D": 0,
+   "raw": "220005fb3c000f1e030a040c0100"
+  },
+  {
+   "id": 8,
+   "name_str": 36,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 246,
+   "hp": 24,
+   "b06_attack_period": 10,
+   "b07_attack_power": 12,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 4,
+   "b0B_anim": 12,
+   "b0C_anim": 10,
+   "b0D": 0,
+   "raw": "240005f618000a0c0300040c0a00"
+  },
+  {
+   "id": 12,
+   "name_str": 38,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 22,
+   "b06_attack_period": 50,
+   "b07_attack_power": 11,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 11,
+   "b0B_anim": 13,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "260004001600320b03000b0d0f00"
+  }
+ ],
+ "segment_repeaters_raw": [
+  [
+   -1,
+   250,
+   50,
+   100
+  ],
+  [
+   -1,
+   250,
+   100,
+   150
+  ],
+  [
+   -1,
+   250,
+   50,
+   100
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ]
+ ],
+ "segment_repeaters": [],
+ "list_a": [],
+ "list_b": [],
+ "horizon_word": 1525,
+ "params": [
+  900,
+  25,
+  20,
+  10,
+  575,
+  75,
+  580,
+  30,
+  400,
+  100,
+  1000,
+  100,
+  700,
+  10,
+  10,
+  5,
+  120,
+  60,
+  45,
+  90,
+  48,
+  224,
+  1,
+  1,
+  256,
+  16,
+  70,
+  25,
+  100,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "params_named": {
+  "reach_range": 75,
+  "npc_stop_distance": 580,
+  "npc_fire_range": 30,
+  "oxygen_drain_period": 400,
+  "bump_margin": 1000,
+  "screen_drain_factor": 100,
+  "npc_wake_range": 700,
+  "inventory_capacity": 10,
+  "stun_time_spherogel": 120,
+  "stun_time_kind2": 60,
+  "stun_time_kind4": 45,
+  "stun_time_stunner": 90,
+  "stun_time_kind10": 48,
+  "combat_dose_bonus_on_load": 224,
+  "p2C": 1,
+  "p2E": 1,
+  "repeater_cadence": 16,
+  "p34_player": 70,
+  "p36_player": 25
+ },
+ "entities": [],
+ "sounds": [
+  "",
+  "1REAC2.SND"
+ ],
+ "triggers": [
+  {
+   "index": 0,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 99,
+   "script_offset": 0,
+   "param_meaning": "fresh entry (high detail) / use",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  VIEW_MODE 0",
+    "0002  SOUND_LOAD 1",
+    "0004  AFTER 3 0",
+    "0007  END"
+   ]
+  },
+  {
+   "index": 1,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 98,
+   "script_offset": 0,
+   "param_meaning": "fresh entry (low detail)",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  VIEW_MODE 0",
+    "0002  SOUND_LOAD 1",
+    "0004  AFTER 3 0",
+    "0007  END"
+   ]
+  },
+  {
+   "index": 2,
+   "key": 0,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 8,
+   "param_meaning": "",
+   "key_meaning": "label 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0008  SAY dlg500 radius=10000",
+    "0013  SAY dlg499 radius=10000",
+    "0018  END"
+   ]
+  },
+  {
+   "index": 3,
+   "key": 6,
+   "w2": 0,
+   "w4": 0,
+   "event": "seq_event_ES",
+   "event_code": 47,
+   "param": 255,
+   "script_offset": 19,
+   "param_meaning": "",
+   "key_meaning": "code 6",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0019  SOUND 0(stop) count=0 rate=0",
+    "0024  SOUND_FREE 1",
+    "0026  VIEW_MODE 1",
+    "0028  EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+   ]
+  }
+ ],
+ "script_bytes": 36,
+ "script_code_hex": "3c003901460300003ff40110273ff30110270003000000003a013c011405000100000000",
+ "disassembly": [
+  {
+   "pc": 0,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    0
+   ],
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 2,
+   "op": 57,
+   "mnemonic": "SOUND_LOAD",
+   "args": [
+    1
+   ],
+   "text": "SOUND_LOAD 1"
+  },
+  {
+   "pc": 4,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    3,
+    0
+   ],
+   "text": "AFTER 3 0"
+  },
+  {
+   "pc": 7,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 8,
+   "op": 63,
+   "mnemonic": "SAY",
+   "args": [
+    500,
+    10000
+   ],
+   "text": "SAY dlg500 radius=10000"
+  },
+  {
+   "pc": 13,
+   "op": 63,
+   "mnemonic": "SAY",
+   "args": [
+    499,
+    10000
+   ],
+   "text": "SAY dlg499 radius=10000"
+  },
+  {
+   "pc": 18,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 19,
+   "op": 3,
+   "mnemonic": "SOUND",
+   "args": [
+    0,
+    0,
+    0
+   ],
+   "text": "SOUND 0(stop) count=0 rate=0"
+  },
+  {
+   "pc": 24,
+   "op": 58,
+   "mnemonic": "SOUND_FREE",
+   "args": [
+    1
+   ],
+   "text": "SOUND_FREE 1"
+  },
+  {
+   "pc": 26,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    1
+   ],
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 28,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    5,
+    1,
+    0
+   ],
+   "text": "EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 35,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  }
+ ],
+ "messages": {
+  "A": [
+   ""
+  ],
+  "B": [
+   ""
+  ],
+  "C": [
+   ""
+  ],
+  "D": [
+   ""
+  ],
+  "E": [
+   ""
+  ]
+ },
+ "_consumed": 780,
+ "messages_trailing_bytes": {
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "D": 0,
+  "E": 0
+ },
+ "extern_calls": [
+  {
+   "pc": 28,
+   "sub": 5,
+   "a": 1,
+   "b": 0,
+   "meaning": "goto_level"
+  }
+ ]
+}

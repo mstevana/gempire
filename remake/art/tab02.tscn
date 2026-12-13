@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/tab02_hull.res" id="1_78jn4"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/tab02.res" id="2_7idnb"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/tab02_fine.res" id="3_wggso"]
+
+[node name="TAB02" type="MeshInstance3D" unique_id=1040157806]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_78jn4")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=700258714]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_7idnb")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1181451892]
+cast_shadow = 0
+visibility_range_end = 30.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_wggso")

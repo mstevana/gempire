@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tnt_hull.res" id="1_2n5cl"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_bnns2"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tnt.res" id="3_20vkd"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/tnt_fine.res" id="4_gio2o"]
+
+[node name="TNT" type="MeshInstance3D" unique_id=762045839]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_2n5cl")
+script = ExtResource("2_bnns2")
+metadata/art_replacement = true
+metadata/model = "TNT"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1588676595]
+cast_shadow = 0
+visibility_range_end = 90.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_20vkd")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1419407306]
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_gio2o")

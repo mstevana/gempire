@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/express_hull.res" id="1_o2ahh"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_art.gd" id="2_n3mou"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/express.res" id="3_rfcym"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/express_fine.res" id="4_fqthn"]
+
+[node name="EXPRESS" type="MeshInstance3D" unique_id=1859674662]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_o2ahh")
+script = ExtResource("2_n3mou")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1221916924]
+visibility_range_end = 260.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_rfcym")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=2006600167]
+cast_shadow = 0
+visibility_range_end = 45.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_fqthn")

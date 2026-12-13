@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/aircon_hull.res" id="1_hbx34"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/aircon.res" id="2_4ln6o"]
+
+[node name="AIRCON" type="MeshInstance3D" unique_id=255688254]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_hbx34")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1855214118]
+visibility_range_end = 90.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_4ln6o")

@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/maipar_hull.res" id="1_rst0m"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_art.gd" id="2_58tai"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/maipar.res" id="3_dol4i"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/maipar_fine.res" id="4_a8vng"]
+
+[node name="MAIPAR" type="MeshInstance3D" unique_id=1554814643]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_rst0m")
+script = ExtResource("2_58tai")
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "MAIPAR"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1649772385]
+visibility_range_end = 600.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_dol4i")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=2013368406]
+cast_shadow = 0
+visibility_range_end = 70.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_a8vng")

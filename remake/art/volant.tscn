@@ -1,0 +1,39 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/volant_hull.res" id="1_juqfm"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/volant.res" id="2_4cptw"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/volant_jets.res" id="3_2vqj4"]
+
+[node name="VOLANT" type="MeshInstance3D" unique_id=1889357510]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_juqfm")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=245648680]
+visibility_range_end = 260.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_4cptw")
+
+[node name="Jets" type="MeshInstance3D" parent="Detail" unique_id=130186730]
+cast_shadow = 0
+visibility_range_end = 200.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_2vqj4")
+metadata/glow = true
+
+[node name="LiftLight" type="SpotLight3D" parent="." unique_id=1673101363]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.5, 0.75)
+light_color = Color(1, 0.56, 0.26, 1)
+light_energy = 10.0
+light_specular = 0.15
+distance_fade_enabled = true
+distance_fade_begin = 90.0
+distance_fade_length = 30.0
+spot_range = 24.0
+spot_attenuation = 1.2
+spot_angle = 42.0
+spot_angle_attenuation = 1.6

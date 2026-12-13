@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/masgaz_hull.res" id="1_qgin6"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_art.gd" id="2_4v6kl"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/masgaz.res" id="3_gj0ap"]
+
+[node name="MASGAZ" type="MeshInstance3D" unique_id=975553997]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_qgin6")
+script = ExtResource("2_4v6kl")
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "MASGAZ"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1894675597]
+visibility_range_end = 60.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_gj0ap")

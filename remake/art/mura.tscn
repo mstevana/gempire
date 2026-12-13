@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/mura_hull.res" id="1_4xnfb"]
+[ext_resource type="Script" path="res://scripts/art/morph_art.gd" id="2_lj3s6"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/mura.res" id="3_dajk1"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/mur_a.res" id="4_cjc8k"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/mur_b.res" id="5_5khax"]
+
+[node name="MURA" type="MeshInstance3D" unique_id=384960429]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_4xnfb")
+script = ExtResource("2_lj3s6")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/morph_pair = ["MUR", "MURA"]
+metadata/morph_rest = 1.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1659057789]
+visibility_range_end = 350.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_dajk1")
+
+[node name="SectionA" type="MeshInstance3D" parent="Detail" unique_id=2115418642]
+mesh = ExtResource("4_cjc8k")
+metadata/morph = {
+"anchor": 0,
+"seg": [Vector3(-3.125, 0, 0), Vector3(0, 0, 0), Vector3(3.125, 0, 0), Vector3(0, 0, -3.75)]
+}
+
+[node name="SectionB" type="MeshInstance3D" parent="Detail" unique_id=712111870]
+mesh = ExtResource("5_5khax")
+metadata/morph = {
+"anchor": 1,
+"seg": [Vector3(-3.125, 0, 0), Vector3(0, 0, 0), Vector3(3.125, 0, 0), Vector3(0, 0, -3.75)]
+}

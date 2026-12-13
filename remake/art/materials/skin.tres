@@ -1,0 +1,42 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/surface.gdshader" id="1_4kk87"]
+[ext_resource type="Texture2D" path="res://textures/noise_rgba.res" id="2_yaxnb"]
+[ext_resource type="Texture2D" path="res://textures/normal_packed.res" id="3_tjs6q"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_4kk87")
+shader_parameter/noise_tex = ExtResource("2_yaxnb")
+shader_parameter/normal_tex = ExtResource("3_tjs6q")
+shader_parameter/base_tint = null
+shader_parameter/tex_scale = 3.0
+shader_parameter/var_amount = 0.06
+shader_parameter/macro_amount = null
+shader_parameter/grain_amount = 0.05
+shader_parameter/spot_amount = null
+shader_parameter/roughness_base = 0.5
+shader_parameter/roughness_var = null
+shader_parameter/metallic_base = null
+shader_parameter/specular_level = 0.45
+shader_parameter/normal_fine = 0.08
+shader_parameter/normal_coarse = null
+shader_parameter/stretch_y = null
+shader_parameter/wear_amount = null
+shader_parameter/wear_color = null
+shader_parameter/wear_metallic = null
+shader_parameter/wear_roughness = null
+shader_parameter/grime_amount = 0.0
+shader_parameter/grime_height = null
+shader_parameter/grime_color = null
+shader_parameter/streak_amount = 0.0
+shader_parameter/streak_color = null
+shader_parameter/rust_amount = null
+shader_parameter/rust_color = null
+shader_parameter/panel_size = null
+shader_parameter/seam_width = null
+shader_parameter/rivets = null
+shader_parameter/iridescence = null
+shader_parameter/backlight_amount = 0.25
+shader_parameter/emission_spots = null
+shader_parameter/emission_color = null

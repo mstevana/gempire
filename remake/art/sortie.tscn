@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/sortie_hull.res" id="1_6j537"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/sortie.res" id="2_iw3tj"]
+
+[node name="SORTIE" type="MeshInstance3D" unique_id=683717583]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_6j537")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1591430802]
+visibility_range_end = 90.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_iw3tj")

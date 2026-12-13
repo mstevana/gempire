@@ -1,0 +1,50 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_sprite.gd" id="1_25w4w"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/crapaud_body.res" id="2_3608y"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/crapaud_jaw.res" id="3_typvg"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/crapaud_legl0.res" id="4_67a51"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/crapaud_legl1.res" id="5_nare5"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/crapaud_legr0.res" id="6_5mdw0"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/crapaud_legr1.res" id="7_cfg5v"]
+
+[node name="CRAPAUD" type="Node3D" unique_id=1906983668]
+script = ExtResource("1_25w4w")
+art_model = "CRAPAUD"
+ground_lock = true
+metadata/art_replacement = true
+metadata/morph_mode = "static"
+
+[node name="Detail" type="Node3D" parent="." unique_id=1928441039]
+
+[node name="Body" type="MeshInstance3D" parent="Detail" unique_id=1531548953]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.66, 0)
+mesh = ExtResource("2_3608y")
+
+[node name="Jaw" type="MeshInstance3D" parent="Detail" unique_id=1817217403]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.52, -0.3)
+mesh = ExtResource("3_typvg")
+
+[node name="LegL0" type="MeshInstance3D" parent="Detail" unique_id=2000342242]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0.36, -0.2)
+mesh = ExtResource("4_67a51")
+metadata/phase = 0.0
+metadata/side = -1.0
+
+[node name="LegL1" type="MeshInstance3D" parent="Detail" unique_id=1705883315]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0.36, 0.2)
+mesh = ExtResource("5_nare5")
+metadata/phase = 0.5
+metadata/side = -1.0
+
+[node name="LegR0" type="MeshInstance3D" parent="Detail" unique_id=1591363714]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.36, -0.2)
+mesh = ExtResource("6_5mdw0")
+metadata/phase = 0.25
+metadata/side = 1.0
+
+[node name="LegR1" type="MeshInstance3D" parent="Detail" unique_id=96433516]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.36, 0.2)
+mesh = ExtResource("7_cfg5v")
+metadata/phase = 0.75
+metadata/side = 1.0

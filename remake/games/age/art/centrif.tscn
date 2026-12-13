@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/centrif_hull.res" id="1_0bdl2"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_art.gd" id="2_q5fyw"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/centrif.res" id="3_p6unx"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/centrif_fine.res" id="4_e6s4q"]
+
+[node name="CENTRIF" type="MeshInstance3D" unique_id=902795527]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_0bdl2")
+script = ExtResource("2_q5fyw")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1147467116]
+visibility_range_end = 260.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_p6unx")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1033337046]
+cast_shadow = 0
+visibility_range_end = 55.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_e6s4q")

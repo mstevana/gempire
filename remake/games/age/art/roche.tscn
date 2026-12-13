@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_sprite_prop.gd" id="1_gpuy6"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/roche_base.res" id="2_phl0r"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/roche_fine.res" id="3_kh0o3"]
+
+[node name="ROCHE" type="Node3D" unique_id=1876781367]
+script = ExtResource("1_gpuy6")
+art_model = "ROCHE"
+idle_style = 2
+metadata/art_replacement = true
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="Node3D" parent="." unique_id=820027814]
+
+[node name="Base" type="MeshInstance3D" parent="Detail" unique_id=1532018670]
+visibility_range_end = 90.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_phl0r")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=110297229]
+cast_shadow = 0
+visibility_range_end = 30.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_kh0o3")

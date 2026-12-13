@@ -1,0 +1,62 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g1_being.gd" id="1_4wfpa"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/yoda_body.res" id="2_w3py4"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/yoda_head.res" id="3_mx4tr"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/yoda_arml.res" id="4_gpnlt"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/yoda_armr.res" id="5_shqwq"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/yoda_glow.res" id="6_rqa6w"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/yoda_charge.res" id="7_6ilje"]
+
+[node name="YODA" type="Node3D" unique_id=2123126584]
+script = ExtResource("1_4wfpa")
+art_model = "YODA"
+idle_style = 1
+metadata/art_replacement = true
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="Node3D" parent="." unique_id=1869421281]
+
+[node name="Body" type="MeshInstance3D" parent="Detail" unique_id=1049445000]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_w3py4")
+
+[node name="Head" type="MeshInstance3D" parent="Detail" unique_id=1710193957]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -0.02)
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_mx4tr")
+
+[node name="ArmL" type="MeshInstance3D" parent="Detail" unique_id=188481754]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.86, 0)
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_gpnlt")
+
+[node name="ArmR" type="MeshInstance3D" parent="Detail" unique_id=1184415033]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.86, 0)
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_shqwq")
+
+[node name="Glow" type="MeshInstance3D" parent="Detail" unique_id=631165320]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+cast_shadow = 0
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_rqa6w")
+
+[node name="Charge" type="MeshInstance3D" parent="Detail" unique_id=946239638]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+cast_shadow = 0
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("7_6ilje")

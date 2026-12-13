@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pigeon_hull.res" id="1_apwc2"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_l3m8b"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pigeon.res" id="3_j4gig"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pigeon_fine.res" id="4_qla6a"]
+
+[node name="PIGEON" type="MeshInstance3D" unique_id=420678585]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_apwc2")
+script = ExtResource("2_l3m8b")
+metadata/art_replacement = true
+metadata/model = "PIGEON"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1777599576]
+cast_shadow = 0
+visibility_range_end = 90.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_j4gig")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1945926239]
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_qla6a")

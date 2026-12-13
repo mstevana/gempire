@@ -1,0 +1,42 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/surface.gdshader" id="1_elurs"]
+[ext_resource type="Texture2D" path="res://textures/noise_rgba.res" id="2_7l70j"]
+[ext_resource type="Texture2D" path="res://textures/normal_packed.res" id="3_j4mbw"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_elurs")
+shader_parameter/noise_tex = ExtResource("2_7l70j")
+shader_parameter/normal_tex = ExtResource("3_j4mbw")
+shader_parameter/base_tint = Color(0.3, 0.3, 0.2, 1)
+shader_parameter/tex_scale = 1.3
+shader_parameter/var_amount = 0.3
+shader_parameter/macro_amount = 0.25
+shader_parameter/grain_amount = 0.3
+shader_parameter/spot_amount = 0.2
+shader_parameter/roughness_base = 0.9
+shader_parameter/roughness_var = 0.08
+shader_parameter/metallic_base = null
+shader_parameter/specular_level = 0.25
+shader_parameter/normal_fine = 0.7
+shader_parameter/normal_coarse = 0.4
+shader_parameter/stretch_y = null
+shader_parameter/wear_amount = null
+shader_parameter/wear_color = null
+shader_parameter/wear_metallic = null
+shader_parameter/wear_roughness = null
+shader_parameter/grime_amount = 0.0
+shader_parameter/grime_height = null
+shader_parameter/grime_color = null
+shader_parameter/streak_amount = 0.0
+shader_parameter/streak_color = null
+shader_parameter/rust_amount = null
+shader_parameter/rust_color = null
+shader_parameter/panel_size = null
+shader_parameter/seam_width = null
+shader_parameter/rivets = null
+shader_parameter/iridescence = null
+shader_parameter/backlight_amount = null
+shader_parameter/emission_spots = null
+shader_parameter/emission_color = null

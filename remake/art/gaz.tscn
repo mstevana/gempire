@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/gaz_hull.res" id="1_rj4rc"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/gaz.res" id="2_aktxv"]
+
+[node name="GAZ" type="MeshInstance3D" unique_id=1915525463]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_rj4rc")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=67352712]
+cast_shadow = 0
+visibility_range_end = 90.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_aktxv")

@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/fond01_hull.res" id="1_5wgt2"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_art.gd" id="2_qedm0"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/fond01.res" id="3_bhkyw"]
+
+[node name="FOND01" type="MeshInstance3D" unique_id=43161773]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_5wgt2")
+script = ExtResource("2_qedm0")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1371483233]
+cast_shadow = 0
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_bhkyw")

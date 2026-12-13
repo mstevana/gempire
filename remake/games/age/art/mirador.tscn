@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/mirador_hull.res" id="1_isma7"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_art.gd" id="2_mr0t4"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/mirador.res" id="3_rx2ht"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/mirador_fine.res" id="4_q3ejv"]
+
+[node name="MIRADOR" type="MeshInstance3D" unique_id=588358791]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_isma7")
+script = ExtResource("2_mr0t4")
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "MIRADOR"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1253432257]
+visibility_range_end = 400.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_rx2ht")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=149305415]
+cast_shadow = 0
+visibility_range_end = 50.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_q3ejv")

@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/depotdis_hull.res" id="1_ucm5r"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_art.gd" id="2_2opp2"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/depotdis.res" id="3_xpr41"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/depotdis_fine.res" id="4_fcubq"]
+
+[node name="DEPOTDIS" type="MeshInstance3D" unique_id=79118082]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_ucm5r")
+script = ExtResource("2_2opp2")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=315460457]
+visibility_range_end = 260.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_xpr41")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1782849652]
+cast_shadow = 0
+visibility_range_end = 40.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_fcubq")

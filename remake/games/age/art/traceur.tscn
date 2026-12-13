@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/traceur_hull.res" id="1_thfxp"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_v2t65"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/traceur.res" id="3_qy77t"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/traceur_fine.res" id="4_cd6li"]
+
+[node name="TRACEUR" type="MeshInstance3D" unique_id=1509694663]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_thfxp")
+script = ExtResource("2_v2t65")
+metadata/art_replacement = true
+metadata/model = "TRACEUR"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1414955943]
+cast_shadow = 0
+visibility_range_end = 110.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_qy77t")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1306326587]
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_cd6li")

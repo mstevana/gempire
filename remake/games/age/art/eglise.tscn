@@ -1,0 +1,36 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/eglise_hull.res" id="1_qkkgk"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_art.gd" id="2_coayx"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/eglise.res" id="3_hlkh1"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/eglise_fine.res" id="4_6k6k3"]
+
+[node name="EGLISE" type="MeshInstance3D" unique_id=1528023298]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_qkkgk")
+script = ExtResource("2_coayx")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=288946129]
+visibility_range_end = 600.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_hlkh1")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=635728272]
+cast_shadow = 0
+visibility_range_end = 70.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_6k6k3")
+
+[node name="DoorLamp" type="OmniLight3D" parent="." unique_id=1622534786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9, 5.3875)
+light_color = Color(1, 0.78, 0.5, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+omni_range = 4.5
+metadata/art_part = true

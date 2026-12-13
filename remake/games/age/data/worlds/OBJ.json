@@ -1,0 +1,4826 @@
+{
+ "version": 15,
+ "game": "age",
+ "format": "age-3dw-15",
+ "scripts": [],
+ "header": {
+  "view_range": 4893,
+  "w2A": 20000,
+  "w2C": 10,
+  "w2E": 7,
+  "w30": 3,
+  "w32": 14,
+  "w34": 29,
+  "colour_38": 0,
+  "colour_36": 0,
+  "w3A": 64,
+  "w3C": 200
+ },
+ "header_meaning": {
+  "view_range": "world+0x28; AGE 400..20000 (GE 190..300); /3 at load in 3D levels with low detail (116C:1F9C)",
+  "w3A": "view pitch (world+0x3A): Up/Down keys +-16, clamped -100..400, recentres by 5/tick to [0x25F6] (07B9:08C3, 0B3D, 0D52)",
+  "w3C": "focal length (2C81:0247 arg)",
+  "colour_36/colour_38": "GE EGA fade colours; AGE values 0..11, reader not traced"
+ },
+ "models": [
+  "BADGE.3D",
+  "OXYGENE.3D",
+  "NULOS.3D",
+  "GRENADE.3D",
+  "ETOURDIS.3D",
+  "PISTOFRO.3D",
+  "MINE.3D",
+  "LAZLEGER.3D",
+  "MERDOS.3D",
+  "FUSION.3D",
+  "PROJECT.3D",
+  "TNT2.3D",
+  "TNT.3D",
+  "MISSIL.3D",
+  "RECHENER.3D",
+  "RECHVIE.3D",
+  "TRACEUR.3D",
+  "ANCRE.3D",
+  "LUNET.3D",
+  "RADIO.3D",
+  "CONSIGNE.3D",
+  "BADGMEDI.3D",
+  "BADGPONT.3D",
+  "BADGKUKR.3D",
+  "BADGPARR.3D",
+  "BADGRACH.3D",
+  "BADGTECH.3D",
+  "TELEPOR.3D",
+  "MASGAZ.3D",
+  "ACCELER.3D",
+  "SPHERO.3D",
+  "TNT3.3D",
+  "BOMBE.3D",
+  "BADGTOUR.3D"
+ ],
+ "objects": [
+  {
+   "index": 0,
+   "model_index": 0,
+   "model": "BADGE.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 833,
+   "pos": [
+    3072,
+    0,
+    -8960
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 1,
+   "model_index": 1,
+   "model": "OXYGENE.3D",
+   "editor_byte": 1,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 832,
+   "pos": [
+    4096,
+    0,
+    2048
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 2,
+   "model_index": 2,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 831,
+   "pos": [
+    1536,
+    0,
+    -896
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 3,
+   "model_index": 3,
+   "model": "GRENADE.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    -1536,
+    0,
+    -500
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 4,
+   "model_index": 4,
+   "model": "ETOURDIS.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 811,
+   "pos": [
+    -1536,
+    0,
+    -1524
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 5,
+   "model_index": 5,
+   "model": "PISTOFRO.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 817,
+   "pos": [
+    -1536,
+    0,
+    -2548
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 6,
+   "model_index": 6,
+   "model": "MINE.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 800,
+   "pos": [
+    7680,
+    0,
+    -2548
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 7,
+   "model_index": 7,
+   "model": "LAZLEGER.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 813,
+   "pos": [
+    -1792,
+    0,
+    -3572
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 8,
+   "model_index": 8,
+   "model": "MERDOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 814,
+   "pos": [
+    -1792,
+    0,
+    -4608
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 9,
+   "model_index": 9,
+   "model": "FUSION.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 815,
+   "pos": [
+    -1536,
+    0,
+    -5620
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 10,
+   "model_index": 2,
+   "model": "NULOS.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -2,
+   "pos": [
+    2816,
+    0,
+    -2292
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 11,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -109,
+   "pos": [
+    0,
+    0,
+    -9000
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 12,
+   "model_index": 11,
+   "model": "TNT2.3D",
+   "editor_byte": 1,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 802,
+   "pos": [
+    1632,
+    0,
+    -1727
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 13,
+   "model_index": 12,
+   "model": "TNT.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 801,
+   "pos": [
+    1568,
+    0,
+    -2608
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 14,
+   "model_index": 2,
+   "model": "NULOS.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -1,
+   "pos": [
+    2816,
+    0,
+    -2804
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 15,
+   "model_index": 2,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -101,
+   "pos": [
+    128,
+    0,
+    -1268
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 16,
+   "model_index": 2,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -103,
+   "pos": [
+    128,
+    0,
+    -3060
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 17,
+   "model_index": 2,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -105,
+   "pos": [
+    128,
+    0,
+    -5108
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 18,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -112,
+   "pos": [
+    0,
+    0,
+    -12000
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 19,
+   "model_index": 3,
+   "model": "GRENADE.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -108,
+   "pos": [
+    0,
+    0,
+    -8000
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 20,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -106,
+   "pos": [
+    0,
+    0,
+    -6000
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 21,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -107,
+   "pos": [
+    0,
+    0,
+    -7000
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 22,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -102,
+   "pos": [
+    0,
+    0,
+    -2000
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 23,
+   "model_index": 6,
+   "model": "MINE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -100,
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 24,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -110,
+   "pos": [
+    0,
+    0,
+    -10000
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 25,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -104,
+   "pos": [
+    0,
+    0,
+    -4000
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 26,
+   "model_index": 13,
+   "model": "MISSIL.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -111,
+   "pos": [
+    0,
+    0,
+    -11000
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 27,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -113,
+   "pos": [
+    1536,
+    0,
+    -7368
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 28,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -114,
+   "pos": [
+    1536,
+    0,
+    -8368
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 29,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -114,
+   "pos": [
+    1536,
+    0,
+    -8368
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 30,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -115,
+   "pos": [
+    1536,
+    0,
+    -9368
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 31,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -115,
+   "pos": [
+    1536,
+    0,
+    -9368
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 32,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -116,
+   "pos": [
+    1536,
+    0,
+    -10368
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 33,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -116,
+   "pos": [
+    1536,
+    0,
+    -10368
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 34,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -117,
+   "pos": [
+    1536,
+    0,
+    -11368
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 35,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -117,
+   "pos": [
+    1536,
+    0,
+    -11368
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 36,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -118,
+   "pos": [
+    1536,
+    0,
+    -12368
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 37,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -118,
+   "pos": [
+    1536,
+    0,
+    -12368
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 38,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -119,
+   "pos": [
+    0,
+    0,
+    -12856
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 39,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -119,
+   "pos": [
+    0,
+    0,
+    -12856
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 40,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -120,
+   "pos": [
+    0,
+    0,
+    -13856
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 41,
+   "model_index": 10,
+   "model": "PROJECT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": -120,
+   "pos": [
+    0,
+    0,
+    -13856
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 42,
+   "model_index": 6,
+   "model": "MINE.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 800,
+   "pos": [
+    7680,
+    0,
+    -3572
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 43,
+   "model_index": 6,
+   "model": "MINE.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 800,
+   "pos": [
+    7680,
+    0,
+    -4596
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 44,
+   "model_index": 6,
+   "model": "MINE.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 800,
+   "pos": [
+    7680,
+    0,
+    -5620
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 45,
+   "model_index": 6,
+   "model": "MINE.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 800,
+   "pos": [
+    7680,
+    0,
+    -6644
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 46,
+   "model_index": 6,
+   "model": "MINE.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 800,
+   "pos": [
+    7680,
+    0,
+    -7668
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 47,
+   "model_index": 6,
+   "model": "MINE.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 800,
+   "pos": [
+    7680,
+    0,
+    -8692
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 48,
+   "model_index": 6,
+   "model": "MINE.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 800,
+   "pos": [
+    7680,
+    0,
+    -9716
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 49,
+   "model_index": 14,
+   "model": "RECHENER.3D",
+   "editor_byte": 12,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 837,
+   "pos": [
+    5376,
+    0,
+    1932
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 50,
+   "model_index": 14,
+   "model": "RECHENER.3D",
+   "editor_byte": 12,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 837,
+   "pos": [
+    6400,
+    0,
+    -2548
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 51,
+   "model_index": 15,
+   "model": "RECHVIE.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 836,
+   "pos": [
+    5120,
+    0,
+    -3572
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 52,
+   "model_index": 16,
+   "model": "TRACEUR.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 835,
+   "pos": [
+    5120,
+    0,
+    -4596
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 53,
+   "model_index": 17,
+   "model": "ANCRE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 834,
+   "pos": [
+    5120,
+    0,
+    -5620
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 54,
+   "model_index": 18,
+   "model": "LUNET.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 838,
+   "pos": [
+    5120,
+    0,
+    -6644
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 55,
+   "model_index": 19,
+   "model": "RADIO.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 839,
+   "pos": [
+    3072,
+    0,
+    -4084
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 56,
+   "model_index": 20,
+   "model": "CONSIGNE.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 840,
+   "pos": [
+    3072,
+    0,
+    -5620
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 57,
+   "model_index": 21,
+   "model": "BADGMEDI.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 841,
+   "pos": [
+    3072,
+    0,
+    -6900
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 58,
+   "model_index": 22,
+   "model": "BADGPONT.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 842,
+   "pos": [
+    3072,
+    0,
+    -7924
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 59,
+   "model_index": 23,
+   "model": "BADGKUKR.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 843,
+   "pos": [
+    3072,
+    0,
+    -9972
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 60,
+   "model_index": 24,
+   "model": "BADGPARR.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 844,
+   "pos": [
+    3072,
+    0,
+    -10996
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 61,
+   "model_index": 25,
+   "model": "BADGRACH.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 845,
+   "pos": [
+    3072,
+    0,
+    -12020
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 62,
+   "model_index": 26,
+   "model": "BADGTECH.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 846,
+   "pos": [
+    3072,
+    0,
+    -13044
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 63,
+   "model_index": 27,
+   "model": "TELEPOR.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 847,
+   "pos": [
+    4096,
+    0,
+    -1780
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 64,
+   "model_index": 28,
+   "model": "MASGAZ.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 848,
+   "pos": [
+    4096,
+    0,
+    -2548
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 65,
+   "model_index": 29,
+   "model": "ACCELER.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 849,
+   "pos": [
+    3968,
+    0,
+    -3316
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 66,
+   "model_index": 30,
+   "model": "SPHERO.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 816,
+   "pos": [
+    -1792,
+    0,
+    -6644
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 67,
+   "model_index": 6,
+   "model": "MINE.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 800,
+   "pos": [
+    7680,
+    0,
+    -10740
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 68,
+   "model_index": 6,
+   "model": "MINE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 800,
+   "pos": [
+    7680,
+    0,
+    -11764
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 69,
+   "model_index": 1,
+   "model": "OXYGENE.3D",
+   "editor_byte": 1,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 832,
+   "pos": [
+    4096,
+    0,
+    268
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 70,
+   "model_index": 14,
+   "model": "RECHENER.3D",
+   "editor_byte": 12,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 837,
+   "pos": [
+    6400,
+    0,
+    -1780
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 71,
+   "model_index": 14,
+   "model": "RECHENER.3D",
+   "editor_byte": 12,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 837,
+   "pos": [
+    6400,
+    0,
+    -1012
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 72,
+   "model_index": 14,
+   "model": "RECHENER.3D",
+   "editor_byte": 12,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 837,
+   "pos": [
+    6400,
+    0,
+    -244
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 73,
+   "model_index": 15,
+   "model": "RECHVIE.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 836,
+   "pos": [
+    5120,
+    0,
+    -2804
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 74,
+   "model_index": 15,
+   "model": "RECHVIE.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 836,
+   "pos": [
+    5120,
+    0,
+    -2036
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 75,
+   "model_index": 15,
+   "model": "RECHVIE.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 836,
+   "pos": [
+    5120,
+    0,
+    -1268
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 76,
+   "model_index": 31,
+   "model": "TNT3.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 807,
+   "pos": [
+    3177,
+    0,
+    384
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 77,
+   "model_index": 31,
+   "model": "TNT3.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 808,
+   "pos": [
+    3177,
+    0,
+    1408
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 78,
+   "model_index": 14,
+   "model": "RECHENER.3D",
+   "editor_byte": 12,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 837,
+   "pos": [
+    6400,
+    0,
+    -3316
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 79,
+   "model_index": 15,
+   "model": "RECHVIE.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 836,
+   "pos": [
+    5120,
+    0,
+    -500
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 80,
+   "model_index": 15,
+   "model": "RECHVIE.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 836,
+   "pos": [
+    5120,
+    0,
+    268
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 81,
+   "model_index": 1,
+   "model": "OXYGENE.3D",
+   "editor_byte": 1,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 832,
+   "pos": [
+    4096,
+    0,
+    1036
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 82,
+   "model_index": 12,
+   "model": "TNT.3D",
+   "editor_byte": 1,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 801,
+   "pos": [
+    1568,
+    0,
+    -3376
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 83,
+   "model_index": 12,
+   "model": "TNT.3D",
+   "editor_byte": 1,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 801,
+   "pos": [
+    1568,
+    0,
+    -4144
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 84,
+   "model_index": 12,
+   "model": "TNT.3D",
+   "editor_byte": 1,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 801,
+   "pos": [
+    1568,
+    0,
+    -4912
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 85,
+   "model_index": 12,
+   "model": "TNT.3D",
+   "editor_byte": 1,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 801,
+   "pos": [
+    1568,
+    0,
+    -5680
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 86,
+   "model_index": 6,
+   "model": "MINE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 800,
+   "pos": [
+    7680,
+    0,
+    -12532
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 87,
+   "model_index": 6,
+   "model": "MINE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 800,
+   "pos": [
+    7680,
+    0,
+    -13300
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 88,
+   "model_index": 32,
+   "model": "BOMBE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 803,
+   "pos": [
+    5166,
+    0,
+    -10804
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 89,
+   "model_index": 3,
+   "model": "GRENADE.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    -1536,
+    0,
+    524
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 90,
+   "model_index": 3,
+   "model": "GRENADE.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    -1536,
+    0,
+    1548
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 91,
+   "model_index": 0,
+   "model": "BADGE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 850,
+   "pos": [
+    5248,
+    0,
+    -9477
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 92,
+   "model_index": 33,
+   "model": "BADGTOUR.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 851,
+   "pos": [
+    5120,
+    0,
+    -8116
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 93,
+   "model_index": 7,
+   "model": "LAZLEGER.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 813,
+   "pos": [
+    -3072,
+    0,
+    -3572
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 94,
+   "model_index": 7,
+   "model": "LAZLEGER.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 813,
+   "pos": [
+    -3584,
+    0,
+    -3572
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 95,
+   "model_index": 3,
+   "model": "GRENADE.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    -2560,
+    0,
+    -500
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 96,
+   "model_index": 3,
+   "model": "GRENADE.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    -2560,
+    0,
+    524
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 97,
+   "model_index": 3,
+   "model": "GRENADE.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    -2560,
+    0,
+    1548
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 98,
+   "model_index": 3,
+   "model": "GRENADE.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    -2560,
+    0,
+    2572
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 99,
+   "model_index": 3,
+   "model": "GRENADE.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    -2560,
+    0,
+    3596
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 100,
+   "model_index": 24,
+   "model": "BADGPARR.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 844,
+   "pos": [
+    3584,
+    0,
+    -11252
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 101,
+   "model_index": 24,
+   "model": "BADGPARR.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 844,
+   "pos": [
+    3584,
+    0,
+    -11508
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 102,
+   "model_index": 24,
+   "model": "BADGPARR.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 844,
+   "pos": [
+    3584,
+    0,
+    -10996
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 103,
+   "model_index": 0,
+   "model": "BADGE.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 833,
+   "pos": [
+    3584,
+    0,
+    -8960
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 104,
+   "model_index": 0,
+   "model": "BADGE.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 833,
+   "pos": [
+    3584,
+    0,
+    -8448
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 105,
+   "model_index": 21,
+   "model": "BADGMEDI.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 841,
+   "pos": [
+    3584,
+    0,
+    -6900
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 106,
+   "model_index": 3,
+   "model": "GRENADE.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    -1536,
+    0,
+    3596
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 107,
+   "model_index": 14,
+   "model": "RECHENER.3D",
+   "editor_byte": 12,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 837,
+   "pos": [
+    5376,
+    0,
+    2060
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 108,
+   "model_index": 14,
+   "model": "RECHENER.3D",
+   "editor_byte": 12,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 837,
+   "pos": [
+    5376,
+    0,
+    1804
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 109,
+   "model_index": 15,
+   "model": "RECHVIE.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 836,
+   "pos": [
+    5376,
+    0,
+    1036
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 110,
+   "model_index": 15,
+   "model": "RECHVIE.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 836,
+   "pos": [
+    5120,
+    0,
+    1036
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 111,
+   "model_index": 15,
+   "model": "RECHVIE.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 836,
+   "pos": [
+    4864,
+    0,
+    1036
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 112,
+   "model_index": 14,
+   "model": "RECHENER.3D",
+   "editor_byte": 12,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 837,
+   "pos": [
+    5632,
+    0,
+    1804
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 113,
+   "model_index": 14,
+   "model": "RECHENER.3D",
+   "editor_byte": 12,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 837,
+   "pos": [
+    5632,
+    0,
+    2060
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 114,
+   "model_index": 14,
+   "model": "RECHENER.3D",
+   "editor_byte": 12,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 837,
+   "pos": [
+    5632,
+    0,
+    1932
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 115,
+   "model_index": 7,
+   "model": "LAZLEGER.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 813,
+   "pos": [
+    -3584,
+    0,
+    -3316
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 116,
+   "model_index": 7,
+   "model": "LAZLEGER.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 813,
+   "pos": [
+    -3072,
+    0,
+    -3316
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 117,
+   "model_index": 3,
+   "model": "GRENADE.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    -3072,
+    0,
+    3596
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 118,
+   "model_index": 3,
+   "model": "GRENADE.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    -3072,
+    0,
+    3084
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 119,
+   "model_index": 3,
+   "model": "GRENADE.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    -3072,
+    0,
+    2572
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 120,
+   "model_index": 3,
+   "model": "GRENADE.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    -3072,
+    0,
+    2060
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 121,
+   "model_index": 3,
+   "model": "GRENADE.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    -3072,
+    0,
+    1548
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 122,
+   "model_index": 3,
+   "model": "GRENADE.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    -3072,
+    0,
+    1036
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 123,
+   "model_index": 0,
+   "model": "BADGE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 833,
+   "pos": [
+    3584,
+    0,
+    -9344
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 124,
+   "model_index": 1,
+   "model": "OXYGENE.3D",
+   "editor_byte": 1,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 832,
+   "pos": [
+    4864,
+    0,
+    2560
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 125,
+   "model_index": 14,
+   "model": "RECHENER.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 837,
+   "pos": [
+    6784,
+    0,
+    -1012
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 126,
+   "model_index": 14,
+   "model": "RECHENER.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 837,
+   "pos": [
+    6784,
+    0,
+    -1524
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "boxes": [],
+ "editor_path": "",
+ "editor_path_raw_hex": "003a5c454d504952455c50414c312e4c424d00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+ "zones": [],
+ "section7": [],
+ "polylines": [],
+ "segments": [],
+ "sequences": [],
+ "keyframes": [],
+ "trailing_bytes": [
+  1,
+  1,
+  0,
+  1
+ ],
+ "_raw": {
+  "model_name_slots_hex": [
+   "42414447452e334400208cff06",
+   "4f585947454e452e3344008002",
+   "4e554c4f532e33440000260407",
+   "4752454e4144452e33440018e4",
+   "45544f55524449532e3344006e",
+   "504953544f46524f2e33440084",
+   "4d494e452e334400360d070006",
+   "4c415a4c454745522e33440094",
+   "4d4552444f532e334400c68509",
+   "465553494f4e2e334400821207",
+   "50524f4a4543542e33440014ce",
+   "544e54322e334400b016070004",
+   "544e542e334400637218070006",
+   "4d495353494c2e3344004e1d07",
+   "52454348454e45522e33440074",
+   "524543485649452e3344002334",
+   "545241434555522e3344006cb2",
+   "414e4352452e33440068c22c07",
+   "4c554e45542e334400201a2f07",
+   "524144494f2e3344006f363107",
+   "434f4e5349474e452e334400e8",
+   "424144474d4544492e3344008e",
+   "42414447504f4e542e33440064",
+   "424144474b554b522e334400c2",
+   "42414447504152522e334400ec",
+   "42414447524143482e334400ea",
+   "42414447544543482e33440054",
+   "54454c45504f522e33440000fa",
+   "4d415347415a2e334400764207",
+   "414343454c45522e33440000a4",
+   "53504845524f2e334400604607",
+   "544e54332e334400c44b070008",
+   "424f4d42452e334400005e5007",
+   "42414447544f55522e334400de"
+  ],
+  "name_terminator_hex": "0000",
+  "script_list_flag": 0,
+  "script_end_byte": 0
+ },
+ "_consumed": 6010,
+ "_size": 6014,
+ "_name": "OBJ",
+ "_source": "WORLD/OBJ.3DW",
+ "_missing_models": [],
+ "_sprite_models": [],
+ "sprite_sheets": [],
+ "palette": null
+}

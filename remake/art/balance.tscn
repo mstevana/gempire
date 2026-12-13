@@ -1,0 +1,59 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/balance_hull.res" id="1_5dlwb"]
+[ext_resource type="Script" path="res://scripts/art/morph_art.gd" id="2_hmiag"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/balance.res" id="3_mvnmw"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/balance_beam.res" id="4_ns67c"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/balance_rod.res" id="5_18pph"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/balance_bellows.res" id="6_gvr8l"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/balance_plate.res" id="7_b5ooe"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/balance_weight.res" id="8_05tvp"]
+
+[node name="BALANCE" type="MeshInstance3D" unique_id=425037634]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_5dlwb")
+script = ExtResource("2_hmiag")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/morph_pair = ["BALANCE", "BALANC01"]
+metadata/morph_rest = 0.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=73385933]
+visibility_range_end = 250.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_mvnmw")
+
+[node name="Beam" type="MeshInstance3D" parent="Detail" unique_id=995227849]
+mesh = ExtResource("4_ns67c")
+metadata/morph = {
+"angle": 0.4899573262537283,
+"axis": Vector3(0, 0, 1),
+"pivot": Vector3(0, 2.65625, 0)
+}
+
+[node name="Rod" type="MeshInstance3D" parent="Detail" unique_id=156382442]
+mesh = ExtResource("5_18pph")
+metadata/morph = {
+"move": Vector3(0, -0.9375, 0)
+}
+
+[node name="Bellows" type="MeshInstance3D" parent="Detail" unique_id=1696414474]
+mesh = ExtResource("6_gvr8l")
+metadata/morph = {
+"pivot": Vector3(-1.875, 0.06, 0),
+"scale": Vector3(1, 0.4688385, 1)
+}
+
+[node name="Plate" type="MeshInstance3D" parent="Detail" unique_id=2057112791]
+mesh = ExtResource("7_b5ooe")
+metadata/morph = {
+"move": Vector3(0, -0.9375, 0)
+}
+
+[node name="Weight" type="MeshInstance3D" parent="Detail" unique_id=1362013906]
+mesh = ExtResource("8_05tvp")
+metadata/morph = {
+"move": Vector3(0, 0.9375, 0)
+}

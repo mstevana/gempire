@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/murh2_hull.res" id="1_qetf6"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/murh2.res" id="2_a5o2l"]
+
+[node name="MURH2" type="MeshInstance3D" unique_id=421214233]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_qetf6")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1578201935]
+cast_shadow = 0
+mesh = ExtResource("2_a5o2l")

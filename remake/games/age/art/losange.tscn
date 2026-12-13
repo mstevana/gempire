@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/losange_hull.res" id="1_ncxyb"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_art.gd" id="2_ttrq0"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/losange.res" id="3_71p4q"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/losange_gimbal.res" id="4_outxi"]
+
+[node name="LOSANGE" type="MeshInstance3D" unique_id=341638106]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_ncxyb")
+script = ExtResource("2_ttrq0")
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "LOSANGE"
+metadata/morph_mode = "blockout"
+metadata/being = "prop"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=2077997514]
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_71p4q")
+
+[node name="Gimbal" type="MeshInstance3D" parent="Detail" unique_id=72448751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 0)
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_outxi")
+metadata/role = "spin"
+metadata/phase = 0.0

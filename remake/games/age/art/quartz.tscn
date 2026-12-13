@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_sprite_prop.gd" id="1_gtfnd"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/quartz_base.res" id="2_x5a7b"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/quartz_fine.res" id="3_jlidj"]
+
+[node name="QUARTZ" type="Node3D" unique_id=1681313454]
+script = ExtResource("1_gtfnd")
+art_model = "QUARTZ"
+idle_style = 2
+metadata/art_replacement = true
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="Node3D" parent="." unique_id=205188266]
+
+[node name="Base" type="MeshInstance3D" parent="Detail" unique_id=1534537565]
+visibility_range_end = 90.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_x5a7b")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=34125491]
+cast_shadow = 0
+visibility_range_end = 30.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_jlidj")

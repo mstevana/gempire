@@ -1,0 +1,35 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/consi_hull.res" id="1_3ivjm"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_art.gd" id="2_jbf3c"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/consi.res" id="3_ivpuf"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/consi_fine.res" id="4_7qff7"]
+
+[node name="CONSI" type="MeshInstance3D" unique_id=62294769]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_3ivjm")
+script = ExtResource("2_jbf3c")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1691617673]
+visibility_range_end = 260.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_ivpuf")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=168990741]
+cast_shadow = 0
+visibility_range_end = 50.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_7qff7")
+
+[node name="KioskLight" type="OmniLight3D" parent="." unique_id=101501308]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, 0)
+light_color = Color(1, 0.92, 0.8, 1)
+light_energy = 0.6
+distance_fade_enabled = true
+distance_fade_begin = 35.0
+metadata/art_part = true

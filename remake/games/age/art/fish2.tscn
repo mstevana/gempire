@@ -1,0 +1,36 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_sprite.gd" id="1_8qb8p"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/fish2_body.res" id="2_fvvxe"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/fish2_jaw.res" id="3_cjiqq"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/fish2_tentl.res" id="4_fjqp4"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/fish2_tentr.res" id="5_wcult"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/fish2_tail.res" id="6_3xki4"]
+
+[node name="FISH2" type="Node3D" unique_id=2087143736]
+script = ExtResource("1_8qb8p")
+art_model = "FISH2"
+metadata/art_replacement = true
+metadata/morph_mode = "static"
+
+[node name="Detail" type="Node3D" parent="." unique_id=1270594981]
+
+[node name="Body" type="MeshInstance3D" parent="Detail" unique_id=63723129]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
+mesh = ExtResource("2_fvvxe")
+
+[node name="Jaw" type="MeshInstance3D" parent="Detail" unique_id=796896451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21, -0.2)
+mesh = ExtResource("3_cjiqq")
+
+[node name="TentL" type="MeshInstance3D" parent="Detail" unique_id=960418973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22, 0.2, 0)
+mesh = ExtResource("4_fjqp4")
+
+[node name="TentR" type="MeshInstance3D" parent="Detail" unique_id=711308627]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22, 0.2, 0)
+mesh = ExtResource("5_wcult")
+
+[node name="Tail" type="MeshInstance3D" parent="Detail" unique_id=749561472]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0.24)
+mesh = ExtResource("6_3xki4")

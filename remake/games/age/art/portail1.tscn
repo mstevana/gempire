@@ -1,0 +1,55 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/portail1_hull.res" id="1_lsr8q"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_opu4y"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/portail1.res" id="3_sp6m8"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/portail1_fine.res" id="4_2om4d"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/portail1_arm_l.res" id="5_nfl6e"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/portail1_arm_r.res" id="6_ugrbf"]
+
+[node name="PORTAIL1" type="MeshInstance3D" unique_id=918078223]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_lsr8q")
+script = ExtResource("2_opu4y")
+metadata/art_replacement = true
+metadata/model = "PORTAIL1"
+metadata/morph_mode = "art"
+metadata/art_group = "age_g4"
+metadata/morph_pair = ["PORTAIL1", "PORTAIL2"]
+metadata/morph_rest = 0.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=420440359]
+visibility_range_end = 260.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_sp6m8")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1848322035]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_2om4d")
+
+[node name="ArmL" type="MeshInstance3D" parent="Detail" unique_id=1700793595]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.375, 0, 0)
+visibility_range_end = 220.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_nfl6e")
+metadata/morph = {
+"ease": -1.5,
+"scale": Vector3(0.46, 1.667, 1)
+}
+
+[node name="ArmR" type="MeshInstance3D" parent="Detail" unique_id=1964277895]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.375, 0, 0)
+visibility_range_end = 220.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_ugrbf")
+metadata/morph = {
+"ease": -1.5,
+"scale": Vector3(0.46, 1.667, 1)
+}

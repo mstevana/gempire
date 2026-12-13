@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/munition_hull.res" id="1_n50qd"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/munition.res" id="2_8krrt"]
+
+[node name="MUNITION" type="MeshInstance3D" unique_id=507111093]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_n50qd")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=471049099]
+visibility_range_end = 70.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_8krrt")

@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/band2_hull.res" id="1_fh2f8"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/band2.res" id="2_6yfb6"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/band2_fine.res" id="3_eydfj"]
+
+[node name="BAND2" type="MeshInstance3D" unique_id=1029157965]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_fh2f8")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=2035014699]
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_6yfb6")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=39656936]
+cast_shadow = 0
+visibility_range_end = 45.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_eydfj")

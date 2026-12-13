@@ -1,0 +1,65 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_sprite.gd" id="1_q8mhj"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cloport_body.res" id="2_mn1xj"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cloport_head.res" id="3_hdx6v"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cloport_jaw.res" id="4_iauas"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cloport_stalkl.res" id="5_4qc3c"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cloport_stalkr.res" id="6_ctcex"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cloport_legl0.res" id="7_xxww1"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cloport_legl1.res" id="8_587lu"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cloport_legr0.res" id="9_2n0oy"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/cloport_legr1.res" id="10_1vis6"]
+
+[node name="CLOPORT" type="Node3D" unique_id=1621118079]
+script = ExtResource("1_q8mhj")
+art_model = "CLOPORT"
+ground_lock = true
+metadata/art_replacement = true
+metadata/morph_mode = "static"
+
+[node name="Detail" type="Node3D" parent="." unique_id=570296963]
+
+[node name="Body" type="MeshInstance3D" parent="Detail" unique_id=1011118854]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 0)
+mesh = ExtResource("2_mn1xj")
+
+[node name="Head" type="MeshInstance3D" parent="Detail" unique_id=256833216]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.16, -0.08)
+mesh = ExtResource("3_hdx6v")
+
+[node name="Jaw" type="MeshInstance3D" parent="Detail/Head" unique_id=440348816]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.120000005, -0.11999999)
+mesh = ExtResource("4_iauas")
+
+[node name="StalkL" type="MeshInstance3D" parent="Detail/Head" unique_id=1753337831]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12, 0.13999999, -0.10000001)
+mesh = ExtResource("5_4qc3c")
+
+[node name="StalkR" type="MeshInstance3D" parent="Detail/Head" unique_id=1612740707]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12, 0.13999999, -0.10000001)
+mesh = ExtResource("6_ctcex")
+
+[node name="LegL0" type="MeshInstance3D" parent="Detail" unique_id=1063506987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0.66, 0.06)
+mesh = ExtResource("7_xxww1")
+metadata/phase = 0.0
+metadata/side = -1.0
+
+[node name="LegL1" type="MeshInstance3D" parent="Detail" unique_id=1994537920]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0.66, 0.06)
+mesh = ExtResource("8_587lu")
+metadata/phase = 0.5
+metadata/side = -1.0
+
+[node name="LegR0" type="MeshInstance3D" parent="Detail" unique_id=2137996017]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.66, 0.06)
+mesh = ExtResource("9_2n0oy")
+metadata/phase = 0.5
+metadata/side = 1.0
+
+[node name="LegR1" type="MeshInstance3D" parent="Detail" unique_id=416655134]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.66, 0.06)
+mesh = ExtResource("10_1vis6")
+metadata/phase = 1.0
+metadata/side = 1.0

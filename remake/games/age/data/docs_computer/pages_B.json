@@ -1,0 +1,585 @@
+{
+ "language": "fr",
+ "letter": "B",
+ "menu": [
+  "Formec",
+  "Armes",
+  "Cartes",
+  "Systemes",
+  "Initiation"
+ ],
+ "welcome": [
+  "",
+  "VOUS ETES CONNECTE AU SERVICE DE DOCUMENTATION",
+  "",
+  "Cliquez sur le menu pour choisir",
+  "",
+  "Cliquez sur la flèche pour quitter",
+  "",
+  "."
+ ],
+ "formec_menu": [
+  "AntiGrav",
+  "Protection",
+  "Maintien-Vie",
+  "Bloc Moteur",
+  "Commandes",
+  "Armes"
+ ],
+ "formec": {
+  "ANTIGRAV": [
+   "GENERATEUR ANTIGRAV",
+   "Répulseur de champ",
+   "gravitique de moyenne",
+   "puissance.",
+   "Altitude fixe =  120cm"
+  ],
+  "MOTEUR": [
+   "BLOC MOTEUR",
+   "Modulateur",
+   "électro-magnétique",
+   "alternatif à",
+   "compensateur intégré",
+   "Vitesse = 20 m/s"
+  ],
+  "MAINTIEN": [
+   "MAINTIEN DE VIE",
+   "Correctement appro-",
+   "visionné par des",
+   "sphères de vie, cet",
+   "appareil fournit eau,",
+   "nourriture et oxygène"
+  ],
+  "PROTECT": [
+   "PROTECTION",
+   "Ecran de stase",
+   "réglable utilisant",
+   "l'énergie de combat",
+   "Protection contre",
+   "toutes armes"
+  ],
+  "TABLEAU": [
+   "COMMANDES",
+   ""
+  ]
+ },
+ "weapons_menu": [
+  "LASER",
+  "ETOURDISSEUR",
+  "LANCE-GAZ",
+  "FUSIL A FUSION",
+  "SPHEROGEL",
+  "GRENADE",
+  "MINE"
+ ],
+ "weapons": {
+  "LASER": [
+   "LASER",
+   "Arme à rayon laser",
+   "Dépense d'énergie: 10%",
+   "Usage: destruction",
+   "Nota: peut déclencher",
+   "certains pièges"
+  ],
+  "ETOUR": [
+   "ETOURDISSEUR",
+   "Arme à flux sonique",
+   "Dépense d'énergie: 10%",
+   "Usage: immobilisation",
+   "Nota: effet très",
+   "momentané"
+  ],
+  "GAZ": [
+   "LANCE-GAZ",
+   "Projecteur de gaz fluo",
+   "Dépense d'énergie: 20%",
+   "Usage: étouffement",
+   "Nota: détruit oxygène",
+   "environnant"
+  ],
+  "FUSION": [
+   "FUSIL A FUSION",
+   "Lanceur de plasma",
+   "Dépense d'énergie: 30%",
+   "Usage: destruction",
+   "Nota: augmente la",
+   "température interne"
+  ],
+  "SPHEROGEL": [
+   "SPHEROGEL",
+   "Projecteur de gaz cryo",
+   "Dépense d'énergie: 10%",
+   "Usage: immobilisation",
+   "Nota: peut geler les",
+   "mécanimes fragiles"
+  ],
+  "GRENADE": [
+   "GRENADE",
+   "Bombe A jetable",
+   "Dépense d'énergie: 0%",
+   "Usage: destruction",
+   "Nota: inefficace",
+   "contre écrans Béta"
+  ],
+  "MINE": [
+   "MINE",
+   "Bombe neutrogénique",
+   "Dépense d'énergie: 0%",
+   "Usage: destruction",
+   "Nota: déclenchement",
+   "par proximité ou par",
+   "programmation"
+  ],
+  "TEST": [
+   "Action",
+   "Fonction"
+  ]
+ },
+ "planets_menu": [
+  "Dari",
+  "Kharma",
+  "Kaiser",
+  "Stix",
+  "Sabra",
+  "Falien",
+  "RAA IV"
+ ],
+ "planets": {
+  "PLANET0": [
+   "Dari",
+   "Planétoïde",
+   "sans intérêt",
+   ""
+  ],
+  "PLANET1": [
+   "Kharma",
+   "Géante gazeuse",
+   "réserve d'énergie",
+   "pour le système Méthique"
+  ],
+  "PLANET2": [
+   "Kaiser",
+   "Planète principale",
+   "but de votre mission",
+   "Gouvernée par S.E.",
+   "Konrad Lonasi"
+  ],
+  "PLANET3": [
+   "Stix",
+   "Planète minière",
+   "sous exploitée"
+  ],
+  "PLANET4": [
+   "Sabra",
+   "Réserve écologique"
+  ],
+  "PLANET5": [
+   "Falien",
+   "Monde prison"
+  ],
+  "PLANET6": [
+   "RAA IV",
+   "Etoile verte"
+  ],
+  "TEST": [
+   "Texte",
+   "Video"
+  ]
+ },
+ "cities_menu": [
+  "Ombre",
+  "Massad City",
+  "Teknopolis",
+  "Rachnou City"
+ ],
+ "antigrav": [
+  "GENERATEUR ANTIGRAV",
+  "Répulseur de champ",
+  "gravitique de moyenne",
+  "puissance.",
+  "Altitude fixe =  120cm"
+ ],
+ "dashboard_help": [
+  {
+   "help_rect": 0,
+   "title": "BOUSSOLE",
+   "lines": [
+    "La boussole sert à connaître",
+    "votre orientation dans le monde:",
+    "Nord = 0# Est = 90# Sud = 180# Ouest = 270#"
+   ]
+  },
+  {
+   "help_rect": 3,
+   "title": "AVERTISSEUR CHALEUR",
+   "lines": [
+    "Il clignote si la température est",
+    "trop FORTE dans votre formec",
+    "Il faut la refroidir avec un REGUL'AIR"
+   ]
+  },
+  {
+   "help_rect": 2,
+   "title": "THERMOMETRE",
+   "lines": [
+    "Curseur au centre = température idéale",
+    "Dominante rouge = la chaleur monte",
+    "Dominante bleue = le froid augmente"
+   ]
+  },
+  {
+   "help_rect": 1,
+   "title": "AVERTISSEUR FROID",
+   "lines": [
+    "Il clignote si la température est",
+    "trop BASSE dans votre formec",
+    "Il faut la réchauffer avec un REGUL'AIR"
+   ]
+  },
+  {
+   "help_rect": 4,
+   "title": "AVERTISSEUR OXYGENE",
+   "lines": [
+    "Il clignote quand vous manquez d'oxygène",
+    "Il faut trouver rapidement",
+    "une sphère d'oxygène ou un médibloc"
+   ]
+  },
+  {
+   "help_rect": 5,
+   "title": "NIVEAU D'OXYGENE",
+   "lines": [
+    "Il indique votre niveau d'oxygène",
+    "ATTENTION: la consommation varie selon",
+    "l'endroit où vous êtes"
+   ]
+  },
+  {
+   "help_rect": 6,
+   "title": "AVERTISSEUR DE DOSE COMBAT",
+   "lines": [
+    "Il clignote quand votre capacité",
+    "offensive ou défensive",
+    "est trop basse"
+   ]
+  },
+  {
+   "help_rect": 7,
+   "title": "NIVEAU DE DOSE COMBAT",
+   "lines": [
+    "Il indique votre capacité offensive ou",
+    "défensive. Ce niveau baisse quand vous",
+    "utilisez vos armes ou votre écran protecteur"
+   ]
+  },
+  {
+   "help_rect": 8,
+   "title": "AVERTISSEUR DE SURVIE",
+   "lines": [
+    "ATTENTION! Il clignote",
+    "quand votre énergie vitale est trop basse",
+    "Il faut rapidement la remonter!"
+   ]
+  },
+  {
+   "help_rect": 9,
+   "title": "NIVEAU DE SURVIE",
+   "lines": [
+    "Le niveau vert indique votre énergie vitale",
+    "TRES IMPORTANT! A surveiller de près!"
+   ]
+  },
+  {
+   "help_rect": 10,
+   "title": "AVERTISSEUR DE MESSAGE",
+   "lines": [
+    "Il clignote quand un interlocuteur",
+    "cherche à vous parler",
+    "Cliquez alors sur le bouton COMMUNICATION"
+   ]
+  },
+  {
+   "help_rect": 11,
+   "title": "AVERTISSEUR DE MESSAGE",
+   "lines": [
+    "Il clignote quand un interlocuteur",
+    "cherche à vous parler",
+    "Cliquez alors sur le bouton COMMUNICATION"
+   ]
+  },
+  {
+   "help_rect": 12,
+   "title": "FENETRE DE COMMUNICATION",
+   "lines": [
+    "C'est ici que vous parviennent les messages",
+    "de votre biordinateur de bord",
+    "Certains messages extérieurs également"
+   ]
+  },
+  {
+   "help_rect": 13,
+   "title": "EXPLICATIONS DU TABLEAU DE BORD",
+   "lines": [
+    "Promenez la SOURIS sur les différentes",
+    "parties de votre TABLEAU DE BORD:",
+    "vous recevrez toutes les informations utiles"
+   ]
+  },
+  {
+   "help_rect": 14,
+   "title": "RADAR",
+   "lines": [
+    "Vous êtes le point rouge au centre",
+    "Bleu = Etre   Vert = Animal",
+    "Blanc = oxygène en orbite"
+   ]
+  },
+  {
+   "help_rect": 15,
+   "title": "OBJET PRESELECTIONNE",
+   "lines": [
+    "Vous pouvez sélectionner cet objet",
+    "en cliquant dessus. Il apparaîtra alors",
+    "dans le sélecteur principal"
+   ]
+  },
+  {
+   "help_rect": 16,
+   "title": "OBJET PRESELECTIONNE",
+   "lines": [
+    "Vous pouvez sélectionner cet objet",
+    "en cliquant dessus. Il apparaîtra alors",
+    "dans le sélecteur principal"
+   ]
+  },
+  {
+   "help_rect": 17,
+   "title": "SELECTEUR PRINCIPAL D'OBJET",
+   "lines": [
+    "Il faut cliquer sur cet écran",
+    "pour activer l'objet qu'il contient",
+    "Pour le désactiver cliquer à nouveau"
+   ]
+  },
+  {
+   "help_rect": 18,
+   "title": "POUR POSER UN OBJET DANS L'INVENTAIRE",
+   "lines": [
+    "Quand vous le tenez cliquez ICI",
+    "Pour l'utiliser immédiatement",
+    "cliquez sur le sélecteur principal"
+   ]
+  },
+  {
+   "help_rect": 19,
+   "title": "POUR JETER DEHORS UN OBJET",
+   "lines": [
+    "Mettez-le dans le sélecteur principal",
+    "puis cliquez ICI"
+   ]
+  },
+  {
+   "help_rect": 20,
+   "title": "MODE MISSILE",
+   "lines": [
+    "Pour récupérer l'oxygène en orbite",
+    "Sélectionnez un laser puis cliquez ICI",
+    "Pour quitter ce mode, cliquez souris droite"
+   ]
+  },
+  {
+   "help_rect": 21,
+   "title": "ACCES A L'INVENTAIRE",
+   "lines": [
+    "Cliquez sur un objet pour le déplacer",
+    "dans l'inventaire ou sur les sélecteurs",
+    "Cliquez à droite pour revenir au jeu"
+   ]
+  },
+  {
+   "help_rect": 22,
+   "title": "MENU DE JEU",
+   "lines": [
+    "NEW = nouvelle partie",
+    "LOAD = charge une partie sauvegardée",
+    "SAVE = sauvegarde une partie en cours",
+    "QUIT = quitte le jeu",
+    "ABOUT = informations",
+    "PAUSE = interruption provisoire"
+   ]
+  },
+  {
+   "help_rect": 23,
+   "title": "VUE EXTERIEURE",
+   "lines": [
+    "Agissez sur les flèches pour changer",
+    "le point de vue de votre caméra"
+   ]
+  },
+  {
+   "help_rect": 24,
+   "title": "DOCUMENTATION",
+   "lines": [
+    "Vous êtes au service de documentation",
+    "Pour l'atteindre partout dans le jeu",
+    "Cliquez ICI"
+   ]
+  },
+  {
+   "help_rect": 25,
+   "title": "COMMUNICATION",
+   "lines": [
+    "Pour parler à un interlocuteur",
+    "cliquez sur lui puis actionnez ce bouton"
+   ]
+  },
+  {
+   "help_rect": 26,
+   "title": "AUGMENTER L'ECRAN PROTECTEUR",
+   "lines": [
+    "Attention! Plus l'écran est puissant",
+    "moins vos armes seront efficaces...",
+    "De plus, surveillez la consommation!"
+   ]
+  },
+  {
+   "help_rect": 27,
+   "title": "DIMINUER L'ECRAN PROTECTEUR",
+   "lines": [
+    "Attention! Moins l'écran est puissant,",
+    "plus vos armes seront efficaces...",
+    "Mais vous serez plus vulnérable!"
+   ]
+  },
+  {
+   "help_rect": 29,
+   "title": "AUGMENTER LA PUISSANCE DES ARMES",
+   "lines": [
+    "Attention! Plus votre arme est puissante",
+    "moins vous serez protégé. De plus",
+    "la consommation diffère selon l'arme!"
+   ]
+  },
+  {
+   "help_rect": 28,
+   "title": "DIMINUER LA PUISSANCE DES ARMES",
+   "lines": [
+    "Attention! Moins votre arme est puissante",
+    "plus vous serez protégé. De plus",
+    "la consommation diffère selon l'arme!"
+   ]
+  },
+  {
+   "help_rect": 30,
+   "title": "NIVEAU DE L'ECRAN PROTECTEUR",
+   "lines": [
+    "Ce niveau (en bleu) est couplé",
+    "avec celui de l'arme (en rouge)"
+   ]
+  },
+  {
+   "help_rect": 31,
+   "title": "",
+   "lines": [
+    "NIVEAU DE PUISSANCE DE L'ARME",
+    "Ce niveau (en rouge) est couplé",
+    "avec celui de l'armure (en bleu)"
+   ]
+  },
+  {
+   "help_rect": 32,
+   "title": "INFORMATION",
+   "lines": [
+    "Dans cette fenêtre apparaît le nom",
+    "de l'objet que vous avez sélectionné"
+   ]
+  },
+  {
+   "help_rect": 33,
+   "title": "RADAR",
+   "lines": [
+    "Sur cet écran apparaissent",
+    "les objets qui vous entourent"
+   ]
+  }
+ ],
+ "french_only": {
+  "ECRAN": [
+   "ECRAN",
+   "L'écran de stase",
+   "réglable fournit une",
+   "protection efficace",
+   "contre presque tous les",
+   "types d'armes connus",
+   "",
+   "FONCTIONNEMENT",
+   "L'écran de stase fonctionne sur la même",
+   "énergie que les armes. La dépense sur le",
+   "compteur \"charge\" dépend du pourcentage",
+   "de protection réglé sur le tableau de bord.",
+   "",
+   "PROTECTION CONTRE",
+   "LASER",
+   "Seuil minimum: 25%",
+   "Compteur concerné:",
+   "Vie",
+   "Unité: pourcentage",
+   "",
+   "PROTECTION CONTRE",
+   "ETOURDISSEUR",
+   "Seuil minimum: 25%",
+   "Compteur concerné:",
+   "Néant",
+   "Unité: secondes",
+   "",
+   "PROTECTION CONTRE",
+   "LANCE-GAZ",
+   "Seuil minimum: 25%",
+   "Compteur concerné:",
+   "Oxygène",
+   "Unité: pourcentage",
+   "",
+   "PROTECTION CONTRE",
+   "FUSIL A FUSION",
+   "Seuil minimum: 25%",
+   "Compteur concerné:",
+   "Température",
+   "Unité: degrés Celcius",
+   "",
+   "PROTECTION CONTRE",
+   "SPHEROGEL",
+   "Seuil minimum: 25%",
+   "Compteur concerné:",
+   "Température",
+   "Unité: degrés Celcius",
+   "",
+   "PROTECTION CONTRE",
+   "GRENADE OU MINE",
+   "Seuil minimum: 25%",
+   "Compteur concerné:",
+   "Vie",
+   "Unité: pourcentage"
+  ],
+  "MAINTIEN": [
+   "MAINTIEN DE VIE",
+   "Correctement appro-",
+   "visionné par des ",
+   "sphères de vie, cet",
+   "appareil fournit eau,",
+   "nourriture et oxygène"
+  ],
+  "MOTEUR": [
+   "BLOC MOTEUR",
+   "Modulateur",
+   "électro-magnétique",
+   "alternatif à",
+   "compensateur intégré",
+   "Vitesse = 20 m/s"
+  ],
+  "REPAR": [
+   "ATTENTION!",
+   "Pièce défectueuse",
+   "A réparer d'urgence!"
+  ]
+ }
+}

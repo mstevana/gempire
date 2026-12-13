@@ -1,0 +1,36 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/coin_hull.res" id="1_n0ki5"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_art.gd" id="2_1ltoe"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/coin.res" id="3_a2gaf"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/coin_fine.res" id="4_dxo47"]
+
+[node name="COIN" type="MeshInstance3D" unique_id=1024713569]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_n0ki5")
+script = ExtResource("2_1ltoe")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=633550374]
+cast_shadow = 0
+visibility_range_end = 300.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_a2gaf")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=207685781]
+cast_shadow = 0
+visibility_range_end = 40.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_dxo47")
+
+[node name="AlarmLight" type="OmniLight3D" parent="." unique_id=1367213100]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 0)
+light_color = Color(1, 0.2, 0.1, 1)
+distance_fade_enabled = true
+distance_fade_begin = 60.0
+omni_range = 8.0
+metadata/art_part = true

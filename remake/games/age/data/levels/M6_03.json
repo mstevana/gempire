@@ -1,0 +1,2157 @@
+{
+ "game": "age",
+ "format": "age-level-1",
+ "file": "M6_03.DAT",
+ "level": "M6_03",
+ "size": 1253,
+ "planet": 6,
+ "sublevel": 3,
+ "level_code": 603,
+ "header_bytes": [
+  140,
+  140
+ ],
+ "kind": "2d",
+ "view_height_2d": 140,
+ "world_json": "M6_03.json",
+ "species_raw_hex": "00000000000000000000000000000000000000000000000000000000260000041a00320d0300100f0f001700040028000f14030f2f310f001b0004f61e00140f030836380f001300020046001423030f363805001a0005005000192803082f311400220005fb3c000f1e030a040c0100240005f618000a0c0300040c0a00140004003c00191e030f36380f00150005005a00192d03122f3105001600040064001932031236381900260004001600320b03000b0d0f000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+ "creature_species": [
+  {
+   "id": 2,
+   "name_str": 38,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 0,
+   "b03": 4,
+   "hp": 26,
+   "b06_attack_period": 50,
+   "b07_attack_power": 13,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 16,
+   "b0B_anim": 15,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "260000041a00320d0300100f0f00"
+  },
+  {
+   "id": 3,
+   "name_str": 23,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 40,
+   "b06_attack_period": 15,
+   "b07_attack_power": 20,
+   "b08_attack_type": 3,
+   "b09_protection": 15,
+   "b0A_aggressive": 47,
+   "b0B_anim": 49,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "1700040028000f14030f2f310f00"
+  },
+  {
+   "id": 4,
+   "name_str": 27,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 246,
+   "hp": 30,
+   "b06_attack_period": 20,
+   "b07_attack_power": 15,
+   "b08_attack_type": 3,
+   "b09_protection": 8,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "1b0004f61e00140f030836380f00"
+  },
+  {
+   "id": 5,
+   "name_str": 19,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 2,
+   "b03": 0,
+   "hp": 70,
+   "b06_attack_period": 20,
+   "b07_attack_power": 35,
+   "b08_attack_type": 3,
+   "b09_protection": 15,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 5,
+   "b0D": 0,
+   "raw": "1300020046001423030f36380500"
+  },
+  {
+   "id": 6,
+   "name_str": 26,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 0,
+   "hp": 80,
+   "b06_attack_period": 25,
+   "b07_attack_power": 40,
+   "b08_attack_type": 3,
+   "b09_protection": 8,
+   "b0A_aggressive": 47,
+   "b0B_anim": 49,
+   "b0C_anim": 20,
+   "b0D": 0,
+   "raw": "1a0005005000192803082f311400"
+  },
+  {
+   "id": 7,
+   "name_str": 34,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 251,
+   "hp": 60,
+   "b06_attack_period": 15,
+   "b07_attack_power": 30,
+   "b08_attack_type": 3,
+   "b09_protection": 10,
+   "b0A_aggressive": 4,
+   "b0B_anim": 12,
+   "b0C_anim": 1,
+   "b0D": 0,
+   "raw": "220005fb3c000f1e030a040c0100"
+  },
+  {
+   "id": 8,
+   "name_str": 36,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 246,
+   "hp": 24,
+   "b06_attack_period": 10,
+   "b07_attack_power": 12,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 4,
+   "b0B_anim": 12,
+   "b0C_anim": 10,
+   "b0D": 0,
+   "raw": "240005f618000a0c0300040c0a00"
+  },
+  {
+   "id": 9,
+   "name_str": 20,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 60,
+   "b06_attack_period": 25,
+   "b07_attack_power": 30,
+   "b08_attack_type": 3,
+   "b09_protection": 15,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "140004003c00191e030f36380f00"
+  },
+  {
+   "id": 10,
+   "name_str": 21,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 0,
+   "hp": 90,
+   "b06_attack_period": 25,
+   "b07_attack_power": 45,
+   "b08_attack_type": 3,
+   "b09_protection": 18,
+   "b0A_aggressive": 47,
+   "b0B_anim": 49,
+   "b0C_anim": 5,
+   "b0D": 0,
+   "raw": "150005005a00192d03122f310500"
+  },
+  {
+   "id": 11,
+   "name_str": 22,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 100,
+   "b06_attack_period": 25,
+   "b07_attack_power": 50,
+   "b08_attack_type": 3,
+   "b09_protection": 18,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 25,
+   "b0D": 0,
+   "raw": "1600040064001932031236381900"
+  },
+  {
+   "id": 12,
+   "name_str": 38,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 22,
+   "b06_attack_period": 50,
+   "b07_attack_power": 11,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 11,
+   "b0B_anim": 13,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "260004001600320b03000b0d0f00"
+  }
+ ],
+ "segment_repeaters_raw": [
+  [
+   -1,
+   250,
+   50,
+   100
+  ],
+  [
+   -1,
+   250,
+   100,
+   150
+  ],
+  [
+   -1,
+   250,
+   50,
+   100
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ]
+ ],
+ "segment_repeaters": [],
+ "list_a": [],
+ "list_b": [],
+ "horizon_word": 1525,
+ "params": [
+  900,
+  25,
+  20,
+  10,
+  575,
+  75,
+  580,
+  30,
+  200,
+  100,
+  10,
+  100,
+  700,
+  10,
+  10,
+  5,
+  120,
+  60,
+  45,
+  90,
+  48,
+  224,
+  1,
+  0,
+  256,
+  70,
+  25,
+  100,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "params_named": {
+  "reach_range": 75,
+  "npc_stop_distance": 580,
+  "npc_fire_range": 30,
+  "oxygen_drain_period": 200,
+  "bump_margin": 10,
+  "screen_drain_factor": 100,
+  "npc_wake_range": 700,
+  "inventory_capacity": 10,
+  "stun_time_spherogel": 120,
+  "stun_time_kind2": 60,
+  "stun_time_kind4": 45,
+  "stun_time_stunner": 90,
+  "stun_time_kind10": 48,
+  "combat_dose_bonus_on_load": 224,
+  "p2C": 1,
+  "p2E": 0,
+  "repeater_cadence": 70,
+  "p34_player": 25,
+  "p36_player": 100
+ },
+ "entities": [],
+ "sounds": [],
+ "triggers": [
+  {
+   "index": 0,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 98,
+   "script_offset": 0,
+   "param_meaning": "fresh entry (low detail)",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  VIEW_MODE 1",
+    "0002  SET_VAR obj#1 0",
+    "0006  SET_CLICK_ACTION gvar24+50",
+    "0009  IF_VAR gvar24 == 0",
+    "0013  SKIP 1",
+    "0015  SKIP 3",
+    "0017  ANIM_START 1 1 0",
+    "0021  ANIM_START 5 4 0",
+    "0025  END",
+    "0026  IF_VAR gvar24 == 1",
+    "0030  SKIP 1",
+    "0032  SKIP 3",
+    "0034  ANIM_START 5 4 0",
+    "0038  ANIM_START 3 1 0",
+    "0042  END",
+    "0043  END"
+   ]
+  },
+  {
+   "index": 1,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 99,
+   "script_offset": 0,
+   "param_meaning": "fresh entry (high detail) / use",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  VIEW_MODE 1",
+    "0002  SET_VAR obj#1 0",
+    "0006  SET_CLICK_ACTION gvar24+50",
+    "0009  IF_VAR gvar24 == 0",
+    "0013  SKIP 1",
+    "0015  SKIP 3",
+    "0017  ANIM_START 1 1 0",
+    "0021  ANIM_START 5 4 0",
+    "0025  END",
+    "0026  IF_VAR gvar24 == 1",
+    "0030  SKIP 1",
+    "0032  SKIP 3",
+    "0034  ANIM_START 5 4 0",
+    "0038  ANIM_START 3 1 0",
+    "0042  END",
+    "0043  END"
+   ]
+  },
+  {
+   "index": 2,
+   "key": 100,
+   "w2": 10,
+   "w4": 10,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 44,
+   "param_meaning": "",
+   "key_meaning": "label 100",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0044  ANIM_START 5 0 0",
+    "0048  MSG \"«Welcome to the interrogation room!»\"",
+    "0050  END"
+   ]
+  },
+  {
+   "index": 3,
+   "key": 101,
+   "w2": 12,
+   "w4": 12,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 51,
+   "param_meaning": "",
+   "key_meaning": "label 101",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0051  ANIM_STOP 1",
+    "0053  ANIM_START 0 2 1",
+    "0057  MSG \"«Hope it suits»\\«an imperial noble like you...»\"",
+    "0059  END"
+   ]
+  },
+  {
+   "index": 4,
+   "key": 102,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 60,
+   "param_meaning": "",
+   "key_meaning": "label 102",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0060  ANIM_START 5 0 0",
+    "0064  MSG \"«You've been really stupid,»\\«so you'll have to be punished!»\"",
+    "0066  ANIM_START 6 0 0",
+    "0070  ANIM_START 7 0 0",
+    "0074  ANIM_START 8 0 0",
+    "0078  END"
+   ]
+  },
+  {
+   "index": 5,
+   "key": 103,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 79,
+   "param_meaning": "",
+   "key_meaning": "label 103",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0079  ANIM_STOP 1",
+    "0081  ANIM_START 0 2 1",
+    "0085  MSG \"«Come on, it's not so painful!...»\"",
+    "0087  END"
+   ]
+  },
+  {
+   "index": 6,
+   "key": 104,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 88,
+   "param_meaning": "",
+   "key_meaning": "label 104",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0088  ANIM_START 5 0 0",
+    "0092  MSG \"«Another little dose!?!»\"",
+    "0094  ANIM_START 6 0 0",
+    "0098  ANIM_START 7 0 0",
+    "0102  ANIM_START 8 0 0",
+    "0106  END"
+   ]
+  },
+  {
+   "index": 7,
+   "key": 105,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 107,
+   "param_meaning": "",
+   "key_meaning": "label 105",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0107  ANIM_STOP 1",
+    "0109  ANIM_START 0 2 1",
+    "0113  MSG \"«You don't want to start again?...»\\«Will you behave, now?» Y/N\"",
+    "0115  IF_YESNO 0",
+    "0117  SET_VAR obj#1 3",
+    "0121  END"
+   ]
+  },
+  {
+   "index": 8,
+   "key": 106,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 122,
+   "param_meaning": "",
+   "key_meaning": "label 106",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0122  ANIM_STOP 1",
+    "0124  ANIM_START 0 2 1",
+    "0128  MSG \"«Good! You are reasonable!»\\«Will you obey Konrad Lonasi?» Y/N\"",
+    "0130  IF_YESNO 0",
+    "0132  SET_VAR obj#1 3",
+    "0136  END"
+   ]
+  },
+  {
+   "index": 9,
+   "key": 107,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 137,
+   "param_meaning": "",
+   "key_meaning": "label 107",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0137  ANIM_STOP 1",
+    "0139  ANIM_START 0 2 1",
+    "0143  ANIM_START 9 4 0",
+    "0147  MSG \"«Good, so now we'll free you!...»\\«Goodbye, I hope...»\"",
+    "0149  AFTER 3 0",
+    "0152  END"
+   ]
+  },
+  {
+   "index": 10,
+   "key": 108,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 153,
+   "param_meaning": "",
+   "key_meaning": "label 108",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0153  SET_GVAR gvar24 = 1",
+    "0156  SET_GVAR gvar40 = 0",
+    "0159  EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+   ]
+  },
+  {
+   "index": 11,
+   "key": -1000,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 50,
+   "script_offset": 167,
+   "param_meaning": "action 50",
+   "key_meaning": "2D hotspot 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0167  CALL_VAR label(obj#1.var + 100)",
+    "0171  INC_VAR obj#1",
+    "0174  END"
+   ]
+  },
+  {
+   "index": 12,
+   "key": 0,
+   "w2": 10,
+   "w4": 10,
+   "event": "near_repeat",
+   "event_code": 41,
+   "param": 0,
+   "script_offset": 175,
+   "param_meaning": "",
+   "key_meaning": "global",
+   "w2_meaning": "frames to count (EV) / reload (AT)",
+   "w4_meaning": "counter",
+   "script": [
+    "0175  ANIM_STOP 4",
+    "0177  ANIM_START 4 0 0",
+    "0181  END"
+   ]
+  },
+  {
+   "index": 13,
+   "key": 120,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 182,
+   "param_meaning": "",
+   "key_meaning": "label 120",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0182  ANIM_START 5 0 0",
+    "0186  MSG \"«Welcome to the interrogation room!»\"",
+    "0188  END"
+   ]
+  },
+  {
+   "index": 14,
+   "key": 121,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 189,
+   "param_meaning": "",
+   "key_meaning": "label 121",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0189  ANIM_STOP 3",
+    "0191  ANIM_START 2 2 3",
+    "0195  MSG \"«Hope it suits»\\«an imperial noble like you...»\"",
+    "0197  END"
+   ]
+  },
+  {
+   "index": 15,
+   "key": 122,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 198,
+   "param_meaning": "",
+   "key_meaning": "label 122",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0198  ANIM_START 5 0 0",
+    "0202  MSG \"«You've been really stupid,»\\«so you'll have to be punished!»\"",
+    "0204  ANIM_START 6 0 0",
+    "0208  ANIM_START 7 0 0",
+    "0212  ANIM_START 8 0 0",
+    "0216  END"
+   ]
+  },
+  {
+   "index": 16,
+   "key": 123,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 217,
+   "param_meaning": "",
+   "key_meaning": "label 123",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0217  ANIM_STOP 3",
+    "0219  ANIM_START 2 2 3",
+    "0223  MSG \"«Come on, it's not so painful!...»\"",
+    "0225  END"
+   ]
+  },
+  {
+   "index": 17,
+   "key": 124,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 226,
+   "param_meaning": "",
+   "key_meaning": "label 124",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0226  ANIM_START 5 0 0",
+    "0230  MSG \"«Another little dose!?!»\"",
+    "0232  ANIM_START 6 0 0",
+    "0236  ANIM_START 7 0 0",
+    "0240  ANIM_START 8 0 0",
+    "0244  END"
+   ]
+  },
+  {
+   "index": 18,
+   "key": 125,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 245,
+   "param_meaning": "",
+   "key_meaning": "label 125",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0245  ANIM_STOP 3",
+    "0247  ANIM_START 2 2 3",
+    "0251  MSG \"«You don't want to start again?...»\\«Will you behave, now?» Y/N\"",
+    "0253  IF_YESNO 0",
+    "0255  SET_VAR obj#1 3",
+    "0259  END"
+   ]
+  },
+  {
+   "index": 19,
+   "key": 126,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 260,
+   "param_meaning": "",
+   "key_meaning": "label 126",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0260  ANIM_STOP 3",
+    "0262  ANIM_START 2 2 3",
+    "0266  MSG \"«Good! You are reasonable!»\\«Will you obey Konrad Lonasi?» Y/N\"",
+    "0268  IF_YESNO 0",
+    "0270  SET_VAR obj#1 3",
+    "0274  END"
+   ]
+  },
+  {
+   "index": 20,
+   "key": 127,
+   "w2": 4,
+   "w4": 4,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 275,
+   "param_meaning": "",
+   "key_meaning": "label 127",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0275  ANIM_STOP 3",
+    "0277  ANIM_START 2 2 3",
+    "0281  ANIM_START 9 4 0",
+    "0285  MSG \"«Good, so now we'll free you!...»\\«Goodbye, I hope...»\"",
+    "0287  AFTER 3 0",
+    "0290  END"
+   ]
+  },
+  {
+   "index": 21,
+   "key": 128,
+   "w2": 30,
+   "w4": 30,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 291,
+   "param_meaning": "",
+   "key_meaning": "label 128",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0291  SET_GVAR gvar24 = 1",
+    "0294  SET_GVAR gvar40 = 0",
+    "0297  EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+   ]
+  },
+  {
+   "index": 22,
+   "key": -1000,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 51,
+   "script_offset": 305,
+   "param_meaning": "action 51",
+   "key_meaning": "2D hotspot 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0305  CALL_VAR label(obj#1.var + 120)",
+    "0309  INC_VAR obj#1",
+    "0312  END"
+   ]
+  },
+  {
+   "index": 23,
+   "key": 0,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 313,
+   "param_meaning": "",
+   "key_meaning": "label 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0313  EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+   ]
+  }
+ ],
+ "script_bytes": 321,
+ "script_code_hex": "3c0123ffff0044180024180000250125033301010033050400002418000125012503330504003303010000003305000002010035013300020102020033050000020333060000330700003308000000350133000201020400330500000205330600003307000033080000003501330002010206260023ffff03003501330002010207260023ffff030035013300020133090400020846030000411801412800140500010000000042ffff6443ffff00350433040000003305000002010035033302020302020033050000020333060000330700003308000000350333020203020400330500000205330600003307000033080000003503330202030206260023ffff03003503330202030207260023ffff030035033302020333090400020846030000411801412800140500010000000042ffff7843ffff001405000100000000",
+ "disassembly": [
+  {
+   "pc": 0,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    1
+   ],
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 2,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -1,
+    0
+   ],
+   "text": "SET_VAR obj#1 0"
+  },
+  {
+   "pc": 6,
+   "op": 68,
+   "mnemonic": "SET_CLICK_ACTION",
+   "args": [
+    24
+   ],
+   "text": "SET_CLICK_ACTION gvar24+50"
+  },
+  {
+   "pc": 9,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    24,
+    0
+   ],
+   "text": "IF_VAR gvar24 == 0"
+  },
+  {
+   "pc": 13,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    1
+   ],
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 15,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    3
+   ],
+   "text": "SKIP 3"
+  },
+  {
+   "pc": 17,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    1,
+    1,
+    0
+   ],
+   "text": "ANIM_START 1 1 0"
+  },
+  {
+   "pc": 21,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    5,
+    4,
+    0
+   ],
+   "text": "ANIM_START 5 4 0"
+  },
+  {
+   "pc": 25,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 26,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    24,
+    1
+   ],
+   "text": "IF_VAR gvar24 == 1"
+  },
+  {
+   "pc": 30,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    1
+   ],
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 32,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    3
+   ],
+   "text": "SKIP 3"
+  },
+  {
+   "pc": 34,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    5,
+    4,
+    0
+   ],
+   "text": "ANIM_START 5 4 0"
+  },
+  {
+   "pc": 38,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    3,
+    1,
+    0
+   ],
+   "text": "ANIM_START 3 1 0"
+  },
+  {
+   "pc": 42,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 43,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 44,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    5,
+    0,
+    0
+   ],
+   "text": "ANIM_START 5 0 0"
+  },
+  {
+   "pc": 48,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    1
+   ],
+   "text": "MSG \"«Welcome to the interrogation room!»\""
+  },
+  {
+   "pc": 50,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 51,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    1
+   ],
+   "text": "ANIM_STOP 1"
+  },
+  {
+   "pc": 53,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    0,
+    2,
+    1
+   ],
+   "text": "ANIM_START 0 2 1"
+  },
+  {
+   "pc": 57,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    2
+   ],
+   "text": "MSG \"«Hope it suits»\\«an imperial noble like you...»\""
+  },
+  {
+   "pc": 59,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 60,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    5,
+    0,
+    0
+   ],
+   "text": "ANIM_START 5 0 0"
+  },
+  {
+   "pc": 64,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    3
+   ],
+   "text": "MSG \"«You've been really stupid,»\\«so you'll have to be punished!»\""
+  },
+  {
+   "pc": 66,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    0,
+    0
+   ],
+   "text": "ANIM_START 6 0 0"
+  },
+  {
+   "pc": 70,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    7,
+    0,
+    0
+   ],
+   "text": "ANIM_START 7 0 0"
+  },
+  {
+   "pc": 74,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    8,
+    0,
+    0
+   ],
+   "text": "ANIM_START 8 0 0"
+  },
+  {
+   "pc": 78,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 79,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    1
+   ],
+   "text": "ANIM_STOP 1"
+  },
+  {
+   "pc": 81,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    0,
+    2,
+    1
+   ],
+   "text": "ANIM_START 0 2 1"
+  },
+  {
+   "pc": 85,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    4
+   ],
+   "text": "MSG \"«Come on, it's not so painful!...»\""
+  },
+  {
+   "pc": 87,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 88,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    5,
+    0,
+    0
+   ],
+   "text": "ANIM_START 5 0 0"
+  },
+  {
+   "pc": 92,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    5
+   ],
+   "text": "MSG \"«Another little dose!?!»\""
+  },
+  {
+   "pc": 94,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    0,
+    0
+   ],
+   "text": "ANIM_START 6 0 0"
+  },
+  {
+   "pc": 98,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    7,
+    0,
+    0
+   ],
+   "text": "ANIM_START 7 0 0"
+  },
+  {
+   "pc": 102,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    8,
+    0,
+    0
+   ],
+   "text": "ANIM_START 8 0 0"
+  },
+  {
+   "pc": 106,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 107,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    1
+   ],
+   "text": "ANIM_STOP 1"
+  },
+  {
+   "pc": 109,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    0,
+    2,
+    1
+   ],
+   "text": "ANIM_START 0 2 1"
+  },
+  {
+   "pc": 113,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    6
+   ],
+   "text": "MSG \"«You don't want to start again?...»\\«Will you behave, now?» Y/N\""
+  },
+  {
+   "pc": 115,
+   "op": 38,
+   "mnemonic": "IF_YESNO",
+   "args": [
+    0
+   ],
+   "text": "IF_YESNO 0"
+  },
+  {
+   "pc": 117,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -1,
+    3
+   ],
+   "text": "SET_VAR obj#1 3"
+  },
+  {
+   "pc": 121,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 122,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    1
+   ],
+   "text": "ANIM_STOP 1"
+  },
+  {
+   "pc": 124,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    0,
+    2,
+    1
+   ],
+   "text": "ANIM_START 0 2 1"
+  },
+  {
+   "pc": 128,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    7
+   ],
+   "text": "MSG \"«Good! You are reasonable!»\\«Will you obey Konrad Lonasi?» Y/N\""
+  },
+  {
+   "pc": 130,
+   "op": 38,
+   "mnemonic": "IF_YESNO",
+   "args": [
+    0
+   ],
+   "text": "IF_YESNO 0"
+  },
+  {
+   "pc": 132,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -1,
+    3
+   ],
+   "text": "SET_VAR obj#1 3"
+  },
+  {
+   "pc": 136,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 137,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    1
+   ],
+   "text": "ANIM_STOP 1"
+  },
+  {
+   "pc": 139,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    0,
+    2,
+    1
+   ],
+   "text": "ANIM_START 0 2 1"
+  },
+  {
+   "pc": 143,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    9,
+    4,
+    0
+   ],
+   "text": "ANIM_START 9 4 0"
+  },
+  {
+   "pc": 147,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    8
+   ],
+   "text": "MSG \"«Good, so now we'll free you!...»\\«Goodbye, I hope...»\""
+  },
+  {
+   "pc": 149,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    3,
+    0
+   ],
+   "text": "AFTER 3 0"
+  },
+  {
+   "pc": 152,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 153,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    24,
+    1
+   ],
+   "text": "SET_GVAR gvar24 = 1"
+  },
+  {
+   "pc": 156,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    40,
+    0
+   ],
+   "text": "SET_GVAR gvar40 = 0"
+  },
+  {
+   "pc": 159,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    5,
+    1,
+    0
+   ],
+   "text": "EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 166,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 167,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -1,
+    100
+   ],
+   "text": "CALL_VAR label(obj#1.var + 100)"
+  },
+  {
+   "pc": 171,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -1
+   ],
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 174,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 175,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    4
+   ],
+   "text": "ANIM_STOP 4"
+  },
+  {
+   "pc": 177,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    4,
+    0,
+    0
+   ],
+   "text": "ANIM_START 4 0 0"
+  },
+  {
+   "pc": 181,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 182,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    5,
+    0,
+    0
+   ],
+   "text": "ANIM_START 5 0 0"
+  },
+  {
+   "pc": 186,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    1
+   ],
+   "text": "MSG \"«Welcome to the interrogation room!»\""
+  },
+  {
+   "pc": 188,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 189,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    3
+   ],
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 191,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    2,
+    2,
+    3
+   ],
+   "text": "ANIM_START 2 2 3"
+  },
+  {
+   "pc": 195,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    2
+   ],
+   "text": "MSG \"«Hope it suits»\\«an imperial noble like you...»\""
+  },
+  {
+   "pc": 197,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 198,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    5,
+    0,
+    0
+   ],
+   "text": "ANIM_START 5 0 0"
+  },
+  {
+   "pc": 202,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    3
+   ],
+   "text": "MSG \"«You've been really stupid,»\\«so you'll have to be punished!»\""
+  },
+  {
+   "pc": 204,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    0,
+    0
+   ],
+   "text": "ANIM_START 6 0 0"
+  },
+  {
+   "pc": 208,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    7,
+    0,
+    0
+   ],
+   "text": "ANIM_START 7 0 0"
+  },
+  {
+   "pc": 212,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    8,
+    0,
+    0
+   ],
+   "text": "ANIM_START 8 0 0"
+  },
+  {
+   "pc": 216,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 217,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    3
+   ],
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 219,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    2,
+    2,
+    3
+   ],
+   "text": "ANIM_START 2 2 3"
+  },
+  {
+   "pc": 223,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    4
+   ],
+   "text": "MSG \"«Come on, it's not so painful!...»\""
+  },
+  {
+   "pc": 225,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 226,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    5,
+    0,
+    0
+   ],
+   "text": "ANIM_START 5 0 0"
+  },
+  {
+   "pc": 230,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    5
+   ],
+   "text": "MSG \"«Another little dose!?!»\""
+  },
+  {
+   "pc": 232,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    0,
+    0
+   ],
+   "text": "ANIM_START 6 0 0"
+  },
+  {
+   "pc": 236,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    7,
+    0,
+    0
+   ],
+   "text": "ANIM_START 7 0 0"
+  },
+  {
+   "pc": 240,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    8,
+    0,
+    0
+   ],
+   "text": "ANIM_START 8 0 0"
+  },
+  {
+   "pc": 244,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 245,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    3
+   ],
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 247,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    2,
+    2,
+    3
+   ],
+   "text": "ANIM_START 2 2 3"
+  },
+  {
+   "pc": 251,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    6
+   ],
+   "text": "MSG \"«You don't want to start again?...»\\«Will you behave, now?» Y/N\""
+  },
+  {
+   "pc": 253,
+   "op": 38,
+   "mnemonic": "IF_YESNO",
+   "args": [
+    0
+   ],
+   "text": "IF_YESNO 0"
+  },
+  {
+   "pc": 255,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -1,
+    3
+   ],
+   "text": "SET_VAR obj#1 3"
+  },
+  {
+   "pc": 259,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 260,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    3
+   ],
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 262,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    2,
+    2,
+    3
+   ],
+   "text": "ANIM_START 2 2 3"
+  },
+  {
+   "pc": 266,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    7
+   ],
+   "text": "MSG \"«Good! You are reasonable!»\\«Will you obey Konrad Lonasi?» Y/N\""
+  },
+  {
+   "pc": 268,
+   "op": 38,
+   "mnemonic": "IF_YESNO",
+   "args": [
+    0
+   ],
+   "text": "IF_YESNO 0"
+  },
+  {
+   "pc": 270,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -1,
+    3
+   ],
+   "text": "SET_VAR obj#1 3"
+  },
+  {
+   "pc": 274,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 275,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    3
+   ],
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 277,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    2,
+    2,
+    3
+   ],
+   "text": "ANIM_START 2 2 3"
+  },
+  {
+   "pc": 281,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    9,
+    4,
+    0
+   ],
+   "text": "ANIM_START 9 4 0"
+  },
+  {
+   "pc": 285,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    8
+   ],
+   "text": "MSG \"«Good, so now we'll free you!...»\\«Goodbye, I hope...»\""
+  },
+  {
+   "pc": 287,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    3,
+    0
+   ],
+   "text": "AFTER 3 0"
+  },
+  {
+   "pc": 290,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 291,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    24,
+    1
+   ],
+   "text": "SET_GVAR gvar24 = 1"
+  },
+  {
+   "pc": 294,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    40,
+    0
+   ],
+   "text": "SET_GVAR gvar40 = 0"
+  },
+  {
+   "pc": 297,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    5,
+    1,
+    0
+   ],
+   "text": "EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 304,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 305,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -1,
+    120
+   ],
+   "text": "CALL_VAR label(obj#1.var + 120)"
+  },
+  {
+   "pc": 309,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -1
+   ],
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 312,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 313,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    5,
+    1,
+    0
+   ],
+   "text": "EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 320,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  }
+ ],
+ "messages": {
+  "A": [
+   "Text Error",
+   "«Welcome to the interrogation room!»",
+   "«Hope it suits»\\«an imperial noble like you...»",
+   "«You've been really stupid,»\\«so you'll have to be punished!»",
+   "«Come on, it's not so painful!...»",
+   "«Another little dose!?!»",
+   "«You don't want to start again?...»\\«Will you behave, now?» Y/N",
+   "«Good! You are reasonable!»\\«Will you obey Konrad Lonasi?» Y/N",
+   "«Good, so now we'll free you!...»\\«Goodbye, I hope...»",
+   "«You again?!?»\\«Hey, you really like it?...»"
+  ],
+  "B": [
+   "Text Error",
+   "«Bienvenue dans notre salle d'interrogatoires!»",
+   "«J'espère qu'elle plaira»\\«à un noble impérial comme vous...»",
+   "«Vous avez fait des bétises,»\\«il faut vous punir!»",
+   "«Allons, allons, ce n'est pas si douloureux?...»",
+   "«Encore une petite dose!?!»",
+   "«Vous ne voulez pas que ça recommence?...»\\«Serez-vous bien sage, désormais?» O/N",
+   "«C'est bien! Vous êtes raisonnable!»\\«Vous obéirez à Konrad Lonasi?» O/N",
+   "«Très bien nous allons vous relâcher!...»\\«Adieu j'espère...»",
+   "«Encore vous?!?»\\«Vous aimez ça pas vrai?...»"
+  ],
+  "C": [
+   "Text Error",
+   "«Benvenuta nella nostra sala-interrogatori!»",
+   "«Spero che piacerà»\\«a un nobile imperiale come voi...»",
+   "«Avete fatto delle sciocchezze,»\\«bisogna punirvi!»",
+   "«Via, via, non è poi così doloroso?...»",
+   "«Ancora una piccola dose!?!»",
+   "«Non volete che si ricominci?...»\\«Sarete saggio, ormai?» S/N",
+   "«Bene! Siete ragionevole!»\\«Obbedirete a Konrad Lonasi?» S/N",
+   "«Molto bene vi rilasceremo!...»\\«Addio, spero...»",
+   "«Ancora voi?!?»\\«Vi piace questo, no?...»"
+  ],
+  "D": [
+   "Text Error",
+   "«¡Bienvenido a nuestra sala de interrogatorios!»",
+   "«Espero que ella gustará»\\«a un noble imperial como tú...»",
+   "«Has hecho muchas bestialidades,»\\«¡Es necesario castigarte!»",
+   "«Vamos, vamos, ¿No es tan doloroso?...»",
+   "«¡¿!Aún otra pequeña dosis!?!»",
+   "«¿No querrás que vuelva a comenzar?...»\\«¿Serás más sabio, en adelante?» Si/No",
+   "«¡Está bien! ¡Eres razonable!»\\«¿Obedecerás a Konrad Lonasi?» Si/No",
+   "«¡Muy bien vamos a soltarte!...»\\«Adios, espero...»",
+   "«¿¡¿Otra vez tú?!?»\\«¿Te gusta esto no?...»"
+  ],
+  "E": [
+   "Text Error",
+   "«Willkommen in unserem Vernehmungsraum!»",
+   "«Hoffe, daß es einem vornehmen»\\«Imperialen wie Ihnen gefällt...»",
+   "«Für Ihre Dummheiten»\\«müssen Sie jetzt büßen!»",
+   "«Aber was denn, tut doch nicht so weh?...»",
+   "«Noch 'nen kleinen Nachschlag!?!»",
+   "«Sie wollen nicht mehr davon?...»\\«Werden ab jetzt die Gesetze beachten?» J/N",
+   "«Ausgezeichnet, wie vernünftig von Ihnen!!»\\«Sie werden Konrad Lonasi gehorchen?» J/N",
+   "«Bestens, wir lassen Sie laufen!...»\\«Auf Nimmerwiedersehn, hoffe ich...»",
+   "«Sie schon wieder?!?»\\«Sie sind gerne hier, was?...»"
+  ]
+ },
+ "_consumed": 1253,
+ "messages_trailing_bytes": {
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "D": 0,
+  "E": 0
+ },
+ "extern_calls": [
+  {
+   "pc": 159,
+   "sub": 5,
+   "a": 1,
+   "b": 0,
+   "meaning": "goto_level"
+  },
+  {
+   "pc": 297,
+   "sub": 5,
+   "a": 1,
+   "b": 0,
+   "meaning": "goto_level"
+  },
+  {
+   "pc": 313,
+   "sub": 5,
+   "a": 1,
+   "b": 0,
+   "meaning": "goto_level"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pistofro_hull.res" id="1_mo453"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_h2ej4"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pistofro.res" id="3_8582f"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pistofro_fine.res" id="4_r7ahp"]
+
+[node name="PISTOFRO" type="MeshInstance3D" unique_id=218176102]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_mo453")
+script = ExtResource("2_h2ej4")
+metadata/art_replacement = true
+metadata/model = "PISTOFRO"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1712411899]
+cast_shadow = 0
+visibility_range_end = 70.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_8582f")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1641261844]
+cast_shadow = 0
+visibility_range_end = 25.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_r7ahp")

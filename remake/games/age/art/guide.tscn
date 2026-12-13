@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/guide_hull.res" id="1_u0wd6"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_art.gd" id="2_jxqvr"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/guide.res" id="3_k3p72"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/guide_fine.res" id="4_f2x71"]
+
+[node name="GUIDE" type="MeshInstance3D" unique_id=1444141498]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_u0wd6")
+script = ExtResource("2_jxqvr")
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "GUIDE"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1254943773]
+visibility_range_end = 400.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_k3p72")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1932898249]
+cast_shadow = 0
+visibility_range_end = 40.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_f2x71")

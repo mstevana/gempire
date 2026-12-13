@@ -1,0 +1,38 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/balance_hull.res" id="1_3ekvo"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g1_art.gd" id="2_g0fbc"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/balance.res" id="3_x26r2"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/balance_fine.res" id="4_noywp"]
+
+[node name="BALANCE" type="MeshInstance3D" unique_id=37596452]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_3ekvo")
+script = ExtResource("2_g0fbc")
+metadata/art_replacement = true
+metadata/age_art = "g1"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=2104168692]
+visibility_range_end = 220.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_x26r2")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=2089957634]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_noywp")
+
+[node name="@OmniLight3D@6" type="OmniLight3D" parent="." unique_id=1277622593]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.9)
+light_color = Color(1, 0.35, 0.15, 1)
+light_energy = 0.4
+distance_fade_enabled = true
+distance_fade_begin = 30.0
+distance_fade_length = 9.0
+omni_range = 2.5
+metadata/art_part = true

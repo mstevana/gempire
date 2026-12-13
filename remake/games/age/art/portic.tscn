@@ -1,0 +1,38 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/portic_hull.res" id="1_b53e3"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_p0y3j"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/portic.res" id="3_efeko"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/portic_fine.res" id="4_0ntq6"]
+
+[node name="PORTIC" type="MeshInstance3D" unique_id=1855496256]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_b53e3")
+script = ExtResource("2_p0y3j")
+metadata/art_replacement = true
+metadata/model = "PORTIC"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=254458013]
+visibility_range_end = 200.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_efeko")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1915238209]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_0ntq6")
+
+[node name="Light" type="OmniLight3D" parent="." unique_id=1835181215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3700001, 0.625)
+light_color = Color(1, 0.65, 0.35, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 60.0
+omni_range = 4.0
+metadata/remake_only = true

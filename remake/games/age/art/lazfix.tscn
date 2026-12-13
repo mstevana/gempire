@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/lazfix_hull.res" id="1_gddmd"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_art.gd" id="2_3vfv3"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/lazfix.res" id="3_8f81s"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/lazfix_fine.res" id="4_cdlv0"]
+
+[node name="LAZFIX" type="MeshInstance3D" unique_id=1887920062]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_gddmd")
+script = ExtResource("2_3vfv3")
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "LAZFIX"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=581539494]
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_8f81s")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1303849505]
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_cdlv0")

@@ -1,0 +1,95 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/passvert_hull.res" id="1_tfy4l"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_art.gd" id="2_7hejr"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/passvert.res" id="3_gvf71"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/passvert_wingl.res" id="4_nqrkw"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/passvert_wingr.res" id="5_f3ww2"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/passvert_ridge.res" id="6_y38pf"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/passvert_ram.res" id="7_ju30o"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/passvert_gable0.res" id="8_i5xd2"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/passvert_gable2.res" id="9_vs44j"]
+
+[node name="PASSVERT" type="MeshInstance3D" unique_id=1719906842]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_tfy4l")
+script = ExtResource("2_7hejr")
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "PASSVERT"
+metadata/morph_mode = "static"
+metadata/morph_pair = ["PASSVERT", "PASSVE01"]
+metadata/morph_rest = 0.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1905114854]
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_gvf71")
+
+[node name="WingL" type="MeshInstance3D" parent="Detail" unique_id=120133112]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0.03, 0)
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_nqrkw")
+metadata/morph = {
+"move": Vector3(-0.62, 0, 0),
+"rot": Vector3(0, 0, 0.54),
+"scale": Vector3(1.46, 1, 1)
+}
+
+[node name="WingR" type="MeshInstance3D" parent="Detail" unique_id=1300849581]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0.03, 0)
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_f3ww2")
+metadata/morph = {
+"move": Vector3(0.62, 0, 0),
+"rot": Vector3(0, 0, -0.54),
+"scale": Vector3(1.46, 1, 1)
+}
+
+[node name="Ridge" type="MeshInstance3D" parent="Detail" unique_id=987923806]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03, 0)
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_y38pf")
+metadata/morph = {
+"move": Vector3(0, 1.82, 0)
+}
+
+[node name="Ram" type="MeshInstance3D" parent="Detail" unique_id=2105097331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.98, 0)
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("7_ju30o")
+metadata/morph = {
+"move": Vector3(0, 0.9, 0)
+}
+
+[node name="Gable0" type="MeshInstance3D" parent="Detail" unique_id=1811200254]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.88)
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("8_i5xd2")
+metadata/role = "morph_glow"
+metadata/morph = {
+"scale": Vector3(1, 1, 1)
+}
+
+[node name="Gable2" type="MeshInstance3D" parent="Detail" unique_id=1827366339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.88)
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("9_vs44j")
+metadata/role = "morph_glow"
+metadata/morph = {
+"scale": Vector3(1, 1, 1)
+}

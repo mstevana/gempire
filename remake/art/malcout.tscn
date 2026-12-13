@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/malcout_hull.res" id="1_nhu52"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/malcout.res" id="2_fgpjv"]
+
+[node name="MALCOUT" type="MeshInstance3D" unique_id=1233253425]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_nhu52")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=746491177]
+visibility_range_end = 200.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_fgpjv")
+
+[node name="Aura" type="OmniLight3D" parent="." unique_id=1799059029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.55, 0.1)
+light_color = Color(1, 0.55, 0.6, 1)
+light_energy = 0.8
+omni_range = 3.0

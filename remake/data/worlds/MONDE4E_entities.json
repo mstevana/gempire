@@ -1,0 +1,3730 @@
+{
+ "file": "MONDE4E.DAT",
+ "world": 4,
+ "variant": "E",
+ "layout": "new (46-byte entities)",
+ "size": 5966,
+ "header_0x70": {
+  "damage_multiplier": [
+   [
+    1,
+    1,
+    6,
+    1,
+    10,
+    6,
+    200,
+    240,
+    2,
+    4,
+    10,
+    6,
+    10,
+    12
+   ],
+   [
+    1,
+    0,
+    2,
+    1,
+    3,
+    2,
+    3,
+    10,
+    1,
+    2,
+    0,
+    2,
+    3,
+    4
+   ],
+   [
+    1,
+    1,
+    0,
+    1,
+    3,
+    2,
+    200,
+    240,
+    1,
+    2,
+    7,
+    2,
+    3,
+    4
+   ],
+   [
+    1,
+    1,
+    2,
+    1,
+    3,
+    2,
+    200,
+    240,
+    0,
+    0,
+    7,
+    2,
+    3,
+    4
+   ],
+   [
+    0,
+    180,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    2,
+    1,
+    0,
+    0,
+    200,
+    240,
+    1,
+    2,
+    7,
+    2,
+    3,
+    0
+   ],
+   [
+    1,
+    1,
+    2,
+    1,
+    3,
+    2,
+    200,
+    240,
+    1,
+    2,
+    7,
+    0,
+    0,
+    4
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "rows": "armour_class 0..7",
+  "columns": "weapon_type 1..14"
+ },
+ "params": {
+  "animal_detect_range": 300,
+  "animal_contact_range": 25,
+  "animal_state_timer": 15,
+  "laser_barrier_power": 1,
+  "talk_range": 75,
+  "reach_range": 75,
+  "npc_sight_range": 200,
+  "npc_fire_cooldown": 150,
+  "oxygen_drain_period": 175,
+  "fatigue_period": 3,
+  "collision_margin": 50,
+  "damage_base": 10,
+  "animal_react_range": 180,
+  "max_objects_carried": 10,
+  "max_weapons_carried": 10,
+  "unused_1e": 5,
+  "stun_time_spherogel": 120,
+  "stun_time_needles": 60,
+  "stun_time_arachnopistol": 45,
+  "stun_time_etourdisseur": 90,
+  "stun_time_kind10": 48,
+  "energy_bonus_on_load": 64
+ },
+ "collision_box_ids": [
+  150
+ ],
+ "background_ids": [
+  296,
+  154
+ ],
+ "horizon_view_threshold": 525,
+ "entities": [
+  {
+   "index": 0,
+   "obj_index": 153,
+   "colour": 5,
+   "dialogue_char": 16,
+   "name_str": 94,
+   "armour_class": 6,
+   "hp": 204,
+   "hp_max": 204,
+   "rt_saved_heading": 0,
+   "rt_saved_orient": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+   "rt_target_heading": 0,
+   "rt_stun_timer": 0,
+   "rt_engaged": 0,
+   "aggression": 10,
+   "weapon_type": 13,
+   "rt_fire_cooldown": 0,
+   "weapon_damage": 10,
+   "aim_tolerance": 12,
+   "regen_rate": 12,
+   "move_speed": 4,
+   "rt_talk_count": 0,
+   "fear": 0,
+   "ai_state": 0,
+   "held_item": 24,
+   "unused_2c": 0,
+   "pad_2d": 0,
+   "name": "Sicherheitsroboter",
+   "talking_head": "FIGUR.STL",
+   "hostile_at_start": true,
+   "flees_at_start": false,
+   "object_ref": "obj#153 ROBOT.3D id=88 @[-2000, 0, -2000]",
+   "pos": [
+    -2000,
+    0,
+    -2000
+   ],
+   "raw": "99 00 05 10 5e 06 cc cc 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0a 0d 00 0a 0c 0c 04 00 00 00 18 00 00",
+   "held_item_name": "Schwerer Laser"
+  },
+  {
+   "index": 1,
+   "obj_index": 154,
+   "colour": 5,
+   "dialogue_char": 16,
+   "name_str": 94,
+   "armour_class": 1,
+   "hp": 192,
+   "hp_max": 192,
+   "rt_saved_heading": 0,
+   "rt_saved_orient": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+   "rt_target_heading": 0,
+   "rt_stun_timer": 0,
+   "rt_engaged": 0,
+   "aggression": 10,
+   "weapon_type": 5,
+   "rt_fire_cooldown": 0,
+   "weapon_damage": 8,
+   "aim_tolerance": 12,
+   "regen_rate": 12,
+   "move_speed": 5,
+   "rt_talk_count": 0,
+   "fear": 0,
+   "ai_state": 0,
+   "held_item": 23,
+   "unused_2c": 0,
+   "pad_2d": 0,
+   "name": "Sicherheitsroboter",
+   "talking_head": "FIGUR.STL",
+   "hostile_at_start": true,
+   "flees_at_start": false,
+   "object_ref": "obj#154 ROBOT.3D id=88 @[2000, 0, -2000]",
+   "pos": [
+    2000,
+    0,
+    -2000
+   ],
+   "raw": "9a 00 05 10 5e 01 c0 c0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0a 05 00 08 0c 0c 05 00 00 00 17 00 00",
+   "held_item_name": "Fusions-Gewehr"
+  },
+  {
+   "index": 2,
+   "obj_index": 155,
+   "colour": 6,
+   "dialogue_char": 16,
+   "name_str": 94,
+   "armour_class": 4,
+   "hp": 114,
+   "hp_max": 114,
+   "rt_saved_heading": 0,
+   "rt_saved_orient": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+   "rt_target_heading": 0,
+   "rt_stun_timer": 0,
+   "rt_engaged": 0,
+   "aggression": 10,
+   "weapon_type": 11,
+   "rt_fire_cooldown": 0,
+   "weapon_damage": 5,
+   "aim_tolerance": 12,
+   "regen_rate": 2,
+   "move_speed": 0,
+   "rt_talk_count": 0,
+   "fear": 1,
+   "ai_state": 0,
+   "held_item": 10,
+   "unused_2c": 0,
+   "pad_2d": 0,
+   "name": "Sicherheitsroboter",
+   "talking_head": "FIGUR.STL",
+   "hostile_at_start": true,
+   "flees_at_start": false,
+   "object_ref": "obj#155 ROBOT.3D id=88 @[-240, 0, -500]",
+   "pos": [
+    -240,
+    0,
+    -500
+   ],
+   "raw": "9b 00 06 10 5e 04 72 72 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0a 0b 00 05 0c 02 00 00 01 00 0a 00 00",
+   "held_item_name": "Ausgangsanstecker"
+  },
+  {
+   "index": 3,
+   "obj_index": 156,
+   "colour": 5,
+   "dialogue_char": 16,
+   "name_str": 94,
+   "armour_class": 5,
+   "hp": 174,
+   "hp_max": 174,
+   "rt_saved_heading": 0,
+   "rt_saved_orient": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+   "rt_target_heading": 0,
+   "rt_stun_timer": 0,
+   "rt_engaged": 0,
+   "aggression": 10,
+   "weapon_type": 11,
+   "rt_fire_cooldown": 0,
+   "weapon_damage": 5,
+   "aim_tolerance": 12,
+   "regen_rate": 12,
+   "move_speed": 6,
+   "rt_talk_count": 0,
+   "fear": 0,
+   "ai_state": 0,
+   "held_item": 16,
+   "unused_2c": 0,
+   "pad_2d": 0,
+   "name": "Sicherheitsroboter",
+   "talking_head": "FIGUR.STL",
+   "hostile_at_start": true,
+   "flees_at_start": false,
+   "object_ref": "obj#156 ROBOT.3D id=88 @[2000, 0, 2000]",
+   "pos": [
+    2000,
+    0,
+    2000
+   ],
+   "raw": "9c 00 05 10 5e 05 ae ae 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0a 0b 00 05 0c 0c 06 00 00 00 10 00 00",
+   "held_item_name": "Anti-Flammen-Radar"
+  },
+  {
+   "index": 4,
+   "obj_index": 173,
+   "colour": 5,
+   "dialogue_char": 17,
+   "name_str": 98,
+   "armour_class": 7,
+   "hp": 156,
+   "hp_max": 156,
+   "rt_saved_heading": 0,
+   "rt_saved_orient": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+   "rt_target_heading": 0,
+   "rt_stun_timer": 0,
+   "rt_engaged": 0,
+   "aggression": 10,
+   "weapon_type": 5,
+   "rt_fire_cooldown": 0,
+   "weapon_damage": 12,
+   "aim_tolerance": 12,
+   "regen_rate": 2,
+   "move_speed": 2,
+   "rt_talk_count": 0,
+   "fear": 1,
+   "ai_state": 0,
+   "held_item": 99,
+   "unused_2c": 0,
+   "pad_2d": 0,
+   "name": "Malkut",
+   "talking_head": "FIGUR.STL",
+   "hostile_at_start": true,
+   "flees_at_start": false,
+   "object_ref": "obj#173 MALCOUT.3D id=88 @[-3822, 0, -700]",
+   "pos": [
+    -3822,
+    0,
+    -700
+   ],
+   "raw": "ad 00 05 11 62 07 9c 9c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0a 05 00 0c 0c 02 02 00 01 00 63 00 00"
+  }
+ ],
+ "zone_weights": [
+  {
+   "zone_id": 21,
+   "weight": 50,
+   "pad": 0
+  },
+  {
+   "zone_id": 22,
+   "weight": 20,
+   "pad": 0
+  },
+  {
+   "zone_id": 23,
+   "weight": 50,
+   "pad": 0
+  },
+  {
+   "zone_id": 24,
+   "weight": 20,
+   "pad": 128
+  },
+  {
+   "zone_id": 50,
+   "weight": 0,
+   "pad": 0
+  }
+ ],
+ "items": [
+  {
+   "index": 0,
+   "spare_slot": false,
+   "class": 4,
+   "class_name": "detector",
+   "held_by_npc": false,
+   "world_obj": 140,
+   "name_str": 100,
+   "name": "Physcraft-Detektor",
+   "sound": 2,
+   "kind": 1,
+   "kind_name": "",
+   "charge": 0,
+   "in_player_inventory": 0,
+   "param": 3,
+   "pad_d": 0,
+   "object_ref": "obj#140 RADHUMAN.3D id=755",
+   "pos": [
+    -4784,
+    0,
+    -340
+   ],
+   "raw": "04 00 8c 00 64 00 02 00 01 00 00 00 03 00"
+  },
+  {
+   "index": 1,
+   "spare_slot": false,
+   "class": 0,
+   "class_name": "object",
+   "held_by_npc": false,
+   "world_obj": 135,
+   "name_str": 12,
+   "name": "Sauerstoff",
+   "sound": 255,
+   "kind": 2,
+   "kind_name": "oxygen",
+   "charge": 50,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 0,
+   "object_ref": "obj#135 OXYGENE.3D id=799",
+   "pos": [
+    -4752,
+    0,
+    -276
+   ],
+   "raw": "00 00 87 00 0c 00 ff 00 02 00 32 00 00 00"
+  },
+  {
+   "index": 2,
+   "spare_slot": false,
+   "class": 1,
+   "class_name": "weapon",
+   "held_by_npc": false,
+   "world_obj": 131,
+   "name_str": 10,
+   "name": "Granate",
+   "sound": 11,
+   "kind": 7,
+   "kind_name": "Grenade",
+   "charge": 1,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 0,
+   "object_ref": "obj#131 GRENADE.3D id=950",
+   "pos": [
+    -4752,
+    0,
+    -212
+   ],
+   "raw": "01 00 83 00 0a 00 0b 00 07 00 01 00 00 00"
+  },
+  {
+   "index": 3,
+   "spare_slot": false,
+   "class": 0,
+   "class_name": "object",
+   "held_by_npc": false,
+   "world_obj": 143,
+   "name_str": 13,
+   "name": "Universalbatterie",
+   "sound": 255,
+   "kind": 4,
+   "kind_name": "recharge",
+   "charge": 64,
+   "in_player_inventory": 0,
+   "param": 6,
+   "pad_d": 0,
+   "object_ref": "obj#143 MUNITION.3D id=798",
+   "pos": [
+    -4784,
+    0,
+    -372
+   ],
+   "raw": "00 00 8f 00 0d 00 ff 00 04 00 40 00 06 00"
+  },
+  {
+   "index": 4,
+   "spare_slot": false,
+   "class": 0,
+   "class_name": "object",
+   "held_by_npc": false,
+   "world_obj": 144,
+   "name_str": 69,
+   "name": "Zugangskarte",
+   "sound": 255,
+   "kind": 1,
+   "kind_name": "traceur (radar beacon)",
+   "charge": 0,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 0,
+   "object_ref": "obj#144 CARTE.3D id=863",
+   "pos": [
+    -4752,
+    0,
+    -372
+   ],
+   "raw": "00 00 90 00 45 00 ff 00 01 00 00 00 00 00"
+  },
+  {
+   "index": 5,
+   "spare_slot": false,
+   "class": 3,
+   "class_name": "armour",
+   "held_by_npc": false,
+   "world_obj": 125,
+   "name_str": 15,
+   "name": "Anti-Schock-Schild",
+   "sound": 5,
+   "kind": 1,
+   "kind_name": "antichoc",
+   "charge": 50,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 0,
+   "object_ref": "obj#125 ECHOC.3D id=803",
+   "pos": [
+    -4752,
+    0,
+    -116
+   ],
+   "raw": "03 00 7d 00 0f 00 05 00 01 00 32 00 00 00"
+  },
+  {
+   "index": 6,
+   "spare_slot": false,
+   "class": 1,
+   "class_name": "weapon",
+   "held_by_npc": false,
+   "world_obj": 130,
+   "name_str": 11,
+   "name": "Betäuber",
+   "sound": 11,
+   "kind": 9,
+   "kind_name": "Etourdisseur",
+   "charge": 3,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 0,
+   "object_ref": "obj#130 ETOURDIS.3D id=902",
+   "pos": [
+    -4784,
+    0,
+    -212
+   ],
+   "raw": "01 00 82 00 0b 00 0b 00 09 00 03 00 00 00"
+  },
+  {
+   "index": 7,
+   "spare_slot": false,
+   "class": 0,
+   "class_name": "object",
+   "held_by_npc": false,
+   "world_obj": 123,
+   "name_str": 17,
+   "name": "Anstecker",
+   "sound": 255,
+   "kind": 9,
+   "kind_name": "badge",
+   "charge": 0,
+   "in_player_inventory": 0,
+   "param": 9,
+   "pad_d": 0,
+   "object_ref": "obj#123 BADGE.3D id=850",
+   "pos": [
+    -4752,
+    0,
+    -84
+   ],
+   "raw": "00 00 7b 00 11 00 ff 00 09 00 00 00 09 00"
+  },
+  {
+   "index": 8,
+   "spare_slot": false,
+   "class": 1,
+   "class_name": "weapon",
+   "held_by_npc": false,
+   "world_obj": 133,
+   "name_str": 38,
+   "name": "Leichter Laser",
+   "sound": 11,
+   "kind": 12,
+   "kind_name": "Laser leger",
+   "charge": 3,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 0,
+   "object_ref": "obj#133 LAZLEGER.3D id=901",
+   "pos": [
+    -4752,
+    0,
+    -244
+   ],
+   "raw": "01 00 85 00 26 00 0b 00 0c 00 03 00 00 00"
+  },
+  {
+   "index": 9,
+   "spare_slot": false,
+   "class": 3,
+   "class_name": "armour",
+   "held_by_npc": false,
+   "world_obj": 126,
+   "name_str": 16,
+   "name": "Anti-Laser-Schild",
+   "sound": 255,
+   "kind": 6,
+   "kind_name": "antilaser",
+   "charge": 50,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 49,
+   "object_ref": "obj#126 ECLAZER.3D id=804",
+   "pos": [
+    -4784,
+    0,
+    -148
+   ],
+   "raw": "03 00 7e 00 10 00 ff 00 06 00 32 00 00 31"
+  },
+  {
+   "index": 10,
+   "spare_slot": false,
+   "class": 10,
+   "class_name": "object",
+   "held_by_npc": true,
+   "world_obj": 141,
+   "name_str": 61,
+   "name": "Ausgangsanstecker",
+   "sound": 255,
+   "kind": 10,
+   "kind_name": "exit badge",
+   "charge": 0,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 71,
+   "object_ref": "obj#141 SORTIE.3D id=200",
+   "pos": [
+    -4752,
+    0,
+    -340
+   ],
+   "raw": "0a 00 8d 00 3d 00 ff 00 0a 00 00 00 00 47"
+  },
+  {
+   "index": 11,
+   "spare_slot": false,
+   "class": 1,
+   "class_name": "weapon",
+   "held_by_npc": false,
+   "world_obj": 132,
+   "name_str": 35,
+   "name": "Flammenwerfer",
+   "sound": 255,
+   "kind": 6,
+   "kind_name": "Lance-flammes",
+   "charge": 3,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 72,
+   "object_ref": "obj#132 LANCFLA.3D id=904",
+   "pos": [
+    -4784,
+    0,
+    -244
+   ],
+   "raw": "01 00 84 00 23 00 ff 00 06 00 03 00 00 48"
+  },
+  {
+   "index": 12,
+   "spare_slot": false,
+   "class": 1,
+   "class_name": "weapon",
+   "held_by_npc": false,
+   "world_obj": 134,
+   "name_str": 34,
+   "name": "Mine",
+   "sound": 13,
+   "kind": 8,
+   "kind_name": "Mine",
+   "charge": 1,
+   "in_player_inventory": 0,
+   "param": 5,
+   "pad_d": 76,
+   "object_ref": "obj#134 MINE.3D id=87",
+   "pos": [
+    -4784,
+    0,
+    -276
+   ],
+   "raw": "01 00 86 00 22 00 0d 00 08 00 01 00 05 4c"
+  },
+  {
+   "index": 13,
+   "spare_slot": false,
+   "class": 0,
+   "class_name": "object",
+   "held_by_npc": false,
+   "world_obj": 122,
+   "name_str": 31,
+   "name": "Klima-Modul",
+   "sound": 255,
+   "kind": 5,
+   "kind_name": "thermal regulator",
+   "charge": 0,
+   "in_player_inventory": 0,
+   "param": 5,
+   "pad_d": 79,
+   "object_ref": "obj#122 AIRCON.3D id=800",
+   "pos": [
+    -4784,
+    0,
+    -84
+   ],
+   "raw": "00 00 7a 00 1f 00 ff 00 05 00 00 00 05 4f"
+  },
+  {
+   "index": 14,
+   "spare_slot": false,
+   "class": 0,
+   "class_name": "object",
+   "held_by_npc": false,
+   "world_obj": 136,
+   "name_str": 20,
+   "name": "Passepartout",
+   "sound": 255,
+   "kind": 20,
+   "kind_name": "pass",
+   "charge": 0,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 79,
+   "object_ref": "obj#136 PASSE.3D id=852",
+   "pos": [
+    -4784,
+    0,
+    -308
+   ],
+   "raw": "00 00 88 00 14 00 ff 00 14 00 00 00 00 4f"
+  },
+  {
+   "index": 15,
+   "spare_slot": false,
+   "class": 1,
+   "class_name": "weapon",
+   "held_by_npc": false,
+   "world_obj": 137,
+   "name_str": 22,
+   "name": "Sphärfros",
+   "sound": 11,
+   "kind": 1,
+   "kind_name": "Spherogel",
+   "charge": 2,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 8,
+   "object_ref": "obj#137 PISTOFRO.3D id=955",
+   "pos": [
+    -4752,
+    0,
+    -308
+   ],
+   "raw": "01 00 89 00 16 00 0b 00 01 00 02 00 00 08"
+  },
+  {
+   "index": 16,
+   "spare_slot": false,
+   "class": 13,
+   "class_name": "armour",
+   "held_by_npc": true,
+   "world_obj": 127,
+   "name_str": 80,
+   "name": "Anti-Flammen-Radar",
+   "sound": 255,
+   "kind": 5,
+   "kind_name": "antifeu",
+   "charge": 50,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 6,
+   "object_ref": "obj#127 ECRANFEU.3D id=808",
+   "pos": [
+    -4752,
+    0,
+    -148
+   ],
+   "raw": "0d 00 7f 00 50 00 ff 00 05 00 32 00 00 06"
+  },
+  {
+   "index": 17,
+   "spare_slot": false,
+   "class": 3,
+   "class_name": "armour",
+   "held_by_npc": false,
+   "world_obj": 128,
+   "name_str": 81,
+   "name": "Schallschutzschild",
+   "sound": 255,
+   "kind": 3,
+   "kind_name": "antison",
+   "charge": 50,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 0,
+   "object_ref": "obj#128 ECRANSON.3D id=814",
+   "pos": [
+    -4784,
+    0,
+    -180
+   ],
+   "raw": "03 00 80 00 51 00 ff 00 03 00 32 00 00 00"
+  },
+  {
+   "index": 18,
+   "spare_slot": false,
+   "class": 3,
+   "class_name": "armour",
+   "held_by_npc": false,
+   "world_obj": 129,
+   "name_str": 79,
+   "name": "Anti-Gas-Radar",
+   "sound": 255,
+   "kind": 2,
+   "kind_name": "antigaz",
+   "charge": 50,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 0,
+   "object_ref": "obj#129 ECRGAZ.3D id=809",
+   "pos": [
+    -4752,
+    0,
+    -180
+   ],
+   "raw": "03 00 81 00 4f 00 ff 00 02 00 32 00 00 00"
+  },
+  {
+   "index": 19,
+   "spare_slot": false,
+   "class": 1,
+   "class_name": "weapon",
+   "held_by_npc": false,
+   "world_obj": 146,
+   "name_str": 82,
+   "name": "Gasprojektor",
+   "sound": 11,
+   "kind": 3,
+   "kind_name": "Lance-gaz",
+   "charge": 3,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 10,
+   "object_ref": "obj#146 LANCEGAZ.3D id=953",
+   "pos": [
+    -4752,
+    0,
+    -404
+   ],
+   "raw": "01 00 92 00 52 00 0b 00 03 00 03 00 00 0a"
+  },
+  {
+   "index": 20,
+   "spare_slot": false,
+   "class": 1,
+   "class_name": "weapon",
+   "held_by_npc": false,
+   "world_obj": 145,
+   "name_str": 83,
+   "name": "Arachno-Pistole",
+   "sound": 11,
+   "kind": 4,
+   "kind_name": "Arachnopistol",
+   "charge": 1,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 128,
+   "object_ref": "obj#145 ARACNOPI.3D id=951",
+   "pos": [
+    -4784,
+    0,
+    -404
+   ],
+   "raw": "01 00 91 00 53 00 0b 00 04 00 01 00 00 80"
+  },
+  {
+   "index": 21,
+   "spare_slot": false,
+   "class": 1,
+   "class_name": "weapon",
+   "held_by_npc": false,
+   "world_obj": 147,
+   "name_str": 84,
+   "name": "Nadelpistole",
+   "sound": 11,
+   "kind": 2,
+   "kind_name": "Lance-aiguilles",
+   "charge": 1,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 80,
+   "object_ref": "obj#147 LANCAIGU.3D id=952",
+   "pos": [
+    -4784,
+    0,
+    -436
+   ],
+   "raw": "01 00 93 00 54 00 0b 00 02 00 01 00 00 50"
+  },
+  {
+   "index": 22,
+   "spare_slot": false,
+   "class": 1,
+   "class_name": "weapon",
+   "held_by_npc": false,
+   "world_obj": 148,
+   "name_str": 85,
+   "name": "Gauss-Gewehr",
+   "sound": 11,
+   "kind": 14,
+   "kind_name": "Fusil Gauss",
+   "charge": 6,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 0,
+   "object_ref": "obj#148 FUSIGAU.3D id=903",
+   "pos": [
+    -4752,
+    0,
+    -436
+   ],
+   "raw": "01 00 94 00 55 00 0b 00 0e 00 06 00 00 00"
+  },
+  {
+   "index": 23,
+   "spare_slot": false,
+   "class": 11,
+   "class_name": "weapon",
+   "held_by_npc": true,
+   "world_obj": 149,
+   "name_str": 86,
+   "name": "Fusions-Gewehr",
+   "sound": 11,
+   "kind": 5,
+   "kind_name": "Fusil a fusion",
+   "charge": 5,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 255,
+   "object_ref": "obj#149 FUSION.3D id=900",
+   "pos": [
+    -4784,
+    0,
+    -468
+   ],
+   "raw": "0b 00 95 00 56 00 0b 00 05 00 05 00 00 ff"
+  },
+  {
+   "index": 24,
+   "spare_slot": false,
+   "class": 11,
+   "class_name": "weapon",
+   "held_by_npc": true,
+   "world_obj": 150,
+   "name_str": 87,
+   "name": "Schwerer Laser",
+   "sound": 6,
+   "kind": 13,
+   "kind_name": "Laser lourd",
+   "charge": 5,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 196,
+   "object_ref": "obj#150 LASERLOU.3D id=905",
+   "pos": [
+    -4752,
+    0,
+    -468
+   ],
+   "raw": "0b 00 96 00 57 00 06 00 0d 00 05 00 00 c4"
+  },
+  {
+   "index": 25,
+   "spare_slot": false,
+   "class": 0,
+   "class_name": "object",
+   "held_by_npc": false,
+   "world_obj": 151,
+   "name_str": 88,
+   "name": "Psycho",
+   "sound": 255,
+   "kind": 3,
+   "kind_name": "psycho",
+   "charge": 0,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 62,
+   "object_ref": "obj#151 PSYCHO.3D id=806",
+   "pos": [
+    -4672,
+    0,
+    -436
+   ],
+   "raw": "00 00 97 00 58 00 ff 00 03 00 00 00 00 3e"
+  },
+  {
+   "index": 26,
+   "spare_slot": false,
+   "class": 0,
+   "class_name": "object",
+   "held_by_npc": false,
+   "world_obj": 152,
+   "name_str": 89,
+   "name": "Indikator",
+   "sound": 255,
+   "kind": 1,
+   "kind_name": "traceur (radar beacon)",
+   "charge": 0,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 184,
+   "object_ref": "obj#152 TRACEUR.3D id=854",
+   "pos": [
+    -4672,
+    0,
+    -372
+   ],
+   "raw": "00 00 98 00 59 00 ff 00 01 00 00 00 00 b8"
+  },
+  {
+   "index": 27,
+   "spare_slot": false,
+   "class": 1,
+   "class_name": "weapon",
+   "held_by_npc": false,
+   "world_obj": 165,
+   "name_str": 34,
+   "name": "Mine",
+   "sound": 13,
+   "kind": 8,
+   "kind_name": "Mine",
+   "charge": 1,
+   "in_player_inventory": 0,
+   "param": 5,
+   "pad_d": 196,
+   "object_ref": "obj#165 MINE.3D id=87",
+   "pos": [
+    336,
+    0,
+    24
+   ],
+   "raw": "01 00 a5 00 22 00 0d 00 08 00 01 00 05 c4"
+  },
+  {
+   "index": 28,
+   "spare_slot": false,
+   "class": 4,
+   "class_name": "detector",
+   "held_by_npc": false,
+   "world_obj": 138,
+   "name_str": 18,
+   "name": "Radar",
+   "sound": 2,
+   "kind": 1,
+   "kind_name": "",
+   "charge": 0,
+   "in_player_inventory": 0,
+   "param": 1,
+   "pad_d": 224,
+   "object_ref": "obj#138 RADHUMAN.3D id=753",
+   "pos": [
+    -4832,
+    0,
+    -340
+   ],
+   "raw": "04 00 8a 00 12 00 02 00 01 00 00 00 01 e0"
+  },
+  {
+   "index": 29,
+   "spare_slot": false,
+   "class": 4,
+   "class_name": "detector",
+   "held_by_npc": false,
+   "world_obj": 139,
+   "name_str": 50,
+   "name": "Tierdetektor",
+   "sound": 2,
+   "kind": 1,
+   "kind_name": "",
+   "charge": 0,
+   "in_player_inventory": 0,
+   "param": 2,
+   "pad_d": 14,
+   "object_ref": "obj#139 RADHUM01.3D id=754",
+   "pos": [
+    -4864,
+    0,
+    -340
+   ],
+   "raw": "04 00 8b 00 32 00 02 00 01 00 00 00 02 0e"
+  },
+  {
+   "index": 30,
+   "spare_slot": false,
+   "class": 4,
+   "class_name": "detector",
+   "held_by_npc": false,
+   "world_obj": 174,
+   "name_str": 75,
+   "name": "Waffen-Scanner",
+   "sound": 2,
+   "kind": 1,
+   "kind_name": "",
+   "charge": 0,
+   "in_player_inventory": 0,
+   "param": 4,
+   "pad_d": 38,
+   "object_ref": "obj#174 RADHUM01.3D id=756",
+   "pos": [
+    -4864,
+    0,
+    -364
+   ],
+   "raw": "04 00 ae 00 4b 00 02 00 01 00 00 00 04 26"
+  },
+  {
+   "index": 31,
+   "spare_slot": false,
+   "class": 4,
+   "class_name": "detector",
+   "held_by_npc": false,
+   "world_obj": 175,
+   "name_str": 77,
+   "name": "Objekt-Scanner",
+   "sound": 2,
+   "kind": 1,
+   "kind_name": "",
+   "charge": 0,
+   "in_player_inventory": 0,
+   "param": 6,
+   "pad_d": 38,
+   "object_ref": "obj#175 RADHUM01.3D id=757",
+   "pos": [
+    -4832,
+    0,
+    -364
+   ],
+   "raw": "04 00 af 00 4d 00 02 00 01 00 00 00 06 26"
+  },
+  {
+   "index": 32,
+   "spare_slot": false,
+   "class": 4,
+   "class_name": "detector",
+   "held_by_npc": false,
+   "world_obj": 176,
+   "name_str": 76,
+   "name": "Minendetektor",
+   "sound": 2,
+   "kind": 1,
+   "kind_name": "",
+   "charge": 0,
+   "in_player_inventory": 0,
+   "param": 5,
+   "pad_d": 214,
+   "object_ref": "obj#176 RADHUM01.3D id=758",
+   "pos": [
+    -4808,
+    0,
+    -364
+   ],
+   "raw": "04 00 b0 00 4c 00 02 00 01 00 00 00 05 d6"
+  },
+  {
+   "index": 33,
+   "spare_slot": false,
+   "class": 4,
+   "class_name": "detector",
+   "held_by_npc": false,
+   "world_obj": 177,
+   "name_str": 78,
+   "name": "Geschoα-Radar",
+   "sound": 2,
+   "kind": 1,
+   "kind_name": "",
+   "charge": 0,
+   "in_player_inventory": 0,
+   "param": 7,
+   "pad_d": 137,
+   "object_ref": "obj#177 RADHUM01.3D id=759",
+   "pos": [
+    -4808,
+    0,
+    -340
+   ],
+   "raw": "04 00 b1 00 4e 00 02 00 01 00 00 00 07 89"
+  },
+  {
+   "index": 34,
+   "spare_slot": false,
+   "class": 0,
+   "class_name": "object",
+   "held_by_npc": false,
+   "world_obj": 239,
+   "name_str": 14,
+   "name": "Schlüssel",
+   "sound": 255,
+   "kind": 21,
+   "kind_name": "steak (meat)",
+   "charge": 0,
+   "in_player_inventory": 0,
+   "param": 0,
+   "pad_d": 89,
+   "object_ref": "obj#239 cle.3D id=851",
+   "pos": [
+    -4784,
+    0,
+    -500
+   ],
+   "raw": "00 00 ef 00 0e 00 ff 00 15 00 00 00 00 59"
+  }
+ ],
+ "n_items": 35,
+ "player_start": {
+  "obj_index": 21,
+  "model": "FORMEC01.3D",
+  "pos": [
+   -256,
+   -10,
+   64
+  ],
+  "angles": [
+   0,
+   180,
+   0
+  ],
+  "matrix": [
+   [
+    -16384,
+    0,
+    0
+   ],
+   [
+    0,
+    16384,
+    0
+   ],
+   [
+    0,
+    0,
+    -16384
+   ]
+  ],
+  "source": ".3DW object with id 99 (1B7D:1211)"
+ },
+ "animal_variants_e": [
+  {
+   "e0_animal_0c": 23,
+   "behaviour_mode": 0,
+   "part1_obj": 1,
+   "part2_obj": 13,
+   "part3_obj": 17,
+   "models": [
+    "TETE01.3D",
+    "CORPS01.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 23,
+   "behaviour_mode": 2,
+   "part1_obj": 1,
+   "part2_obj": 13,
+   "part3_obj": 19,
+   "models": [
+    "TETE01.3D",
+    "CORPS01.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 23,
+   "behaviour_mode": 2,
+   "part1_obj": 1,
+   "part2_obj": 13,
+   "part3_obj": 102,
+   "models": [
+    "TETE01.3D",
+    "CORPS01.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 36,
+   "behaviour_mode": 1,
+   "part1_obj": 1,
+   "part2_obj": 14,
+   "part3_obj": 17,
+   "models": [
+    "TETE01.3D",
+    "CORPS02.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 36,
+   "behaviour_mode": 2,
+   "part1_obj": 1,
+   "part2_obj": 14,
+   "part3_obj": 19,
+   "models": [
+    "TETE01.3D",
+    "CORPS02.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 36,
+   "behaviour_mode": 2,
+   "part1_obj": 1,
+   "part2_obj": 14,
+   "part3_obj": 102,
+   "models": [
+    "TETE01.3D",
+    "CORPS02.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 39,
+   "behaviour_mode": 0,
+   "part1_obj": 1,
+   "part2_obj": 15,
+   "part3_obj": 17,
+   "models": [
+    "TETE01.3D",
+    "CORPS03.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 39,
+   "behaviour_mode": 2,
+   "part1_obj": 1,
+   "part2_obj": 15,
+   "part3_obj": 19,
+   "models": [
+    "TETE01.3D",
+    "CORPS03.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 39,
+   "behaviour_mode": 2,
+   "part1_obj": 1,
+   "part2_obj": 15,
+   "part3_obj": 102,
+   "models": [
+    "TETE01.3D",
+    "CORPS03.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 27,
+   "behaviour_mode": 1,
+   "part1_obj": 1,
+   "part2_obj": 16,
+   "part3_obj": 17,
+   "models": [
+    "TETE01.3D",
+    "CORPS04.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 27,
+   "behaviour_mode": 2,
+   "part1_obj": 1,
+   "part2_obj": 16,
+   "part3_obj": 19,
+   "models": [
+    "TETE01.3D",
+    "CORPS04.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 27,
+   "behaviour_mode": 2,
+   "part1_obj": 1,
+   "part2_obj": 16,
+   "part3_obj": 102,
+   "models": [
+    "TETE01.3D",
+    "CORPS04.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 24,
+   "behaviour_mode": 0,
+   "part1_obj": 3,
+   "part2_obj": 13,
+   "part3_obj": 17,
+   "models": [
+    "TETE03.3D",
+    "CORPS01.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 24,
+   "behaviour_mode": 2,
+   "part1_obj": 3,
+   "part2_obj": 13,
+   "part3_obj": 19,
+   "models": [
+    "TETE03.3D",
+    "CORPS01.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 24,
+   "behaviour_mode": 2,
+   "part1_obj": 3,
+   "part2_obj": 13,
+   "part3_obj": 102,
+   "models": [
+    "TETE03.3D",
+    "CORPS01.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 48,
+   "behaviour_mode": 1,
+   "part1_obj": 3,
+   "part2_obj": 14,
+   "part3_obj": 17,
+   "models": [
+    "TETE03.3D",
+    "CORPS02.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 48,
+   "behaviour_mode": 2,
+   "part1_obj": 3,
+   "part2_obj": 14,
+   "part3_obj": 19,
+   "models": [
+    "TETE03.3D",
+    "CORPS02.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 48,
+   "behaviour_mode": 2,
+   "part1_obj": 3,
+   "part2_obj": 14,
+   "part3_obj": 102,
+   "models": [
+    "TETE03.3D",
+    "CORPS02.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 49,
+   "behaviour_mode": 0,
+   "part1_obj": 3,
+   "part2_obj": 15,
+   "part3_obj": 17,
+   "models": [
+    "TETE03.3D",
+    "CORPS03.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 49,
+   "behaviour_mode": 2,
+   "part1_obj": 3,
+   "part2_obj": 15,
+   "part3_obj": 19,
+   "models": [
+    "TETE03.3D",
+    "CORPS03.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 49,
+   "behaviour_mode": 2,
+   "part1_obj": 3,
+   "part2_obj": 15,
+   "part3_obj": 102,
+   "models": [
+    "TETE03.3D",
+    "CORPS03.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 28,
+   "behaviour_mode": 1,
+   "part1_obj": 3,
+   "part2_obj": 16,
+   "part3_obj": 17,
+   "models": [
+    "TETE03.3D",
+    "CORPS04.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 28,
+   "behaviour_mode": 2,
+   "part1_obj": 3,
+   "part2_obj": 16,
+   "part3_obj": 19,
+   "models": [
+    "TETE03.3D",
+    "CORPS04.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 28,
+   "behaviour_mode": 2,
+   "part1_obj": 3,
+   "part2_obj": 16,
+   "part3_obj": 102,
+   "models": [
+    "TETE03.3D",
+    "CORPS04.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 52,
+   "behaviour_mode": 0,
+   "part1_obj": 5,
+   "part2_obj": 13,
+   "part3_obj": 17,
+   "models": [
+    "TETE05.3D",
+    "CORPS01.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 52,
+   "behaviour_mode": 2,
+   "part1_obj": 5,
+   "part2_obj": 13,
+   "part3_obj": 19,
+   "models": [
+    "TETE05.3D",
+    "CORPS01.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 52,
+   "behaviour_mode": 2,
+   "part1_obj": 5,
+   "part2_obj": 13,
+   "part3_obj": 102,
+   "models": [
+    "TETE05.3D",
+    "CORPS01.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 55,
+   "behaviour_mode": 1,
+   "part1_obj": 5,
+   "part2_obj": 14,
+   "part3_obj": 17,
+   "models": [
+    "TETE05.3D",
+    "CORPS02.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 55,
+   "behaviour_mode": 2,
+   "part1_obj": 5,
+   "part2_obj": 14,
+   "part3_obj": 19,
+   "models": [
+    "TETE05.3D",
+    "CORPS02.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 55,
+   "behaviour_mode": 2,
+   "part1_obj": 5,
+   "part2_obj": 14,
+   "part3_obj": 102,
+   "models": [
+    "TETE05.3D",
+    "CORPS02.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 56,
+   "behaviour_mode": 0,
+   "part1_obj": 5,
+   "part2_obj": 15,
+   "part3_obj": 17,
+   "models": [
+    "TETE05.3D",
+    "CORPS03.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 56,
+   "behaviour_mode": 2,
+   "part1_obj": 5,
+   "part2_obj": 15,
+   "part3_obj": 19,
+   "models": [
+    "TETE05.3D",
+    "CORPS03.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 56,
+   "behaviour_mode": 2,
+   "part1_obj": 5,
+   "part2_obj": 15,
+   "part3_obj": 102,
+   "models": [
+    "TETE05.3D",
+    "CORPS03.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 57,
+   "behaviour_mode": 1,
+   "part1_obj": 5,
+   "part2_obj": 16,
+   "part3_obj": 17,
+   "models": [
+    "TETE05.3D",
+    "CORPS04.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 57,
+   "behaviour_mode": 2,
+   "part1_obj": 5,
+   "part2_obj": 16,
+   "part3_obj": 19,
+   "models": [
+    "TETE05.3D",
+    "CORPS04.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 57,
+   "behaviour_mode": 2,
+   "part1_obj": 5,
+   "part2_obj": 16,
+   "part3_obj": 102,
+   "models": [
+    "TETE05.3D",
+    "CORPS04.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 58,
+   "behaviour_mode": 0,
+   "part1_obj": 7,
+   "part2_obj": 13,
+   "part3_obj": 17,
+   "models": [
+    "TETE07.3D",
+    "CORPS01.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 58,
+   "behaviour_mode": 2,
+   "part1_obj": 7,
+   "part2_obj": 13,
+   "part3_obj": 19,
+   "models": [
+    "TETE07.3D",
+    "CORPS01.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 58,
+   "behaviour_mode": 2,
+   "part1_obj": 7,
+   "part2_obj": 13,
+   "part3_obj": 102,
+   "models": [
+    "TETE07.3D",
+    "CORPS01.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 60,
+   "behaviour_mode": 1,
+   "part1_obj": 7,
+   "part2_obj": 14,
+   "part3_obj": 17,
+   "models": [
+    "TETE07.3D",
+    "CORPS02.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 60,
+   "behaviour_mode": 2,
+   "part1_obj": 7,
+   "part2_obj": 14,
+   "part3_obj": 19,
+   "models": [
+    "TETE07.3D",
+    "CORPS02.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 60,
+   "behaviour_mode": 2,
+   "part1_obj": 7,
+   "part2_obj": 14,
+   "part3_obj": 102,
+   "models": [
+    "TETE07.3D",
+    "CORPS02.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 65,
+   "behaviour_mode": 0,
+   "part1_obj": 7,
+   "part2_obj": 15,
+   "part3_obj": 17,
+   "models": [
+    "TETE07.3D",
+    "CORPS03.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 65,
+   "behaviour_mode": 2,
+   "part1_obj": 7,
+   "part2_obj": 15,
+   "part3_obj": 19,
+   "models": [
+    "TETE07.3D",
+    "CORPS03.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 65,
+   "behaviour_mode": 2,
+   "part1_obj": 7,
+   "part2_obj": 15,
+   "part3_obj": 102,
+   "models": [
+    "TETE07.3D",
+    "CORPS03.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 66,
+   "behaviour_mode": 1,
+   "part1_obj": 7,
+   "part2_obj": 16,
+   "part3_obj": 17,
+   "models": [
+    "TETE07.3D",
+    "CORPS04.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 66,
+   "behaviour_mode": 2,
+   "part1_obj": 7,
+   "part2_obj": 16,
+   "part3_obj": 19,
+   "models": [
+    "TETE07.3D",
+    "CORPS04.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 66,
+   "behaviour_mode": 2,
+   "part1_obj": 7,
+   "part2_obj": 16,
+   "part3_obj": 102,
+   "models": [
+    "TETE07.3D",
+    "CORPS04.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 25,
+   "behaviour_mode": 0,
+   "part1_obj": 9,
+   "part2_obj": 13,
+   "part3_obj": 17,
+   "models": [
+    "TETE09.3D",
+    "CORPS01.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 25,
+   "behaviour_mode": 2,
+   "part1_obj": 9,
+   "part2_obj": 13,
+   "part3_obj": 19,
+   "models": [
+    "TETE09.3D",
+    "CORPS01.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 25,
+   "behaviour_mode": 2,
+   "part1_obj": 9,
+   "part2_obj": 13,
+   "part3_obj": 102,
+   "models": [
+    "TETE09.3D",
+    "CORPS01.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 90,
+   "behaviour_mode": 1,
+   "part1_obj": 9,
+   "part2_obj": 14,
+   "part3_obj": 17,
+   "models": [
+    "TETE09.3D",
+    "CORPS02.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 90,
+   "behaviour_mode": 2,
+   "part1_obj": 9,
+   "part2_obj": 14,
+   "part3_obj": 19,
+   "models": [
+    "TETE09.3D",
+    "CORPS02.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 90,
+   "behaviour_mode": 2,
+   "part1_obj": 9,
+   "part2_obj": 14,
+   "part3_obj": 102,
+   "models": [
+    "TETE09.3D",
+    "CORPS02.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 91,
+   "behaviour_mode": 0,
+   "part1_obj": 9,
+   "part2_obj": 15,
+   "part3_obj": 17,
+   "models": [
+    "TETE09.3D",
+    "CORPS03.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 91,
+   "behaviour_mode": 2,
+   "part1_obj": 9,
+   "part2_obj": 15,
+   "part3_obj": 19,
+   "models": [
+    "TETE09.3D",
+    "CORPS03.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 91,
+   "behaviour_mode": 2,
+   "part1_obj": 9,
+   "part2_obj": 15,
+   "part3_obj": 102,
+   "models": [
+    "TETE09.3D",
+    "CORPS03.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 29,
+   "behaviour_mode": 1,
+   "part1_obj": 9,
+   "part2_obj": 16,
+   "part3_obj": 17,
+   "models": [
+    "TETE09.3D",
+    "CORPS04.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 29,
+   "behaviour_mode": 2,
+   "part1_obj": 9,
+   "part2_obj": 16,
+   "part3_obj": 19,
+   "models": [
+    "TETE09.3D",
+    "CORPS04.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 29,
+   "behaviour_mode": 2,
+   "part1_obj": 9,
+   "part2_obj": 16,
+   "part3_obj": 102,
+   "models": [
+    "TETE09.3D",
+    "CORPS04.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 26,
+   "behaviour_mode": 0,
+   "part1_obj": 11,
+   "part2_obj": 13,
+   "part3_obj": 17,
+   "models": [
+    "TETE11.3D",
+    "CORPS01.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 26,
+   "behaviour_mode": 2,
+   "part1_obj": 11,
+   "part2_obj": 13,
+   "part3_obj": 19,
+   "models": [
+    "TETE11.3D",
+    "CORPS01.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 26,
+   "behaviour_mode": 2,
+   "part1_obj": 11,
+   "part2_obj": 13,
+   "part3_obj": 102,
+   "models": [
+    "TETE11.3D",
+    "CORPS01.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 92,
+   "behaviour_mode": 1,
+   "part1_obj": 11,
+   "part2_obj": 14,
+   "part3_obj": 17,
+   "models": [
+    "TETE11.3D",
+    "CORPS02.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 92,
+   "behaviour_mode": 2,
+   "part1_obj": 11,
+   "part2_obj": 14,
+   "part3_obj": 19,
+   "models": [
+    "TETE11.3D",
+    "CORPS02.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 92,
+   "behaviour_mode": 2,
+   "part1_obj": 11,
+   "part2_obj": 14,
+   "part3_obj": 102,
+   "models": [
+    "TETE11.3D",
+    "CORPS02.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 93,
+   "behaviour_mode": 0,
+   "part1_obj": 11,
+   "part2_obj": 15,
+   "part3_obj": 17,
+   "models": [
+    "TETE11.3D",
+    "CORPS03.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 93,
+   "behaviour_mode": 2,
+   "part1_obj": 11,
+   "part2_obj": 15,
+   "part3_obj": 19,
+   "models": [
+    "TETE11.3D",
+    "CORPS03.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 93,
+   "behaviour_mode": 2,
+   "part1_obj": 11,
+   "part2_obj": 15,
+   "part3_obj": 102,
+   "models": [
+    "TETE11.3D",
+    "CORPS03.3D",
+    "AILES02.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 19,
+   "behaviour_mode": 1,
+   "part1_obj": 11,
+   "part2_obj": 16,
+   "part3_obj": 17,
+   "models": [
+    "TETE11.3D",
+    "CORPS04.3D",
+    "PATTES01.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 19,
+   "behaviour_mode": 2,
+   "part1_obj": 11,
+   "part2_obj": 16,
+   "part3_obj": 19,
+   "models": [
+    "TETE11.3D",
+    "CORPS04.3D",
+    "PIEDSA.3D"
+   ]
+  },
+  {
+   "e0_animal_0c": 19,
+   "behaviour_mode": 2,
+   "part1_obj": 11,
+   "part2_obj": 16,
+   "part3_obj": 102,
+   "models": [
+    "TETE11.3D",
+    "CORPS04.3D",
+    "AILES02.3D"
+   ]
+  }
+ ],
+ "animal_parts_f": [
+  {
+   "part_obj": 13,
+   "value": 1,
+   "model": "CORPS01.3D"
+  },
+  {
+   "part_obj": 14,
+   "value": 5,
+   "model": "CORPS02.3D"
+  },
+  {
+   "part_obj": 15,
+   "value": 2,
+   "model": "CORPS03.3D"
+  },
+  {
+   "part_obj": 16,
+   "value": 0,
+   "model": "CORPS04.3D"
+  },
+  {
+   "part_obj": 17,
+   "value": 3,
+   "model": "PATTES01.3D"
+  },
+  {
+   "part_obj": 19,
+   "value": 4,
+   "model": "PIEDSA.3D"
+  },
+  {
+   "part_obj": 102,
+   "value": 5,
+   "model": "AILES02.3D"
+  }
+ ],
+ "animal_races_g": [
+  {
+   "race_obj": 1,
+   "satiety": 1,
+   "aggressiveness": 5,
+   "attack_kind": 3,
+   "pad": 0
+  },
+  {
+   "race_obj": 3,
+   "satiety": 10,
+   "aggressiveness": 5,
+   "attack_kind": 2,
+   "pad": 0
+  },
+  {
+   "race_obj": 5,
+   "satiety": 0,
+   "aggressiveness": 0,
+   "attack_kind": 5,
+   "pad": 0
+  },
+  {
+   "race_obj": 7,
+   "satiety": 5,
+   "aggressiveness": 1,
+   "attack_kind": 1,
+   "pad": 0
+  },
+  {
+   "race_obj": 9,
+   "satiety": 10,
+   "aggressiveness": 1,
+   "attack_kind": 4,
+   "pad": 0
+  },
+  {
+   "race_obj": 11,
+   "satiety": 20,
+   "aggressiveness": 10,
+   "attack_kind": 6,
+   "pad": 0
+  }
+ ],
+ "detector_modes_h": [
+  {
+   "name_str": 0,
+   "min_id": 0,
+   "max_id": 0,
+   "flags": 0,
+   "bg_colour": 0,
+   "blip_colour": 0,
+   "pad": 0,
+   "name": ""
+  },
+  {
+   "name_str": 18,
+   "min_id": 150,
+   "max_id": 199,
+   "flags": 16,
+   "bg_colour": 8,
+   "blip_colour": 15,
+   "pad": 80,
+   "name": "Radar"
+  },
+  {
+   "name_str": 50,
+   "min_id": 99,
+   "max_id": 99,
+   "flags": 19,
+   "bg_colour": 8,
+   "blip_colour": 5,
+   "pad": 192,
+   "name": "Tierdetektor"
+  },
+  {
+   "name_str": 100,
+   "min_id": 88,
+   "max_id": 88,
+   "flags": 27,
+   "bg_colour": 8,
+   "blip_colour": 15,
+   "pad": 184,
+   "name": "Physcraft-Detektor"
+  },
+  {
+   "name_str": 75,
+   "min_id": 900,
+   "max_id": 989,
+   "flags": 18,
+   "bg_colour": 8,
+   "blip_colour": 7,
+   "pad": 4,
+   "name": "Waffen-Scanner"
+  },
+  {
+   "name_str": 76,
+   "min_id": 87,
+   "max_id": 87,
+   "flags": 18,
+   "bg_colour": 8,
+   "blip_colour": 7,
+   "pad": 14,
+   "name": "Minendetektor"
+  },
+  {
+   "name_str": 77,
+   "min_id": 798,
+   "max_id": 899,
+   "flags": 18,
+   "bg_colour": 8,
+   "blip_colour": 7,
+   "pad": 163,
+   "name": "Objekt-Scanner"
+  },
+  {
+   "name_str": 78,
+   "min_id": 997,
+   "max_id": 997,
+   "flags": 31,
+   "bg_colour": 8,
+   "blip_colour": 6,
+   "pad": 48,
+   "name": "Geschoα-Radar"
+  }
+ ],
+ "triggers": [
+  {
+   "index": 0,
+   "key": -999,
+   "event": "action",
+   "event_code": 16,
+   "param": 99,
+   "script_offset": 0,
+   "param_meaning": "use/touch",
+   "key_meaning": "world (startup)",
+   "script": [
+    "SOLID_ON    162   ; id 162: 9 obj (FILASER.3D,FILASER1.3D)",
+    "SET_VAR     -165 1   ; obj#165 MINE.3D id=87 @[336, 0, 24]",
+    "SPECIAL     4 141 124   ; if planet-4 visits>=2 hide objects #141 and #124",
+    "SPECIAL     4 228 0   ; if planet-4 visits>=2 hide objects #228 and #0",
+    "MSG         96   ; \"SIE SIND AUF ETHER\"",
+    "END         "
+   ]
+  },
+  {
+   "index": 1,
+   "key": -999,
+   "event": "action",
+   "event_code": 16,
+   "param": 98,
+   "script_offset": 24,
+   "param_meaning": "low-detail world init",
+   "key_meaning": "world (startup)",
+   "script": [
+    "FX_OBJ      333 0 0   ; hide id 333: 1 obj (VOLANT.3D)",
+    "FX_OBJ      334 0 0   ; hide",
+    "FX_OBJ      502 0 0   ; hide id 502: 6 obj (PLANT.3D)",
+    "SOLID_OFF   502   ; id 502: 6 obj (PLANT.3D)",
+    "FX_OBJ      208 0 0   ; hide id 208: 5 obj (PLANCA02.3D)",
+    "SOLID_OFF   208   ; id 208: 5 obj (PLANCA02.3D)",
+    "SOLID_ON    162   ; id 162: 9 obj (FILASER.3D,FILASER1.3D)",
+    "SET_VAR     -165 1   ; obj#165 MINE.3D id=87 @[336, 0, 24]",
+    "SPECIAL     4 141 124   ; if planet-4 visits>=2 hide objects #141 and #124",
+    "SPECIAL     4 228 0   ; if planet-4 visits>=2 hide objects #228 and #0",
+    "MSG         96   ; \"SIE SIND AUF ETHER\"",
+    "END         "
+   ]
+  },
+  {
+   "index": 2,
+   "key": 806,
+   "event": "action",
+   "event_code": 16,
+   "param": 84,
+   "script_offset": 74,
+   "param_meaning": "item switched on",
+   "key_meaning": "id 806: 1 obj (PSYCHO.3D)",
+   "script": [
+    "ACTOR_GOTO  -173 1   ; obj#173 MALCOUT.3D id=88 @[-3822, 0, -700]",
+    "ACTOR_GOTO  -154 1   ; obj#154 ROBOT.3D id=88 @[2000, 0, -2000]",
+    "ACTOR_GOTO  -156 1   ; obj#156 ROBOT.3D id=88 @[2000, 0, 2000]",
+    "END         "
+   ]
+  },
+  {
+   "index": 3,
+   "key": 806,
+   "event": "action",
+   "event_code": 16,
+   "param": 85,
+   "script_offset": 87,
+   "param_meaning": "item switched off",
+   "key_meaning": "id 806: 1 obj (PSYCHO.3D)",
+   "script": [
+    "ACTOR_GOTO  -153 1   ; obj#153 ROBOT.3D id=88 @[-2000, 0, -2000]",
+    "END         "
+   ]
+  },
+  {
+   "index": 4,
+   "key": 130,
+   "event": "zone_enter",
+   "event_code": 26,
+   "param": 255,
+   "script_offset": 92,
+   "key_meaning": "zone id 130",
+   "script": [
+    "SOLID_OFF   -241   ; obj#241 BLIND01.3D id=166 @[-250, 0, -300]",
+    "ACTOR_GOTO  -241 1   ; obj#241 BLIND01.3D id=166 @[-250, 0, -300]",
+    "ACTOR_FWD   -241   ; obj#241 BLIND01.3D id=166 @[-250, 0, -300]",
+    "FX_OBJ      -249 11 99   ; obj#249 FILROUGE.3D id=249 @[-250, 0, -300]",
+    "END         "
+   ]
+  },
+  {
+   "index": 5,
+   "key": 999,
+   "event": "hit",
+   "event_code": 15,
+   "param": 1,
+   "script_offset": 108,
+   "key_meaning": "id 999 = dynamic objects (animals)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          6 12",
+    "SOUND       15 1000 5000   ; sound 15 ATAK3.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 6,
+   "key": 999,
+   "event": "hit",
+   "event_code": 15,
+   "param": 2,
+   "script_offset": 121,
+   "key_meaning": "id 999 = dynamic objects (animals)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 7",
+    "SOUND       15 1000 5000   ; sound 15 ATAK3.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 7,
+   "key": 999,
+   "event": "hit",
+   "event_code": 15,
+   "param": 3,
+   "script_offset": 134,
+   "key_meaning": "id 999 = dynamic objects (animals)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 10",
+    "FX          6 10",
+    "FX          3 10",
+    "SOUND       15 1000 5000   ; sound 15 ATAK3.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 8,
+   "key": 999,
+   "event": "hit",
+   "event_code": 15,
+   "param": 4,
+   "script_offset": 153,
+   "key_meaning": "id 999 = dynamic objects (animals)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          4 5",
+    "SOUND       15 1000 5000   ; sound 15 ATAK3.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 9,
+   "key": 999,
+   "event": "hit",
+   "event_code": 15,
+   "param": 5,
+   "script_offset": 166,
+   "key_meaning": "id 999 = dynamic objects (animals)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 10",
+    "FX          7 10",
+    "FX          8 10",
+    "SOUND       15 1000 5000   ; sound 15 ATAK3.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 10,
+   "key": 999,
+   "event": "hit",
+   "event_code": 15,
+   "param": 6,
+   "script_offset": 185,
+   "key_meaning": "id 999 = dynamic objects (animals)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 10",
+    "FX          9 10",
+    "FX          8 10",
+    "SOUND       15 1000 5000   ; sound 15 ATAK3.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 11,
+   "key": 999,
+   "event": "hit",
+   "event_code": 15,
+   "param": 7,
+   "script_offset": 204,
+   "key_meaning": "id 999 = dynamic objects (animals)",
+   "script": [
+    "SOUND       13 1000 5000   ; sound 13 EXPLO.SND repeat=1 src=self (if drawn) rate=5000",
+    "FX          99 99   ; clear all FX",
+    "FX          9 4",
+    "FX          8 4",
+    "END         "
+   ]
+  },
+  {
+   "index": 12,
+   "key": 999,
+   "event": "hit",
+   "event_code": 15,
+   "param": 8,
+   "script_offset": 220,
+   "key_meaning": "id 999 = dynamic objects (animals)",
+   "script": [
+    "SOUND       13 1000 5000   ; sound 13 EXPLO.SND repeat=1 src=self (if drawn) rate=5000",
+    "FX          99 99   ; clear all FX",
+    "FX          9 4",
+    "FX          8 4",
+    "END         "
+   ]
+  },
+  {
+   "index": 13,
+   "key": 999,
+   "event": "hit",
+   "event_code": 15,
+   "param": 9,
+   "script_offset": 236,
+   "key_meaning": "id 999 = dynamic objects (animals)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 9",
+    "FX          6 9",
+    "SOUND       15 1000 5000   ; sound 15 ATAK3.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 14,
+   "key": 999,
+   "event": "hit",
+   "event_code": 15,
+   "param": 10,
+   "script_offset": 252,
+   "key_meaning": "id 999 = dynamic objects (animals)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 48",
+    "FX          6 48",
+    "FX          12 48",
+    "SOUND       15 1000 5000   ; sound 15 ATAK3.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 15,
+   "key": 999,
+   "event": "hit",
+   "event_code": 15,
+   "param": 11,
+   "script_offset": 271,
+   "key_meaning": "id 999 = dynamic objects (animals)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          5 4",
+    "FX          7 99",
+    "FX          11 99",
+    "FX          8 99",
+    "SOUND       15 1000 5000   ; sound 15 ATAK3.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 16,
+   "key": 999,
+   "event": "hit",
+   "event_code": 15,
+   "param": 12,
+   "script_offset": 293,
+   "key_meaning": "id 999 = dynamic objects (animals)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          9 3",
+    "FX          1 3",
+    "SOUND       15 1000 5000   ; sound 15 ATAK3.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 17,
+   "key": 999,
+   "event": "hit",
+   "event_code": 15,
+   "param": 13,
+   "script_offset": 309,
+   "key_meaning": "id 999 = dynamic objects (animals)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          9 6",
+    "FX          1 6",
+    "SOUND       15 1000 5000   ; sound 15 ATAK3.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 18,
+   "key": 999,
+   "event": "hit",
+   "event_code": 15,
+   "param": 14,
+   "script_offset": 325,
+   "key_meaning": "id 999 = dynamic objects (animals)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 10",
+    "FX          7 10",
+    "FX          12 10",
+    "FX          8 10",
+    "SOUND       15 1000 5000   ; sound 15 ATAK3.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 19,
+   "key": 999,
+   "event": "hit",
+   "event_code": 15,
+   "param": 96,
+   "script_offset": 347,
+   "param_meaning": "neutralised (weapon kind 7/8)",
+   "key_meaning": "id 999 = dynamic objects (animals)",
+   "script": [
+    "SOUND       13 1000 5000   ; sound 13 EXPLO.SND repeat=1 src=self (if drawn) rate=5000",
+    "FX          9 99",
+    "FX          1 99",
+    "FX          10 99",
+    "END         "
+   ]
+  },
+  {
+   "index": 20,
+   "key": 999,
+   "event": "hit",
+   "event_code": 15,
+   "param": 98,
+   "script_offset": 363,
+   "param_meaning": "killed",
+   "key_meaning": "id 999 = dynamic objects (animals)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          9 99",
+    "FX          1 99",
+    "FX          10 99",
+    "SOUND       15 1000 2000   ; sound 15 ATAK3.SND repeat=1 src=self (if drawn) rate=2000",
+    "END         "
+   ]
+  },
+  {
+   "index": 21,
+   "key": -21,
+   "event": "hit",
+   "event_code": 15,
+   "param": 1,
+   "script_offset": 382,
+   "key_meaning": "player body (obj#21)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "SOUND       11 1000 7000   ; sound 11 ETOU.SND repeat=1 src=self (if drawn) rate=7000",
+    "FX          6 12",
+    "STAT_SUB    1 2   ; temperature(0-19,10=ok)",
+    "END         "
+   ]
+  },
+  {
+   "index": 22,
+   "key": -21,
+   "event": "hit",
+   "event_code": 15,
+   "param": 2,
+   "script_offset": 398,
+   "key_meaning": "player body (obj#21)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 7",
+    "SOUND       4 1000 7000   ; sound 4 SIFFLE2.SND repeat=1 src=self (if drawn) rate=7000",
+    "END         "
+   ]
+  },
+  {
+   "index": 23,
+   "key": -21,
+   "event": "hit",
+   "event_code": 15,
+   "param": 3,
+   "script_offset": 411,
+   "key_meaning": "player body (obj#21)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "SOUND       4 4000 7000   ; sound 4 SIFFLE2.SND repeat=4 src=self (if drawn) rate=7000",
+    "FX          1 10",
+    "FX          6 10",
+    "FX          3 10",
+    "STAT_SUB    2 3   ; oxygen(0-19)",
+    "END         "
+   ]
+  },
+  {
+   "index": 24,
+   "key": -21,
+   "event": "hit",
+   "event_code": 15,
+   "param": 4,
+   "script_offset": 433,
+   "key_meaning": "player body (obj#21)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "SOUND       1 1000 5000   ; sound 1 CHOC1.SND repeat=1 src=self (if drawn) rate=5000",
+    "FX          4 5",
+    "END         "
+   ]
+  },
+  {
+   "index": 25,
+   "key": -21,
+   "event": "hit",
+   "event_code": 15,
+   "param": 5,
+   "script_offset": 446,
+   "key_meaning": "player body (obj#21)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 10",
+    "FX          7 10",
+    "FX          8 10",
+    "STAT_ADD    1 2   ; temperature(0-19,10=ok)",
+    "SOUND       1 1000 3500   ; sound 1 CHOC1.SND repeat=1 src=self (if drawn) rate=3500",
+    "END         "
+   ]
+  },
+  {
+   "index": 26,
+   "key": -21,
+   "event": "hit",
+   "event_code": 15,
+   "param": 6,
+   "script_offset": 468,
+   "key_meaning": "player body (obj#21)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 10",
+    "FX          9 10",
+    "FX          8 10",
+    "STAT_ADD    1 2   ; temperature(0-19,10=ok)",
+    "SOUND       4 1000 3500   ; sound 4 SIFFLE2.SND repeat=1 src=self (if drawn) rate=3500",
+    "END         "
+   ]
+  },
+  {
+   "index": 27,
+   "key": -21,
+   "event": "hit",
+   "event_code": 15,
+   "param": 7,
+   "script_offset": 490,
+   "key_meaning": "player body (obj#21)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          9 9",
+    "FX          8 9",
+    "FX          5 2",
+    "SOUND       13 1000 5000   ; sound 13 EXPLO.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 28,
+   "key": -21,
+   "event": "hit",
+   "event_code": 15,
+   "param": 8,
+   "script_offset": 509,
+   "key_meaning": "player body (obj#21)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          9 9",
+    "FX          8 9",
+    "FX          5 2",
+    "SOUND       13 1000 5000   ; sound 13 EXPLO.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 29,
+   "key": -21,
+   "event": "hit",
+   "event_code": 15,
+   "param": 9,
+   "script_offset": 528,
+   "key_meaning": "player body (obj#21)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 9",
+    "FX          6 9",
+    "SOUND       11 1000 7000   ; sound 11 ETOU.SND repeat=1 src=self (if drawn) rate=7000",
+    "END         "
+   ]
+  },
+  {
+   "index": 30,
+   "key": -21,
+   "event": "hit",
+   "event_code": 15,
+   "param": 10,
+   "script_offset": 544,
+   "key_meaning": "player body (obj#21)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 48",
+    "FX          6 48",
+    "FX          12 48",
+    "SOUND       11 1000 7000   ; sound 11 ETOU.SND repeat=1 src=self (if drawn) rate=7000",
+    "END         "
+   ]
+  },
+  {
+   "index": 31,
+   "key": -21,
+   "event": "hit",
+   "event_code": 15,
+   "param": 11,
+   "script_offset": 563,
+   "key_meaning": "player body (obj#21)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          5 4",
+    "FX          7 99",
+    "FX          8 99",
+    "SOUND       13 1000 5000   ; sound 13 EXPLO.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 32,
+   "key": -21,
+   "event": "hit",
+   "event_code": 15,
+   "param": 12,
+   "script_offset": 582,
+   "key_meaning": "player body (obj#21)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          9 3",
+    "FX          1 3",
+    "SOUND       11 1000 7000   ; sound 11 ETOU.SND repeat=1 src=self (if drawn) rate=7000",
+    "END         "
+   ]
+  },
+  {
+   "index": 33,
+   "key": -21,
+   "event": "hit",
+   "event_code": 15,
+   "param": 13,
+   "script_offset": 598,
+   "key_meaning": "player body (obj#21)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          9 6",
+    "FX          1 6",
+    "SOUND       11 1000 7000   ; sound 11 ETOU.SND repeat=1 src=self (if drawn) rate=7000",
+    "END         "
+   ]
+  },
+  {
+   "index": 34,
+   "key": -21,
+   "event": "hit",
+   "event_code": 15,
+   "param": 14,
+   "script_offset": 614,
+   "key_meaning": "player body (obj#21)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 10",
+    "FX          7 10",
+    "FX          12 10",
+    "FX          8 10",
+    "SOUND       11 2000 3500   ; sound 11 ETOU.SND repeat=2 src=self (if drawn) rate=3500",
+    "END         "
+   ]
+  },
+  {
+   "index": 35,
+   "key": -21,
+   "event": "hit",
+   "event_code": 15,
+   "param": 98,
+   "script_offset": 636,
+   "param_meaning": "killed",
+   "key_meaning": "player body (obj#21)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          9 2",
+    "FX          1 99",
+    "FX          12 99",
+    "END         "
+   ]
+  },
+  {
+   "index": 36,
+   "key": 88,
+   "event": "hit",
+   "event_code": 15,
+   "param": 1,
+   "script_offset": 649,
+   "key_meaning": "id 88 = every NPC body",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          6 12",
+    "END         "
+   ]
+  },
+  {
+   "index": 37,
+   "key": 88,
+   "event": "hit",
+   "event_code": 15,
+   "param": 2,
+   "script_offset": 656,
+   "key_meaning": "id 88 = every NPC body",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 7",
+    "END         "
+   ]
+  },
+  {
+   "index": 38,
+   "key": 88,
+   "event": "hit",
+   "event_code": 15,
+   "param": 3,
+   "script_offset": 663,
+   "key_meaning": "id 88 = every NPC body",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 10",
+    "FX          6 10",
+    "FX          3 10",
+    "END         "
+   ]
+  },
+  {
+   "index": 39,
+   "key": 88,
+   "event": "hit",
+   "event_code": 15,
+   "param": 4,
+   "script_offset": 676,
+   "key_meaning": "id 88 = every NPC body",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          4 7",
+    "END         "
+   ]
+  },
+  {
+   "index": 40,
+   "key": 88,
+   "event": "hit",
+   "event_code": 15,
+   "param": 5,
+   "script_offset": 683,
+   "key_meaning": "id 88 = every NPC body",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 10",
+    "FX          7 10",
+    "FX          8 10",
+    "END         "
+   ]
+  },
+  {
+   "index": 41,
+   "key": 88,
+   "event": "hit",
+   "event_code": 15,
+   "param": 6,
+   "script_offset": 696,
+   "key_meaning": "id 88 = every NPC body",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 10",
+    "FX          9 10",
+    "FX          8 10",
+    "END         "
+   ]
+  },
+  {
+   "index": 42,
+   "key": 88,
+   "event": "hit",
+   "event_code": 15,
+   "param": 7,
+   "script_offset": 709,
+   "key_meaning": "id 88 = every NPC body",
+   "script": [
+    "SOUND       13 1000 5000   ; sound 13 EXPLO.SND repeat=1 src=self (if drawn) rate=5000",
+    "FX          99 99   ; clear all FX",
+    "FX          9 4",
+    "FX          8 4",
+    "END         "
+   ]
+  },
+  {
+   "index": 43,
+   "key": 88,
+   "event": "hit",
+   "event_code": 15,
+   "param": 8,
+   "script_offset": 725,
+   "key_meaning": "id 88 = every NPC body",
+   "script": [
+    "SOUND       13 1000 5000   ; sound 13 EXPLO.SND repeat=1 src=self (if drawn) rate=5000",
+    "FX          99 99   ; clear all FX",
+    "FX          9 4",
+    "FX          8 4",
+    "END         "
+   ]
+  },
+  {
+   "index": 44,
+   "key": 88,
+   "event": "hit",
+   "event_code": 15,
+   "param": 9,
+   "script_offset": 741,
+   "key_meaning": "id 88 = every NPC body",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 9",
+    "FX          6 9",
+    "END         "
+   ]
+  },
+  {
+   "index": 45,
+   "key": 88,
+   "event": "hit",
+   "event_code": 15,
+   "param": 10,
+   "script_offset": 751,
+   "key_meaning": "id 88 = every NPC body",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 48",
+    "FX          6 48",
+    "FX          12 48",
+    "END         "
+   ]
+  },
+  {
+   "index": 46,
+   "key": 88,
+   "event": "hit",
+   "event_code": 15,
+   "param": 11,
+   "script_offset": 764,
+   "key_meaning": "id 88 = every NPC body",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          5 4",
+    "FX          7 99",
+    "FX          11 99",
+    "FX          8 99",
+    "END         "
+   ]
+  },
+  {
+   "index": 47,
+   "key": 88,
+   "event": "hit",
+   "event_code": 15,
+   "param": 12,
+   "script_offset": 780,
+   "key_meaning": "id 88 = every NPC body",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          9 3",
+    "FX          1 3",
+    "END         "
+   ]
+  },
+  {
+   "index": 48,
+   "key": 88,
+   "event": "hit",
+   "event_code": 15,
+   "param": 13,
+   "script_offset": 790,
+   "key_meaning": "id 88 = every NPC body",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          9 6",
+    "FX          1 6",
+    "END         "
+   ]
+  },
+  {
+   "index": 49,
+   "key": 88,
+   "event": "hit",
+   "event_code": 15,
+   "param": 14,
+   "script_offset": 800,
+   "key_meaning": "id 88 = every NPC body",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 10",
+    "FX          7 10",
+    "FX          12 10",
+    "FX          8 10",
+    "END         "
+   ]
+  },
+  {
+   "index": 50,
+   "key": 88,
+   "event": "hit",
+   "event_code": 15,
+   "param": 98,
+   "script_offset": 816,
+   "param_meaning": "killed",
+   "key_meaning": "id 88 = every NPC body",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          9 99",
+    "FX          1 99",
+    "FX          12 99",
+    "FX          11 99",
+    "SOUND       3 1000 0   ; sound 3 MORTH.SND repeat=1 src=self (if drawn) rate=0",
+    "END         "
+   ]
+  },
+  {
+   "index": 51,
+   "key": 87,
+   "event": "hit",
+   "event_code": 15,
+   "param": 1,
+   "script_offset": 838,
+   "key_meaning": "id 87: 2 obj (MINE.3D)",
+   "script": [
+    "FX          6 10",
+    "SET_VAR     0 0   ; self",
+    "SOUND       11 1000 7000   ; sound 11 ETOU.SND repeat=1 src=self (if drawn) rate=7000",
+    "END         "
+   ]
+  },
+  {
+   "index": 52,
+   "key": 87,
+   "event": "action",
+   "event_code": 16,
+   "param": 84,
+   "script_offset": 852,
+   "param_meaning": "item switched on",
+   "key_meaning": "id 87: 2 obj (MINE.3D)",
+   "script": [
+    "SET_VAR     0 1   ; self",
+    "MSG         99   ; \"Aktive Mine\"",
+    "END         "
+   ]
+  },
+  {
+   "index": 53,
+   "key": 87,
+   "event": "hit",
+   "event_code": 15,
+   "param": 98,
+   "script_offset": 859,
+   "param_meaning": "killed",
+   "key_meaning": "id 87: 2 obj (MINE.3D)",
+   "script": [
+    "SET_VAR     0 0   ; self",
+    "FX          9 99",
+    "FX          5 2",
+    "FX          11 99",
+    "FX          8 10",
+    "SOUND       13 1000 5000   ; sound 13 EXPLO.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 54,
+   "key": 866,
+   "event": "hit",
+   "event_code": 15,
+   "param": 7,
+   "script_offset": 882,
+   "script": [
+    "FX          9 99",
+    "FX          1 99",
+    "FX          12 99",
+    "FX          0 0   ; hide",
+    "SOLID_OFF   0   ; self",
+    "SOUND       13 1000 5000   ; sound 13 EXPLO.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 55,
+   "key": 866,
+   "event": "hit",
+   "event_code": 15,
+   "param": 0,
+   "script_offset": 904,
+   "param_meaning": "any",
+   "script": [
+    "FX          1 10",
+    "SET_VAR     0 1   ; self",
+    "END         "
+   ]
+  },
+  {
+   "index": 56,
+   "key": -460,
+   "event": "hit",
+   "event_code": 15,
+   "param": 7,
+   "script_offset": 912,
+   "script": [
+    "FX          9 99",
+    "FX          1 99",
+    "FX          12 99",
+    "FX          11 99",
+    "SOLID_OFF   0   ; self",
+    "SOUND       13 1000 5000   ; sound 13 EXPLO.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 57,
+   "key": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 7,
+   "script_offset": 934,
+   "key_meaning": "any object",
+   "script": [
+    "FX          9 9",
+    "FX          8 9",
+    "FX          5 2",
+    "SOUND       13 1000 5000   ; sound 13 EXPLO.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 58,
+   "key": 950,
+   "event": "hit",
+   "event_code": 15,
+   "param": 0,
+   "script_offset": 950,
+   "param_meaning": "any",
+   "key_meaning": "id 950: 1 obj (GRENADE.3D)",
+   "script": [
+    "FX          9 99",
+    "FX          5 2",
+    "FX          11 99",
+    "FX          8 10",
+    "SOUND       13 1000 5000   ; sound 13 EXPLO.SND repeat=1 src=self (if drawn) rate=5000",
+    "END         "
+   ]
+  },
+  {
+   "index": 59,
+   "key": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 1,
+   "script_offset": 969,
+   "key_meaning": "any object",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          6 4",
+    "END         "
+   ]
+  },
+  {
+   "index": 60,
+   "key": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 2,
+   "script_offset": 976,
+   "key_meaning": "any object",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 4",
+    "END         "
+   ]
+  },
+  {
+   "index": 61,
+   "key": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 3,
+   "script_offset": 983,
+   "key_meaning": "any object",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 4",
+    "FX          6 4",
+    "FX          12 4",
+    "FX          3 4",
+    "END         "
+   ]
+  },
+  {
+   "index": 62,
+   "key": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 4,
+   "script_offset": 999,
+   "key_meaning": "any object",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          4 4",
+    "END         "
+   ]
+  },
+  {
+   "index": 63,
+   "key": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 5,
+   "script_offset": 1006,
+   "key_meaning": "any object",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 4",
+    "FX          7 4",
+    "FX          8 4",
+    "END         "
+   ]
+  },
+  {
+   "index": 64,
+   "key": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 6,
+   "script_offset": 1019,
+   "key_meaning": "any object",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 4",
+    "FX          9 4",
+    "FX          8 4",
+    "END         "
+   ]
+  },
+  {
+   "index": 65,
+   "key": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 9,
+   "script_offset": 1032,
+   "key_meaning": "any object",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 4",
+    "FX          6 4",
+    "END         "
+   ]
+  },
+  {
+   "index": 66,
+   "key": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 10,
+   "script_offset": 1042,
+   "key_meaning": "any object",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 4",
+    "FX          6 4",
+    "FX          12 4",
+    "FX          2 4",
+    "END         "
+   ]
+  },
+  {
+   "index": 67,
+   "key": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 12,
+   "script_offset": 1058,
+   "key_meaning": "any object",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          9 3",
+    "FX          1 3",
+    "END         "
+   ]
+  },
+  {
+   "index": 68,
+   "key": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 13,
+   "script_offset": 1068,
+   "key_meaning": "any object",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          9 6",
+    "FX          1 6",
+    "END         "
+   ]
+  },
+  {
+   "index": 69,
+   "key": 0,
+   "event": "hit",
+   "event_code": 15,
+   "param": 14,
+   "script_offset": 1078,
+   "key_meaning": "any object",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          1 6",
+    "FX          7 6",
+    "FX          12 6",
+    "FX          8 6",
+    "FX          2 6",
+    "END         "
+   ]
+  },
+  {
+   "index": 70,
+   "key": -21,
+   "event": "hit",
+   "event_code": 15,
+   "param": 96,
+   "script_offset": 1097,
+   "param_meaning": "neutralised (weapon kind 7/8)",
+   "key_meaning": "player body (obj#21)",
+   "script": [
+    "FX          99 99   ; clear all FX",
+    "FX          5 4",
+    "FX          9 99",
+    "FX          11 99",
+    "FX          8 99",
+    "SOUND       13 1000 5000   ; sound 13 EXPLO.SND repeat=1 src=self (if drawn) rate=5000",
+    "FX          1 99",
+    "FX          12 99",
+    "END         "
+   ]
+  },
+  {
+   "index": 71,
+   "key": 88,
+   "event": "hit",
+   "event_code": 15,
+   "param": 96,
+   "script_offset": 1125,
+   "param_meaning": "neutralised (weapon kind 7/8)",
+   "key_meaning": "id 88 = every NPC body",
+   "script": [
+    "SOUND       13 1000 5000   ; sound 13 EXPLO.SND repeat=1 src=self (if drawn) rate=5000",
+    "FX          9 99",
+    "FX          11 99",
+    "END         "
+   ]
+  },
+  {
+   "index": 72,
+   "key": -124,
+   "event": "action",
+   "event_code": 16,
+   "param": 99,
+   "script_offset": 1138,
+   "param_meaning": "use/touch",
+   "key_meaning": "obj#124 BORNE.3D id=357 @[-192, 0, 60]",
+   "script": [
+    "MSG         40   ; \"HABEN SIE EINEN AUSGANGSANSTECKER? J/N\"",
+    "IF_YESNO    1",
+    "SKIP        2",
+    "MSG         41   ; \"HOLEN SIE IHREN AUSGANGSANSTECKER AB!\"",
+    "END         "
+   ]
+  },
+  {
+   "index": 73,
+   "key": 154,
+   "event": "action",
+   "event_code": 16,
+   "param": 99,
+   "script_offset": 1159,
+   "param_meaning": "use/touch",
+   "key_meaning": "id 154: 1 obj (GRPORTE.3D)",
+   "script": [
+    "IF_VAR      0 1   ; self",
+    "SKIP        5",
+    "SOLID_OFF   0   ; self",
+    "ACTOR_GOTO  0 1   ; self",
+    "SET_VAR     0 1   ; self",
+    "SOUND       4 3154 0   ; sound 4 SIFFLE2.SND repeat=3 src=id 154 (if drawn) rate=0",
+    "END         "
+   ]
+  },
+  {
+   "index": 74,
+   "key": 999,
+   "event": "action",
+   "event_code": 16,
+   "param": 3,
+   "script_offset": 1201,
+   "param_meaning": "player uses item of kind 3 (psycho) on it",
+   "key_meaning": "id 999 = dynamic objects (animals)",
+   "script": [
+    "MSG         95   ; \"LASS MICH-UNS IN RUHE, MENSCH!\"",
+    "END         "
+   ]
+  },
+  {
+   "index": 75,
+   "key": -173,
+   "event": "action",
+   "event_code": 16,
+   "param": 3,
+   "script_offset": 1204,
+   "param_meaning": "player uses item of kind 3 (psycho) on it",
+   "key_meaning": "obj#173 MALCOUT.3D id=88 @[-3822, 0, -700]",
+   "script": [
+    "MSG         97   ; \"DU HAST MICH/UNS ALSO GEFUNDEN, MENSCH!\"",
+    "SPECIAL     3 0 0   ; end game (world=-2)",
+    "END         "
+   ]
+  },
+  {
+   "index": 76,
+   "key": 120,
+   "event": "zone_enter",
+   "event_code": 26,
+   "param": 255,
+   "script_offset": 1214,
+   "key_meaning": "zone id 120",
+   "script": [
+    "IF_VAR      -178 0   ; obj#178 MEDIBL01.3D id=206 @[-224, 0, 364]",
+    "SKIP        1",
+    "END         "
+   ]
+  },
+  {
+   "index": 77,
+   "key": 120,
+   "event": "zone_leave",
+   "event_code": 27,
+   "param": 255,
+   "script_offset": 1263,
+   "key_meaning": "zone id 120",
+   "script": [
+    "IF_VAR      -178 1   ; obj#178 MEDIBL01.3D id=206 @[-224, 0, 364]",
+    "SKIP        1",
+    "END         "
+   ]
+  },
+  {
+   "index": 78,
+   "key": 113,
+   "event": "zone_leave",
+   "event_code": 27,
+   "param": 255,
+   "script_offset": 1279,
+   "key_meaning": "zone id 113",
+   "script": [
+    "MSG         0   ; \"ACHTUNG! ZUGANG UNTERSAGT!\"",
+    "END         "
+   ]
+  },
+  {
+   "index": 79,
+   "key": 115,
+   "event": "zone_leave",
+   "event_code": 27,
+   "param": 255,
+   "script_offset": 1282,
+   "key_meaning": "zone id 115",
+   "script": [
+    "STAT_SUB    3 200   ; health(0-137)",
+    "STAT_SUB    2 20   ; oxygen(0-19)",
+    "STAT_SUB    1 20   ; temperature(0-19,10=ok)",
+    "END         "
+   ]
+  }
+ ],
+ "script_bytes": 1292,
+ "script_code_hex": "1fa200235bff011404008d007c00140400e4000000026000124d010000124e01000012f601000020f60112d000000020d0001fa200235bff011404008d007c00140400e40000000260001e53ff011e66ff011e64ff01001e67ff0100200fff1e0fff01210fff1207ff0b630011636311060c030fe803881300116363110107030fe80388130011636311010a11060a11030a030fe803881300116363110405030fe80388130011636311010a11070a11080a030fe80388130011636311010a11090a11080a030fe803881300030de803881311636311090411080400030de803881311636311090411080400116363110109110609030fe803881300116363110130110630110c30030fe803881300116363110504110763110b63110863030fe803881300116363110903110103030fe803881300116363110906110106030fe80388130011636311010a11070a110c0a11080a030fe803881300030de8038813110963110163110a6300116363110963110163110a63030fe803d00700116363030be803581b11060c0a0102001163631101070304e803581b001163630304a00f581b11010a11060a11030a0a0203001163630301e80388131104050011636311010a11070a11080a0901020301e803ac0d0011636311010a11090a11080a0901020304e803ac0d00116363110909110809110502030de803881300116363110909110809110502030de803881300116363110109110609030be803581b00116363110130110630110c30030be803581b00116363110504110763110863030de803881300116363110903110103030be803581b00116363110906110106030be803581b0011636311010a11070a110c0a11080a030bd007ac0d00116363110902110163110c630011636311060c001163631101070011636311010a11060a11030a001163631104070011636311010a11070a11080a0011636311010a11090a11080a00030de803881311636311090411080400030de80388131163631109041108040011636311010911060900116363110130110630110c3000116363110504110763110b6311086300116363110903110103001163631109061101060011636311010a11070a110c0a11080a00116363110963110163110c63110b630303e80300000011060a23000000030be803581b002300000102630023000000110963110502110b6311080a030de803881300110963110163110c63110000200000030de80388130011010a2300000100110963110163110c63110b63200000030de803881300110909110809110502030de803881300110963110502110b6311080a030de8038813001163631106040011636311010400116363110104110604110c041103040011636311040400116363110104110704110804001163631101041109041108040011636311010411060400116363110104110604110c04110204001163631109031101030011636311090611010600116363110106110706110c0611080611020600116363110504110963110b63110863030de8038813110163110c6300030de8038813110963110b6300022826012502022900022a1400000a000200170a002400000125052000001e000001230000010304520c0000001e00000221000003046a0800002300000000025f0002611403000000000000244eff00250100024426012501001ece0001030b5210b80b0900320b010a0b021409038c0a048c0905400243234eff0100244eff012501001ece0002234eff00000200000a03c80a02140a011400",
+ "messages": [
+  "ACHTUNG! ZUGANG UNTERSAGT!",
+  "NICHT BERUEHREN!",
+  " New ",
+  " Load ",
+  " Save ",
+  " Quit ",
+  " About ",
+  " Pause ",
+  " Help ",
+  "3.12.90",
+  "Granate",
+  "Betäuber",
+  "Sauerstoff",
+  "Universalbatterie",
+  "Schlüssel",
+  "Anti-Schock-Schild",
+  "Anti-Laser-Schild",
+  "Anstecker",
+  "Radar",
+  "Frogion",
+  "Passepartout",
+  "KOMMUNIKATION VERWEIGERT",
+  "Sphärfros",
+  "Toriach",
+  "Spechtiach",
+  "Tigriach",
+  "Frogiach",
+  "Torion",
+  "Spechtion",
+  "Tigrion",
+  "Hackfleisch",
+  "Klima-Modul",
+  "Kaufmann",
+  "Soldat",
+  "Mine",
+  "Flammenwerfer",
+  "Torokarmin",
+  "Bürger von Ether",
+  "Leichter Laser",
+  "Toratops",
+  "HABEN SIE EINEN AUSGANGSANSTECKER? J/N",
+  "HOLEN SIE IHREN AUSGANGSANSTECKER AB!",
+  "FERTIG FUER DEN TELETRANSFER? J/N",
+  "Dialogpartner nicht markiert",
+  "Dialogpartner auαer Reichweite",
+  "ZUGANG GENEHMIGT",
+  "Wiedersehn",
+  "Objekt auαer Reichweite",
+  "Spechtkarmin",
+  "Spechtatops",
+  "Tierdetektor",
+  "Sauerstoff aufgefüllt",
+  "Malkutiach",
+  "DAS WÄR'S! SIE SIND TOT!",
+  "Nachladestation leer",
+  "Malkutkarmin",
+  "Malkutatops",
+  "Malkution",
+  "Einhorniach",
+  "Inventar ist voll!",
+  "Einhorkarmin",
+  "Ausgangsanstecker",
+  "Achtung! Kein Sauerstoff mehr!",
+  "Innentemperatur zu hoch!",
+  "Innentemperatur zu niedrig",
+  "Einhoratops",
+  "Einhorion",
+  "KONTROLLINSPEKTION ERLEDIGT",
+  "WüNSCHEN SIE EINE TOTALINSPEKTION? J/N",
+  "Zugangskarte",
+  "Universalbatterie geliefert!",
+  "Energiestatus zu niedrig!",
+  "Indikator",
+  "Psycho",
+  "Gegengewicht",
+  "Waffen-Scanner",
+  "Minendetektor",
+  "Objekt-Scanner",
+  "Geschoα-Radar",
+  "Anti-Gas-Radar",
+  "Anti-Flammen-Radar",
+  "Schallschutzschild",
+  "Gasprojektor",
+  "Arachno-Pistole",
+  "Nadelpistole",
+  "Gauss-Gewehr",
+  "Fusions-Gewehr",
+  "Schwerer Laser",
+  "Psycho",
+  "Indikator",
+  "Tigrikarmin",
+  "Tigratops",
+  "Frogkarmin",
+  "Frogatops",
+  "Sicherheitsroboter",
+  "LASS MICH-UNS IN RUHE, MENSCH!",
+  "SIE SIND AUF ETHER",
+  "DU HAST MICH/UNS ALSO GEFUNDEN, MENSCH!",
+  "Malkut",
+  "Aktive Mine",
+  "Physcraft-Detektor"
+ ],
+ "sounds": [
+  "",
+  "CHOC1.SND",
+  "DRING.SND",
+  "MORTH.SND",
+  "SIFFLE2.SND",
+  "",
+  "",
+  "",
+  "",
+  "ATAK1.SND",
+  "",
+  "ETOU.SND",
+  "",
+  "EXPLO.SND",
+  "",
+  "ATAK3.SND",
+  "BEBE.SND"
+ ]
+}

@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/badge_hull.res" id="1_kpjkm"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g1_art.gd" id="2_5eooj"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/badge.res" id="3_mmcby"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/badge_fine.res" id="4_e7r8t"]
+
+[node name="BADGE" type="MeshInstance3D" unique_id=1447378443]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_kpjkm")
+script = ExtResource("2_5eooj")
+metadata/art_replacement = true
+metadata/age_art = "g1"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1480125328]
+visibility_range_end = 90.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_mmcby")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=330176294]
+cast_shadow = 0
+visibility_range_end = 18.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_e7r8t")

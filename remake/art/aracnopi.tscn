@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/aracnopi_hull.res" id="1_nekqt"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/aracnopi.res" id="2_w3omq"]
+
+[node name="ARACNOPI" type="MeshInstance3D" unique_id=1130518386]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_nekqt")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1008954161]
+visibility_range_end = 70.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_w3omq")

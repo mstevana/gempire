@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/disrou1_hull.res" id="1_ujo6k"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_art.gd" id="2_7ea8l"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/disrou1.res" id="3_sk5ml"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/disrou1_fine.res" id="4_ck6gb"]
+
+[node name="DISROU1" type="MeshInstance3D" unique_id=232906411]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_ujo6k")
+script = ExtResource("2_7ea8l")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=263119631]
+visibility_range_end = 260.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_sk5ml")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1430938109]
+cast_shadow = 0
+visibility_range_end = 45.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_ck6gb")

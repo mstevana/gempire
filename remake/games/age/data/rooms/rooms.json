@@ -1,0 +1,53 @@
+{
+ "game": "age",
+ "rooms": {
+  "M2_01": {
+   "backdrop": "2S2_01.png",
+   "hotspots": 0,
+   "anim_layers": 0
+  },
+  "M3_00": {
+   "backdrop": null,
+   "hotspots": 0,
+   "anim_layers": 0
+  },
+  "M5_00": {
+   "backdrop": "2S5_00.png",
+   "hotspots": 0,
+   "anim_layers": 0
+  },
+  "M6_00": {
+   "backdrop": "2S6_00.png",
+   "hotspots": 15,
+   "anim_layers": 17
+  },
+  "M6_01": {
+   "backdrop": "2S6_01.png",
+   "hotspots": 4,
+   "anim_layers": 12
+  },
+  "M6_02": {
+   "backdrop": "2S6_02.png",
+   "hotspots": 1,
+   "anim_layers": 9
+  },
+  "M6_03": {
+   "backdrop": "2S6_03.png",
+   "hotspots": 1,
+   "anim_layers": 10
+  },
+  "M6_04": {
+   "backdrop": "2S6_04.png",
+   "hotspots": 3,
+   "anim_layers": 12
+  },
+  "M9_00": {
+   "backdrop": "2S9_00.png",
+   "hotspots": 0,
+   "anim_layers": 0
+  }
+ },
+ "special": {
+  "2BIT01": "M2_09.3DW sequence frame (SQ switch, 0357:000D)"
+ }
+}

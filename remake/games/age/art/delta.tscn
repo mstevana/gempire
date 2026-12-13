@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/delta_hull.res" id="1_y3853"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_art.gd" id="2_vqi2n"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/delta.res" id="3_nt87p"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/delta_fine.res" id="4_iu2ju"]
+
+[node name="DELTA" type="MeshInstance3D" unique_id=533224607]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_y3853")
+script = ExtResource("2_vqi2n")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=764058920]
+visibility_range_end = 300.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_nt87p")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=209064567]
+cast_shadow = 0
+visibility_range_end = 50.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_iu2ju")

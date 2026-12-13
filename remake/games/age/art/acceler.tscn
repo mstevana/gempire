@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/acceler_hull.res" id="1_txcdv"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g1_art.gd" id="2_vwc4d"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/acceler.res" id="3_lcxdr"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/acceler_fine.res" id="4_31lre"]
+
+[node name="ACCELER" type="MeshInstance3D" unique_id=1645572611]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_txcdv")
+script = ExtResource("2_vwc4d")
+metadata/art_replacement = true
+metadata/age_art = "g1"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=191874239]
+visibility_range_end = 90.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_lcxdr")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=843704717]
+cast_shadow = 0
+visibility_range_end = 20.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_31lre")

@@ -1,0 +1,1156 @@
+{
+ "source": "DLG2B.json",
+ "language": "en",
+ "records": {
+  "0": [
+   "Hello, Soldier...",
+   "May I have a word?"
+  ],
+  "1": [
+   "Hello, Soldier!",
+   "I'm not disturbing you?"
+  ],
+  "2": [
+   "Hello, Soldier!"
+  ],
+  "3": [
+   "Hi there, friendly grunt!"
+  ],
+  "4": [
+   "Hey there, soldier boy!..."
+  ],
+  "5": [
+   "Hello, Soldier...",
+   "May I have a word?"
+  ],
+  "6": [
+   "Hello, Soldier!",
+   "I'm not disturbing you?"
+  ],
+  "7": [
+   "Hello, Soldier!"
+  ],
+  "8": [
+   "Hi there, friendly grunt!"
+  ],
+  "9": [
+   "Hey there, soldier boy!..."
+  ],
+  "10": [
+   "Good day, Sir..."
+  ],
+  "11": [
+   "Hello, I'm not disturbing you?"
+  ],
+  "12": [
+   "Hello, folks!"
+  ],
+  "13": [
+   "Hi there, little guy!"
+  ],
+  "14": [
+   "Hi there, you poor sod!..."
+  ],
+  "15": [
+   "I'm listening..."
+  ],
+  "16": [
+   "There are Greens about, ",
+   "be on your way!"
+  ],
+  "17": [
+   "You shouldn't hang around here!"
+  ],
+  "18": [
+   "Well now! Out for a stroll?..."
+  ],
+  "19": [
+   "Move along!"
+  ],
+  "20": [
+   "Good day, Sir!  ",
+   "Your identity, please?"
+  ],
+  "21": [
+   "Who are you?"
+  ],
+  "22": [
+   "Good day, Sir!  ",
+   "Your papers?"
+  ],
+  "23": [
+   "Do you have papers?"
+  ],
+  "24": [
+   "Papers! And make it quick!"
+  ],
+  "25": [
+   "You look like a foreigner... ",
+   "Are you with the Greens?"
+  ],
+  "26": [
+   "Are you carrying any weapons?"
+  ],
+  "27": [
+   "Green or red?"
+  ],
+  "28": [
+   "Do you like Voltar?..."
+  ],
+  "29": [
+   "Don't move! ",
+   "You look very suspicious!..."
+  ],
+  "30": [
+   "Not at all, ",
+   "good day, Sir!"
+  ],
+  "31": [
+   "I don't know you, Sir!"
+  ],
+  "32": [
+   "Hello, folks!"
+  ],
+  "33": [
+   "Hi!"
+  ],
+  "34": [
+   "What do you want from me?"
+  ],
+  "35": [
+   "%s,  ",
+   "star reporter for the Cosmopolis..."
+  ],
+  "36": [
+   "%s  ",
+   "of the Cosmopolis..."
+  ],
+  "37": [
+   "%s! ",
+   "I'm doing a story for the Cosmopolis..."
+  ],
+  "38": [
+   "I am  ",
+   "the famous %s!"
+  ],
+  "39": [
+   "%s, of the Cosmopolis!"
+  ],
+  "40": [
+   "%s, ",
+   "I'm neutral in this war..."
+  ],
+  "41": [
+   "I'm %s, ",
+   "a foreign journalist..."
+  ],
+  "42": [
+   "%s! ",
+   "I'm a stranger here..."
+  ],
+  "43": [
+   "My name is %s! ",
+   "I'm not a \"Scarlet\"!"
+  ],
+  "44": [
+   "Get off my back, ",
+   "or you'll be in trouble!"
+  ],
+  "45": [
+   "Let me introduce myself: %s,  ",
+   "star reporter for the Cosmopolis..."
+  ],
+  "46": [
+   "I won't bore you for long! ",
+   "%s of the Cosmopolis!"
+  ],
+  "47": [
+   "My name is %s! ",
+   "I'm doing a story for the Cosmopolis!"
+  ],
+  "48": [
+   "You know the Cosmopolis? ",
+   "I'm the famous %s!"
+  ],
+  "49": [
+   "%s, of the Cosmopolis! ",
+   "Answer my questions!"
+  ],
+  "50": [
+   "A journalist? Go back  ",
+   "to the astroport, you'd be better off!"
+  ],
+  "51": [
+   "Leave me alone! ",
+   "The enemy is prowling..."
+  ],
+  "52": [
+   "Move along!"
+  ],
+  "53": [
+   "Don't hang around here! ",
+   "Move along, and quick!"
+  ],
+  "54": [
+   "Get the hell out of here, now! ",
+   "Move along!"
+  ],
+  "55": [
+   "Imperial civilian?... ",
+   "I'm putting you through the scanner!"
+  ],
+  "56": [
+   "We're on the side ",
+   "of the Empire!..."
+  ],
+  "57": [
+   "You have to choose, ",
+   "the Empire or the Scarlets!"
+  ],
+  "58": [
+   "You should ",
+   "join us, imperial!"
+  ],
+  "59": [
+   "Go and see the Scarlets... ",
+   "You'll see if they like Imperials!"
+  ],
+  "60": [
+   "Get the hell out!... ",
+   "I don't like onlookers!"
+  ],
+  "61": [
+   "A journalist, how wonderful! ",
+   "What do you want to know?..."
+  ],
+  "62": [
+   "It's too dangerous to be seen with ",
+   "foreign journalists! Farewell!"
+  ],
+  "63": [
+   "O.K., but five minutes, tops!"
+  ],
+  "64": [
+   "Unbelievable! A journalist!... ",
+   "On such a quiet planet!"
+  ],
+  "65": [
+   "You're pissing me off, leave me or  ",
+   "I'll call the soldiers!"
+  ],
+  "66": [
+   "I'm neutral in this war..."
+  ],
+  "67": [
+   "I need precise INFORMATION ",
+   "about your city!"
+  ],
+  "68": [
+   "I'd like to talk to you ",
+   "about this terrible civil WAR..."
+  ],
+  "69": [
+   "What do you think of the position ",
+   "of the galactic EMPIRE?"
+  ],
+  "70": [
+   "Let's talk BUSINESS!"
+  ],
+  "71": [
+   "OBEY ME and all will be well!"
+  ],
+  "72": [
+   "You don't need weapons ",
+   "then! Move along!..."
+  ],
+  "73": [
+   "Hello again, dear friend... How have ",
+   "you been since a while ago?"
+  ],
+  "74": [
+   "It's me again, Sir... ",
+   "Do you have another 5 minutes?"
+  ],
+  "75": [
+   "Hello, my friend!"
+  ],
+  "76": [
+   "Hi, pal!"
+  ],
+  "77": [
+   "It's me again, scumbag!..."
+  ],
+  "78": [
+   "That'll do... Move along!"
+  ],
+  "79": [
+   "How are you,  ",
+   "dear %s?"
+  ],
+  "80": [
+   "You again, ",
+   "Mister %s!?!"
+  ],
+  "81": [
+   "Hello, %s!"
+  ],
+  "82": [
+   "Well, you're still alive? ",
+   "Reporters are hard to kill..."
+  ],
+  "83": [
+   "Leave me alone, ",
+   "Farewell!"
+  ],
+  "84": [
+   "I still need a little of ",
+   "your precious time, dear friend!"
+  ],
+  "85": [
+   "Sorry to disturb you again, ",
+   "I'll try to be brief..."
+  ],
+  "86": [
+   "I need to talk to you..."
+  ],
+  "87": [
+   "Our readers want even ",
+   "more information!"
+  ],
+  "88": [
+   "Listen to me! ",
+   "It'll save you some trouble!..."
+  ],
+  "89": [
+   "I am entirely at your disposal!"
+  ],
+  "90": [
+   "No, please, ",
+   " someone might see us..."
+  ],
+  "91": [
+   "I'm listening..."
+  ],
+  "92": [
+   "You make me laugh! ",
+   "Come on... Spit it out!"
+  ],
+  "93": [
+   "You're pissing me off, dirty snoop! ",
+   "I'm cutting the line..."
+  ],
+  "94": [
+   "If I can be of any help?..."
+  ],
+  "95": [
+   "As you wish!"
+  ],
+  "96": [
+   "O.K.!"
+  ],
+  "97": [
+   "Why not?"
+  ],
+  "98": [
+   "I'm no informer! ",
+   "Get lost!!"
+  ],
+  "99": [
+   "You seem well informed..."
+  ],
+  "100": [
+   "With the war, you can't ",
+   "trust anyone, eh?..."
+  ],
+  "101": [
+   "You know, in the Empire, ",
+   "nobody knows a thing about Ether..."
+  ],
+  "102": [
+   "Must be hard to ",
+   "find gear around here?"
+  ],
+  "103": [
+   "Tell me everything you know!"
+  ],
+  "104": [
+   "Careful! Journalists ",
+   "aren't liked around here!..."
+  ],
+  "105": [
+   "If you were wise, you'd ",
+   "take the first starship out!..."
+  ],
+  "106": [
+   "Civil war is the worst ",
+   "of all wars!"
+  ],
+  "107": [
+   "If you like danger, you're ",
+   "in for a treat!"
+  ],
+  "108": [
+   "I have no time ",
+   "for chit-chat! Farewell!"
+  ],
+  "109": [
+   "Don't worry!... ",
+   "I protect my sources..."
+  ],
+  "110": [
+   "This is a rather ",
+   "dangerous spot, isn't it?"
+  ],
+  "111": [
+   "Life is hard ",
+   "around here, isn't it?"
+  ],
+  "112": [
+   "Not the ideal spot  ",
+   "for a holiday?"
+  ],
+  "113": [
+   "Tell me all the traps ",
+   "I should avoid!"
+  ],
+  "114": [
+   "Are you with the Greens ",
+   "against the Scarlets? Y/N"
+  ],
+  "115": [
+   "Are you with the Greens ",
+   "against the Scarlets? Y/N"
+  ],
+  "116": [
+   "You need to activate the generator ",
+   "to switch off the green laser!... So long!"
+  ],
+  "117": [
+   "Beyond the wall, it's ",
+   "Green territory... So long!"
+  ],
+  "118": [
+   "Careful! The south house ",
+   "is booby-trapped with gas! So long!"
+  ],
+  "119": [
+   "Fixed weapons can be destroyed ",
+   "with grenades! So long"
+  ],
+  "120": [
+   "Watch the red plates closely ",
+   "before approaching them... So long!"
+  ],
+  "121": [
+   "I think the Malkouts ",
+   "started the war..."
+  ],
+  "122": [
+   "I'll give you the exit ",
+   "badge. Goodbye!"
+  ],
+  "123": [
+   "The Malkouts have been behaving ",
+   "strangely lately..."
+  ],
+  "124": [
+   "Careful! ",
+   "Some houses are booby-trapped!..."
+  ],
+  "125": [
+   "A word of advice, get yourself ",
+   "some weapons, fast!... Farewell!"
+  ],
+  "126": [
+   "Watch out for the black cops, ",
+   "they take all your weapons!"
+  ],
+  "127": [
+   "The red soldiers are jumpy, ",
+   "there have been some incidents..."
+  ],
+  "128": [
+   "In the houses, you can ",
+   "sometimes do some bartering..."
+  ],
+  "129": [
+   "The green lasers ",
+   "set off traps!..."
+  ],
+  "130": [
+   "If you're a spy, as ",
+   "I think you are, you'll be in trouble..."
+  ],
+  "131": [
+   "Go back home, ",
+   "you'd be better off... Farewell!..."
+  ],
+  "132": [
+   "It's awful... ",
+   "Nothing is like it used to be!"
+  ],
+  "133": [
+   "A normal life is impossible! ",
+   "You can't trust anyone!"
+  ],
+  "134": [
+   "Have you ever covered ",
+   "a civil war before?"
+  ],
+  "135": [
+   "Life is beautiful, ",
+   "the birds are singing!"
+  ],
+  "136": [
+   "I hate vultures! Farewell!"
+  ],
+  "137": [
+   "You seem well informed..."
+  ],
+  "138": [
+   "With the war, you can't ",
+   "trust anyone, eh?..."
+  ],
+  "139": [
+   "You know, in the Empire, ",
+   "nobody knows a thing about Ether..."
+  ],
+  "140": [
+   "Must be hard to find ",
+   "gear around here?"
+  ],
+  "141": [
+   "Tell me everything you know!"
+  ],
+  "142": [
+   "Voltar, the Scarlets' leader, ",
+   "wanted to close off the planet..."
+  ],
+  "143": [
+   "It's all because of the Scarlets ",
+   "and Voltar, the dictator!"
+  ],
+  "144": [
+   "That bastard Voltar decreed ",
+   "the closing of the planet!"
+  ],
+  "145": [
+   "So what..."
+  ],
+  "146": [
+   "The Greens wanted to stay ",
+   "in the Empire... And now it's war!"
+  ],
+  "147": [
+   "The Greens opposed it, and ",
+   "it's been war ever since... That's all!"
+  ],
+  "148": [
+   "The Greens and the non-humans ",
+   "are allied against him, there!"
+  ],
+  "149": [
+   "Say, you wouldn't be ",
+   "a provocateur, would you?..."
+  ],
+  "150": [
+   "I know all that!... ",
+   "Haven't you got anything else to tell me?"
+  ],
+  "151": [
+   "Since the embargo, ",
+   "the Empire is far away..."
+  ],
+  "152": [
+   "The Empire has abandoned us!"
+  ],
+  "153": [
+   "I wonder when ",
+   "the Empire will step in?"
+  ],
+  "154": [
+   "The Empire? Does that still exist?"
+  ],
+  "155": [
+   "It's the Empire that screwed everything ",
+   "up! So long!"
+  ],
+  "156": [
+   "You seem well informed..."
+  ],
+  "157": [
+   "With the war, you can't ",
+   "trust anyone, eh?..."
+  ],
+  "158": [
+   "You know, in the Empire, ",
+   "nobody knows a thing about Ether..."
+  ],
+  "159": [
+   "Must be hard to find ",
+   "gear around here?"
+  ],
+  "160": [
+   "Tell me everything you know!"
+  ],
+  "161": [
+   "The Scarlets have always ",
+   "been against the Empire..."
+  ],
+  "162": [
+   "Voltar and his Scarlets blamed ",
+   "the Empire's \"foreigners\"!"
+  ],
+  "163": [
+   "Here you're either with Voltar ",
+   "or with the Empire!..."
+  ],
+  "164": [
+   "A foreigner like you should ",
+   "avoid the red soldiers!"
+  ],
+  "165": [
+   "That's all! ",
+   "I don't trust provocateurs!"
+  ],
+  "166": [
+   "So what!"
+  ],
+  "167": [
+   "The Greens wanted to stay ",
+   "in the Empire... And now it's war!"
+  ],
+  "168": [
+   "The Greens opposed it, and ",
+   "it's been war ever since... That's all!"
+  ],
+  "169": [
+   "The Greens and the non-humans ",
+   "are allied against him, there!"
+  ],
+  "170": [
+   "Say, you wouldn't be ",
+   "a provocateur, would you?..."
+  ],
+  "171": [
+   "I know all that!... ",
+   "Haven't you got anything else to tell me?"
+  ],
+  "172": [
+   "That's entirely possible!"
+  ],
+  "173": [
+   "That can be arranged!"
+  ],
+  "174": [
+   "Let's talk business!"
+  ],
+  "175": [
+   "Why not?"
+  ],
+  "176": [
+   "I've got better things to do!"
+  ],
+  "177": [
+   "Would you be so kind ",
+   "as to give me an item?"
+  ],
+  "178": [
+   "I badly need ",
+   "equipment!"
+  ],
+  "179": [
+   "I'm looking for equipment!"
+  ],
+  "180": [
+   "You wouldn't have a spare item ",
+   "by any chance?"
+  ],
+  "181": [
+   "Give me something ",
+   "right now! Or else!"
+  ],
+  "182": [
+   "No problem! I'll ",
+   "give you a present!"
+  ],
+  "183": [
+   "If you're cool, ",
+   "that could be arranged..."
+  ],
+  "184": [
+   "Possibly..."
+  ],
+  "185": [
+   "Depends.. We'll see..."
+  ],
+  "186": [
+   "No way! Get lost!... ",
+   "Son of a bitch!"
+  ],
+  "187": [
+   "Is there a gift I could ",
+   "give you in return?"
+  ],
+  "188": [
+   "Perhaps you yourself ",
+   "need something?..."
+  ],
+  "189": [
+   "What do you want in exchange?"
+  ],
+  "190": [
+   "What would make you happy?..."
+  ],
+  "191": [
+   "You've got 5 seconds to do it, ",
+   "loser!..."
+  ],
+  "192": [
+   "I'm happy to give you ",
+   "a present!"
+  ],
+  "193": [
+   "Give me your %s, ",
+   "I'm offering my %s..."
+  ],
+  "194": [
+   "%s for ",
+   "%s, that's O.K.!"
+  ],
+  "195": [
+   "Hand over your %s ",
+   "and you'll get my %s!"
+  ],
+  "196": [
+   "Try to touch me ",
+   "and you're dead!..."
+  ],
+  "197": [
+   "That suits me perfectly!"
+  ],
+  "198": [
+   "It's pricey, but I agree..."
+  ],
+  "199": [
+   "O.K., deal..."
+  ],
+  "200": [
+   "You drive too hard a bargain... ",
+   "Too bad!"
+  ],
+  "201": [
+   "Go get lost with the robots!"
+  ],
+  "202": [
+   "Sorry, I have an urgent ",
+   "errand to run!"
+  ],
+  "203": [
+   "You're mad! Farewell!"
+  ],
+  "204": [
+   "Goodbye, dear Sir!"
+  ],
+  "205": [
+   "You're joking?... Adios!"
+  ],
+  "206": [
+   "Leave me alone  ",
+   "or I'll get angry! Farewell!"
+  ],
+  "207": [
+   "It's a pleasure ",
+   "doing business with you!"
+  ],
+  "208": [
+   "I'm sorry to deprive you of it ",
+   "but I need it too badly..."
+  ],
+  "209": [
+   "Thank you!"
+  ],
+  "210": [
+   "You're a pal, thanks!"
+  ],
+  "211": [
+   "Come on! Hand over the junk, ",
+   "and scram, quick!"
+  ],
+  "212": [
+   "I'll hurry and transfer that to you!"
+  ],
+  "213": [
+   "It's ready for transfer!"
+  ],
+  "214": [
+   "O.K. for the transfer!"
+  ],
+  "215": [
+   "Consider it yours!"
+  ],
+  "216": [
+   "Take it to hell with you, bastard!"
+  ],
+  "217": [
+   "You won't live long if ",
+   "you keep this up..."
+  ],
+  "218": [
+   "Sorry, old man... ",
+   "I liked you..."
+  ],
+  "219": [
+   "Fine, you asked for it!..."
+  ],
+  "220": [
+   "Say hello to God for me!..."
+  ],
+  "221": [
+   "I'm going to blow your head off, ",
+   "bastard!"
+  ],
+  "222": [
+   "Now, now, between gentlemen... ",
+   "No need to get angry over this!..."
+  ],
+  "223": [
+   "Calm down! We'll work something out!"
+  ],
+  "224": [
+   "We'll surely get along some  ",
+   "other time, who knows..."
+  ],
+  "225": [
+   "We'll talk about it later!"
+  ],
+  "226": [
+   "Watch it, I can defend myself!"
+  ],
+  "227": [
+   "Thank you for kindly ",
+   "agreeing to talk to me...?"
+  ],
+  "228": [
+   "It wouldn't be wise ",
+   "to keep talking..."
+  ],
+  "229": [
+   "Thanks for everything!"
+  ],
+  "230": [
+   "Right, thanks! ",
+   "See you around..."
+  ],
+  "231": [
+   "We have nothing more  ",
+   "to say to each other!"
+  ],
+  "232": [
+   "It'll be a pleasure to kill you!... ",
+   "Farewell!"
+  ],
+  "233": [
+   "Sorry, but we have nothing more ",
+   "to say to each other!..."
+  ],
+  "234": [
+   "Farewell!"
+  ],
+  "235": [
+   "It's a good day to die, ",
+   "don't you think?"
+  ],
+  "236": [
+   "You'll be sorry you were ever born!"
+  ],
+  "237": [
+   "I was joking, of course! ",
+   "I'll do whatever you want..."
+  ],
+  "238": [
+   "If that's how you take it, ",
+   "I'll obey you..."
+  ],
+  "239": [
+   "O.K., I give up!... ",
+   "We'll do as you say..."
+  ],
+  "240": [
+   "You're a jumpy one, you are! ",
+   "We'll do as you like..."
+  ],
+  "241": [
+   "You're the stronger one!... ",
+   "I give in..."
+  ],
+  "242": [
+   "It would be kind of you, for I really ",
+   "don't own any equipment..."
+  ],
+  "243": [
+   "I'm embarrassed, but I can't give ",
+   "you anything in exchange!..."
+  ],
+  "244": [
+   "I'll pay you back for this  ",
+   "later!..."
+  ],
+  "245": [
+   "I promise I'll put it ",
+   "to good use!..."
+  ],
+  "246": [
+   "Hurry up and give it to me ",
+   "before I lose my temper!..."
+  ],
+  "247": [
+   "Why, that's no problem at all!... ",
+   "Everything's fine!"
+  ],
+  "248": [
+   "You're pushing it.. I don't know you ",
+   "after all. Life is hard!"
+  ],
+  "249": [
+   "Be on your way! I'm happy to do ",
+   "business, not charity!"
+  ],
+  "250": [
+   "War is war!..."
+  ],
+  "251": [
+   "You really take me for a damn fool! ",
+   "Does it say \"SUCKER\" here?"
+  ],
+  "252": [
+   "It would be a pleasure, but ",
+   "I have no equipment, goodbye!"
+  ],
+  "253": [
+   "I'm sorry... I have nothing  ",
+   "to give you!... Farewell!"
+  ],
+  "254": [
+   "Be on your way! I have ",
+   "nothing for you, farewell!"
+  ],
+  "255": [
+   "My poor friend, I'm ",
+   "completely broke... So long!"
+  ],
+  "256": [
+   "No way!  ",
+   "Go beg somewhere else!"
+  ],
+  "257": [
+   "I ought to kill you!"
+  ],
+  "258": [
+   "Come now, don't get worked up!"
+  ],
+  "259": [
+   "Get the hell out, you bastard!"
+  ],
+  "260": [
+   "Very well! Be careful, ",
+   "the city is dangerous!"
+  ],
+  "261": [
+   "See you soon, I hope!"
+  ],
+  "262": [
+   "Farewell, friend!"
+  ],
+  "263": [
+   "What are the Malkouts?"
+  ],
+  "264": [
+   "An animal race, or at least ",
+   "that's what we imagined..."
+  ],
+  "265": [
+   "One of the planet's famous ",
+   "carnivores?"
+  ],
+  "266": [
+   "Yes, but very calm  ",
+   "and affectionate. "
+  ],
+  "267": [
+   "And how could they have ",
+   "started the war?"
+  ],
+  "268": [
+   "Have you tried ",
+   "talking with them?"
+  ],
+  "269": [
+   "But they're animals!?!"
+  ],
+  "270": [
+   "Try activating this psycho! ",
+   "You'll see!..."
+  ],
+  "271": [
+   "You're a strange one,  ",
+   "my friend! Farewell!"
+  ],
+  "272": [
+   "I hope I never have to deal ",
+   "with you again!"
+  ],
+  "273": [
+   "Farewell!"
+  ],
+  "274": [
+   "I don't think you'll survive ",
+   "long on this planet, farewell!"
+  ],
+  "275": [
+   "The devil take you!"
+  ],
+  "276": [
+   "It was a pleasure talking ",
+   "with you..."
+  ],
+  "277": [
+   "We'll end up getting along ",
+   "eventually! Until next time!"
+  ],
+  "278": [
+   "Hello, folks!"
+  ],
+  "279": [
+   "I am in your debt, ",
+   "my Lord! See you soon!"
+  ],
+  "280": [
+   "You're a real son of a bitch, ",
+   "until next time..."
+  ],
+  "281": [
+   "You'd better clear off ",
+   "now!"
+  ],
+  "282": [
+   "I don't want to stay too long ",
+   "with you! Goodbye!"
+  ],
+  "283": [
+   "Goodbye, Sir!"
+  ],
+  "284": [
+   "Until next time! ",
+   "If there is one..."
+  ],
+  "285": [
+   "You're putting us both ",
+   "at risk, farewell!"
+  ],
+  "286": [
+   "Goodbye, dear friend!"
+  ],
+  "287": [
+   "Farewell!"
+  ],
+  "288": [
+   "Goodbye..."
+  ],
+  "289": [
+   "Goodbye! And don't forget your ",
+   "scarf, there's a chill in the air!"
+  ],
+  "290": [
+   "Go to the devil!"
+  ],
+  "291": [
+   "You're a dangerous man,  ",
+   "farewell!"
+  ],
+  "292": [
+   "You're mad, farewell!"
+  ],
+  "293": [
+   "Farewell!"
+  ],
+  "294": [
+   "Well, this is all very nice, but ",
+   "I must be going..."
+  ],
+  "295": [
+   "Never cross my path again!"
+  ],
+  "296": [
+   "Farewell, and take care of yourself!"
+  ],
+  "297": [
+   "Let's hope nobody saw us! ",
+   "Farewell!"
+  ],
+  "298": [
+   "Farewell, I hope..."
+  ],
+  "299": [
+   "You're an odd bird!... ",
+   "Farewell!"
+  ],
+  "300": [
+   "You'll get us arrested! ",
+   "Leave me alone!"
+  ],
+  "301": [
+   "You're asking for trouble, ",
+   "so long!"
+  ],
+  "302": [
+   "You don't realise ",
+   "the risks! Farewell!"
+  ],
+  "303": [
+   "Hi!"
+  ],
+  "304": [
+   "Farewell, friend!"
+  ],
+  "305": [
+   "Go screw yourself!"
+  ],
+  "306": [
+   "Good luck!"
+  ],
+  "307": [
+   "Be very careful! ",
+   "The walls have ears!..."
+  ],
+  "308": [
+   "Goodbye!"
+  ],
+  "309": [
+   "Until next time!..."
+  ],
+  "310": [
+   "You won't get away  ",
+   "with this!"
+  ],
+  "311": [
+   "Hope to see you again!"
+  ],
+  "312": [
+   "Get going, quick! Farewell!"
+  ],
+  "313": [
+   "Goodbye!"
+  ],
+  "314": [
+   "You'll always make me laugh,  ",
+   "so long!"
+  ],
+  "315": [
+   "Next time, I'll kill you!"
+  ],
+  "316": [
+   "END OF COMMUNICATION"
+  ]
+ }
+}

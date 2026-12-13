@@ -1,0 +1,22 @@
+00:Communication window
+01:Control screen
+02:Charge indicator
+03:Radar screens
+04:Armour inventory
+05:Armour activation
+06:Armour level
+07:Put away in the inventories
+08:Eject objects
+09:Weapon inventory
+10:Object inventory
+11:Radar: more precise
+12:Radar: less precise
+13:Change radars
+14:Compass
+15:HELP menu
+16:Rest
+17:Dialogue
+18:Heat meter
+19:Oxygen meter
+20:Energy meter
+21:3D window

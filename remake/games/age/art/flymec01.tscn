@@ -1,0 +1,42 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/flymec01_hull.res" id="1_2syaq"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_anim.gd" id="2_bdx3b"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/flymec01.res" id="3_a6tnr"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/flymec01_fine.res" id="4_5k4bx"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/flymec01_big.res" id="5_cj38s"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/flymec01_big_fine.res" id="6_fhxcb"]
+
+[node name="FLYMEC01" type="MeshInstance3D" unique_id=203996899]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_2syaq")
+script = ExtResource("2_bdx3b")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=777610761]
+visibility_range_end = 400.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_a6tnr")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1642107874]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_5k4bx")
+
+[node name="Big" type="MeshInstance3D" parent="." unique_id=945766241]
+mesh = ExtResource("5_cj38s")
+metadata/src_box = AABB(-0.625, 0, -0.9375, 1.25, 0.75, 1.9375)
+metadata/dst_box = AABB(-3.625, -0.75, -2.375, 6.875, 1.875, 3.75)
+metadata/art_part = true
+
+[node name="Fine" type="MeshInstance3D" parent="Big" unique_id=215731886]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_fhxcb")

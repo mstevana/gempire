@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/art/age/age_g2_sprite.gd" id="1_ckoj6"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/chardon_body.res" id="2_vl72n"]
+
+[node name="CHARDON" type="Node3D" unique_id=681840426]
+script = ExtResource("1_ckoj6")
+art_model = "CHARDON"
+rig = "static"
+metadata/art_replacement = true
+metadata/morph_mode = "static"
+
+[node name="Detail" type="Node3D" parent="." unique_id=1325342317]
+
+[node name="Body" type="MeshInstance3D" parent="Detail" unique_id=200500737]
+mesh = ExtResource("2_vl72n")

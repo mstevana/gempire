@@ -1,0 +1,70 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/robot2_hull.res" id="1_ylys8"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_7cxbv"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/robot2.res" id="3_0mbbv"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/robot2_body.res" id="4_ontw0"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/robot2_gun.res" id="5_pmjqa"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/robot2_eyes.res" id="6_suerp"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/robot2_hover.res" id="7_l85k6"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/robot2_fine.res" id="8_htur4"]
+
+[node name="ROBOT2" type="MeshInstance3D" unique_id=1726917791]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_ylys8")
+script = ExtResource("2_7cxbv")
+metadata/art_replacement = true
+metadata/model = "ROBOT2"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+metadata/being = true
+metadata/anim_scale = 1.0
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1175723133]
+visibility_range_end = 120.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_0mbbv")
+
+[node name="Rig" type="Node3D" parent="Detail" unique_id=1430931024]
+
+[node name="Body" type="MeshInstance3D" parent="Detail/Rig" unique_id=827544509]
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_ontw0")
+metadata/role = "body"
+metadata/phase = 0.0
+
+[node name="Gun" type="MeshInstance3D" parent="Detail/Rig" unique_id=278022981]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.19, -0.3)
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_pmjqa")
+metadata/role = "gun"
+metadata/phase = 0.0
+
+[node name="Eyes" type="MeshInstance3D" parent="Detail/Rig" unique_id=1489966357]
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_suerp")
+metadata/role = "glow"
+metadata/phase = 0.0
+
+[node name="Hover" type="MeshInstance3D" parent="Detail/Rig" unique_id=645562450]
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("7_l85k6")
+metadata/role = "hover"
+metadata/phase = 0.0
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=1807654429]
+cast_shadow = 0
+visibility_range_end = 40.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("8_htur4")

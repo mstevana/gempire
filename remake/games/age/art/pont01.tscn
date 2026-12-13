@@ -1,0 +1,85 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pont01_hull.res" id="1_i2dnr"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_miewj"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pont01.res" id="3_v1kbg"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pont01_fine.res" id="4_werb7"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pont01_abutment.res" id="5_saitu"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pont01_abutment_fine.res" id="6_eip4h"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pont01_counterweights.res" id="7_g75jd"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pont01_cables.res" id="8_3q3vy"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/pont01_cw_cables.res" id="9_xojne"]
+
+[node name="PONT01" type="MeshInstance3D" unique_id=2003136405]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_i2dnr")
+script = ExtResource("2_miewj")
+metadata/art_replacement = true
+metadata/model = "PONT01"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+metadata/lift = true
+metadata/lift_travel = 2.1875
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=788930905]
+visibility_range_end = 220.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_v1kbg")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=474482951]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_werb7")
+
+[node name="Abutment" type="MeshInstance3D" parent="Detail" unique_id=1491023191]
+visibility_range_end = 220.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("5_saitu")
+metadata/lift_follow = 0.0
+
+[node name="Light" type="OmniLight3D" parent="Detail/Abutment" unique_id=312255527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6, 0)
+light_color = Color(1, 0.72, 0.42, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 70.0
+omni_range = 6.0
+metadata/remake_only = true
+
+[node name="AbutmentFine" type="MeshInstance3D" parent="Detail" unique_id=64429478]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("6_eip4h")
+metadata/lift_follow = 0.0
+
+[node name="Counterweights" type="MeshInstance3D" parent="Detail" unique_id=1736279455]
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("7_g75jd")
+metadata/lift_follow = -1.0
+
+[node name="Cables" type="MeshInstance3D" parent="Detail" unique_id=576155147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.14, 0)
+cast_shadow = 0
+visibility_range_end = 90.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("8_3q3vy")
+metadata/lift_cable = [2.4174999999999995, -1.0]
+
+[node name="CounterweightCables" type="MeshInstance3D" parent="Detail" unique_id=619047137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.14, 0)
+cast_shadow = 0
+visibility_range_end = 90.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("9_xojne")
+metadata/lift_cable = [0.2400000000000002, 1.0]

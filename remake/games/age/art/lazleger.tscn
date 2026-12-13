@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/lazleger_hull.res" id="1_ogptb"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g3_art.gd" id="2_4hxqs"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/lazleger.res" id="3_f04pf"]
+
+[node name="LAZLEGER" type="MeshInstance3D" unique_id=1210672016]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_ogptb")
+script = ExtResource("2_4hxqs")
+metadata/art_replacement = true
+metadata/age_art = "g3"
+metadata/model = "LAZLEGER"
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=430225844]
+visibility_range_end = 70.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_f04pf")

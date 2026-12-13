@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/viaduc_hull.res" id="1_f5dvk"]
+[ext_resource type="Script" path="res://scripts/art/age/age_g4_art.gd" id="2_57yel"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/viaduc.res" id="3_ekxpx"]
+[ext_resource type="ArrayMesh" path="res://games/age/art/meshes/viaduc_fine.res" id="4_x6p6v"]
+
+[node name="VIADUC" type="MeshInstance3D" unique_id=1060443828]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_f5dvk")
+script = ExtResource("2_57yel")
+metadata/art_replacement = true
+metadata/model = "VIADUC"
+metadata/morph_mode = "static"
+metadata/art_group = "age_g4"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=369587683]
+visibility_range_end = 300.0
+visibility_range_end_margin = 6.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_ekxpx")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=2131479381]
+cast_shadow = 0
+visibility_range_end = 60.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_x6p6v")

@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/borne_hull.res" id="1_i8mcx"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/borne.res" id="2_8ey0j"]
+
+[node name="BORNE" type="MeshInstance3D" unique_id=759833103]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_i8mcx")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=459348657]
+visibility_range_end = 120.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_8ey0j")
+
+[node name="StatusLight" type="OmniLight3D" parent="Detail" unique_id=605292587]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75, 0.6, 0)
+light_color = Color(0.6, 1, 0.75, 1)
+light_energy = 0.12
+distance_fade_enabled = true
+distance_fade_begin = 24.0
+distance_fade_length = 8.0
+omni_range = 1.3

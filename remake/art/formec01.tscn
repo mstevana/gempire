@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/formec01_hull.res" id="1_4uhka"]
+[ext_resource type="Script" path="res://scripts/art/formec_pod.gd" id="2_x80ut"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/formec01.res" id="3_k0e8q"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/formec01_jets.res" id="4_i3x5e"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/formec01_glow.res" id="5_y7o16"]
+
+[node name="FORMEC01" type="MeshInstance3D" unique_id=758123066]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_4uhka")
+script = ExtResource("2_x80ut")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+metadata/design = "Warhound"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=901183649]
+visibility_range_end = 160.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_k0e8q")
+
+[node name="Jets" type="MeshInstance3D" parent="Detail" unique_id=1847402103]
+cast_shadow = 0
+visibility_range_end = 60.0
+mesh = ExtResource("4_i3x5e")
+
+[node name="HoverGlow" type="MeshInstance3D" parent="." unique_id=324483854]
+cast_shadow = 0
+visibility_range_end = 60.0
+mesh = ExtResource("5_y7o16")

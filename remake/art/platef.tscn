@@ -1,0 +1,35 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://art/meshes/platef_hull.res" id="1_uiq1q"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/platef.res" id="2_hmuma"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/platef_fine.res" id="3_b25t7"]
+[ext_resource type="ArrayMesh" path="res://art/meshes/platef_ground.res" id="4_h0g31"]
+[ext_resource type="Script" path="res://scripts/art/ground_tint.gd" id="5_vdtrh"]
+
+[node name="PLATEF" type="MeshInstance3D" unique_id=476840749]
+layers = 0
+cast_shadow = 0
+mesh = ExtResource("1_uiq1q")
+metadata/art_replacement = true
+metadata/morph_mode = "blockout"
+
+[node name="Detail" type="MeshInstance3D" parent="." unique_id=1431726583]
+visibility_range_end = 160.0
+visibility_range_end_margin = 4.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("2_hmuma")
+
+[node name="Fine" type="MeshInstance3D" parent="Detail" unique_id=534433970]
+cast_shadow = 0
+visibility_range_end = 50.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("3_b25t7")
+
+[node name="Ground" type="MeshInstance3D" parent="Detail" unique_id=52480898]
+cast_shadow = 0
+visibility_range_end = 180.0
+visibility_range_end_margin = 5.0
+visibility_range_fade_mode = 1
+mesh = ExtResource("4_h0g31")
+script = ExtResource("5_vdtrh")
