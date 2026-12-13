@@ -30,6 +30,11 @@ and what we have learned about how they work, for future generations. It is not 
 **Takedown:** if you hold the copyright to these games or to any material in this repository and want it removed,
 just ask: open an issue on this repository. We will take the material down promptly, with no discussion needed.
 
+## License
+
+The remake's code, the tools and the reverse-engineering docs are under the **[MIT License](LICENSE)**. The
+original games, their music and the data extracted from them are not ours and are not covered by it (see above).
+
 ## What is here
 
 | Folder | What it holds |
