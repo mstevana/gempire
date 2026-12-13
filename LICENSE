@@ -19,15 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
---------------------------------------------------------------------------------
-
-Scope of this license
-
-This license covers the original work of this project: the Godot remake in `remake/` (code, shaders,
-scenes and the new art built by its code), the tools, and the reverse-engineering documentation.
-
-It does NOT cover the original games or anything taken from them: the files in `original ge/` and
-`original age/`, the music in `music/`, and the data, images, text and sounds extracted from the original
-games (wherever they appear in this repository). Those remain the property of their respective rights
-holders; see the "Copyright, abandonware and takedown" section of README.md.

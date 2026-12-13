@@ -32,8 +32,12 @@ just ask: open an issue on this repository. We will take the material down promp
 
 ## License
 
-The remake's code, the tools and the reverse-engineering docs are under the **[MIT License](LICENSE)**. The
-original games, their music and the data extracted from them are not ours and are not covered by it (see above).
+The **[MIT License](LICENSE)** covers the original work of this project: the Godot remake in `remake/` (code,
+shaders, scenes and the new art built by its code), the tools, and the reverse-engineering documentation.
+
+It does **not** cover the original games or anything taken from them: the files in `original ge/` and
+`original age/`, the music in `music/`, and the data, images, text and sounds extracted from the original games,
+wherever they appear in this repository. Those remain the property of their respective rights holders (see above).
 
 ## What is here
 
