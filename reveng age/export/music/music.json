@@ -1,0 +1,41 @@
+{
+ "EMPIRE2": {
+  "mdy": "EMPIRE2.MDY",
+  "tbr": "EMPIRE2.TBR",
+  "timbres": [
+   "brass1",
+   "strnlong",
+   "frhorn1",
+   "moogsynt",
+   "piano1"
+  ],
+  "parse": "{'file_size': 1896, 'header_size': 70, 'data_size': 1826, 'consumed_data': 1826, 'leftover_in_data': 0, 'leftover_after_data': 0, 'end_marker': True, 'commands': 459, 'end_tick': 16681, 'warnings': []}",
+  "tempo_log": "[(0, 170, 680.2633979475485), (1, 58, 232.00116663426016)]",
+  "seconds_one_pass": 71.9,
+  "wav": "EMPIRE2.wav",
+  "midi": "EMPIRE2.mid",
+  "played": "during the Tomahawk logo video (INTRO 0578:0731), AdLib only"
+ },
+ "AGE": {
+  "mdy": "AGE.MDY",
+  "tbr": "AGE.TBR",
+  "timbres": [
+   "frhorn1",
+   "piano4",
+   "tromb2",
+   "trumpet4",
+   "bdrum1",
+   "snare1",
+   "tom1",
+   "cymbal1",
+   "hihat1"
+  ],
+  "parse": "{'file_size': 5237, 'header_size': 70, 'data_size': 5167, 'consumed_data': 5167, 'leftover_in_data': 0, 'leftover_after_data': 0, 'end_marker': True, 'commands': 1348, 'end_tick': 29041, 'warnings': []}",
+  "tempo_log": "[(0, 120, 480.15372233400404), (1, 90, 360.0428485214243)]",
+  "seconds_one_pass": 80.66,
+  "wav": "AGE.wav",
+  "midi": "AGE.mid",
+  "played": "during the title (INTRO 05FF:21AB), AdLib only; else AGE1-3.SND"
+ },
+ "_note": "EMPIRE.EXE has no MDY player: AGE has no in-game music (GE loops EMPIRE.MDY in game)"
+}

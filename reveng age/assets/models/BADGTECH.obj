@@ -1,0 +1,21 @@
+# BADGTECH  header [-1, 5, 13, 4, 1, 10, 0, 300, 0, -32704]
+mtllib vga.mtl
+v 0 0 0
+v 0 8 0
+v 4 4 0
+v -4 4 0
+v -4 3 0
+v -1 3 0
+v -1 0 0
+v -4 0 0
+v 4 5 0
+v 1 5 0
+v 1 8 0
+v 4 8 0
+v 0 4 0
+usemtl p2
+l 1 2
+l 3 4
+usemtl p3
+f 9 10 11 12
+f 7 8 5 6

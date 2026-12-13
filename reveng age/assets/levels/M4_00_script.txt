@@ -1,0 +1,1151 @@
+; M4_00.DAT  (5123 bytes, planet 4 sub-level 0, 3D world)  strings: English
+; 5 NPCs, 11 creature species, 123 triggers, 2988 bytes of bytecode
+;   NPC0  obj#88   hp=1000 mode=2 held=- name=Monh the hermit
+;   NPC1  obj#242  hp=800  mode=0 held=- name=Hunchback
+;   NPC2  obj#243  hp=50   mode=2 held=33 name=Priest
+;   NPC3  obj#244  hp=800  mode=0 held=- name=Robot
+;   NPC4  obj#245  hp=100  mode=2 held=- name=Tekno
+;   species id2  hp=26  name=Object can't be used!
+;   species id3  hp=40  name=Bouyonkub
+;   species id4  hp=30  name=Octopus
+;   species id5  hp=70  name=Snail
+;   species id6  hp=80  name=Krab
+;   species id7  hp=60  name=1MOND2B.CMP
+;   species id8  hp=24  name=Welcome to the Teknotour!
+;   species id9  hp=60  name=Kräpô
+;   species id10 hp=90  name=Cockroach
+;   species id11 hp=100 name=Turtle
+;   species id12 hp=22  name=Object can't be used!
+
+T0   on action key=WORLD param=98(new-game(lo))
+
+T1   on action key=WORLD param=99(use/new-game(hi))
+  0000  IF_VAR gvar25 == 2
+  0004  CALL 15
+
+T2   on action key=WORLD param=88(reenter(lo))
+
+T3   on action key=WORLD param=89(reenter(hi))
+  0006  SOUND_LOAD 1
+  0008  SOUND_LOAD 2
+  0010  SET_GVAR gvar90 = 0
+  0013  FX_OBJ id810 bit=0 val=0
+  0018  CALL 13
+  0020  IF_VAR gvar30 == 1
+  0024  CALL 3
+  0026  END
+
+T4   on label key=15 param=255
+  0027  MOVE obj#1 (-450,-15,-260)
+  0042  ACTION WORLD 103
+  0046  SET_GVAR gvar30 = 1
+  0049  SET_GVAR gvar28 = 1
+  0052  END
+
+T5   on action key=id813 param=84(switched on)
+  0053  SET_GVAR gvar15 = 1
+  0056  END
+
+T6   on action key=id813 param=85(switched off)
+  0057  SET_GVAR gvar15 = 0
+  0060  END
+
+T7   on action key=WORLD param=1
+  0061  ZONE_OFF 194
+  0063  SAY_CLEAR
+  0064  SOUND 2(1LASER5.SND) count=1 rate=1500
+  0069  CALL 98
+  0071  IF_VAR gvar15 == 0
+  0075  SKIP 4
+  0077  MSG "╚ Hunt missile launched!Ã"
+  0079  FX_OBJ id650 bit=0 val=99
+  0084  STAT_SUB 5 10
+  0087  END
+  0088  MSG "╚ Exploratory missile launched!Ã"
+  0090  END
+
+T8   on label key=98 param=255
+  0091  PALETTE 4 8 8 8 1
+  0097  PALETTE 5 14 14 14 1
+  0103  PALETTE 6 22 22 22 1
+  0109  PALETTE 7 32 32 32 1
+  0115  PALETTE 8 0 0 0 1
+  0121  PALETTE 9 6 6 6 1
+  0127  PALETTE 10 12 12 12 1
+  0133  PALETTE 11 18 18 18 1
+  0139  PALETTE 12 26 26 26 1
+  0145  PALETTE 13 36 36 36 1
+  0151  PALETTE 14 48 48 48 1
+  0157  PALETTE 21 60 36 19 1
+  0163  PALETTE 22 33 4 3 1
+  0169  END
+
+T9   on action key=WORLD param=2
+  0170  PALETTE 20 0 0 0 0
+  0176  AFTER2 1 97
+  0179  END
+
+T10  on hit key=id650 param=0
+  0180  MSG "╚ Target hit: oxygen stored!Ã"
+  0182  FX bit=0 val=0
+  0185  INC_VAR gvar13
+  0188  CALL 99
+  0190  END
+
+T11  on label key=99 param=255
+  0191  PALETTE 4 26 8 46 1
+  0197  PALETTE 5 35 16 46 1
+  0203  PALETTE 6 41 24 46 1
+  0209  PALETTE 7 46 32 46 1
+  0215  PALETTE 8 1 1 1 1
+  0221  PALETTE 9 14 6 20 1
+  0227  PALETTE 10 17 11 29 1
+  0233  PALETTE 11 22 17 37 1
+  0239  PALETTE 12 26 24 46 1
+  0245  PALETTE 13 33 35 54 1
+  0251  PALETTE 14 44 48 63 1
+  0257  PALETTE 21 20 20 40 1
+  0263  PALETTE 22 10 10 30 1
+  0269  AFTER2 6 98
+  0272  END
+
+T12  on label key=97 param=255
+  0273  PALETTE 20 0 0 0 0
+  0279  IF_VAR gvar13 == 1
+  0283  STAT_ADD 2 13
+  0286  IF_VAR gvar13 == 2
+  0290  STAT_ADD 2 26
+  0293  IF_VAR gvar13 == 3
+  0297  STAT_ADD 2 39
+  0300  SET_GVAR gvar13 = 0
+  0303  FX_OBJ id650 bit=0 val=99
+  0308  END
+
+T13  on action key=WORLD param=100
+  0309  PICTURE "1HBOUYON.CMP" y=68 h=66
+  0313  PICTURE "1BCRAPO.CMP" y=134 h=66
+  0317  SET_ENTRY 100
+  0319  END
+
+T14  on action key=WORLD param=101
+  0320  PICTURE "1HPRETRE.CMP" y=68 h=66
+  0324  PICTURE "1BBOSSU.CMP" y=134 h=66
+  0328  SET_ENTRY 101
+  0330  END
+
+T15  on action key=WORLD param=102
+  0331  PICTURE "1MOND2B.CMP" y=0 h=67
+  0335  PICTURE "1HCRABE.CMP" y=68 h=66
+  0339  PICTURE "1BESCAR.CMP" y=134 h=66
+  0343  SET_ENTRY 102
+  0345  END
+
+T16  on action key=WORLD param=103
+  0346  PICTURE "1HYODA.CMP" y=68 h=66
+  0350  PICTURE "1BPIEU.CMP" y=134 h=66
+  0354  SET_ENTRY 103
+  0356  END
+
+T17  on action key=WORLD param=104
+  0357  PICTURE "1MOND2C.CMP" y=0 h=67
+  0361  PICTURE "1HCLOPOR.CMP" y=68 h=66
+  0365  PICTURE "1BTORTUE.CMP" y=134 h=66
+  0369  SET_ENTRY 104
+  0371  END
+
+T18  on action key=WORLD param=105
+  0372  PICTURE "1HROBOBM.CMP" y=68 h=66
+  0376  PICTURE "1BTECHNO.CMP" y=134 h=66
+  0380  SET_ENTRY 105
+  0382  END
+
+T19  on zone_enter key=101 param=255
+  0383  SAY dlg522 radius=200
+  0388  CALL 14
+  0390  IF_VAR gvar27 == 0
+  0394  CALL 0
+  0396  IF_VAR gvar27 == 1
+  0400  CALL 1
+  0402  IF_VAR gvar27 == 2
+  0406  CALL 2
+  0408  MOVE obj#1 (0,-15,-3480)
+  0423  ZONE_ON 108
+  0425  END
+
+T20  on zone_enter key=102 param=255
+  0426  SAY dlg522 radius=200
+  0431  CALL 14
+  0433  IF_VAR gvar27 == 0
+  0437  CALL 0
+  0439  IF_VAR gvar27 == 1
+  0443  CALL 1
+  0445  IF_VAR gvar27 == 2
+  0449  CALL 2
+  0451  MOVE obj#1 (-3480,-15,0)
+  0466  ZONE_ON 108
+  0468  END
+
+T21  on zone_enter key=103 param=255
+  0469  SAY dlg522 radius=200
+  0474  CALL 14
+  0476  IF_VAR gvar27 == 0
+  0480  CALL 0
+  0482  IF_VAR gvar27 == 1
+  0486  CALL 1
+  0488  IF_VAR gvar27 == 2
+  0492  CALL 2
+  0494  MOVE obj#1 (0,-15,3480)
+  0509  ZONE_ON 108
+  0511  END
+
+T22  on zone_enter key=104 param=255
+  0512  SAY dlg522 radius=200
+  0517  CALL 14
+  0519  IF_VAR gvar27 == 0
+  0523  CALL 0
+  0525  IF_VAR gvar27 == 1
+  0529  CALL 1
+  0531  IF_VAR gvar27 == 2
+  0535  CALL 2
+  0537  MOVE obj#1 (3480,-15,0)
+  0552  ZONE_ON 108
+  0554  END
+
+T23  on label key=0 param=255
+  0555  EXTERN 12 0 0   ; hide_dead_npcs_and_creatures
+  0562  FX_OBJ id307 bit=0 val=0
+  0567  SOLID_OFF id307
+  0570  FX_OBJ id309 bit=0 val=99
+  0575  SOLID_ON id309
+  0578  FX_OBJ id520 bit=0 val=99
+  0583  SOLID_OFF id520
+  0586  FX_OBJ id521 bit=0 val=0
+  0591  SOLID_OFF id521
+  0594  FX_OBJ id522 bit=0 val=99
+  0599  SOLID_OFF id522
+  0602  FX_OBJ id523 bit=0 val=0
+  0607  SOLID_OFF id523
+  0610  FX_OBJ id524 bit=0 val=0
+  0615  SOLID_OFF id524
+  0618  FX_OBJ id525 bit=0 val=0
+  0623  SOLID_OFF id525
+  0626  FX_OBJ id526 bit=0 val=99
+  0631  SOLID_ON id526
+  0634  FX_OBJ id527 bit=0 val=0
+  0639  SOLID_OFF id527
+  0642  FX_OBJ id3 bit=0 val=99
+  0647  FX_OBJ id9 bit=0 val=99
+  0652  FX_OBJ id36 bit=0 val=99
+  0657  FX_OBJ id49 bit=0 val=99
+  0662  FX_OBJ id6 bit=0 val=0
+  0667  FX_OBJ id5 bit=0 val=0
+  0672  FX_OBJ id37 bit=0 val=0
+  0677  FX_OBJ id4 bit=0 val=0
+  0682  FX_OBJ id10 bit=0 val=0
+  0687  FX_OBJ id11 bit=0 val=0
+  0692  FX_OBJ id48 bit=0 val=0
+  0697  FX_OBJ id45 bit=0 val=0
+  0702  ACTION WORLD 100
+  0706  SET_VAR id315 0
+  0710  SET_VAR id427 0
+  0714  EXTERN 12 0 0   ; hide_dead_npcs_and_creatures
+  0721  END
+
+T24  on label key=1 param=255
+  0722  EXTERN 12 0 0   ; hide_dead_npcs_and_creatures
+  0729  FX_OBJ id307 bit=0 val=0
+  0734  SOLID_OFF id307
+  0737  FX_OBJ id309 bit=0 val=0
+  0742  SOLID_OFF id309
+  0745  FX_OBJ id520 bit=0 val=0
+  0750  SOLID_OFF id520
+  0753  FX_OBJ id521 bit=0 val=99
+  0758  SOLID_OFF id521
+  0761  FX_OBJ id522 bit=0 val=0
+  0766  SOLID_OFF id522
+  0769  FX_OBJ id523 bit=0 val=0
+  0774  SOLID_OFF id523
+  0777  FX_OBJ id524 bit=0 val=99
+  0782  SOLID_ON id524
+  0785  FX_OBJ id525 bit=0 val=0
+  0790  SOLID_OFF id525
+  0793  FX_OBJ id526 bit=0 val=0
+  0798  SOLID_OFF id526
+  0801  FX_OBJ id527 bit=0 val=0
+  0806  SOLID_OFF id527
+  0809  FX_OBJ id3 bit=0 val=0
+  0814  FX_OBJ id9 bit=0 val=0
+  0819  FX_OBJ id36 bit=0 val=0
+  0824  FX_OBJ id49 bit=0 val=0
+  0829  FX_OBJ id6 bit=0 val=99
+  0834  FX_OBJ id5 bit=0 val=99
+  0839  FX_OBJ id37 bit=0 val=99
+  0844  FX_OBJ id4 bit=0 val=99
+  0849  FX_OBJ id10 bit=0 val=0
+  0854  FX_OBJ id11 bit=0 val=0
+  0859  FX_OBJ id48 bit=0 val=0
+  0864  FX_OBJ id45 bit=0 val=0
+  0869  ACTION WORLD 102
+  0873  SET_VAR id315 0
+  0877  SET_VAR id427 0
+  0881  EXTERN 12 0 0   ; hide_dead_npcs_and_creatures
+  0888  END
+
+T25  on label key=2 param=255
+  0889  EXTERN 12 0 0   ; hide_dead_npcs_and_creatures
+  0896  FX_OBJ id307 bit=0 val=99
+  0901  SOLID_ON id307
+  0904  FX_OBJ id309 bit=0 val=0
+  0909  SOLID_OFF id309
+  0912  FX_OBJ id520 bit=0 val=0
+  0917  SOLID_OFF id520
+  0920  FX_OBJ id521 bit=0 val=0
+  0925  SOLID_OFF id521
+  0928  FX_OBJ id522 bit=0 val=0
+  0933  SOLID_OFF id522
+  0936  FX_OBJ id523 bit=0 val=99
+  0941  SOLID_ON id523
+  0944  FX_OBJ id524 bit=0 val=0
+  0949  SOLID_OFF id524
+  0952  FX_OBJ id525 bit=0 val=99
+  0957  SOLID_OFF id525
+  0960  FX_OBJ id526 bit=0 val=99
+  0965  SOLID_OFF id526
+  0968  FX_OBJ id527 bit=0 val=99
+  0973  SOLID_ON id527
+  0976  FX_OBJ id3 bit=0 val=0
+  0981  FX_OBJ id9 bit=0 val=0
+  0986  FX_OBJ id36 bit=0 val=0
+  0991  FX_OBJ id49 bit=0 val=0
+  0996  FX_OBJ id6 bit=0 val=0
+  1001  FX_OBJ id5 bit=0 val=0
+  1006  FX_OBJ id37 bit=0 val=0
+  1011  FX_OBJ id4 bit=0 val=0
+  1016  FX_OBJ id10 bit=0 val=99
+  1021  FX_OBJ id11 bit=0 val=99
+  1026  FX_OBJ id48 bit=0 val=99
+  1031  FX_OBJ id45 bit=0 val=99
+  1036  ACTION WORLD 104
+  1040  SET_VAR id315 0
+  1044  SET_VAR id427 0
+  1048  EXTERN 12 0 0   ; hide_dead_npcs_and_creatures
+  1055  END
+
+T26  on zone_enter key=108 param=255
+  1056  IF_VAR gvar28 == 2
+  1060  SKIP 8
+  1062  IF_VAR gvar28 == 1
+  1066  SKIP 2
+  1068  IF_VAR gvar28 == 0
+  1072  SKIP 2
+  1074  SET_GVAR gvar28 = 2
+  1077  END
+  1078  SET_GVAR gvar28 = 1
+  1081  END
+  1082  SET_GVAR gvar28 = 0
+  1085  ZONE_OFF 108
+  1087  END
+
+T27  on zone_leave key=108 param=255
+  1088  ZONE_OFF 108
+  1090  END
+
+T28  on label key=3 param=255
+  1091  IF_VAR gvar27 == 0
+  1095  ACTION WORLD 101
+  1099  IF_VAR gvar27 == 1
+  1103  ACTION WORLD 103
+  1107  IF_VAR gvar27 == 2
+  1111  ACTION WORLD 105
+  1115  SET_GVAR gvar30 = 1
+  1118  END
+
+T29  on label key=4 param=255
+  1119  IF_VAR gvar27 == 0
+  1123  ACTION WORLD 100
+  1127  IF_VAR gvar27 == 1
+  1131  ACTION WORLD 102
+  1135  IF_VAR gvar27 == 2
+  1139  ACTION WORLD 104
+  1143  END
+
+T30  on action key=obj#182 param=99(use/new-game(hi))
+  1144  IF_VAR self.var == 1
+  1148  SKIP 3
+  1150  CALL 32
+  1152  SET_VAR self 1
+  1156  END
+  1157  MSG "Distributor empty!"
+  1159  END
+
+T31  on label key=32 param=255
+  1160  IF_VAR gvar27 == 0
+  1164  CALL 41
+  1166  IF_VAR gvar27 == 1
+  1170  CALL 42
+  1172  IF_VAR gvar27 == 2
+  1176  CALL 43
+  1178  END
+
+T32  on label key=41 param=255
+  1179  IF_VAR gvar71 == 1
+  1183  SKIP 4
+  1185  MSG "Help yourself!"
+  1187  MOVE_TO_OBJ obj#302 182
+  1192  SET_GVAR gvar71 = 1
+  1195  END
+  1196  MSG "Distributor empty!"
+  1198  END
+
+T33  on label key=42 param=255
+  1199  IF_VAR gvar72 == 1
+  1203  SKIP 4
+  1205  MSG "Help yourself!"
+  1207  MOVE_TO_OBJ obj#303 182
+  1212  SET_GVAR gvar72 = 1
+  1215  END
+  1216  MSG "Distributor empty!"
+  1218  END
+
+T34  on label key=43 param=255
+  1219  IF_VAR gvar73 == 1
+  1223  SKIP 4
+  1225  MSG "Help yourself!"
+  1227  MOVE_TO_OBJ obj#304 182
+  1232  SET_GVAR gvar73 = 1
+  1235  END
+  1236  MSG "Distributor empty!"
+  1238  END
+
+T35  on action key=obj#183 param=99(use/new-game(hi))
+  1239  IF_VAR self.var == 1
+  1243  SKIP 3
+  1245  CALL 33
+  1247  SET_VAR self 1
+  1251  END
+  1252  MSG "Distributor empty!"
+  1254  END
+
+T36  on label key=33 param=255
+  1255  IF_VAR gvar27 == 0
+  1259  CALL 44
+  1261  IF_VAR gvar27 == 1
+  1265  CALL 45
+  1267  IF_VAR gvar27 == 2
+  1271  CALL 46
+  1273  END
+
+T37  on label key=44 param=255
+  1274  IF_VAR gvar75 == 1
+  1278  SKIP 4
+  1280  MSG "Help yourself!"
+  1282  MOVE_TO_OBJ obj#305 183
+  1287  SET_GVAR gvar75 = 1
+  1290  END
+  1291  MSG "Distributor empty!"
+  1293  END
+
+T38  on label key=45 param=255
+  1294  IF_VAR gvar76 == 1
+  1298  SKIP 4
+  1300  MSG "Help yourself!"
+  1302  MOVE_TO_OBJ obj#306 183
+  1307  SET_GVAR gvar76 = 1
+  1310  END
+  1311  MSG "Distributor empty!"
+  1313  END
+
+T39  on label key=46 param=255
+  1314  IF_VAR gvar77 == 1
+  1318  SKIP 4
+  1320  MSG "Help yourself!"
+  1322  MOVE_TO_OBJ obj#307 183
+  1327  SET_GVAR gvar77 = 1
+  1330  END
+  1331  MSG "Distributor empty!"
+  1333  END
+
+T40  on action key=obj#301 param=99(use/new-game(hi))
+  1334  IF_VAR self.var == 1
+  1338  SKIP 3
+  1340  CALL 34
+  1342  SET_VAR self 1
+  1346  END
+  1347  MSG "Distributor empty!"
+  1349  END
+
+T41  on label key=34 param=255
+  1350  IF_VAR gvar27 == 0
+  1354  CALL 47
+  1356  IF_VAR gvar27 == 1
+  1360  CALL 48
+  1362  IF_VAR gvar27 == 2
+  1366  CALL 49
+  1368  END
+
+T42  on label key=47 param=255
+  1369  IF_VAR gvar79 == 1
+  1373  SKIP 4
+  1375  MSG "Help yourself!"
+  1377  MOVE_TO_OBJ obj#308 301
+  1382  SET_GVAR gvar79 = 1
+  1385  END
+  1386  MSG "Distributor empty!"
+  1388  END
+
+T43  on label key=48 param=255
+  1389  IF_VAR gvar80 == 1
+  1393  SKIP 4
+  1395  MSG "Help yourself!"
+  1397  MOVE_TO_OBJ obj#309 301
+  1402  SET_GVAR gvar80 = 1
+  1405  END
+  1406  MSG "Distributor empty!"
+  1408  END
+
+T44  on label key=49 param=255
+  1409  IF_VAR gvar81 == 1
+  1413  SKIP 4
+  1415  MSG "Help yourself!"
+  1417  MOVE_TO_OBJ obj#310 301
+  1422  SET_GVAR gvar81 = 1
+  1425  END
+  1426  MSG "Distributor empty!"
+  1428  END
+
+T45  on action key=obj#292 param=99(use/new-game(hi))
+  1429  IF_VAR self.var == 1
+  1433  SKIP 3
+  1435  CALL 30
+  1437  SET_VAR self 1
+  1441  END
+  1442  MSG "Distributor empty!"
+  1444  END
+
+T46  on label key=30 param=255
+  1445  IF_VAR gvar27 == 0
+  1449  CALL 35
+  1451  IF_VAR gvar27 == 1
+  1455  CALL 36
+  1457  IF_VAR gvar27 == 2
+  1461  CALL 37
+  1463  END
+
+T47  on label key=35 param=255
+  1464  IF_VAR gvar83 == 1
+  1468  SKIP 4
+  1470  MSG "Help yourself!"
+  1472  FX_OBJ obj#293 bit=0 val=99
+  1477  SET_GVAR gvar83 = 1
+  1480  END
+  1481  MSG "Distributor empty!"
+  1483  END
+
+T48  on label key=36 param=255
+  1484  IF_VAR gvar84 == 1
+  1488  SKIP 4
+  1490  MSG "Help yourself!"
+  1492  FX_OBJ obj#294 bit=0 val=99
+  1497  SET_GVAR gvar84 = 1
+  1500  END
+  1501  MSG "Distributor empty!"
+  1503  END
+
+T49  on label key=37 param=255
+  1504  IF_VAR gvar85 == 1
+  1508  SKIP 4
+  1510  MSG "Help yourself!"
+  1512  FX_OBJ obj#295 bit=0 val=99
+  1517  SET_GVAR gvar85 = 1
+  1520  END
+  1521  MSG "Distributor empty!"
+  1523  END
+
+T50  on action key=obj#291 param=99(use/new-game(hi))
+  1524  IF_VAR self.var == 1
+  1528  SKIP 3
+  1530  CALL 31
+  1532  SET_VAR self 1
+  1536  END
+  1537  MSG "Distributor empty!"
+  1539  END
+
+T51  on label key=31 param=255
+  1540  IF_VAR gvar27 == 0
+  1544  CALL 38
+  1546  IF_VAR gvar27 == 1
+  1550  CALL 39
+  1552  IF_VAR gvar27 == 2
+  1556  CALL 40
+  1558  END
+
+T52  on label key=38 param=255
+  1559  IF_VAR gvar87 == 1
+  1563  SKIP 4
+  1565  MSG "Help yourself!"
+  1567  FX_OBJ obj#296 bit=0 val=99
+  1572  SET_GVAR gvar87 = 1
+  1575  END
+  1576  MSG "Distributor empty!"
+  1578  END
+
+T53  on label key=39 param=255
+  1579  IF_VAR gvar88 == 1
+  1583  SKIP 4
+  1585  MSG "Help yourself!"
+  1587  FX_OBJ obj#297 bit=0 val=99
+  1592  SET_GVAR gvar88 = 1
+  1595  END
+  1596  MSG "Distributor empty!"
+  1598  END
+
+T54  on label key=40 param=255
+  1599  IF_VAR gvar89 == 1
+  1603  SKIP 4
+  1605  MSG "Help yourself!"
+  1607  FX_OBJ obj#298 bit=0 val=99
+  1612  SET_GVAR gvar89 = 1
+  1615  END
+  1616  MSG "Distributor empty!"
+  1618  END
+
+T55  on zone_enter key=105 param=255
+  1619  IF_VAR obj#247.var == 1
+  1623  SKIP 8
+  1625  ACTOR_GOTO obj#247 1
+  1629  ZONE_ON 107
+  1631  ZONE_OFF 111
+  1633  ACTOR_GOTO obj#248 1
+  1637  ACTOR_ATTACH id247 1
+  1642  SET_VAR id605 1
+  1646  VIEW_MODE 2
+  1648  END
+  1649  SET_VAR id605 0
+  1653  ZONE_OFF 107
+  1655  ZONE_ON 111
+  1657  CALL 4
+  1659  SET_GVAR gvar30 = 0
+  1662  VIEW_MODE 1
+  1664  ACTOR_GOTO obj#247 2
+  1668  ACTOR_GOTO obj#248 2
+  1672  ACTOR_ATTACH id247 1
+  1677  END
+
+T56  on zone_enter key=106 param=255
+  1678  IF_VAR obj#248.var == 1
+  1682  SKIP 8
+  1684  VIEW_MODE 2
+  1686  ACTOR_GOTO obj#248 1
+  1690  ZONE_OFF 111
+  1692  ZONE_ON 107
+  1694  ACTOR_GOTO obj#247 1
+  1698  ACTOR_ATTACH id248 1
+  1703  SET_VAR id605 1
+  1707  END
+  1708  SET_VAR id605 0
+  1712  ZONE_ON 111
+  1714  ZONE_OFF 107
+  1716  CALL 3
+  1718  SET_GVAR gvar30 = 1
+  1721  VIEW_MODE 1
+  1723  ACTOR_GOTO obj#248 2
+  1727  ACTOR_GOTO obj#247 2
+  1731  ACTOR_ATTACH id248 1
+  1736  END
+
+T57  on zone_leave key=107 param=255
+  1737  STAT_SUB 3 200
+  1740  ACTOR_GOTO obj#1 5
+  1744  ZONE_ON 111
+  1746  ZONE_OFF 107
+  1748  ACTOR_GOTO obj#247 2
+  1752  ACTOR_GOTO obj#248 2
+  1756  SET_VAR id605 0
+  1760  VIEW_MODE 1
+  1762  END
+
+T58  on zone_contact key=109 param=99 obj=obj#1
+  1763  STAT_SUB 3 20
+  1766  FX_OBJ obj#1 bit=8 val=6
+  1771  END
+
+T59  on zone_contact key=110 param=255 obj=obj#1
+  1772  STAT_SUB 3 20
+  1775  FX_OBJ obj#1 bit=8 val=6
+  1780  END
+
+T60  on zone_contact key=111 param=255 obj=obj#1
+  1781  STAT_SUB 3 40
+  1784  FX_OBJ obj#1 bit=8 val=6
+  1789  END
+
+T61  on zone_contact key=112 param=255 obj=obj#1
+  1790  STAT_SUB 3 20
+  1793  FX_OBJ obj#1 bit=8 val=6
+  1798  END
+
+T62  on action key=obj#243 param=77
+  1799  IF_VAR gvar43 == 1
+  1803  SKIP 11
+  1805  SAY dlg400 radius=200
+  1810  EXTERN 8 2 1   ; npc[a].mode(+22)=b after dialogue
+  1817  ITEM_PUT item33
+  1819  ITEM_TAKE item7
+  1821  ITEM_TAKE item37
+  1823  ITEM_TAKE item65
+  1825  MOVE id813 (0,-500,0)
+  1840  ITEM_PUT item83
+  1842  FX_OBJ obj#299 bit=0 val=99
+  1847  SET_GVAR gvar43 = 1
+  1850  END
+  1851  SAY dlg30 radius=200
+  1856  END
+  1857  END
+
+T63  on action key=obj#88 param=77
+  1858  IF_VAR gvar25 == 2
+  1862  SKIP 5
+  1864  SAY dlg401 radius=200
+  1869  EXTERN 8 0 1   ; npc[a].mode(+22)=b after dialogue
+  1876  SET_GVAR gvar23 = 1
+  1879  AFTER 30 50
+  1882  END
+  1883  SAY dlg402 radius=200
+  1888  EXTERN 8 0 1   ; npc[a].mode(+22)=b after dialogue
+  1895  ITEM_PUT item5
+  1897  SET_GVAR gvar21 = 2
+  1900  SET_GVAR gvar28 = 2
+  1903  END
+
+T64  on label key=50 param=255
+  1904  EXTERN 5 5 0   ; goto_level(p=a,n=b)
+  1911  END
+
+T65  on action key=obj#245 param=77
+  1912  IF_VAR self.var == 1
+  1916  SKIP 11
+  1918  SAY dlg403 radius=200
+  1923  EXTERN 8 4 1   ; npc[a].mode(+22)=b after dialogue
+  1930  ITEM_TAKE item7
+  1932  ITEM_TAKE item37
+  1934  ITEM_TAKE item65
+  1936  ITEM_TAKE item83
+  1938  MOVE id813 (0,-500,0)
+  1953  ITEM_PUT item84
+  1955  FX_OBJ obj#300 bit=0 val=99
+  1960  SET_VAR self 1
+  1964  END
+  1965  SAY dlg1 radius=200
+  1970  END
+
+T66  on action key=obj#8 param=99(use/new-game(hi))
+  1971  EXTERN 5 4 1   ; goto_level(p=a,n=b)
+  1978  MSG "Welcome to the Teknotour!"
+  1980  END
+
+T67  on label key=13 param=255
+  1981  IF_VAR gvar27 == 1
+  1985  CALL 1
+  1987  IF_VAR gvar27 == 2
+  1991  CALL 2
+  1993  IF_VAR gvar27 == 0
+  1997  CALL 0
+  1999  END
+
+T68  on label key=14 param=255
+  2000  IF_VAR gvar28 == 2
+  2004  SKIP 8
+  2006  IF_VAR gvar28 == 1
+  2010  SKIP 2
+  2012  IF_VAR gvar28 == 0
+  2016  SKIP 2
+  2018  SET_GVAR gvar27 = 1
+  2021  END
+  2022  SET_GVAR gvar27 = 0
+  2025  END
+  2026  SET_GVAR gvar27 = 2
+  2029  END
+
+T69  on action key=id832 param=84(switched on)
+  2030  PALETTE 20 0 0 0 0
+  2036  END
+
+T70  on hit key=id421 param=1
+  2037  ACTOR_STOP self
+  2040  FX bit=6 val=99
+  2043  SET_VAR self 0
+  2047  END
+
+T71  on item key=30 param=2
+  2048  IF_VAR gvar11 == 0
+  2052  END
+  2053  SET_GVAR gvar11 = 0
+  2056  MSG "ANTI-GAS SCREEN DISCONNECTED!"
+  2058  END
+
+T72  on action key=id848 param=84(switched on)
+  2059  IF_VAR gvar11 == 1
+  2063  SKIP 3
+  2065  SET_GVAR gvar11 = 1
+  2068  MSG "ANTI-GAS SCREEN CONNECTED!"
+  2070  END
+  2071  SET_GVAR gvar11 = 0
+  2074  MSG "ANTI-GAS SCREEN DISCONNECTED!"
+  2076  END
+
+T73  on action key=id838 param=84(switched on)
+  2077  IF_VAR self.var == 1
+  2081  END
+  2082  PALETTE 4 0 24 0 1
+  2088  PALETTE 5 0 28 0 1
+  2094  PALETTE 6 0 32 0 1
+  2100  PALETTE 7 0 36 0 1
+  2106  PALETTE 8 0 40 0 1
+  2112  PALETTE 9 0 44 0 1
+  2118  PALETTE 10 0 47 0 1
+  2124  PALETTE 11 0 51 0 1
+  2130  PALETTE 12 0 55 0 1
+  2136  PALETTE 13 0 59 0 1
+  2142  PALETTE 14 0 63 0 1
+  2148  PALETTE 21 0 59 0 1
+  2154  PALETTE 22 0 28 0 1
+  2160  SET_VAR self 1
+  2164  END
+
+T74  on action key=id838 param=85(switched off)
+  2165  PALETTE 20 1 1 1 1
+  2171  SET_VAR self 0
+  2175  END
+
+T75  on action key=id841 param=84(switched on)
+  2176  STAT_SET 0 1
+  2179  STAT_SET 1 10
+  2182  STAT_SET 2 44
+  2185  STAT_SET 3 216
+  2188  STAT_SET 4 1
+  2191  STAT_SET 5 80
+  2194  ACTION id841 85 (switched off)
+  2198  MSG "SERVICE CARRIED OUT!"
+  2200  ITEM_TAKE item24
+  2202  MOVE id841 (0,-500,0)
+  2217  END
+
+T76  on label key=16 param=255
+  2218  MOVE_TO_OBJ obj#19 0
+  2223  MOVE_TO_OBJ obj#21 0
+  2228  VIEW_MODE 2
+  2230  ACTOR_GOTO id603 1
+  2234  SOUND 101(0EXPLO.SND) count=1 rate=0
+  2239  PALETTE 4 34 0 0 1
+  2245  PALETTE 5 42 4 0 1
+  2251  PALETTE 6 47 9 0 1
+  2257  PALETTE 7 48 14 0 1
+  2263  PALETTE 8 50 19 0 1
+  2269  PALETTE 9 53 26 0 1
+  2275  PALETTE 10 55 32 0 1
+  2281  PALETTE 11 57 38 0 1
+  2287  PALETTE 12 59 45 0 1
+  2293  PALETTE 13 61 53 0 1
+  2299  PALETTE 14 63 61 0 1
+  2305  PALETTE 21 61 53 0 1
+  2311  PALETTE 22 42 4 0 1
+  2317  AFTER2 10 17
+  2320  END
+
+T77  on label key=17 param=255
+  2321  PALETTE 20 0 0 0 0
+  2327  VIEW_MODE 1
+  2329  END
+
+T78  on hit key=id999(any creature 2..30) param=5
+  2330  CALL 85
+  2332  END
+
+T79  on hit key=id999(any creature 2..30) param=8
+
+T80  on hit key=id999(any creature 2..30) param=7
+  2333  CALL 16
+  2335  END
+
+T81  on hit key=id999(any creature 2..30) param=98
+
+T82  on hit key=id999(any creature 2..30) param=96
+  2336  FX bit=0 val=0
+  2339  CALL 16
+  2341  END
+
+T83  on hit key=obj#1 param=1
+  2342  FX bit=99 val=99
+  2345  STAT_SUB 1 1
+  2348  FX bit=6 val=12
+  2351  FX bit=1 val=12
+  2354  PALETTE -5 -9 -9 9 1
+  2360  PALETTE -6 -9 -9 9 1
+  2366  PALETTE -7 -9 -9 9 1
+  2372  PALETTE -8 -9 -9 9 1
+  2378  PALETTE -9 -9 -9 9 1
+  2384  PALETTE -1 -9 -9 9 1
+  2390  PALETTE -11 -9 -9 9 1
+  2396  PALETTE -12 -9 -9 9 1
+  2402  PALETTE -13 -9 -9 9 1
+  2408  PALETTE -14 -9 -9 9 1
+  2414  PALETTE -15 -9 -9 9 1
+  2420  PALETTE -16 -9 -9 9 1
+  2426  PALETTE 21 20 20 40 1
+  2432  PALETTE 22 10 10 30 1
+  2438  AFTER2 10 17
+  2441  SOUND 104(5CHOC.SND) count=1 rate=0
+  2446  END
+
+T84  on hit key=obj#1 param=3
+  2447  FX bit=99 val=99
+  2450  FX bit=1 val=10
+  2453  FX bit=6 val=10
+  2456  FX bit=3 val=10
+  2459  SOUND 104(5CHOC.SND) count=1 rate=0
+  2464  IF_VAR gvar11 == 1
+  2468  SKIP 14
+  2470  STAT_SUB 2 10
+  2473  PALETTE -5 -9 9 -9 1
+  2479  PALETTE -6 -9 9 -9 1
+  2485  PALETTE -7 -9 9 -9 1
+  2491  PALETTE -8 -9 9 -9 1
+  2497  PALETTE -9 -9 9 -9 1
+  2503  PALETTE -10 -9 9 -9 1
+  2509  PALETTE -11 -9 9 -9 1
+  2515  PALETTE -12 -9 9 -9 1
+  2521  PALETTE -13 -9 9 -9 1
+  2527  PALETTE -14 -9 9 -9 1
+  2533  PALETTE -15 -9 9 -9 1
+  2539  PALETTE -16 -9 9 -9 1
+  2545  PALETTE 21 20 40 20 1
+  2551  PALETTE 22 10 30 10 1
+  2557  AFTER2 10 17
+  2560  END
+  2561  MSG #65
+  2563  END
+
+T85  on hit key=obj#1 param=5
+  2564  FX bit=99 val=99
+  2567  STAT_ADD 1 1
+  2570  FX bit=1 val=10
+  2573  FX bit=7 val=10
+  2576  FX bit=8 val=4
+  2579  PALETTE -5 9 -9 -2 1
+  2585  PALETTE -6 9 -9 -2 1
+  2591  PALETTE -7 9 -9 -2 1
+  2597  PALETTE -8 9 -9 -2 1
+  2603  PALETTE -9 9 -9 -2 1
+  2609  PALETTE -10 9 -9 -2 1
+  2615  PALETTE -11 9 -9 -2 1
+  2621  PALETTE -12 9 -9 -2 1
+  2627  PALETTE -13 9 -9 -2 1
+  2633  PALETTE -14 9 -9 -2 1
+  2639  PALETTE -15 9 -9 -2 1
+  2645  PALETTE -16 5 -5 -5 1
+  2651  PALETTE 21 40 20 20 1
+  2657  PALETTE 22 30 10 10 1
+  2663  AFTER2 10 17
+  2666  SOUND 104(5CHOC.SND) count=1 rate=0
+  2671  END
+
+T86  on hit key=obj#1 param=7
+
+T87  on hit key=obj#1 param=8
+  2672  FX bit=99 val=99
+  2675  FX bit=8 val=4
+  2678  CALL 88
+  2680  END
+
+T88  on hit key=obj#1 param=9
+  2681  FX bit=99 val=99
+  2684  FX bit=6 val=3
+  2687  FX bit=4 val=3
+  2690  AFTER 5 15
+  2693  SOUND 104(5CHOC.SND) count=1 rate=0
+  2698  END
+
+T89  on hit key=obj#1 param=12
+
+T90  on hit key=obj#1 param=13
+  2699  FX bit=99 val=99
+  2702  FX bit=9 val=3
+  2705  FX bit=1 val=3
+  2708  SOUND 104(5CHOC.SND) count=1 rate=0
+  2713  END
+
+T91  on hit key=obj#1 param=96
+  2714  FX bit=10 val=99
+  2717  CALL 16
+  2719  END
+
+T92  on hit key=obj#1 param=98
+  2720  SOUND 104(5CHOC.SND) count=1 rate=0
+  2725  END
+
+T93  on hit key=id88(any NPC 31..99) param=1
+  2726  FX bit=99 val=99
+  2729  CALL 81
+  2731  END
+
+T94  on hit key=id88(any NPC 31..99) param=3
+  2732  FX bit=99 val=99
+  2735  CALL 83
+  2737  END
+
+T95  on hit key=id88(any NPC 31..99) param=5
+  2738  FX bit=99 val=99
+  2741  CALL 85
+  2743  END
+
+T96  on hit key=id88(any NPC 31..99) param=7
+  2744  FX bit=99 val=99
+  2747  CALL 87
+  2749  END
+
+T97  on hit key=id88(any NPC 31..99) param=8
+  2750  FX bit=99 val=99
+  2753  CALL 88
+  2755  END
+
+T98  on hit key=id88(any NPC 31..99) param=9
+  2756  FX bit=99 val=99
+  2759  CALL 89
+  2761  END
+
+T99  on hit key=id88(any NPC 31..99) param=13
+
+T100 on hit key=id88(any NPC 31..99) param=12
+  2762  FX bit=99 val=99
+  2765  CALL 92
+  2767  END
+
+T101 on hit key=id88(any NPC 31..99) param=96
+
+T102 on hit key=id88(any NPC 31..99) param=98
+  2768  FX bit=99 val=99
+  2771  FX bit=10 val=99
+  2774  CALL 16
+  2776  END
+
+T103 on action key=id800(800..809) param=84(switched on)
+  2777  ACTOR_STOP self
+  2780  SET_VAR self 10
+  2784  MSG "Mine activated"
+  2786  END
+
+T104 on hit key=id800(800..809) param=98
+  2787  SET_VAR self 0
+  2791  FX bit=10 val=99
+  2794  FX bit=9 val=99
+  2797  CALL 16
+  2799  END
+
+T105 on hit key=id800(800..809) param=1
+  2800  SET_VAR self 0
+  2804  ACTOR_STOP self
+  2807  MSG "╚ Target hit: oxygen stored!Ã"
+  2809  CALL 81
+  2811  END
+
+T106 on hit key=id800(800..809) param=0
+  2812  FX bit=10 val=99
+  2815  SET_VAR self 0
+  2819  CALL 16
+  2821  END
+
+T107 on hit key=id810 param=0
+  2822  FX bit=10 val=99
+  2825  CALL 88
+  2827  END
+
+T108 on hit key=self param=1
+  2828  FX bit=99 val=99
+  2831  FX bit=1 val=99
+  2834  FX bit=6 val=99
+  2837  END
+
+T109 on hit key=self param=2
+  2838  FX bit=99 val=99
+  2841  FX bit=1 val=4
+  2844  END
+
+T110 on hit key=self param=3
+  2845  FX bit=99 val=99
+  2848  FX bit=1 val=4
+  2851  FX bit=6 val=4
+  2854  FX bit=12 val=4
+  2857  FX bit=3 val=4
+  2860  END
+
+T111 on hit key=self param=5
+  2861  FX bit=99 val=99
+  2864  FX bit=1 val=4
+  2867  FX bit=7 val=99
+  2870  FX bit=8 val=4
+  2873  END
+
+T112 on hit key=self param=7
+  2874  FX bit=99 val=99
+  2877  FX bit=1 val=2
+  2880  FX bit=12 val=2
+  2883  CALL 16
+  2885  END
+
+T113 on hit key=self param=9
+  2886  FX bit=99 val=99
+  2889  FX bit=6 val=3
+  2892  END
+
+T114 on hit key=self param=12
+  2893  FX bit=99 val=99
+  2896  FX bit=9 val=3
+  2899  FX bit=1 val=3
+  2902  END
+
+T115 on hit key=self param=13
+  2903  FX bit=99 val=99
+  2906  FX bit=9 val=3
+  2909  FX bit=1 val=3
+  2912  END
+
+T116 on label key=81 param=255
+  2913  FX bit=6 val=12
+  2916  SOUND 103(3CHOCMOU.SND) count=1 rate=0
+  2921  END
+
+T117 on label key=83 param=255
+  2922  FX bit=1 val=10
+  2925  FX bit=6 val=10
+  2928  FX bit=3 val=10
+  2931  SOUND 103(3CHOCMOU.SND) count=1 rate=0
+  2936  END
+
+T118 on label key=85 param=255
+  2937  FX bit=1 val=10
+  2940  FX bit=7 val=10
+  2943  FX bit=8 val=10
+  2946  SOUND 103(3CHOCMOU.SND) count=1 rate=0
+  2951  END
+
+T119 on label key=87 param=255
+  2952  FX bit=9 val=4
+  2955  CALL 16
+  2957  END
+
+T120 on label key=88 param=255
+  2958  FX bit=9 val=4
+  2961  CALL 16
+  2963  END
+
+T121 on label key=89 param=255
+  2964  FX bit=1 val=9
+  2967  FX bit=6 val=9
+  2970  SOUND 103(3CHOCMOU.SND) count=1 rate=0
+  2975  END
+
+T122 on label key=92 param=255
+  2976  FX bit=9 val=3
+  2979  FX bit=1 val=3
+  2982  SOUND 103(3CHOCMOU.SND) count=1 rate=0
+  2987  END

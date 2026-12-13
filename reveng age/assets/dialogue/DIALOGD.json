@@ -1,0 +1,4212 @@
+{
+ "file": "DIALOGD.DAG",
+ "language": "Spanish",
+ "count": 80,
+ "format": {
+  "header": "u16 count, then count x {u16 id, u16 len, u32 offset}",
+  "block": "lines separated by 0x0D, terminated by 0x00 (len includes NUL); '#' separator after each block",
+  "speaker_markers": {
+   "0xAE..0xAF": "npc",
+   "0xC8..0xC7": "computer",
+   "0xCB..0xCC": "computer_alert"
+  },
+  "line_break": "'\\\\' splits a line in two (2D-scene message box only)"
+ },
+ "engine": {
+  "queue_opcode": "PGM opcode 0x3F: SAY u16 id, u16 radius (1631:23DC)",
+  "queue_size": 10,
+  "line_time_ms": "3000 (+2000 if strlen > 48, +3000 in 2D scenes, -2000 on planet 3)",
+  "cancel": "message dropped when |dx|+|dz| from the enqueue position exceeds radius (0FA4:1021)",
+  "skip": "Communication key/button (F6) shows the next line at once (07B9:0096)"
+ },
+ "records": [
+  {
+   "index": 0,
+   "id": 1,
+   "offset": 642,
+   "length": 43,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Buenos dias!",
+     "display_lines": [
+      "¡Buenos dias!"
+     ],
+     "raw": "«¡Buenos dias!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8752,
+     "radius": 200
+    },
+    {
+     "level": "M1_00",
+     "file_offset": 8829,
+     "radius": 200
+    },
+    {
+     "level": "M1_00",
+     "file_offset": 9079,
+     "radius": 200
+    },
+    {
+     "level": "M1_00",
+     "file_offset": 9101,
+     "radius": 200
+    },
+    {
+     "level": "M1_00",
+     "file_offset": 9158,
+     "radius": 200
+    },
+    {
+     "level": "M1_00",
+     "file_offset": 9282,
+     "radius": 200
+    },
+    {
+     "level": "M2_00",
+     "file_offset": 7186,
+     "radius": 200
+    },
+    {
+     "level": "M2_00",
+     "file_offset": 7244,
+     "radius": 200
+    },
+    {
+     "level": "M2_00",
+     "file_offset": 7275,
+     "radius": 200
+    },
+    {
+     "level": "M4_00",
+     "file_offset": 4077,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "id": 2,
+   "offset": 686,
+   "length": 208,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Buenos días Ciudadano!",
+     "display_lines": [
+      "¡Buenos días Ciudadano!"
+     ],
+     "raw": "«¡Buenos días Ciudadano!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Es necesario que pases a ver al gobernador!",
+     "display_lines": [
+      "¡Es necesario que pases a ver al gobernador!"
+     ],
+     "raw": "«¡Es necesario que pases a ver al gobernador!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡A el le gusta ver a los recién llegados!...",
+     "display_lines": [
+      "¡A el le gusta ver a los recién llegados!..."
+     ],
+     "raw": "«¡A el le gusta ver a los recién llegados!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Te daré una \"llave\"...",
+     "display_lines": [
+      "Te daré una \"llave\"..."
+     ],
+     "raw": "«Te daré una \"llave\"...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Actívalo en el guardian express!",
+     "display_lines": [
+      "¡Actívalo en el guardian express!"
+     ],
+     "raw": "«¡Actívalo en el guardian express!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8740,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "id": 3,
+   "offset": 895,
+   "length": 230,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Buenos dias querido señor!",
+     "display_lines": [
+      "¡Buenos dias querido señor!"
+     ],
+     "raw": "«¡Buenos dias querido señor!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Permíteme que te enseñe este stand!",
+     "display_lines": [
+      "¡Permíteme que te enseñe este stand!"
+     ],
+     "raw": "«¡Permíteme que te enseñe este stand!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Te propongo una máscara de gas!",
+     "display_lines": [
+      "¡Te propongo una máscara de gas!"
+     ],
+     "raw": "«¡Te propongo una máscara de gas!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Es el último modelo galáctico.",
+     "display_lines": [
+      "Es el último modelo galáctico."
+     ],
+     "raw": "«Es el último modelo galáctico.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "A ti te la dejo por 1000 creditos...",
+     "display_lines": [
+      "A ti te la dejo por 1000 creditos..."
+     ],
+     "raw": "«A ti te la dejo por 1000 creditos...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Llévatela es una ganga!",
+     "display_lines": [
+      "¡Llévatela es una ganga!"
+     ],
+     "raw": "«¡Llévatela es una ganga!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8777,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "id": 4,
+   "offset": 1126,
+   "length": 184,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Buenos días señor!",
+     "display_lines": [
+      "¡Buenos días señor!"
+     ],
+     "raw": "«¡Buenos días señor!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Este pequeño aparato",
+     "display_lines": [
+      "Este pequeño aparato"
+     ],
+     "raw": "«Este pequeño aparato»"
+    },
+    {
+     "speaker": "npc",
+     "text": "te protege del gas animal...",
+     "display_lines": [
+      "te protege del gas animal..."
+     ],
+     "raw": "«te protege del gas animal...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Estoy seguro de que te gustará mucho!",
+     "display_lines": [
+      "¡Estoy seguro de que te gustará mucho!"
+     ],
+     "raw": "«¡Estoy seguro de que te gustará mucho!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Tu crédito está ya cargado, gracias!",
+     "display_lines": [
+      "¡Tu crédito está ya cargado, gracias!"
+     ],
+     "raw": "«¡Tu crédito está ya cargado, gracias!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8787,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "id": 5,
+   "offset": 1311,
+   "length": 213,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡ Hola extranjero !",
+     "display_lines": [
+      "¡ Hola extranjero !"
+     ],
+     "raw": "«¡ Hola extranjero !»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Pon atención durante la travesía del lago!",
+     "display_lines": [
+      "¡Pon atención durante la travesía del lago!"
+     ],
+     "raw": "«¡Pon atención durante la travesía del lago!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "No te quedes rezagado alrededor",
+     "display_lines": [
+      "No te quedes rezagado alrededor"
+     ],
+     "raw": "«No te quedes rezagado alrededor»"
+    },
+    {
+     "speaker": "npc",
+     "text": "de los tiburones-leones...",
+     "display_lines": [
+      "de los tiburones-leones..."
+     ],
+     "raw": "«de los tiburones-leones...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Te transferiré un desinflador...",
+     "display_lines": [
+      "Te transferiré un desinflador..."
+     ],
+     "raw": "«Te transferiré un desinflador...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Haz un buen uso!",
+     "display_lines": [
+      "¡Haz un buen uso!"
+     ],
+     "raw": "«¡Haz un buen uso!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8819,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "id": 6,
+   "offset": 1525,
+   "length": 147,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Mil saludos, noble señor imperial!",
+     "display_lines": [
+      "¡Mil saludos, noble señor imperial!"
+     ],
+     "raw": "«¡Mil saludos, noble señor imperial!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Que Rachnou y todos los dioses estén contigo!",
+     "display_lines": [
+      "¡Que Rachnou y todos los dioses estén contigo!"
+     ],
+     "raw": "«¡Que Rachnou y todos los dioses estén contigo!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Que la saviduría te acompañe!",
+     "display_lines": [
+      "¡Que la saviduría te acompañe!"
+     ],
+     "raw": "«¡Que la saviduría te acompañe!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7356,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "id": 7,
+   "offset": 1673,
+   "length": 199,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Mil saludos, noble señor imperial!",
+     "display_lines": [
+      "¡Mil saludos, noble señor imperial!"
+     ],
+     "raw": "«¡Mil saludos, noble señor imperial!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Voy a aumentar la potencia de tu laser!",
+     "display_lines": [
+      "¡Voy a aumentar la potencia de tu laser!"
+     ],
+     "raw": "«¡Voy a aumentar la potencia de tu laser!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Esto te dará buenos servicios...",
+     "display_lines": [
+      "Esto te dará buenos servicios..."
+     ],
+     "raw": "«Esto te dará buenos servicios...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Te lo cargo en tu cuenta,",
+     "display_lines": [
+      "¡Te lo cargo en tu cuenta,"
+     ],
+     "raw": "«¡Te lo cargo en tu cuenta,»"
+    },
+    {
+     "speaker": "npc",
+     "text": "no te preocupes de nada!",
+     "display_lines": [
+      "no te preocupes de nada!"
+     ],
+     "raw": "«no te preocupes de nada!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9357,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "id": 8,
+   "offset": 1873,
+   "length": 71,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Te esperamos en el Bar de los Centauros!",
+     "display_lines": [
+      "¡Te esperamos en el Bar de los Centauros!"
+     ],
+     "raw": "«¡Te esperamos en el Bar de los Centauros!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8860,
+     "radius": 200
+    },
+    {
+     "level": "M1_00",
+     "file_offset": 9367,
+     "radius": 200
+    },
+    {
+     "level": "M1_00",
+     "file_offset": 9420,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "id": 9,
+   "offset": 1945,
+   "length": 145,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Bienvenido al Garaje Matos!",
+     "display_lines": [
+      "¡Bienvenido al Garaje Matos!"
+     ],
+     "raw": "«¡Bienvenido al Garaje Matos!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Somos los mejores en motores!",
+     "display_lines": [
+      "¡Somos los mejores en motores!"
+     ],
+     "raw": "«¡Somos los mejores en motores!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Aquí hacemos el cambio standard",
+     "display_lines": [
+      "Aquí hacemos el cambio standard"
+     ],
+     "raw": "«Aquí hacemos el cambio standard»"
+    },
+    {
+     "speaker": "npc",
+     "text": "de los formecs...",
+     "display_lines": [
+      "de los formecs..."
+     ],
+     "raw": "«de los formecs...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8879,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "id": 10,
+   "offset": 2091,
+   "length": 83,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Estarás contento con el nuevo formec.",
+     "display_lines": [
+      "Estarás contento con el nuevo formec."
+     ],
+     "raw": "«Estarás contento con el nuevo formec.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Buenos días!",
+     "display_lines": [
+      "¡Buenos días!"
+     ],
+     "raw": "«¡Buenos días!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8889,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "id": 11,
+   "offset": 2175,
+   "length": 219,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Bienvenido a la Consigna:",
+     "display_lines": [
+      "Bienvenido a la Consigna:"
+     ],
+     "raw": "«Bienvenido a la Consigna:»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Servicio de Guardia!",
+     "display_lines": [
+      "¡Servicio de Guardia!"
+     ],
+     "raw": "«¡Servicio de Guardia!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Estamos a su disposición...",
+     "display_lines": [
+      "Estamos a su disposición..."
+     ],
+     "raw": "«Estamos a su disposición...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Guardaremos celosamente todas tus armas!",
+     "display_lines": [
+      "¡Guardaremos celosamente todas tus armas!"
+     ],
+     "raw": "«¡Guardaremos celosamente todas tus armas!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Este servicio es gratuito!",
+     "display_lines": [
+      "¡Este servicio es gratuito!"
+     ],
+     "raw": "«¡Este servicio es gratuito!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Para descargar, cliquea sobre mí!",
+     "display_lines": [
+      "Para descargar, cliquea sobre mí!"
+     ],
+     "raw": "«Para descargar, cliquea sobre mí!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8901,
+     "radius": 150
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "id": 12,
+   "offset": 2395,
+   "length": 159,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Ya está! ¡Tus armas están protegidas!",
+     "display_lines": [
+      "¡Ya está! ¡Tus armas están protegidas!"
+     ],
+     "raw": "«¡Ya está! ¡Tus armas están protegidas!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Encontrarás en tu inventario un recibo:",
+     "display_lines": [
+      "Encontrarás en tu inventario un recibo:"
+     ],
+     "raw": "«Encontrarás en tu inventario un recibo:»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Para recoger tus armas, ¡está al otro lado!...",
+     "display_lines": [
+      "Para recoger tus armas, ¡está al otro lado!..."
+     ],
+     "raw": "«Para recoger tus armas, ¡está al otro lado!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8935,
+     "radius": 150
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "id": 13,
+   "offset": 2555,
+   "length": 193,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Bienvenido a la Consigna:",
+     "display_lines": [
+      "Bienvenido a la Consigna:"
+     ],
+     "raw": "«Bienvenido a la Consigna:»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Servicio de Entrega!",
+     "display_lines": [
+      "¡Servicio de Entrega!"
+     ],
+     "raw": "«¡Servicio de Entrega!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¿ Vienes a buscar tus armas?",
+     "display_lines": [
+      "¿ Vienes a buscar tus armas?"
+     ],
+     "raw": "«¿ Vienes a buscar tus armas?»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Sin problemas! Cojo tu recibo.",
+     "display_lines": [
+      "¡Sin problemas! Cojo tu recibo."
+     ],
+     "raw": "«¡Sin problemas! Cojo tu recibo.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Tus armas han sido transferidas al inventario.",
+     "display_lines": [
+      "Tus armas han sido transferidas al inventario."
+     ],
+     "raw": "«Tus armas han sido transferidas al inventario.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9024,
+     "radius": 150
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "id": 14,
+   "offset": 2749,
+   "length": 113,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Lo lamento Ciudadano, ¡pero no tienes recibo!",
+     "display_lines": [
+      "Lo lamento Ciudadano, ¡pero no tienes recibo!"
+     ],
+     "raw": "«Lo lamento Ciudadano, ¡pero no tienes recibo!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡ Es imposible devolverte tus armas!",
+     "display_lines": [
+      "¡ Es imposible devolverte tus armas!"
+     ],
+     "raw": "«¡ Es imposible devolverte tus armas!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9018,
+     "radius": 150
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "id": 15,
+   "offset": 2863,
+   "length": 124,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Buenos días Ciudadano!",
+     "display_lines": [
+      "¡Buenos días Ciudadano!"
+     ],
+     "raw": "«¡Buenos días Ciudadano!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Para pasar esta cancela...",
+     "display_lines": [
+      "Para pasar esta cancela..."
+     ],
+     "raw": "«Para pasar esta cancela...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Es necesario tener un ¡Pase Rachnou!...",
+     "display_lines": [
+      "Es necesario tener un ¡Pase Rachnou!..."
+     ],
+     "raw": "«Es necesario tener un ¡Pase Rachnou!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9069,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "id": 16,
+   "offset": 2988,
+   "length": 233,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Buenos días Ciudadano!",
+     "display_lines": [
+      "¡Buenos días Ciudadano!"
+     ],
+     "raw": "«¡Buenos días Ciudadano!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¿ Conoces los servicios del expres?",
+     "display_lines": [
+      "¿ Conoces los servicios del expres?"
+     ],
+     "raw": "«¿ Conoces los servicios del expres?»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Con un TK que se consigue",
+     "display_lines": [
+      "Con un TK que se consigue"
+     ],
+     "raw": "«Con un TK que se consigue»"
+    },
+    {
+     "speaker": "npc",
+     "text": "en la administración,",
+     "display_lines": [
+      "en la administración,"
+     ],
+     "raw": "«en la administración,»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡podrás recorrer la ciudad muy rápido!",
+     "display_lines": [
+      "¡podrás recorrer la ciudad muy rápido!"
+     ],
+     "raw": "«¡podrás recorrer la ciudad muy rápido!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡En todo caso para los lugares autorizados!...",
+     "display_lines": [
+      "¡En todo caso para los lugares autorizados!..."
+     ],
+     "raw": "«¡En todo caso para los lugares autorizados!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9091,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "id": 17,
+   "offset": 3222,
+   "length": 157,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Buenos días Ciudadano!",
+     "display_lines": [
+      "¡Buenos días Ciudadano!"
+     ],
+     "raw": "«¡Buenos días Ciudadano!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡ No puedes ir más lejos !...",
+     "display_lines": [
+      "¡ No puedes ir más lejos !..."
+     ],
+     "raw": "«¡ No puedes ir más lejos !...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Aquí, estás en la prisión central...",
+     "display_lines": [
+      "Aquí, estás en la prisión central..."
+     ],
+     "raw": "«Aquí, estás en la prisión central...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Quieres marcharte, ¡por favor!",
+     "display_lines": [
+      "Quieres marcharte, ¡por favor!"
+     ],
+     "raw": "«Quieres marcharte, ¡por favor!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9113,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "id": 18,
+   "offset": 3380,
+   "length": 103,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡ Hasta pronto Ciudadano !",
+     "display_lines": [
+      "¡ Hasta pronto Ciudadano !"
+     ],
+     "raw": "«¡ Hasta pronto Ciudadano !»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Espero que tu estancia haya sido agradable!",
+     "display_lines": [
+      "¡Espero que tu estancia haya sido agradable!"
+     ],
+     "raw": "«¡Espero que tu estancia haya sido agradable!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9123,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "id": 19,
+   "offset": 3484,
+   "length": 95,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Hola extranjero!",
+     "display_lines": [
+      "¡Hola extranjero!"
+     ],
+     "raw": "«¡Hola extranjero!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡El visionoche te devolverá la luz!",
+     "display_lines": [
+      "¡El visionoche te devolverá la luz!"
+     ],
+     "raw": "«¡El visionoche te devolverá la luz!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Animo!",
+     "display_lines": [
+      "¡Animo!"
+     ],
+     "raw": "«¡Animo!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9148,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "id": 20,
+   "offset": 3580,
+   "length": 110,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¿Conoces el Bar de los Centauros?",
+     "display_lines": [
+      "¿Conoces el Bar de los Centauros?"
+     ],
+     "raw": "«¿Conoces el Bar de los Centauros?»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Allí encontramos siempre amigos y noticias!",
+     "display_lines": [
+      "¡Allí encontramos siempre amigos y noticias!"
+     ],
+     "raw": "«¡Allí encontramos siempre amigos y noticias!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": []
+  },
+  {
+   "index": 20,
+   "id": 21,
+   "offset": 3691,
+   "length": 159,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Hola bello extranjero!",
+     "display_lines": [
+      "¡Hola bello extranjero!"
+     ],
+     "raw": "«¡Hola bello extranjero!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¿Qué vienes a hacer cerca de la fábrica Tekno?",
+     "display_lines": [
+      "¿Qué vienes a hacer cerca de la fábrica Tekno?"
+     ],
+     "raw": "«¿Qué vienes a hacer cerca de la fábrica Tekno?»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Para abrir el pórtico,¡tira sobre el plato!",
+     "display_lines": [
+      "Para abrir el pórtico,¡tira sobre el plato!"
+     ],
+     "raw": "«Para abrir el pórtico,¡tira sobre el plato!» "
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Animo!",
+     "display_lines": [
+      "¡Animo!"
+     ],
+     "raw": "«¡Animo!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9255,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "id": 22,
+   "offset": 3851,
+   "length": 120,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Bravo bello extranjero!",
+     "display_lines": [
+      "¡Bravo bello extranjero!"
+     ],
+     "raw": "«¡Bravo bello extranjero!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "la fábrica Tekno está próxima.",
+     "display_lines": [
+      "la fábrica Tekno está próxima."
+     ],
+     "raw": "«la fábrica Tekno está próxima.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Pero pon atención a los Krabs.",
+     "display_lines": [
+      "Pero pon atención a los Krabs."
+     ],
+     "raw": "«Pero pon atención a los Krabs.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9272,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "id": 23,
+   "offset": 3972,
+   "length": 109,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Hola extranjero!",
+     "display_lines": [
+      "¡Hola extranjero!"
+     ],
+     "raw": "«¡Hola extranjero!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Voy a activar tu TK!",
+     "display_lines": [
+      "¡Voy a activar tu TK!"
+     ],
+     "raw": "«¡Voy a activar tu TK!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Así podrás volver aquí más rápido!",
+     "display_lines": [
+      "¡Así podrás volver aquí más rápido!"
+     ],
+     "raw": "«¡Así podrás volver aquí más rápido!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9411,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "id": 24,
+   "offset": 4082,
+   "length": 127,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Hola extranjero!",
+     "display_lines": [
+      "¡Hola extranjero!"
+     ],
+     "raw": "«¡Hola extranjero!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¿No tienes TK?",
+     "display_lines": [
+      "¿No tienes TK?"
+     ],
+     "raw": "«¿No tienes TK?»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Ve a la administración central!",
+     "display_lines": [
+      "¡Ve a la administración central!"
+     ],
+     "raw": "«¡Ve a la administración central!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Y vuelve rápido a verme!",
+     "display_lines": [
+      "¡Y vuelve rápido a verme!"
+     ],
+     "raw": "«¡Y vuelve rápido a verme!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9388,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "id": 25,
+   "offset": 4210,
+   "length": 251,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Que tengas un buen día, hermano imperial!",
+     "display_lines": [
+      "¡Que tengas un buen día, hermano imperial!"
+     ],
+     "raw": "«¡Que tengas un buen día, hermano imperial!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Mother Lio me ha pedido que te espere...",
+     "display_lines": [
+      "Mother Lio me ha pedido que te espere..."
+     ],
+     "raw": "«Mother Lio me ha pedido que te espere...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Pon atención a la mina.",
+     "display_lines": [
+      "Pon atención a la mina."
+     ],
+     "raw": "«Pon atención a la mina.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Konrad Lonasi la ha hecho situar aquí...",
+     "display_lines": [
+      "Konrad Lonasi la ha hecho situar aquí..."
+     ],
+     "raw": "«Konrad Lonasi la ha hecho situar aquí...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡para desanimar a los fieles!",
+     "display_lines": [
+      "¡para desanimar a los fieles!"
+     ],
+     "raw": "«¡para desanimar a los fieles!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Queda en la guardia de Rachnou!",
+     "display_lines": [
+      "¡Queda en la guardia de Rachnou!"
+     ],
+     "raw": "«¡Queda en la guardia de Rachnou!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9439,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "id": 26,
+   "offset": 4462,
+   "length": 204,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Hola, hermano imperial!",
+     "display_lines": [
+      "¡Hola, hermano imperial!"
+     ],
+     "raw": "«¡Hola, hermano imperial!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "El camino es largo hasta palacio...",
+     "display_lines": [
+      "El camino es largo hasta palacio..."
+     ],
+     "raw": "«El camino es largo hasta palacio...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Voy a aumentar la potencia de tu laser!",
+     "display_lines": [
+      "¡Voy a aumentar la potencia de tu laser!"
+     ],
+     "raw": "«¡Voy a aumentar la potencia de tu laser!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡No gastes la vida en vano!",
+     "display_lines": [
+      "¡No gastes la vida en vano!"
+     ],
+     "raw": "«¡No gastes la vida en vano!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Se vigilante y Rachnou te protegerá!",
+     "display_lines": [
+      "Se vigilante y Rachnou te protegerá!"
+     ],
+     "raw": "«Se vigilante y Rachnou te protegerá!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9502,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "id": 27,
+   "offset": 4667,
+   "length": 121,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Bienvenido a la Consigna:",
+     "display_lines": [
+      "Bienvenido a la Consigna:"
+     ],
+     "raw": "«Bienvenido a la Consigna:»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Servicio de Entrega!",
+     "display_lines": [
+      "¡Servicio de Entrega!"
+     ],
+     "raw": "«¡Servicio de Entrega!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Para dejar tus armas, es ahí enfrente!",
+     "display_lines": [
+      "¡Para dejar tus armas, es ahí enfrente!"
+     ],
+     "raw": "«¡Para dejar tus armas, es ahí enfrente!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8994,
+     "radius": 150
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "id": 28,
+   "offset": 4789,
+   "length": 154,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Bienvenido a la Consigna:",
+     "display_lines": [
+      "¡Bienvenido a la Consigna:"
+     ],
+     "raw": "«¡Bienvenido a la Consigna:»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Servicio de Guardia!",
+     "display_lines": [
+      "¡Servicio de Guardia!"
+     ],
+     "raw": "«¡Servicio de Guardia!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Ya has dejado aquí tus armas!",
+     "display_lines": [
+      "¡Ya has dejado aquí tus armas!"
+     ],
+     "raw": "«¡Ya has dejado aquí tus armas!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Si deseas recuperarlas, ¡ahí enfrente!",
+     "display_lines": [
+      "Si deseas recuperarlas, ¡ahí enfrente!"
+     ],
+     "raw": "«Si deseas recuperarlas, ¡ahí enfrente!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8929,
+     "radius": 150
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "id": 29,
+   "offset": 4944,
+   "length": 174,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Mil saludos, noble señor imperial!",
+     "display_lines": [
+      "¡Mil saludos, noble señor imperial!"
+     ],
+     "raw": "«¡Mil saludos, noble señor imperial!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Puedes aceptar el don de este aturdidor!",
+     "display_lines": [
+      "¡Puedes aceptar el don de este aturdidor!"
+     ],
+     "raw": "«¡Puedes aceptar el don de este aturdidor!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Te ayudará mucho...",
+     "display_lines": [
+      "Te ayudará mucho..."
+     ],
+     "raw": "«Te ayudará mucho...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Lo cargo en tu cuenta, ¡no te preocupes!",
+     "display_lines": [
+      "Lo cargo en tu cuenta, ¡no te preocupes!"
+     ],
+     "raw": "«Lo cargo en tu cuenta, ¡no te preocupes!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8850,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "id": 30,
+   "offset": 5119,
+   "length": 75,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Hola, hermano imperial!",
+     "display_lines": [
+      "¡Hola, hermano imperial!"
+     ],
+     "raw": "«¡Hola, hermano imperial!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¿ Quieres dar dinero ?",
+     "display_lines": [
+      "¿ Quieres dar dinero ?"
+     ],
+     "raw": "«¿ Quieres dar dinero ?»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Es para Rachnou!...",
+     "display_lines": [
+      "¡Es para Rachnou!..."
+     ],
+     "raw": "«¡Es para Rachnou!...»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9449,
+     "radius": 200
+    },
+    {
+     "level": "M1_00",
+     "file_offset": 9512,
+     "radius": 200
+    },
+    {
+     "level": "M4_00",
+     "file_offset": 3963,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "id": 100,
+   "offset": 5195,
+   "length": 96,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Ciudadano, aquí eres prisionero!",
+     "display_lines": [
+      "¡Ciudadano, aquí eres prisionero!"
+     ],
+     "raw": "«¡Ciudadano, aquí eres prisionero!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Vuelve a tu célula con señal!",
+     "display_lines": [
+      "¡Vuelve a tu célula con señal!"
+     ],
+     "raw": "«¡Vuelve a tu célula con señal!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_01",
+     "file_offset": 1014,
+     "radius": 500
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "id": 101,
+   "offset": 5292,
+   "length": 283,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Que tengas un buen día, hijo mío!",
+     "display_lines": [
+      "¡Que tengas un buen día, hijo mío!"
+     ],
+     "raw": "«¡Que tengas un buen día, hijo mío!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Eres un Ciudadano imperial, ya veo...",
+     "display_lines": [
+      "Eres un Ciudadano imperial, ya veo..."
+     ],
+     "raw": "«Eres un Ciudadano imperial, ya veo...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Yo soy , ¡el Saar Soufi!",
+     "display_lines": [
+      "Yo soy , ¡el Saar Soufi!"
+     ],
+     "raw": "«Yo soy , ¡el Saar Soufi!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Me retienen aquí contra mi voluntad...",
+     "display_lines": [
+      "Me retienen aquí contra mi voluntad..."
+     ],
+     "raw": "«Me retienen aquí contra mi voluntad...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Pueda Rachnou guardarte en vida...",
+     "display_lines": [
+      "Pueda Rachnou guardarte en vida..."
+     ],
+     "raw": "«Pueda Rachnou guardarte en vida...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Y sobre todo no lo olvides:",
+     "display_lines": [
+      "Y sobre todo no lo olvides:"
+     ],
+     "raw": "«Y sobre todo no lo olvides:»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Toma una cucharada de aceite en la cena!",
+     "display_lines": [
+      "¡Toma una cucharada de aceite en la cena!"
+     ],
+     "raw": "«¡Toma una cucharada de aceite en la cena!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_01",
+     "file_offset": 1076,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "id": 102,
+   "offset": 5576,
+   "length": 344,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Ten confianza, noble hijo imperial...",
+     "display_lines": [
+      "Ten confianza, noble hijo imperial..."
+     ],
+     "raw": "«Ten confianza, noble hijo imperial...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Rachnou vela por nosotros!",
+     "display_lines": [
+      "¡Rachnou vela por nosotros!"
+     ],
+     "raw": "«¡Rachnou vela por nosotros!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Sólo una intervención de Konrad Lonasi",
+     "display_lines": [
+      "¡Sólo una intervención de Konrad Lonasi"
+     ],
+     "raw": "«¡Sólo una intervención de Konrad Lonasi»"
+    },
+    {
+     "speaker": "npc",
+     "text": "podría sacarme de aquí.",
+     "display_lines": [
+      "podría sacarme de aquí."
+     ],
+     "raw": "«podría sacarme de aquí.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Ve a buscarle si puedes...",
+     "display_lines": [
+      "Ve a buscarle si puedes..."
+     ],
+     "raw": "«Ve a buscarle si puedes...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "E intercede en mi favor...",
+     "display_lines": [
+      "E intercede en mi favor..."
+     ],
+     "raw": "«E intercede en mi favor...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Pueda Rachnou guardarte en vida...",
+     "display_lines": [
+      "Pueda Rachnou guardarte en vida..."
+     ],
+     "raw": "«Pueda Rachnou guardarte en vida...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Y sobre todo no lo olvides:",
+     "display_lines": [
+      "Y sobre todo no lo olvides:"
+     ],
+     "raw": "«Y sobre todo no lo olvides:»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Toma siempre una cucharada de aceite",
+     "display_lines": [
+      "¡Toma siempre una cucharada de aceite"
+     ],
+     "raw": "«¡Toma siempre una cucharada de aceite»"
+    },
+    {
+     "speaker": "npc",
+     "text": "en la cena!",
+     "display_lines": [
+      "en la cena!"
+     ],
+     "raw": "«en la cena!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_01",
+     "file_offset": 1093,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "id": 103,
+   "offset": 5921,
+   "length": 271,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Hola!",
+     "display_lines": [
+      "¡Hola!"
+     ],
+     "raw": "«¡Hola!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Tienes una bonita armadura, ¡caramba!...",
+     "display_lines": [
+      "Tienes una bonita armadura, ¡caramba!..."
+     ],
+     "raw": "«Tienes una bonita armadura, ¡caramba!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Yo también quiero una como esta!",
+     "display_lines": [
+      "¡Yo también quiero una como esta!"
+     ],
+     "raw": "«¡Yo también quiero una como esta!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Yo era capitán en el ejército de Massadeh...",
+     "display_lines": [
+      "Yo era capitán en el ejército de Massadeh..."
+     ],
+     "raw": "«Yo era capitán en el ejército de Massadeh...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Intenté matar a  Konrad Lonasi... Pero...",
+     "display_lines": [
+      "Intenté matar a  Konrad Lonasi... Pero..."
+     ],
+     "raw": "«Intenté matar a  Konrad Lonasi... Pero...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Acabaremos por tenerla!",
+     "display_lines": [
+      "¡Acabaremos por tenerla!"
+     ],
+     "raw": "«¡Acabaremos por tenerla!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¿Me darás tu armadura, si sales?...",
+     "display_lines": [
+      "¿Me darás tu armadura, si sales?..."
+     ],
+     "raw": "«¿Me darás tu armadura, si sales?...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_01",
+     "file_offset": 1038,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "id": 104,
+   "offset": 6193,
+   "length": 65,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Entonces, ¿ me das tu armadura ?...",
+     "display_lines": [
+      "Entonces, ¿ me das tu armadura ?..."
+     ],
+     "raw": "«Entonces, ¿ me das tu armadura ?...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_01",
+     "file_offset": 1055,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "id": 105,
+   "offset": 6259,
+   "length": 193,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Mi muy querido hijo!",
+     "display_lines": [
+      "¡Mi muy querido hijo!"
+     ],
+     "raw": "«¡Mi muy querido hijo!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Has podido liberarme!",
+     "display_lines": [
+      "¡Has podido liberarme!"
+     ],
+     "raw": "«¡Has podido liberarme!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Vamos rápido a mi iglesia!...",
+     "display_lines": [
+      "¡Vamos rápido a mi iglesia!..."
+     ],
+     "raw": "«¡Vamos rápido a mi iglesia!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Y sobre todo no lo olvides:",
+     "display_lines": [
+      "Y sobre todo no lo olvides:"
+     ],
+     "raw": "«Y sobre todo no lo olvides:»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Toma siempre una cucharada de aceite",
+     "display_lines": [
+      "¡Toma siempre una cucharada de aceite"
+     ],
+     "raw": "«¡Toma siempre una cucharada de aceite»"
+    },
+    {
+     "speaker": "npc",
+     "text": "en la cena!",
+     "display_lines": [
+      "en la cena!"
+     ],
+     "raw": "«en la cena!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_01",
+     "file_offset": 1099,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "id": 106,
+   "offset": 6453,
+   "length": 83,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Bienvenido Ciudadano!",
+     "display_lines": [
+      "¡Bienvenido Ciudadano!"
+     ],
+     "raw": "«¡Bienvenido Ciudadano!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Puedes traer el Saar Soufi!",
+     "display_lines": [
+      "¡Puedes traer el Saar Soufi!"
+     ],
+     "raw": "«¡Puedes traer el Saar Soufi!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_01",
+     "file_offset": 1020,
+     "radius": 500
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "id": 200,
+   "offset": 6537,
+   "length": 185,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Alto, Ciudadano!",
+     "display_lines": [
+      "¡Alto, Ciudadano!"
+     ],
+     "raw": "«¡Alto, Ciudadano!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Para entrar en casa del general Massadeh,",
+     "display_lines": [
+      "Para entrar en casa del general Massadeh,"
+     ],
+     "raw": "«Para entrar en casa del general Massadeh,»"
+    },
+    {
+     "speaker": "npc",
+     "text": "es necesario un salvoconducto!",
+     "display_lines": [
+      "es necesario un salvoconducto!"
+     ],
+     "raw": "«es necesario un salvoconducto!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Si tú no lo tienes...",
+     "display_lines": [
+      "Si tú no lo tienes..."
+     ],
+     "raw": "«Si tú no lo tienes...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Te aconsejo dar la media vuelta...",
+     "display_lines": [
+      "Te aconsejo dar la media vuelta..."
+     ],
+     "raw": "«Te aconsejo dar la media vuelta...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7108,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "id": 201,
+   "offset": 6723,
+   "length": 152,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Te doy las gracias por tu regalo...",
+     "display_lines": [
+      "Te doy las gracias por tu regalo..."
+     ],
+     "raw": "«Te doy las gracias por tu regalo...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Vas a necesitar otro salvoconduto",
+     "display_lines": [
+      "Vas a necesitar otro salvoconduto"
+     ],
+     "raw": "«Vas a necesitar otro salvoconduto»"
+    },
+    {
+     "speaker": "npc",
+     "text": "para continuar. ¡Yo te lo doy!",
+     "display_lines": [
+      "para continuar. ¡Yo te lo doy!"
+     ],
+     "raw": "«para continuar. ¡Yo te lo doy!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Hola camarada!",
+     "display_lines": [
+      "¡Hola camarada!"
+     ],
+     "raw": "«¡Hola camarada!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7158,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "id": 202,
+   "offset": 6876,
+   "length": 275,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Saludos, ¡oh Ser!,",
+     "display_lines": [
+      "Saludos, ¡oh Ser!,"
+     ],
+     "raw": "«Saludos, ¡oh Ser!,»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Desconfía de mi colega, es un violento!",
+     "display_lines": [
+      "¡Desconfía de mi colega, es un violento!"
+     ],
+     "raw": "«¡Desconfía de mi colega, es un violento!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Recuerda que un distribuidor está próximo.",
+     "display_lines": [
+      "Recuerda que un distribuidor está próximo."
+     ],
+     "raw": "«Recuerda que un distribuidor está próximo.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Pero, para accionarlo debes...",
+     "display_lines": [
+      "Pero, para accionarlo debes..."
+     ],
+     "raw": "«Pero, para accionarlo debes...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Resolver su enigma. Atención...",
+     "display_lines": [
+      "Resolver su enigma. Atención..."
+     ],
+     "raw": "«Resolver su enigma. Atención...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Cada mala respuesta te costará vida!",
+     "display_lines": [
+      "¡Cada mala respuesta te costará vida!"
+     ],
+     "raw": "«¡Cada mala respuesta te costará vida!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Atención al ladrón de armas!",
+     "display_lines": [
+      "¡Atención al ladrón de armas!"
+     ],
+     "raw": "«¡Atención al ladrón de armas!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7198,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 40,
+   "id": 203,
+   "offset": 7152,
+   "length": 95,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "No puedo decirte nada más.",
+     "display_lines": [
+      "No puedo decirte nada más."
+     ],
+     "raw": "«No puedo decirte nada más.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Resuelve el enigma, es tu destino...",
+     "display_lines": [
+      "Resuelve el enigma, es tu destino..."
+     ],
+     "raw": "«Resuelve el enigma, es tu destino...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7215,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 41,
+   "id": 204,
+   "offset": 7248,
+   "length": 129,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Hola extranjero!",
+     "display_lines": [
+      "¡Hola extranjero!"
+     ],
+     "raw": "«¡Hola extranjero!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Soy un agente de Karin Gestalt!",
+     "display_lines": [
+      "¡Soy un agente de Karin Gestalt!"
+     ],
+     "raw": "«¡Soy un agente de Karin Gestalt!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Toma una \"llave\" para continuar tu camino...",
+     "display_lines": [
+      "Toma una \"llave\" para continuar tu camino..."
+     ],
+     "raw": "«Toma una \"llave\" para continuar tu camino...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7256,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 42,
+   "id": 205,
+   "offset": 7378,
+   "length": 192,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Buen día Ciudadano!...",
+     "display_lines": [
+      "¡Buen día Ciudadano!..."
+     ],
+     "raw": "«¡Buen día Ciudadano!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Aquí, el jefe soy yo!",
+     "display_lines": [
+      "¡Aquí, el jefe soy yo!"
+     ],
+     "raw": "«¡Aquí, el jefe soy yo!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Aunque tengas un salvoconducto...",
+     "display_lines": [
+      "Aunque tengas un salvoconducto..."
+     ],
+     "raw": "«Aunque tengas un salvoconducto...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Deberás pagarme tu pasaje!",
+     "display_lines": [
+      "Deberás pagarme tu pasaje!"
+     ],
+     "raw": "«Deberás pagarme tu pasaje!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Hijo mío el medikit que has recibido, si no...",
+     "display_lines": [
+      "Hijo mío el medikit que has recibido, si no..."
+     ],
+     "raw": "«Hijo mío el medikit que has recibido, si no...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7287,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 43,
+   "id": 206,
+   "offset": 7571,
+   "length": 403,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Saludos, oh mi hijo imperial!",
+     "display_lines": [
+      "¡Saludos, oh mi hijo imperial!"
+     ],
+     "raw": "«¡Saludos, oh mi hijo imperial!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Te envío una proyección astral!",
+     "display_lines": [
+      "¡Te envío una proyección astral!"
+     ],
+     "raw": "«¡Te envío una proyección astral!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Vengo a prevenirte, para que pongas atención!",
+     "display_lines": [
+      "¡Vengo a prevenirte, para que pongas atención!"
+     ],
+     "raw": "«¡Vengo a prevenirte, para que pongas atención!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Deberás atravesar un campo de minas...",
+     "display_lines": [
+      "Deberás atravesar un campo de minas..."
+     ],
+     "raw": "«Deberás atravesar un campo de minas...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Localiza bien su trayecto,",
+     "display_lines": [
+      "Localiza bien su trayecto,"
+     ],
+     "raw": "«Localiza bien su trayecto,»"
+    },
+    {
+     "speaker": "npc",
+     "text": "antes de introducirte...",
+     "display_lines": [
+      "antes de introducirte..."
+     ],
+     "raw": "«antes de introducirte...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡También debes encontrar un objeto!...",
+     "display_lines": [
+      "¡También debes encontrar un objeto!..."
+     ],
+     "raw": "«¡También debes encontrar un objeto!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Pueda Rachnou guardarte en vida...",
+     "display_lines": [
+      "Pueda Rachnou guardarte en vida..."
+     ],
+     "raw": "«Pueda Rachnou guardarte en vida...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Y sobre todo no lo olvides:",
+     "display_lines": [
+      "Y sobre todo no lo olvides:"
+     ],
+     "raw": "«Y sobre todo no lo olvides:»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Toma siempre una cucharada de aceite",
+     "display_lines": [
+      "¡Toma siempre una cucharada de aceite"
+     ],
+     "raw": "«¡Toma siempre una cucharada de aceite»"
+    },
+    {
+     "speaker": "npc",
+     "text": "en la cena!",
+     "display_lines": [
+      "en la cena!"
+     ],
+     "raw": "«en la cena!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7324,
+     "radius": 500
+    }
+   ]
+  },
+  {
+   "index": 44,
+   "id": 207,
+   "offset": 7975,
+   "length": 198,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Saludos, oh Ser!,",
+     "display_lines": [
+      "¡Saludos, oh Ser!,"
+     ],
+     "raw": "«¡Saludos, oh Ser!,»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Estoy encargado de prevenirte:",
+     "display_lines": [
+      "Estoy encargado de prevenirte:"
+     ],
+     "raw": "«Estoy encargado de prevenirte:"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Está prohibido alimentar a los animales!",
+     "display_lines": [
+      "¡Está prohibido alimentar a los animales!"
+     ],
+     "raw": "«¡Está prohibido alimentar a los animales!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Si dejas tu vida atravesando...",
+     "display_lines": [
+      "Si dejas tu vida atravesando..."
+     ],
+     "raw": "«Si dejas tu vida atravesando...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Arrojaré tu cuerpo al triturador!...",
+     "display_lines": [
+      "¡Arrojaré tu cuerpo al triturador!..."
+     ],
+     "raw": "«¡Arrojaré tu cuerpo al triturador!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7227,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 45,
+   "id": 208,
+   "offset": 8174,
+   "length": 182,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Buenos días querido y noble amigo!",
+     "display_lines": [
+      "¡Buenos días querido y noble amigo!"
+     ],
+     "raw": "«¡Buenos días querido y noble amigo!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Harías bien poniendo atención.",
+     "display_lines": [
+      "Harías bien poniendo atención."
+     ],
+     "raw": "«Harías bien poniendo atención.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Regresa sobre el camino principal o",
+     "display_lines": [
+      "Regresa sobre el camino principal o"
+     ],
+     "raw": "«Regresa sobre el camino principal o»"
+    },
+    {
+     "speaker": "npc",
+     "text": "tu vida estará en peligro...",
+     "display_lines": [
+      "tu vida estará en peligro..."
+     ],
+     "raw": "«tu vida estará en peligro...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Buen viaje!",
+     "display_lines": [
+      "¡Buen viaje!"
+     ],
+     "raw": "«¡Buen viaje!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7346,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 46,
+   "id": 209,
+   "offset": 8357,
+   "length": 55,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Buena suerte, amigo mío!",
+     "display_lines": [
+      "¡Buena suerte, amigo mío!"
+     ],
+     "raw": "«¡Buena suerte, amigo mío!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": []
+  },
+  {
+   "index": 47,
+   "id": 210,
+   "offset": 8413,
+   "length": 175,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Espera amigo mío!",
+     "display_lines": [
+      "¡Espera amigo mío!"
+     ],
+     "raw": "«¡Espera amigo mío!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "No has visto la encantadora criatura...",
+     "display_lines": [
+      "No has visto la encantadora criatura..."
+     ],
+     "raw": "«No has visto la encantadora criatura...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡prepárate a abandonar!",
+     "display_lines": [
+      "¡prepárate a abandonar!"
+     ],
+     "raw": "«¡prepárate a abandonar!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Podría ser tu novia...",
+     "display_lines": [
+      "Podría ser tu novia..."
+     ],
+     "raw": "«Podría ser tu novia...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Libérala de su funesta suerte!",
+     "display_lines": [
+      "¡Libérala de su funesta suerte!"
+     ],
+     "raw": "«¡Libérala de su funesta suerte!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7374,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 48,
+   "id": 211,
+   "offset": 8589,
+   "length": 48,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Es tu destino!...",
+     "display_lines": [
+      "¡Es tu destino!..."
+     ],
+     "raw": "«¡Es tu destino!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7384,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 49,
+   "id": 212,
+   "offset": 8638,
+   "length": 82,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Perdóname!",
+     "display_lines": [
+      "¡Perdóname!"
+     ],
+     "raw": "«¡Perdóname!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Todo el mundo puede equivocarse! ¿No?",
+     "display_lines": [
+      "¡Todo el mundo puede equivocarse! ¿No?"
+     ],
+     "raw": "«¡Todo el mundo puede equivocarse! ¿No?»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7390,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 50,
+   "id": 213,
+   "offset": 8721,
+   "length": 127,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "¡Atención!",
+     "display_lines": [
+      "¡Atención!"
+     ],
+     "raw": "{robot} ¡Atención!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡Vamos a evacuarte fuera del formec!",
+     "display_lines": [
+      "¡Vamos a evacuarte fuera del formec!"
+     ],
+     "raw": "{robot} ¡Vamos a evacuarte fuera del formec!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡La bomba va a explotar!",
+     "display_lines": [
+      "¡La bomba va a explotar!"
+     ],
+     "raw": "{robot} ¡La bomba va a explotar!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "No hagas nada más todo está bajo C{robot}ntr{robot}l!",
+     "display_lines": [
+      "No hagas nada más todo está bajo C{robot}ntr{robot}l!"
+     ],
+     "raw": "{robot} No hagas nada más todo está bajo C{robot}ntr{robot}l!{robot}"
+    }
+   ],
+   "referenced_by": []
+  },
+  {
+   "index": 51,
+   "id": 400,
+   "offset": 8849,
+   "length": 387,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Buen día, hermano imperial!",
+     "display_lines": [
+      "¡Buen día, hermano imperial!"
+     ],
+     "raw": "«¡Buen día, hermano imperial!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "El hombre que buscas es un santo ermitaño.",
+     "display_lines": [
+      "El hombre que buscas es un santo ermitaño."
+     ],
+     "raw": "«El hombre que buscas es un santo ermitaño.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Vive lejos de los Seres",
+     "display_lines": [
+      "¡Vive lejos de los Seres"
+     ],
+     "raw": "«¡Vive lejos de los Seres»"
+    },
+    {
+     "speaker": "npc",
+     "text": "en medio del desierto!",
+     "display_lines": [
+      "en medio del desierto!"
+     ],
+     "raw": "«en medio del desierto!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Para encontrarlo, haz la ruta del cap 0°!...",
+     "display_lines": [
+      "Para encontrarlo, haz la ruta del cap 0°!..."
+     ],
+     "raw": "«Para encontrarlo, haz la ruta del cap 0°!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Te doy un trazador fijado sobre él.",
+     "display_lines": [
+      "Te doy un trazador fijado sobre él."
+     ],
+     "raw": "«Te doy un trazador fijado sobre él.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Aparecerá en rojo en tu radar!",
+     "display_lines": [
+      "¡Aparecerá en rojo en tu radar!"
+     ],
+     "raw": "«¡Aparecerá en rojo en tu radar!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Vive en medio de la Isla de los pulpos...",
+     "display_lines": [
+      "Vive en medio de la Isla de los pulpos..."
+     ],
+     "raw": "«Vive en medio de la Isla de los pulpos...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Voy a aumentar la potencia de tu laser!",
+     "display_lines": [
+      "¡Voy a aumentar la potencia de tu laser!"
+     ],
+     "raw": "«¡Voy a aumentar la potencia de tu laser!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Que Rachnou te guarde!",
+     "display_lines": [
+      "¡Que Rachnou te guarde!"
+     ],
+     "raw": "«¡Que Rachnou te guarde!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M4_00",
+     "file_offset": 3917,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 52,
+   "id": 401,
+   "offset": 9237,
+   "length": 505,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Me has encontrado después de un largo vagar...",
+     "display_lines": [
+      "Me has encontrado después de un largo vagar..."
+     ],
+     "raw": "«Me has encontrado después de un largo vagar...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Estaría féliz accediendo a tu demanda,",
+     "display_lines": [
+      "¡Estaría féliz accediendo a tu demanda,"
+     ],
+     "raw": "«¡Estaría féliz accediendo a tu demanda,»"
+    },
+    {
+     "speaker": "npc",
+     "text": "darte un D.A.R.C!... Pero...",
+     "display_lines": [
+      "darte un D.A.R.C!... Pero..."
+     ],
+     "raw": "«darte un D.A.R.C!... Pero...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¿Sabes que nuestra gran alma,",
+     "display_lines": [
+      "¿Sabes que nuestra gran alma,"
+     ],
+     "raw": "«¿Sabes que nuestra gran alma,»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡el Saar Soufi!, ha desaparecido?...",
+     "display_lines": [
+      "¡el Saar Soufi!, ha desaparecido?..."
+     ],
+     "raw": "«¡el Saar Soufi!, ha desaparecido?...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Sospecho de Konrad Lonasi, ¡el gobernador!",
+     "display_lines": [
+      "Sospecho de Konrad Lonasi, ¡el gobernador!"
+     ],
+     "raw": "«Sospecho de Konrad Lonasi, ¡el gobernador!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Encuentra el Saar Soufi!",
+     "display_lines": [
+      "¡Encuentra el Saar Soufi!"
+     ],
+     "raw": "«¡Encuentra el Saar Soufi!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Devuélvelo a nuestra iglesia.",
+     "display_lines": [
+      "Devuélvelo a nuestra iglesia."
+     ],
+     "raw": "«Devuélvelo a nuestra iglesia.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Entonces, en nombre de Rachnou,",
+     "display_lines": [
+      "Entonces, en nombre de Rachnou,"
+     ],
+     "raw": "«Entonces, en nombre de Rachnou,»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡tendrás el D.A.R.C!",
+     "display_lines": [
+      "¡tendrás el D.A.R.C!"
+     ],
+     "raw": "«¡tendrás el D.A.R.C!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Para tu novia, yo no puedo...",
+     "display_lines": [
+      "Para tu novia, yo no puedo..."
+     ],
+     "raw": "«Para tu novia, yo no puedo...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Desconfía de Konrad Lonasi!...",
+     "display_lines": [
+      "¡Desconfía de Konrad Lonasi!..."
+     ],
+     "raw": "«¡Desconfía de Konrad Lonasi!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Ve y que Rachnou te acompañe!",
+     "display_lines": [
+      "¡Ve y que Rachnou te acompañe!"
+     ],
+     "raw": "«¡Ve y que Rachnou te acompañe!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Tu nave va a llegar!",
+     "display_lines": [
+      "¡Tu nave va a llegar!"
+     ],
+     "raw": "«¡Tu nave va a llegar!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M4_00",
+     "file_offset": 3976,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 53,
+   "id": 402,
+   "offset": 9743,
+   "length": 305,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Has logrado tu misión...",
+     "display_lines": [
+      "Has logrado tu misión..."
+     ],
+     "raw": "«Has logrado tu misión...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Rachnou te protege!",
+     "display_lines": [
+      "¡Rachnou te protege!"
+     ],
+     "raw": "«¡Rachnou te protege!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Has merecido que te dé el D.A.R.C!",
+     "display_lines": [
+      "¡Has merecido que te dé el D.A.R.C!"
+     ],
+     "raw": "«¡Has merecido que te dé el D.A.R.C!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Ve y cumple tu deber!...",
+     "display_lines": [
+      "¡Ve y cumple tu deber!..."
+     ],
+     "raw": "«¡Ve y cumple tu deber!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Un último consejo:",
+     "display_lines": [
+      "Un último consejo:"
+     ],
+     "raw": "«Un último consejo:"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Desconfía de Konrad Lonasi!...",
+     "display_lines": [
+      "¡Desconfía de Konrad Lonasi!..."
+     ],
+     "raw": "«¡Desconfía de Konrad Lonasi!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Debes ahora reunir la Teknotour!",
+     "display_lines": [
+      "¡Debes ahora reunir la Teknotour!"
+     ],
+     "raw": "«¡Debes ahora reunir la Teknotour!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Anda largo tiempo hacia el este, cap 90°!",
+     "display_lines": [
+      "Anda largo tiempo hacia el este, cap 90°!"
+     ],
+     "raw": "«Anda largo tiempo hacia el este, cap 90°!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Que Rachnou te acompañe!",
+     "display_lines": [
+      "¡Que Rachnou te acompañe!"
+     ],
+     "raw": "«¡Que Rachnou te acompañe!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M4_00",
+     "file_offset": 3995,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 54,
+   "id": 403,
+   "offset": 10049,
+   "length": 216,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "¡Hola extranjero!",
+     "display_lines": [
+      "¡Hola extranjero!"
+     ],
+     "raw": "«¡Hola extranjero!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡Voy a aumentar la potencia de tu laser!",
+     "display_lines": [
+      "¡Voy a aumentar la potencia de tu laser!"
+     ],
+     "raw": "«¡Voy a aumentar la potencia de tu laser!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡No puedo hablarte mucho...",
+     "display_lines": [
+      "¡No puedo hablarte mucho..."
+     ],
+     "raw": "«¡No puedo hablarte mucho...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "a causa de los robots!",
+     "display_lines": [
+      "a causa de los robots!"
+     ],
+     "raw": "«a causa de los robots!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Si quieres entrar en la gran ciudad Tekno,",
+     "display_lines": [
+      "Si quieres entrar en la gran ciudad Tekno,"
+     ],
+     "raw": "«Si quieres entrar en la gran ciudad Tekno,»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡ve a la Torre central!",
+     "display_lines": [
+      "¡ve a la Torre central!"
+     ],
+     "raw": "«¡ve a la Torre central!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "¡FIN DE LA COMUNICACION!",
+     "display_lines": [
+      "¡FIN DE LA COMUNICACION!"
+     ],
+     "raw": "«¡FIN DE LA COMUNICACION!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M4_00",
+     "file_offset": 4030,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 55,
+   "id": 500,
+   "offset": 10266,
+   "length": 373,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "Aquí C{robot}ntr{robot}l, ¡tu ordenador preferido!",
+     "display_lines": [
+      "Aquí C{robot}ntr{robot}l, ¡tu ordenador preferido!"
+     ],
+     "raw": "{robot} Aquí C{robot}ntr{robot}l, ¡tu ordenador preferido!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡Sobrevolamos actualmente la ciudad de Sombra!",
+     "display_lines": [
+      "¡Sobrevolamos actualmente",
+      "la ciudad de Sombra!"
+     ],
+     "raw": "{robot} ¡Sobrevolamos actualmente{robot}\\{robot} la ciudad de Sombra!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "Es la capital del planeta Kaiser...",
+     "display_lines": [
+      "Es la capital del planeta Kaiser..."
+     ],
+     "raw": "{robot} Es la capital del planeta Kaiser...{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "Numerosos enemigos te esperan... ¡Pero también aliados!",
+     "display_lines": [
+      "Numerosos enemigos te esperan...",
+      "¡Pero también aliados!"
+     ],
+     "raw": "{robot} Numerosos enemigos te esperan...{robot}\\{robot} ¡Pero también aliados!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡Nuestra nave te llevará a buen puerto!",
+     "display_lines": [
+      "¡Nuestra nave te llevará a buen puerto!"
+     ],
+     "raw": "{robot} ¡Nuestra nave te llevará a buen puerto!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "Es necesario encontrar tu camino en el laberinto de Sombra...",
+     "display_lines": [
+      "Es necesario encontrar tu camino",
+      "en el laberinto de Sombra..."
+     ],
+     "raw": "{robot} Es necesario encontrar tu camino {robot}\\{robot} en el laberinto de Sombra...{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "La nave va a dejarte en el suelo cerca del astropuerto...",
+     "display_lines": [
+      "La nave va a dejarte",
+      "en el suelo cerca del astropuerto..."
+     ],
+     "raw": "{robot} La nave va a dejarte {robot}\\{robot} en el suelo cerca del astropuerto...{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M3_00",
+     "file_offset": 740,
+     "radius": 10000
+    }
+   ]
+  },
+  {
+   "index": 56,
+   "id": 499,
+   "offset": 10640,
+   "length": 186,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "Voy a estar en contacto contigo para el comienzo de tu misión...",
+     "display_lines": [
+      "Voy a estar en contacto contigo",
+      "para el comienzo de tu misión..."
+     ],
+     "raw": "{robot} Voy a estar en contacto contigo {robot}\\{robot} para el comienzo de tu misión...{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡Deberás escuchar atentamente los consejos que te doy!",
+     "display_lines": [
+      "¡Deberás escuchar atentamente",
+      "los consejos que te doy!"
+     ],
+     "raw": "{robot} ¡Deberás escuchar atentamente {robot}\\{robot} los consejos que te doy!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡Seguidamente te dejaré desenvolverte a ti solo!",
+     "display_lines": [
+      "¡Seguidamente te dejaré desenvolverte a ti solo!"
+     ],
+     "raw": "{robot} ¡Seguidamente te dejaré desenvolverte a ti solo!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M3_00",
+     "file_offset": 745,
+     "radius": 10000
+    }
+   ]
+  },
+  {
+   "index": 57,
+   "id": 501,
+   "offset": 10827,
+   "length": 83,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "¡Recoge el objeto que quieras!",
+     "display_lines": [
+      "¡Recoge el objeto que quieras!"
+     ],
+     "raw": "{robot} ¡Recoge el objeto que quieras!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡Es un laser depositado por nuestros agentes!",
+     "display_lines": [
+      "¡Es un laser depositado por nuestros agentes!"
+     ],
+     "raw": "{robot} ¡Es un laser depositado por nuestros agentes!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8511,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 58,
+   "id": 502,
+   "offset": 10911,
+   "length": 39,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "¡Sitúelo en la pantalla de control!",
+     "display_lines": [
+      "¡Sitúelo en la pantalla de control!"
+     ],
+     "raw": "{robot} ¡Sitúelo en la pantalla de control!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8522,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 59,
+   "id": 503,
+   "offset": 10951,
+   "length": 45,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer_alert",
+     "text": "¡Deberías haberlo cogido: podía servirte!",
+     "display_lines": [
+      "¡Deberías haberlo cogido: podía servirte!"
+     ],
+     "raw": "{alert} ¡Deberías haberlo cogido: podía servirte!{alert}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8531,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 60,
+   "id": 504,
+   "offset": 10997,
+   "length": 67,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer_alert",
+     "text": "¡Atención! Activa el laser!",
+     "display_lines": [
+      "¡Atención! Activa el laser!"
+     ],
+     "raw": "{alert} ¡Atención! Activa el laser!{alert}"
+    },
+    {
+     "speaker": "computer_alert",
+     "text": "¡Es un sucio bicho! ¡Defiéndete!",
+     "display_lines": [
+      "¡Es un sucio bicho! ¡Defiéndete!"
+     ],
+     "raw": "{alert} ¡Es un sucio bicho! ¡Defiéndete!{alert}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8538,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 61,
+   "id": 505,
+   "offset": 11065,
+   "length": 44,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "¡Mira! Hay un médicobloc en el cap 180°!",
+     "display_lines": [
+      "¡Mira! Hay un médicobloc en el cap 180°!"
+     ],
+     "raw": "{robot} ¡Mira! Hay un médicobloc en el cap 180°!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8548,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 62,
+   "id": 506,
+   "offset": 11110,
+   "length": 44,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "¡Cliquea debajo con el cursor \"electrón\"!",
+     "display_lines": [
+      "¡Cliquea debajo con el cursor \"electrón\"!"
+     ],
+     "raw": "{robot}¡Cliquea debajo con el cursor \"electrón\"!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8557,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 63,
+   "id": 507,
+   "offset": 11155,
+   "length": 45,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "Ahora,¡todos tus niveles están al máximo!",
+     "display_lines": [
+      "Ahora,¡todos tus niveles están al máximo!"
+     ],
+     "raw": "{robot} Ahora,¡todos tus niveles están al máximo!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 5816,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 64,
+   "id": 508,
+   "offset": 11201,
+   "length": 96,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "¡La estación expres enfrente marcha con TK!",
+     "display_lines": [
+      "¡La estación expres enfrente marcha con TK!"
+     ],
+     "raw": "{robot} ¡La estación expres enfrente marcha con TK!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡Los encontrará en el centro de la ciudad!...",
+     "display_lines": [
+      "¡Los encontrará en el centro de la ciudad!..."
+     ],
+     "raw": "{robot} ¡Los encontrará en el centro de la ciudad!...{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8577,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 65,
+   "id": 509,
+   "offset": 11298,
+   "length": 115,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "¡Por cierto! ¡Hay oxígeno en altitud!",
+     "display_lines": [
+      "¡Por cierto! ¡Hay oxígeno en altitud!"
+     ],
+     "raw": "{robot} ¡Por cierto! ¡Hay oxígeno en altitud!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡Laser activado + botón \"Misil\"!",
+     "display_lines": [
+      "¡Laser activado + botón \"Misil\"!"
+     ],
+     "raw": "{robot} ¡Laser activado + botón \"Misil\"!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡Intenta matar a tiros las esferas!",
+     "display_lines": [
+      "¡Intenta matar a tiros las esferas!"
+     ],
+     "raw": "{robot}¡Intenta matar a tiros las esferas!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8587,
+     "radius": 600
+    }
+   ]
+  },
+  {
+   "index": 66,
+   "id": 510,
+   "offset": 11414,
+   "length": 79,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "¡Atención, el stand contiene un objeto!",
+     "display_lines": [
+      "¡Atención, el stand contiene un objeto!"
+     ],
+     "raw": "{robot} ¡Atención, el stand contiene un objeto!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡Cógelo y habla con el vendedor!",
+     "display_lines": [
+      "¡Cógelo y habla con el vendedor!"
+     ],
+     "raw": "{robot} ¡Cógelo y habla con el vendedor!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8594,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 67,
+   "id": 511,
+   "offset": 11494,
+   "length": 42,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer_alert",
+     "text": "¡Vuelve al stand, y coge lo que él da!",
+     "display_lines": [
+      "¡Vuelve al stand, y coge lo que él da!"
+     ],
+     "raw": "{alert} ¡Vuelve al stand, y coge lo que él da!{alert}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8614,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 68,
+   "id": 512,
+   "offset": 11537,
+   "length": 69,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer_alert",
+     "text": "¡Habla con el vendedor!",
+     "display_lines": [
+      "¡Habla con el vendedor!"
+     ],
+     "raw": "{alert} ¡Habla con el vendedor!{alert}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡No debes ignorar ninguna información!",
+     "display_lines": [
+      "¡No debes ignorar ninguna información!"
+     ],
+     "raw": "{robot} ¡No debes ignorar ninguna información!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8630,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 69,
+   "id": 513,
+   "offset": 11607,
+   "length": 68,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer_alert",
+     "text": "¡No deberías haberlo matado!",
+     "display_lines": [
+      "¡No deberías haberlo matado!"
+     ],
+     "raw": "{alert} ¡No deberías haberlo matado!{alert}"
+    },
+    {
+     "speaker": "computer_alert",
+     "text": "¡Es un mortero de municiones!...",
+     "display_lines": [
+      "¡Es un mortero de municiones!..."
+     ],
+     "raw": "{alert} ¡Es un mortero de municiones!...{alert}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8624,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 70,
+   "id": 514,
+   "offset": 11676,
+   "length": 36,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer_alert",
+     "text": "¡Sigue el radar! ¡Más bichos!...",
+     "display_lines": [
+      "¡Sigue el radar! ¡Más bichos!..."
+     ],
+     "raw": "{alert} ¡Sigue el radar! ¡Más bichos!...{alert}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8653,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 71,
+   "id": 515,
+   "offset": 11713,
+   "length": 44,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "¡Vaya,vaya! ¡No será esto el famoso bar!",
+     "display_lines": [
+      "¡Vaya,vaya! ¡No será esto el famoso bar!"
+     ],
+     "raw": "{robot} ¡Vaya,vaya! ¡No será esto el famoso bar!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8681,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 72,
+   "id": 516,
+   "offset": 11758,
+   "length": 108,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer_alert",
+     "text": "¡Atención, un laser automático!",
+     "display_lines": [
+      "¡Atención, un laser automático!"
+     ],
+     "raw": "{alert} ¡Atención, un laser automático!{alert}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡Pon tu armadura en el fondo!",
+     "display_lines": [
+      "¡Pon tu armadura en el fondo!"
+     ],
+     "raw": "{robot} ¡Pon tu armadura en el fondo!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡No tienes armas para neutralizarlo!",
+     "display_lines": [
+      "¡No tienes armas para neutralizarlo!"
+     ],
+     "raw": "{robot} ¡No tienes armas para neutralizarlo!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8664,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 73,
+   "id": 517,
+   "offset": 11867,
+   "length": 117,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "¡Perfecto! ¡Has escapado bien!",
+     "display_lines": [
+      "¡Perfecto! ¡Has escapado bien!"
+     ],
+     "raw": "{robot} ¡Perfecto! ¡Has escapado bien!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡Busca a Dale en el bar de los Centauros!",
+     "display_lines": [
+      "¡Busca a Dale en el bar de los Centauros!"
+     ],
+     "raw": "{robot} ¡Busca a Dale en el bar de los Centauros!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡Ahora, podrás arreglartelas solo!",
+     "display_lines": [
+      "¡Ahora, podrás arreglartelas solo!"
+     ],
+     "raw": "{robot} ¡Ahora, podrás arreglartelas solo!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8673,
+     "radius": 500
+    }
+   ]
+  },
+  {
+   "index": 74,
+   "id": 518,
+   "offset": 11985,
+   "length": 87,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "¡Espero que el viaje haya sido agradable!",
+     "display_lines": [
+      "¡Espero que el viaje haya sido agradable!"
+     ],
+     "raw": "{robot} ¡Espero que el viaje haya sido agradable!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡Para volver al centro, utiliza el TK!",
+     "display_lines": [
+      "¡Para volver al centro, utiliza el TK!"
+     ],
+     "raw": "{robot} ¡Para volver al centro, utiliza el TK!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8569,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 75,
+   "id": 519,
+   "offset": 12073,
+   "length": 49,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "¡Estamos aquí, con vistas a la fábrica Tekno!",
+     "display_lines": [
+      "¡Estamos aquí, con vistas a la fábrica Tekno!"
+     ],
+     "raw": "{robot} ¡Estamos aquí, con vistas a la fábrica Tekno!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8689,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 76,
+   "id": 520,
+   "offset": 12123,
+   "length": 47,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "¡Aquí está lo que parece un lugar de culto!",
+     "display_lines": [
+      "¡Aquí está lo que parece un lugar de culto!"
+     ],
+     "raw": "{robot} ¡Aquí está lo que parece un lugar de culto!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8697,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 77,
+   "id": 521,
+   "offset": 12171,
+   "length": 44,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "¡Ya está! ¡Por fin el palacio de Lonasi!",
+     "display_lines": [
+      "¡Ya está! ¡Por fin el palacio de Lonasi!"
+     ],
+     "raw": "{robot} ¡Ya está! ¡Por fin el palacio de Lonasi!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8705,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 78,
+   "id": 522,
+   "offset": 12216,
+   "length": 33,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "¡Casi estamos!... ¡¡¡Animo!!!",
+     "display_lines": [
+      "¡Casi estamos!... ¡¡¡Animo!!!"
+     ],
+     "raw": "{robot} ¡Casi estamos!... ¡¡¡Animo!!!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M4_00",
+     "file_offset": 2495,
+     "radius": 200
+    },
+    {
+     "level": "M4_00",
+     "file_offset": 2538,
+     "radius": 200
+    },
+    {
+     "level": "M4_00",
+     "file_offset": 2581,
+     "radius": 200
+    },
+    {
+     "level": "M4_00",
+     "file_offset": 2624,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 79,
+   "id": 900,
+   "offset": 12250,
+   "length": 282,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "¡Has logrado tu misión!",
+     "display_lines": [
+      "¡Has logrado tu misión!"
+     ],
+     "raw": "{robot} ¡Has logrado tu misión!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "El Imperio ha sido liberado de un obstáculo.",
+     "display_lines": [
+      "El Imperio ha sido liberado de un obstáculo."
+     ],
+     "raw": "{robot} El Imperio ha sido liberado de un obstáculo.{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡Nuestras relaciones son excelentes{robot}",
+     "display_lines": [
+      "¡Nuestras relaciones son excelentes{robot}"
+     ],
+     "raw": "{robot} ¡Nuestras relaciones son excelentes{robot}"
+    },
+    {
+     "speaker": null,
+     "text": "{robot} con Lonasi!",
+     "display_lines": [
+      "{robot} con Lonasi!"
+     ],
+     "raw": "{robot} con Lonasi!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡Dale está en la nave{robot}",
+     "display_lines": [
+      "¡Dale está en la nave{robot}"
+     ],
+     "raw": "{robot} ¡Dale está en la nave{robot}"
+    },
+    {
+     "speaker": null,
+     "text": "{robot} desde hace mucho tiempo!",
+     "display_lines": [
+      "{robot} desde hace mucho tiempo!"
+     ],
+     "raw": "{robot} desde hace mucho tiempo!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡Pero era necesario dejarte terminar!",
+     "display_lines": [
+      "¡Pero era necesario dejarte terminar!"
+     ],
+     "raw": "{robot} ¡Pero era necesario dejarte terminar!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡Vas a tener una promoción!",
+     "display_lines": [
+      "¡Vas a tener una promoción!"
+     ],
+     "raw": "{robot} ¡Vas a tener una promoción!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "¡Felicitaciones, Mayor!",
+     "display_lines": [
+      "¡Felicitaciones, Mayor!"
+     ],
+     "raw": "{robot} ¡Felicitaciones, Mayor!{robot}"
+    },
+    {
+     "speaker": null,
+     "text": "",
+     "display_lines": [
+      ""
+     ],
+     "raw": ""
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_01",
+     "file_offset": 722,
+     "radius": 10000
+    }
+   ]
+  }
+ ]
+}

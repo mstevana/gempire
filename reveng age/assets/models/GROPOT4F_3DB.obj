@@ -1,0 +1,20 @@
+# GROPOT4F_3DB  header [-1, 5, 8, 5, 1, 100, 0, -1, 0, -32704]
+mtllib vga.mtl
+v 0 10 0
+v 0 13 0
+v -7 0 0
+v 7 0 0
+v 0 0 -7
+v 0 0 7
+v 0 18 0
+v 0 5 0
+usemtl p4
+f 4 1 2
+usemtl p7
+f 1 3 2
+usemtl p6
+f 1 5 2
+usemtl p5
+f 2 6 1
+usemtl p3
+l 2 7

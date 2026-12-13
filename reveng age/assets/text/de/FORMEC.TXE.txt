@@ -1,0 +1,40 @@
+[ANTIGRAV]
+ANTI-GRAV
+Schwerkraft-
+Abstoßung
+mittlerer Stärke.
+Feste Höhe =  120cm
+.
+
+[MOTEUR]
+ANTRIEBSTEIL
+Elektro-magnetischer
+Wechselstrom-Modulator
+mit integriertem
+Kompensator
+Geschwindigkeit=20 m/s
+.
+
+[MAINTIEN]
+VITALERHALTUNG
+Nach korrekter
+Aufladung Vitalsphären
+liefert das Gerät
+Wasser, Nahrung und
+Sauerstoff
+.
+
+[PROTECT]
+ABSCHIRMUNG
+Schild für Erhaltung
+der Energiebilanz
+regelbar, funktioniert
+mit Kampfenergie
+Schutz gegen Waffen
+aller Art
+.
+
+[TABLEAU]
+STEUERORGANE
+
+.

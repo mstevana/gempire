@@ -1,0 +1,11 @@
+# ROCHE_3DB  header [-1, 5, 5, 3, 1, 100, 0, -1, 0, -32704]
+mtllib vga.mtl
+v 0 10 0
+v 0 0 5
+v 5 0 -5
+v -5 0 -5
+v 0 3 -1
+usemtl p8
+f 2 3 1
+f 3 4 1
+f 2 1 4

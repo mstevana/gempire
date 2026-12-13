@@ -1,0 +1,3054 @@
+{
+ "game": "age",
+ "format": "age-level-1",
+ "file": "M6_02.DAT",
+ "level": "M6_02",
+ "size": 1532,
+ "planet": 6,
+ "sublevel": 2,
+ "level_code": 602,
+ "header_bytes": [
+  141,
+  141
+ ],
+ "kind": "2d",
+ "view_height_2d": 141,
+ "world_json": "M6_02.json",
+ "species_raw_hex": "00000000000000000000000000000000000000000000000000000000260000041a00320d0300100f0f001700040028000f14030f2f310f001b0004f61e00140f030836380f001300020046001423030f363805001a0005005000192803082f311400220005fb3c000f1e030a040c0100240005f618000a0c0300040c0a00140004003c00191e030f36380f00150005005a00192d03122f3105001600040064001932031236381900260004001600320b03000b0d0f000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+ "creature_species": [
+  {
+   "id": 2,
+   "name_str": 38,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 0,
+   "b03": 4,
+   "hp": 26,
+   "b06_attack_period": 50,
+   "b07_attack_power": 13,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 16,
+   "b0B_anim": 15,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "260000041a00320d0300100f0f00"
+  },
+  {
+   "id": 3,
+   "name_str": 23,
+   "names": {
+    "A": "«Don't fire again on my guards!»",
+    "B": "«Ne recommencez pas à tirer sur mes gardes!»",
+    "C": "«Non ricominciate a sparare»\\«contro le mie guardie!»",
+    "D": "«¡No vuelvas a tirar sobre mis guardias!»",
+    "E": "«Versuchen Sie nie wieder, meine Wache»\\«zu beschießen!»"
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 40,
+   "b06_attack_period": 15,
+   "b07_attack_power": 20,
+   "b08_attack_type": 3,
+   "b09_protection": 15,
+   "b0A_aggressive": 47,
+   "b0B_anim": 49,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "1700040028000f14030f2f310f00"
+  },
+  {
+   "id": 4,
+   "name_str": 27,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 246,
+   "hp": 30,
+   "b06_attack_period": 20,
+   "b07_attack_power": 15,
+   "b08_attack_type": 3,
+   "b09_protection": 8,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "1b0004f61e00140f030836380f00"
+  },
+  {
+   "id": 5,
+   "name_str": 19,
+   "names": {
+    "A": "«Deliver it to Massadeh, but...»\\«You're to blow up his bunker with it...»",
+    "B": "«Vous la livrerez à Massadeh, mais...»\\«Vous allez faire sauter son bunker avec...»",
+    "C": "«La consegnerete a Massadeh, ma...»\\«Farete saltare in aria il suo bunker con...»",
+    "D": "«Tú la entregarás en Massadeh, pero...»\\«Ve a hacer saltar su bunker con...»",
+    "E": "«Die liefern Sie an Massadeh, aber...»\\«damit werden Sie seinen Bunker sprengen...»"
+   },
+   "b02_speed": 2,
+   "b03": 0,
+   "hp": 70,
+   "b06_attack_period": 20,
+   "b07_attack_power": 35,
+   "b08_attack_type": 3,
+   "b09_protection": 15,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 5,
+   "b0D": 0,
+   "raw": "1300020046001423030f36380500"
+  },
+  {
+   "id": 6,
+   "name_str": 26,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 0,
+   "hp": 80,
+   "b06_attack_period": 25,
+   "b07_attack_power": 40,
+   "b08_attack_type": 3,
+   "b09_protection": 8,
+   "b0A_aggressive": 47,
+   "b0B_anim": 49,
+   "b0C_anim": 20,
+   "b0D": 0,
+   "raw": "1a0005005000192803082f311400"
+  },
+  {
+   "id": 7,
+   "name_str": 34,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 251,
+   "hp": 60,
+   "b06_attack_period": 15,
+   "b07_attack_power": 30,
+   "b08_attack_type": 3,
+   "b09_protection": 10,
+   "b0A_aggressive": 4,
+   "b0B_anim": 12,
+   "b0C_anim": 1,
+   "b0D": 0,
+   "raw": "220005fb3c000f1e030a040c0100"
+  },
+  {
+   "id": 8,
+   "name_str": 36,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 246,
+   "hp": 24,
+   "b06_attack_period": 10,
+   "b07_attack_power": 12,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 4,
+   "b0B_anim": 12,
+   "b0C_anim": 10,
+   "b0D": 0,
+   "raw": "240005f618000a0c0300040c0a00"
+  },
+  {
+   "id": 9,
+   "name_str": 20,
+   "names": {
+    "A": "«My police've traced your friend!»\\«You'll see her after. To work!»",
+    "B": "«Ma police est sur la piste de votre amie!»\\«Vous la retrouverez après. Au travail!»",
+    "C": "«La polizia è sulla pista della vostra amica!»\\«La ritroverete dopo. Al lavoro!»",
+    "D": "«¡Mi policía está sobre la pista de tu amiga!»\\«La encontrarás después. ¡Al trabajo!»",
+    "E": "«Die Polizei hat die Spur Ihrer Freundin»\\«Sie sehen sie später. An die Arbeit!»"
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 60,
+   "b06_attack_period": 25,
+   "b07_attack_power": 30,
+   "b08_attack_type": 3,
+   "b09_protection": 15,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "140004003c00191e030f36380f00"
+  },
+  {
+   "id": 10,
+   "name_str": 21,
+   "names": {
+    "A": "«Be reasonable, Sir!»\\«Don't start any trouble...»",
+    "B": "«Cher Monsieur, vous n'êtes pas raisonnable!»\\«A peine arrivé, vous provoquez des troubles...»",
+    "C": "«Caro Signore, non siete ragionevole!»\\«Appena arrivato, provocate disordini...»",
+    "D": "«¡Querido señor,tu no eres razonable!»\\«Nada más llegar, provocas el desorden...»",
+    "E": "«Lieber Herr, wie unvernünftig von Ihnen!»\\«Kaum hier, schon stiften Sie Unruhe...»"
+   },
+   "b02_speed": 5,
+   "b03": 0,
+   "hp": 90,
+   "b06_attack_period": 25,
+   "b07_attack_power": 45,
+   "b08_attack_type": 3,
+   "b09_protection": 18,
+   "b0A_aggressive": 47,
+   "b0B_anim": 49,
+   "b0C_anim": 5,
+   "b0D": 0,
+   "raw": "150005005a00192d03122f310500"
+  },
+  {
+   "id": 11,
+   "name_str": 22,
+   "names": {
+    "A": "«But the Empire guaranteed to me»\\«that we could trust you!»",
+    "B": "«Pourtant l'Empire m'avait garanti»\\«qu'on pouvait vous faire confiance!»",
+    "C": "«Pertanto l'Impero m'aveva garantito»\\«che ci si poteva fidare!»",
+    "D": "«¡Sin embargo el Imperio me había garantizado»\\«que podíamos tener confianza!»",
+    "E": "«Dabei hat das Imperium mir garantiert»\\«das Sie eine Vertrauensperson sind!»"
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 100,
+   "b06_attack_period": 25,
+   "b07_attack_power": 50,
+   "b08_attack_type": 3,
+   "b09_protection": 18,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 25,
+   "b0D": 0,
+   "raw": "1600040064001932031236381900"
+  },
+  {
+   "id": 12,
+   "name_str": 38,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 22,
+   "b06_attack_period": 50,
+   "b07_attack_power": 11,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 11,
+   "b0B_anim": 13,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "260004001600320b03000b0d0f00"
+  }
+ ],
+ "segment_repeaters_raw": [
+  [
+   -1,
+   250,
+   50,
+   100
+  ],
+  [
+   -1,
+   250,
+   100,
+   150
+  ],
+  [
+   -1,
+   250,
+   50,
+   100
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ]
+ ],
+ "segment_repeaters": [],
+ "list_a": [],
+ "list_b": [],
+ "horizon_word": 1525,
+ "params": [
+  900,
+  25,
+  20,
+  10,
+  575,
+  75,
+  580,
+  30,
+  200,
+  100,
+  10,
+  100,
+  700,
+  10,
+  10,
+  5,
+  120,
+  60,
+  45,
+  90,
+  48,
+  224,
+  1,
+  0,
+  256,
+  70,
+  25,
+  100,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "params_named": {
+  "reach_range": 75,
+  "npc_stop_distance": 580,
+  "npc_fire_range": 30,
+  "oxygen_drain_period": 200,
+  "bump_margin": 10,
+  "screen_drain_factor": 100,
+  "npc_wake_range": 700,
+  "inventory_capacity": 10,
+  "stun_time_spherogel": 120,
+  "stun_time_kind2": 60,
+  "stun_time_kind4": 45,
+  "stun_time_stunner": 90,
+  "stun_time_kind10": 48,
+  "combat_dose_bonus_on_load": 224,
+  "p2C": 1,
+  "p2E": 0,
+  "repeater_cadence": 70,
+  "p34_player": 25,
+  "p36_player": 100
+ },
+ "entities": [],
+ "sounds": [],
+ "triggers": [
+  {
+   "index": 0,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 99,
+   "script_offset": 0,
+   "param_meaning": "fresh entry (high detail) / use",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  VIEW_MODE 1",
+    "0002  ANIM_START 3 1 0",
+    "0006  SET_VAR obj#1 0",
+    "0010  SET_CLICK_ACTION gvar22+50",
+    "0013  SET_GLOBAL_TIMERS 0",
+    "0015  IF_VAR gvar22 == 4",
+    "0019  SKIP 1",
+    "0021  END",
+    "0022  ANIM_STOP 3",
+    "0024  ANIM_START 4 1 0",
+    "0028  END"
+   ]
+  },
+  {
+   "index": 1,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 98,
+   "script_offset": 0,
+   "param_meaning": "fresh entry (low detail)",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  VIEW_MODE 1",
+    "0002  ANIM_START 3 1 0",
+    "0006  SET_VAR obj#1 0",
+    "0010  SET_CLICK_ACTION gvar22+50",
+    "0013  SET_GLOBAL_TIMERS 0",
+    "0015  IF_VAR gvar22 == 4",
+    "0019  SKIP 1",
+    "0021  END",
+    "0022  ANIM_STOP 3",
+    "0024  ANIM_START 4 1 0",
+    "0028  END"
+   ]
+  },
+  {
+   "index": 2,
+   "key": 100,
+   "w2": 10,
+   "w4": 10,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 29,
+   "param_meaning": "",
+   "key_meaning": "label 100",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0029  ANIM_START 6 2 3",
+    "0033  MSG \"«Welcome to Kaiser!»\\« I'm Konrad Lonasi!»\"",
+    "0035  END"
+   ]
+  },
+  {
+   "index": 3,
+   "key": 101,
+   "w2": 12,
+   "w4": 12,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 36,
+   "param_meaning": "",
+   "key_meaning": "label 101",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0036  ANIM_START 6 2 3",
+    "0040  MSG \"«I hope the ties between the Empire»\\«and us will remain close!»\"",
+    "0042  END"
+   ]
+  },
+  {
+   "index": 4,
+   "key": 102,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 43,
+   "param_meaning": "",
+   "key_meaning": "label 102",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0043  ANIM_START 6 2 3",
+    "0047  MSG \"«Be careful of the priests!»\\«They're unpredictable!»\"",
+    "0049  END"
+   ]
+  },
+  {
+   "index": 5,
+   "key": 103,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 50,
+   "param_meaning": "",
+   "key_meaning": "label 103",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0050  ANIM_START 6 2 3",
+    "0054  MSG \"«The Teknos are out of control!...»\\«The robots have taken power...»\"",
+    "0056  END"
+   ]
+  },
+  {
+   "index": 6,
+   "key": 104,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 57,
+   "param_meaning": "",
+   "key_meaning": "label 104",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0057  ANIM_STOP 6",
+    "0059  ANIM_START 7 2 3",
+    "0063  MSG \"«Don't contact General Massadeh!»\\«He's plotting against us!...»\"",
+    "0065  END"
+   ]
+  },
+  {
+   "index": 7,
+   "key": -1000,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 50,
+   "script_offset": 66,
+   "param_meaning": "action 50",
+   "key_meaning": "2D hotspot 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0066  ANIM_STOP 3",
+    "0068  CALL_VAR label(obj#1.var + 100)",
+    "0072  INC_VAR obj#1",
+    "0075  END"
+   ]
+  },
+  {
+   "index": 8,
+   "key": -1000,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 51,
+   "script_offset": 76,
+   "param_meaning": "action 51",
+   "key_meaning": "2D hotspot 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0076  ANIM_STOP 3",
+    "0078  IF_VAR obj#1.var == 5",
+    "0082  SKIP 5",
+    "0084  IF_VAR obj#1.var == 6",
+    "0088  SKIP 7",
+    "0090  CALL_VAR label(obj#1.var + 100)",
+    "0094  INC_VAR obj#1",
+    "0097  END",
+    "0098  ANIM_START 7 2 3",
+    "0102  MSG \"«I know for your friend.»\\«My police are on the alert! Trust us!»\"",
+    "0104  INC_VAR obj#1",
+    "0107  END",
+    "0108  ANIM_START 6 2 3",
+    "0112  VIEW_MODE 0",
+    "0114  MSG \"«Good luck, and go in peace!»\"",
+    "0116  SET_GVAR gvar22 = 2",
+    "0119  SET_GLOBAL_TIMERS 1",
+    "0121  END"
+   ]
+  },
+  {
+   "index": 9,
+   "key": 144,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 108,
+   "param_meaning": "",
+   "key_meaning": "label 144",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0108  ANIM_START 6 2 3",
+    "0112  VIEW_MODE 0",
+    "0114  MSG \"«Good luck, and go in peace!»\"",
+    "0116  SET_GVAR gvar22 = 2",
+    "0119  SET_GLOBAL_TIMERS 1",
+    "0121  END"
+   ]
+  },
+  {
+   "index": 10,
+   "key": 105,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 108,
+   "param_meaning": "",
+   "key_meaning": "label 105",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0108  ANIM_START 6 2 3",
+    "0112  VIEW_MODE 0",
+    "0114  MSG \"«Good luck, and go in peace!»\"",
+    "0116  SET_GVAR gvar22 = 2",
+    "0119  SET_GLOBAL_TIMERS 1",
+    "0121  END"
+   ]
+  },
+  {
+   "index": 11,
+   "key": 112,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 108,
+   "param_meaning": "",
+   "key_meaning": "label 112",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0108  ANIM_START 6 2 3",
+    "0112  VIEW_MODE 0",
+    "0114  MSG \"«Good luck, and go in peace!»\"",
+    "0116  SET_GVAR gvar22 = 2",
+    "0119  SET_GLOBAL_TIMERS 1",
+    "0121  END"
+   ]
+  },
+  {
+   "index": 12,
+   "key": 110,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 122,
+   "param_meaning": "",
+   "key_meaning": "label 110",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0122  ANIM_START 7 2 3",
+    "0126  MSG \"«Hello, still no news of Dale...»\"",
+    "0128  END"
+   ]
+  },
+  {
+   "index": 13,
+   "key": 111,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 129,
+   "param_meaning": "",
+   "key_meaning": "label 111",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0129  ANIM_START 7 2 3",
+    "0133  MSG \"«Trust me, my police are efficient!»\"",
+    "0135  END"
+   ]
+  },
+  {
+   "index": 14,
+   "key": -1000,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 52,
+   "script_offset": 136,
+   "param_meaning": "action 52",
+   "key_meaning": "2D hotspot 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0136  ANIM_STOP 3",
+    "0138  CALL_VAR label(obj#1.var + 110)",
+    "0142  INC_VAR obj#1",
+    "0145  END"
+   ]
+  },
+  {
+   "index": 15,
+   "key": 120,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 146,
+   "param_meaning": "",
+   "key_meaning": "label 120",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0146  ANIM_STOP 3",
+    "0148  ANIM_SET 4 2 3",
+    "0152  ANIM_START 5 2 4",
+    "0156  MSG \"«You've been really stupid!»\"",
+    "0158  END"
+   ]
+  },
+  {
+   "index": 16,
+   "key": 121,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 159,
+   "param_meaning": "",
+   "key_meaning": "label 121",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0159  ANIM_STOP 3",
+    "0161  ANIM_STOP 4",
+    "0163  ANIM_STOP 5",
+    "0165  ANIM_START 5 2 3",
+    "0169  MSG \"«You deserve to be punished!»\\«A stay in prison will do you good...»\"",
+    "0171  SET_GLOBAL_TIMERS 1",
+    "0173  END"
+   ]
+  },
+  {
+   "index": 17,
+   "key": -1000,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 53,
+   "script_offset": 174,
+   "param_meaning": "action 53",
+   "key_meaning": "2D hotspot 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0174  IF_VAR obj#1.var == 2",
+    "0178  SKIP 2",
+    "0180  CALL_VAR label(obj#1.var + 120)",
+    "0184  INC_VAR obj#1",
+    "0187  END"
+   ]
+  },
+  {
+   "index": 18,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 70,
+   "script_offset": 188,
+   "param_meaning": "2D right click",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0188  IF_VAR gvar22 == 3",
+    "0192  SKIP 1",
+    "0194  END",
+    "0195  SET_GVAR gvar22 = 2",
+    "0198  EXTERN 5 1 1   ; goto_level(p=a,n=b)"
+   ]
+  },
+  {
+   "index": 19,
+   "key": 3,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 188,
+   "param_meaning": "",
+   "key_meaning": "label 3",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0188  IF_VAR gvar22 == 3",
+    "0192  SKIP 1",
+    "0194  END",
+    "0195  SET_GVAR gvar22 = 2",
+    "0198  EXTERN 5 1 1   ; goto_level(p=a,n=b)"
+   ]
+  },
+  {
+   "index": 20,
+   "key": 0,
+   "w2": 4,
+   "w4": 4,
+   "event": "near_repeat",
+   "event_code": 41,
+   "param": 0,
+   "script_offset": 206,
+   "param_meaning": "",
+   "key_meaning": "global",
+   "w2_meaning": "frames to count (EV) / reload (AT)",
+   "w4_meaning": "counter",
+   "script": [
+    "0206  IF_VAR gvar22 == 3",
+    "0210  END",
+    "0211  SET_GVAR gvar24 = 0",
+    "0214  EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+   ]
+  },
+  {
+   "index": 21,
+   "key": 0,
+   "w2": 30,
+   "w4": 30,
+   "event": "near_repeat",
+   "event_code": 41,
+   "param": 0,
+   "script_offset": 235,
+   "param_meaning": "",
+   "key_meaning": "global",
+   "w2_meaning": "frames to count (EV) / reload (AT)",
+   "w4_meaning": "counter",
+   "script": [
+    "0235  IF_VAR gvar22 == 3",
+    "0239  SKIP 1",
+    "0241  END",
+    "0242  ANIM_STOP 3",
+    "0244  ANIM_STOP 5",
+    "0246  ANIM_START 6 8 1",
+    "0250  MSG \"«Don't try my patience»\\«And all will go well!»\"",
+    "0252  SET_GLOBAL_TIMERS 0",
+    "0254  END"
+   ]
+  },
+  {
+   "index": 22,
+   "key": 1,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 255,
+   "param_meaning": "",
+   "key_meaning": "label 1",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0255  ANIM_START 6 8 4",
+    "0259  END"
+   ]
+  },
+  {
+   "index": 23,
+   "key": 4,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 260,
+   "param_meaning": "",
+   "key_meaning": "label 4",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0260  ANIM_START 6 8 2",
+    "0264  MSG \"«Trust me, my police are efficient!»\"",
+    "0266  VIEW_MODE 0",
+    "0268  END"
+   ]
+  },
+  {
+   "index": 24,
+   "key": 2,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 269,
+   "param_meaning": "",
+   "key_meaning": "label 2",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0269  ANIM_START 3 8 3",
+    "0273  END"
+   ]
+  },
+  {
+   "index": 25,
+   "key": 130,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 274,
+   "param_meaning": "",
+   "key_meaning": "label 130",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0274  ANIM_STOP 4",
+    "0276  ANIM_START 7 2 4",
+    "0280  MSG \"«You're on to my little secret!»\\«Yes, Saar Soufi is in my prison!»\"",
+    "0282  END"
+   ]
+  },
+  {
+   "index": 26,
+   "key": 131,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 283,
+   "param_meaning": "",
+   "key_meaning": "label 131",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0283  ANIM_STOP 4",
+    "0285  ANIM_STOP 7",
+    "0287  ANIM_SET 0 2 1",
+    "0291  ANIM_SET 1 2 2",
+    "0295  ANIM_SET 2 8 5",
+    "0299  ANIM_START 8 2 0",
+    "0303  MSG \"«You've plotted with Massadeh»\\«to get him a bomb...»\"",
+    "0305  VIEW_MODE 0",
+    "0307  END"
+   ]
+  },
+  {
+   "index": 27,
+   "key": 5,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 308,
+   "param_meaning": "",
+   "key_meaning": "label 5",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0308  VIEW_MODE 1",
+    "0310  ANIM_START 3 1 0",
+    "0314  END"
+   ]
+  },
+  {
+   "index": 28,
+   "key": 132,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 315,
+   "param_meaning": "",
+   "key_meaning": "label 132",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0315  ANIM_STOP 3",
+    "0317  ANIM_START 6 2 3",
+    "0321  MSG \"«Don't lose your cool, man.»\\«I'll make you a proposition...»\"",
+    "0323  END"
+   ]
+  },
+  {
+   "index": 29,
+   "key": 133,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 324,
+   "param_meaning": "",
+   "key_meaning": "label 133",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0324  ANIM_STOP 3",
+    "0326  ANIM_STOP 6",
+    "0328  ANIM_START 5 2 4",
+    "0332  MSG \"«And it's a proposition»\\«you cannot refuse!...»\"",
+    "0334  END"
+   ]
+  },
+  {
+   "index": 30,
+   "key": 134,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 335,
+   "param_meaning": "",
+   "key_meaning": "label 134",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0335  ANIM_STOP 4",
+    "0337  ANIM_STOP 5",
+    "0339  ANIM_START 6 2 3",
+    "0343  MSG \"«I'll free Saar Soufi!»\\«You'll have the DARC and the bomb...»\"",
+    "0345  END"
+   ]
+  },
+  {
+   "index": 31,
+   "key": 135,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 346,
+   "param_meaning": "",
+   "key_meaning": "label 135",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0346  ANIM_STOP 6",
+    "0348  ANIM_STOP 3",
+    "0350  ANIM_START 6 2 3",
+    "0354  MSG \"«Deliver it to Massadeh, but...»\\«You're to blow up his bunker with it...»\"",
+    "0356  END"
+   ]
+  },
+  {
+   "index": 32,
+   "key": 136,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 357,
+   "param_meaning": "",
+   "key_meaning": "label 136",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0357  ANIM_STOP 6",
+    "0359  ANIM_STOP 3",
+    "0361  ANIM_START 6 2 3",
+    "0365  MSG \"«My police've traced your friend!»\\«You'll see her after. To work!»\"",
+    "0367  ITEM_PUT item26",
+    "0369  SET_GVAR gvar23 = 3",
+    "0372  SET_GVAR gvar24 = 2",
+    "0375  AFTER 5 0",
+    "0378  SET_VAR obj#1 5",
+    "0382  END"
+   ]
+  },
+  {
+   "index": 33,
+   "key": 0,
+   "w2": 4,
+   "w4": 4,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 383,
+   "param_meaning": "",
+   "key_meaning": "label 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0383  EXTERN 5 1 1   ; goto_level(p=a,n=b)"
+   ]
+  },
+  {
+   "index": 34,
+   "key": -1000,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 54,
+   "script_offset": 391,
+   "param_meaning": "action 54",
+   "key_meaning": "2D hotspot 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0391  CALL_VAR label(obj#1.var + 130)",
+    "0395  INC_VAR obj#1",
+    "0398  END"
+   ]
+  },
+  {
+   "index": 35,
+   "key": 140,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 399,
+   "param_meaning": "",
+   "key_meaning": "label 140",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0399  ANIM_START 7 2 3",
+    "0403  MSG \"«Be reasonable, Sir!»\\«Don't start any trouble...»\"",
+    "0405  END"
+   ]
+  },
+  {
+   "index": 36,
+   "key": 141,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 406,
+   "param_meaning": "",
+   "key_meaning": "label 141",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0406  ANIM_START 7 2 3",
+    "0410  MSG \"«But the Empire guaranteed to me»\\«that we could trust you!»\"",
+    "0412  END"
+   ]
+  },
+  {
+   "index": 37,
+   "key": 142,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 413,
+   "param_meaning": "",
+   "key_meaning": "label 142",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0413  ANIM_START 7 2 3",
+    "0417  MSG \"«Don't fire again on my guards!»\"",
+    "0419  END"
+   ]
+  },
+  {
+   "index": 38,
+   "key": 143,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 420,
+   "param_meaning": "",
+   "key_meaning": "label 143",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0420  ANIM_START 7 2 3",
+    "0424  MSG \"«There's lots of thugs on Kaiser!»\\«If you want to shoot a few!\"",
+    "0426  END"
+   ]
+  },
+  {
+   "index": 39,
+   "key": -1000,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 56,
+   "script_offset": 427,
+   "param_meaning": "action 56",
+   "key_meaning": "2D hotspot 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0427  ANIM_STOP 3",
+    "0429  CALL_VAR label(obj#1.var + 140)",
+    "0433  INC_VAR obj#1",
+    "0436  SET_GVAR gvar29 = 1",
+    "0439  END"
+   ]
+  }
+ ],
+ "script_bytes": 440,
+ "script_code_hex": "3c013303010023ffff004416004500241600042501003503330401000033060203020100330602030202003306020302030033060203020400350633070203020500350342ffff6443ffff00350324ffff05250524ffff06250742ffff6443ffff0033070203020743ffff00330602033c0002064116024501003307020302080033070203020900350342ffff6e43ffff0035033404020333050204020a0035033504350533050203020b45010024ffff02250242ffff7843ffff002416000325010041160214050001000100002416000300411800140500010000002416000425011405000100010000241600032501003503350533060801020c45000033060804003306080202093c00003303080300350433070204020e003504350734000201340102023402080533080200020f3c00003c01330301000035033306020302100035033506330502040211003504350533060203021200350635033306020302130035063503330602030214161a41170341180246050023ffff0500140500010001000042ffff8243ffff0033070203021500330702030216003307020302170033070203021800350342ffff8c43ffff411d0100",
+ "disassembly": [
+  {
+   "pc": 0,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    1
+   ],
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 2,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    3,
+    1,
+    0
+   ],
+   "text": "ANIM_START 3 1 0"
+  },
+  {
+   "pc": 6,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -1,
+    0
+   ],
+   "text": "SET_VAR obj#1 0"
+  },
+  {
+   "pc": 10,
+   "op": 68,
+   "mnemonic": "SET_CLICK_ACTION",
+   "args": [
+    22
+   ],
+   "text": "SET_CLICK_ACTION gvar22+50"
+  },
+  {
+   "pc": 13,
+   "op": 69,
+   "mnemonic": "SET_GLOBAL_TIMERS",
+   "args": [
+    0
+   ],
+   "text": "SET_GLOBAL_TIMERS 0"
+  },
+  {
+   "pc": 15,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    22,
+    4
+   ],
+   "text": "IF_VAR gvar22 == 4"
+  },
+  {
+   "pc": 19,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    1
+   ],
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 21,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 22,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    3
+   ],
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 24,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    4,
+    1,
+    0
+   ],
+   "text": "ANIM_START 4 1 0"
+  },
+  {
+   "pc": 28,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 29,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    2,
+    3
+   ],
+   "text": "ANIM_START 6 2 3"
+  },
+  {
+   "pc": 33,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    1
+   ],
+   "text": "MSG \"«Welcome to Kaiser!»\\« I'm Konrad Lonasi!»\""
+  },
+  {
+   "pc": 35,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 36,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    2,
+    3
+   ],
+   "text": "ANIM_START 6 2 3"
+  },
+  {
+   "pc": 40,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    2
+   ],
+   "text": "MSG \"«I hope the ties between the Empire»\\«and us will remain close!»\""
+  },
+  {
+   "pc": 42,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 43,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    2,
+    3
+   ],
+   "text": "ANIM_START 6 2 3"
+  },
+  {
+   "pc": 47,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    3
+   ],
+   "text": "MSG \"«Be careful of the priests!»\\«They're unpredictable!»\""
+  },
+  {
+   "pc": 49,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 50,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    2,
+    3
+   ],
+   "text": "ANIM_START 6 2 3"
+  },
+  {
+   "pc": 54,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    4
+   ],
+   "text": "MSG \"«The Teknos are out of control!...»\\«The robots have taken power...»\""
+  },
+  {
+   "pc": 56,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 57,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    6
+   ],
+   "text": "ANIM_STOP 6"
+  },
+  {
+   "pc": 59,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    7,
+    2,
+    3
+   ],
+   "text": "ANIM_START 7 2 3"
+  },
+  {
+   "pc": 63,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    5
+   ],
+   "text": "MSG \"«Don't contact General Massadeh!»\\«He's plotting against us!...»\""
+  },
+  {
+   "pc": 65,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 66,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    3
+   ],
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 68,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -1,
+    100
+   ],
+   "text": "CALL_VAR label(obj#1.var + 100)"
+  },
+  {
+   "pc": 72,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -1
+   ],
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 75,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 76,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    3
+   ],
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 78,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    -1,
+    5
+   ],
+   "text": "IF_VAR obj#1.var == 5"
+  },
+  {
+   "pc": 82,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    5
+   ],
+   "text": "SKIP 5"
+  },
+  {
+   "pc": 84,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    -1,
+    6
+   ],
+   "text": "IF_VAR obj#1.var == 6"
+  },
+  {
+   "pc": 88,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    7
+   ],
+   "text": "SKIP 7"
+  },
+  {
+   "pc": 90,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -1,
+    100
+   ],
+   "text": "CALL_VAR label(obj#1.var + 100)"
+  },
+  {
+   "pc": 94,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -1
+   ],
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 97,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 98,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    7,
+    2,
+    3
+   ],
+   "text": "ANIM_START 7 2 3"
+  },
+  {
+   "pc": 102,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    7
+   ],
+   "text": "MSG \"«I know for your friend.»\\«My police are on the alert! Trust us!»\""
+  },
+  {
+   "pc": 104,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -1
+   ],
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 107,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 108,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    2,
+    3
+   ],
+   "text": "ANIM_START 6 2 3"
+  },
+  {
+   "pc": 112,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    0
+   ],
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 114,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    6
+   ],
+   "text": "MSG \"«Good luck, and go in peace!»\""
+  },
+  {
+   "pc": 116,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    22,
+    2
+   ],
+   "text": "SET_GVAR gvar22 = 2"
+  },
+  {
+   "pc": 119,
+   "op": 69,
+   "mnemonic": "SET_GLOBAL_TIMERS",
+   "args": [
+    1
+   ],
+   "text": "SET_GLOBAL_TIMERS 1"
+  },
+  {
+   "pc": 121,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 122,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    7,
+    2,
+    3
+   ],
+   "text": "ANIM_START 7 2 3"
+  },
+  {
+   "pc": 126,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    8
+   ],
+   "text": "MSG \"«Hello, still no news of Dale...»\""
+  },
+  {
+   "pc": 128,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 129,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    7,
+    2,
+    3
+   ],
+   "text": "ANIM_START 7 2 3"
+  },
+  {
+   "pc": 133,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    9
+   ],
+   "text": "MSG \"«Trust me, my police are efficient!»\""
+  },
+  {
+   "pc": 135,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 136,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    3
+   ],
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 138,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -1,
+    110
+   ],
+   "text": "CALL_VAR label(obj#1.var + 110)"
+  },
+  {
+   "pc": 142,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -1
+   ],
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 145,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 146,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    3
+   ],
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 148,
+   "op": 52,
+   "mnemonic": "ANIM_SET",
+   "args": [
+    4,
+    2,
+    3
+   ],
+   "text": "ANIM_SET 4 2 3"
+  },
+  {
+   "pc": 152,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    5,
+    2,
+    4
+   ],
+   "text": "ANIM_START 5 2 4"
+  },
+  {
+   "pc": 156,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    10
+   ],
+   "text": "MSG \"«You've been really stupid!»\""
+  },
+  {
+   "pc": 158,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 159,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    3
+   ],
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 161,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    4
+   ],
+   "text": "ANIM_STOP 4"
+  },
+  {
+   "pc": 163,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    5
+   ],
+   "text": "ANIM_STOP 5"
+  },
+  {
+   "pc": 165,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    5,
+    2,
+    3
+   ],
+   "text": "ANIM_START 5 2 3"
+  },
+  {
+   "pc": 169,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    11
+   ],
+   "text": "MSG \"«You deserve to be punished!»\\«A stay in prison will do you good...»\""
+  },
+  {
+   "pc": 171,
+   "op": 69,
+   "mnemonic": "SET_GLOBAL_TIMERS",
+   "args": [
+    1
+   ],
+   "text": "SET_GLOBAL_TIMERS 1"
+  },
+  {
+   "pc": 173,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 174,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    -1,
+    2
+   ],
+   "text": "IF_VAR obj#1.var == 2"
+  },
+  {
+   "pc": 178,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    2
+   ],
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 180,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -1,
+    120
+   ],
+   "text": "CALL_VAR label(obj#1.var + 120)"
+  },
+  {
+   "pc": 184,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -1
+   ],
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 187,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 188,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    22,
+    3
+   ],
+   "text": "IF_VAR gvar22 == 3"
+  },
+  {
+   "pc": 192,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    1
+   ],
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 194,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 195,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    22,
+    2
+   ],
+   "text": "SET_GVAR gvar22 = 2"
+  },
+  {
+   "pc": 198,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    5,
+    1,
+    1
+   ],
+   "text": "EXTERN 5 1 1   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 205,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 206,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    22,
+    3
+   ],
+   "text": "IF_VAR gvar22 == 3"
+  },
+  {
+   "pc": 210,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 211,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    24,
+    0
+   ],
+   "text": "SET_GVAR gvar24 = 0"
+  },
+  {
+   "pc": 214,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    5,
+    1,
+    0
+   ],
+   "text": "EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 221,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    22,
+    4
+   ],
+   "text": "IF_VAR gvar22 == 4"
+  },
+  {
+   "pc": 225,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    1
+   ],
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 227,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    5,
+    1,
+    1
+   ],
+   "text": "EXTERN 5 1 1   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 234,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 235,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    22,
+    3
+   ],
+   "text": "IF_VAR gvar22 == 3"
+  },
+  {
+   "pc": 239,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    1
+   ],
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 241,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 242,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    3
+   ],
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 244,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    5
+   ],
+   "text": "ANIM_STOP 5"
+  },
+  {
+   "pc": 246,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    8,
+    1
+   ],
+   "text": "ANIM_START 6 8 1"
+  },
+  {
+   "pc": 250,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    12
+   ],
+   "text": "MSG \"«Don't try my patience»\\«And all will go well!»\""
+  },
+  {
+   "pc": 252,
+   "op": 69,
+   "mnemonic": "SET_GLOBAL_TIMERS",
+   "args": [
+    0
+   ],
+   "text": "SET_GLOBAL_TIMERS 0"
+  },
+  {
+   "pc": 254,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 255,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    8,
+    4
+   ],
+   "text": "ANIM_START 6 8 4"
+  },
+  {
+   "pc": 259,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 260,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    8,
+    2
+   ],
+   "text": "ANIM_START 6 8 2"
+  },
+  {
+   "pc": 264,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    9
+   ],
+   "text": "MSG \"«Trust me, my police are efficient!»\""
+  },
+  {
+   "pc": 266,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    0
+   ],
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 268,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 269,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    3,
+    8,
+    3
+   ],
+   "text": "ANIM_START 3 8 3"
+  },
+  {
+   "pc": 273,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 274,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    4
+   ],
+   "text": "ANIM_STOP 4"
+  },
+  {
+   "pc": 276,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    7,
+    2,
+    4
+   ],
+   "text": "ANIM_START 7 2 4"
+  },
+  {
+   "pc": 280,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    14
+   ],
+   "text": "MSG \"«You're on to my little secret!»\\«Yes, Saar Soufi is in my prison!»\""
+  },
+  {
+   "pc": 282,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 283,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    4
+   ],
+   "text": "ANIM_STOP 4"
+  },
+  {
+   "pc": 285,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    7
+   ],
+   "text": "ANIM_STOP 7"
+  },
+  {
+   "pc": 287,
+   "op": 52,
+   "mnemonic": "ANIM_SET",
+   "args": [
+    0,
+    2,
+    1
+   ],
+   "text": "ANIM_SET 0 2 1"
+  },
+  {
+   "pc": 291,
+   "op": 52,
+   "mnemonic": "ANIM_SET",
+   "args": [
+    1,
+    2,
+    2
+   ],
+   "text": "ANIM_SET 1 2 2"
+  },
+  {
+   "pc": 295,
+   "op": 52,
+   "mnemonic": "ANIM_SET",
+   "args": [
+    2,
+    8,
+    5
+   ],
+   "text": "ANIM_SET 2 8 5"
+  },
+  {
+   "pc": 299,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    8,
+    2,
+    0
+   ],
+   "text": "ANIM_START 8 2 0"
+  },
+  {
+   "pc": 303,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    15
+   ],
+   "text": "MSG \"«You've plotted with Massadeh»\\«to get him a bomb...»\""
+  },
+  {
+   "pc": 305,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    0
+   ],
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 307,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 308,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    1
+   ],
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 310,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    3,
+    1,
+    0
+   ],
+   "text": "ANIM_START 3 1 0"
+  },
+  {
+   "pc": 314,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 315,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    3
+   ],
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 317,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    2,
+    3
+   ],
+   "text": "ANIM_START 6 2 3"
+  },
+  {
+   "pc": 321,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    16
+   ],
+   "text": "MSG \"«Don't lose your cool, man.»\\«I'll make you a proposition...»\""
+  },
+  {
+   "pc": 323,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 324,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    3
+   ],
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 326,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    6
+   ],
+   "text": "ANIM_STOP 6"
+  },
+  {
+   "pc": 328,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    5,
+    2,
+    4
+   ],
+   "text": "ANIM_START 5 2 4"
+  },
+  {
+   "pc": 332,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    17
+   ],
+   "text": "MSG \"«And it's a proposition»\\«you cannot refuse!...»\""
+  },
+  {
+   "pc": 334,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 335,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    4
+   ],
+   "text": "ANIM_STOP 4"
+  },
+  {
+   "pc": 337,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    5
+   ],
+   "text": "ANIM_STOP 5"
+  },
+  {
+   "pc": 339,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    2,
+    3
+   ],
+   "text": "ANIM_START 6 2 3"
+  },
+  {
+   "pc": 343,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    18
+   ],
+   "text": "MSG \"«I'll free Saar Soufi!»\\«You'll have the DARC and the bomb...»\""
+  },
+  {
+   "pc": 345,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 346,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    6
+   ],
+   "text": "ANIM_STOP 6"
+  },
+  {
+   "pc": 348,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    3
+   ],
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 350,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    2,
+    3
+   ],
+   "text": "ANIM_START 6 2 3"
+  },
+  {
+   "pc": 354,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    19
+   ],
+   "text": "MSG \"«Deliver it to Massadeh, but...»\\«You're to blow up his bunker with it...»\""
+  },
+  {
+   "pc": 356,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 357,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    6
+   ],
+   "text": "ANIM_STOP 6"
+  },
+  {
+   "pc": 359,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    3
+   ],
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 361,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    2,
+    3
+   ],
+   "text": "ANIM_START 6 2 3"
+  },
+  {
+   "pc": 365,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    20
+   ],
+   "text": "MSG \"«My police've traced your friend!»\\«You'll see her after. To work!»\""
+  },
+  {
+   "pc": 367,
+   "op": 22,
+   "mnemonic": "ITEM_PUT",
+   "args": [
+    26
+   ],
+   "text": "ITEM_PUT item26"
+  },
+  {
+   "pc": 369,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    23,
+    3
+   ],
+   "text": "SET_GVAR gvar23 = 3"
+  },
+  {
+   "pc": 372,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    24,
+    2
+   ],
+   "text": "SET_GVAR gvar24 = 2"
+  },
+  {
+   "pc": 375,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    5,
+    0
+   ],
+   "text": "AFTER 5 0"
+  },
+  {
+   "pc": 378,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -1,
+    5
+   ],
+   "text": "SET_VAR obj#1 5"
+  },
+  {
+   "pc": 382,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 383,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    5,
+    1,
+    1
+   ],
+   "text": "EXTERN 5 1 1   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 390,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 391,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -1,
+    130
+   ],
+   "text": "CALL_VAR label(obj#1.var + 130)"
+  },
+  {
+   "pc": 395,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -1
+   ],
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 398,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 399,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    7,
+    2,
+    3
+   ],
+   "text": "ANIM_START 7 2 3"
+  },
+  {
+   "pc": 403,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    21
+   ],
+   "text": "MSG \"«Be reasonable, Sir!»\\«Don't start any trouble...»\""
+  },
+  {
+   "pc": 405,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 406,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    7,
+    2,
+    3
+   ],
+   "text": "ANIM_START 7 2 3"
+  },
+  {
+   "pc": 410,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    22
+   ],
+   "text": "MSG \"«But the Empire guaranteed to me»\\«that we could trust you!»\""
+  },
+  {
+   "pc": 412,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 413,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    7,
+    2,
+    3
+   ],
+   "text": "ANIM_START 7 2 3"
+  },
+  {
+   "pc": 417,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    23
+   ],
+   "text": "MSG \"«Don't fire again on my guards!»\""
+  },
+  {
+   "pc": 419,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 420,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    7,
+    2,
+    3
+   ],
+   "text": "ANIM_START 7 2 3"
+  },
+  {
+   "pc": 424,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    24
+   ],
+   "text": "MSG \"«There's lots of thugs on Kaiser!»\\«If you want to shoot a few!\""
+  },
+  {
+   "pc": 426,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 427,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    3
+   ],
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 429,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -1,
+    140
+   ],
+   "text": "CALL_VAR label(obj#1.var + 140)"
+  },
+  {
+   "pc": 433,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -1
+   ],
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 436,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    29,
+    1
+   ],
+   "text": "SET_GVAR gvar29 = 1"
+  },
+  {
+   "pc": 439,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  }
+ ],
+ "messages": {
+  "A": [
+   "Text Error",
+   "«Welcome to Kaiser!»\\« I'm Konrad Lonasi!»",
+   "«I hope the ties between the Empire»\\«and us will remain close!»",
+   "«Be careful of the priests!»\\«They're unpredictable!»",
+   "«The Teknos are out of control!...»\\«The robots have taken power...»",
+   "«Don't contact General Massadeh!»\\«He's plotting against us!...»",
+   "«Good luck, and go in peace!»",
+   "«I know for your friend.»\\«My police are on the alert! Trust us!»",
+   "«Hello, still no news of Dale...»",
+   "«Trust me, my police are efficient!»",
+   "«You've been really stupid!»",
+   "«You deserve to be punished!»\\«A stay in prison will do you good...»",
+   "«Don't try my patience»\\«And all will go well!»",
+   "«We're on Dale's track...»\\«Don't spoil everything!»",
+   "«You're on to my little secret!»\\«Yes, Saar Soufi is in my prison!»",
+   "«You've plotted with Massadeh»\\«to get him a bomb...»",
+   "«Don't lose your cool, man.»\\«I'll make you a proposition...»",
+   "«And it's a proposition»\\«you cannot refuse!...»",
+   "«I'll free Saar Soufi!»\\«You'll have the DARC and the bomb...»",
+   "«Deliver it to Massadeh, but...»\\«You're to blow up his bunker with it...»",
+   "«My police've traced your friend!»\\«You'll see her after. To work!»",
+   "«Be reasonable, Sir!»\\«Don't start any trouble...»",
+   "«But the Empire guaranteed to me»\\«that we could trust you!»",
+   "«Don't fire again on my guards!»",
+   "«There's lots of thugs on Kaiser!»\\«If you want to shoot a few!"
+  ],
+  "B": [
+   "Text Error",
+   "«Bienvenue sur Kaiser! Je suis Konrad Lonasi!»",
+   "«J'espère que les relations entre l'Empire»\\«et nous... resterons excellentes!»",
+   "«Il faudra vous méfier des prêtres!»\\«Ils sont imprévisibles!»",
+   "«Les Technos sont sans contrôle!...»\\«Les robots ont pris le pouvoir...»",
+   "«N'entrez pas en contact avec le Général Massadeh!»\\«Il complote contre nous!...»",
+   "«Portez vous bien et allez en paix!»",
+   "«J'ai appris pour votre amie Dale.»\\«Ma police est sur les dents! Confiance!»",
+   "«Rebonjour, toujours pas de nouvelles de votre amie...»",
+   "«Ayez confiance, ma police est très efficace!»",
+   "«Vous avez fait des bétises!»",
+   "«Vous méritez une punition!»\\«Un séjour en prison vous fera du bien...»",
+   "«N'abusez pas de ma patience»\\«Et tout ira bien!»",
+   "«L'enquète sur l'enlèvement de Dale progresse...»\\«Ne gâchez pas tout!»",
+   "«Vous avez découvert mon petit secret!»\\«Oui, le Saar Soufi est dans ma prison!»",
+   "«Vous avez comploté avec Massadeh»\\«pour lui fournir une bombe...»",
+   "«La colère est mauvaise conseillère.»\\«Je vais vous faire une proposition...»",
+   "«Et c'est une proposition»\\«que vous ne pouvez pas refuser!...»",
+   "«Je vais libérer le Saar Soufi!»\\«Vous aurez le D.A.R.C et donc la bombe...»",
+   "«Vous la livrerez à Massadeh, mais...»\\«Vous allez faire sauter son bunker avec...»",
+   "«Ma police est sur la piste de votre amie!»\\«Vous la retrouverez après. Au travail!»",
+   "«Cher Monsieur, vous n'êtes pas raisonnable!»\\«A peine arrivé, vous provoquez des troubles...»",
+   "«Pourtant l'Empire m'avait garanti»\\«qu'on pouvait vous faire confiance!»",
+   "«Ne recommencez pas à tirer sur mes gardes!»",
+   "«Il ne manque pas de voyous sur Kaiser!»\\«Si vous voulez faire un carton!"
+  ],
+  "C": [
+   "Text Error",
+   "«Benvenuto su Kaiser! Sono Konrad Lonasi!»",
+   "«Spero che le relazioni tra l'Impero»\\«e noi... restino eccellenti!»",
+   "«Diffidate dei sacerdoti!»\\«Sono imprevedibili!»",
+   "«I Teckno sono senza controllo!...»\\«I robot hanno preso il potere...»",
+   "«Non entrate in contatto con Massadeh!»\\«Complotta contro di noi...»",
+   "«State bene e andate in pace!»",
+   "«Ho saputo della vostra amica Dale.»\\«La mia polizia è indaffarata! Abbiate fiducia!»",
+   "«Ribuongiorno, ancora nessuna novità»\\«della vostra amica...»",
+   "«Abbiate fiducia,»\\«la mia polizia è molto efficiente!»",
+   "«Avete fatto delle sciocchezze!»",
+   "«Meritate una punizione!»\\«Un po' di prigione vi farà bene...»",
+   "«Non abusate della mia pazienza»\\«E tutto andrà bene!»",
+   "«L'inchiesta sul rapimento di Dale fa progressi!»\\«Non rovinate tutto!»",
+   "«Avete scoperto il nostro segreto!»\\«Sì, il Saar Soufi è nelle mie prigioni!»",
+   "«Avete complottato con Massadeh»\\«per fornirgli una bomba...»",
+   "«La collera è cattiva consigliera.»\\«Vi farò una proposta...»",
+   "«E'una proposta»\\«che non potrete rifiutare!...»",
+   "«Libererò il Saar Soufi!»\\«Avrete il D.A.R.C e dunque la bomba...»",
+   "«La consegnerete a Massadeh, ma...»\\«Farete saltare in aria il suo bunker con...»",
+   "«La polizia è sulla pista della vostra amica!»\\«La ritroverete dopo. Al lavoro!»",
+   "«Caro Signore, non siete ragionevole!»\\«Appena arrivato, provocate disordini...»",
+   "«Pertanto l'Impero m'aveva garantito»\\«che ci si poteva fidare!»",
+   "«Non ricominciate a sparare»\\«contro le mie guardie!»",
+   "«Non mancano canaglie su Kaiser!»\\«Se volete fare del tiro al bersaglio!»"
+  ],
+  "D": [
+   "Text Error",
+   "«¡Bienvenido a Kaiser! Yo soy Konrad Lonasi!»",
+   "«¡Espero que las relaciones entre el Imperio»\\«y nosotros... sean excelentes!»",
+   "«¡Será necesario desconfiar de los sacerdotes!»\\«¡Son imprevisibles!»",
+   "«¡Los Technos están descontrolados!...»\\«Los robots han tomado el poder...»",
+   "«¡No entres en contacto con el General Massadeh!»\\«¡Conspira contra nosotros!...»",
+   "«¡Que le vaya bien, y en paz!»",
+   "«Estoy al corriente para tu amiga Dale.»\\«¡Mi policia está sobre la pista! ¡Confia!»",
+   "«Buenos días de nuevo,»\\«siempre sin noticias de tu amiga...»",
+   "«¡Tenga confianza, mi policía es muy eficaz!»",
+   "«¡Tú has hecho animaladas!»",
+   "«¡Mereces un castigo!»\\«Un tiempo en prisión te hará bien...»",
+   "«No abuses de mi paciencia»\\«¡Y todo irá bien!»",
+   "«La encuesta sobre el secuestro de Dale»\\«progresa...¡No la estropees!»",
+   "«¡Has descubierto mi pequeño secreto!»\\«Si, el Saar Soufi está en mi prisión!»",
+   "«Estás en complot con Massadeh»\\«para proporcionarle una bomba...»",
+   "«La cólera es mala consejera.»\\«Te haré una proposición...»",
+   "«Y es una proposición »\\«¡que no podrás rechazar!...»",
+   "«¡Voy a liberar al Saar Soufi!»\\«Tú tendrás el D.A.R.C y entonces la bomba...»",
+   "«Tú la entregarás en Massadeh, pero...»\\«Ve a hacer saltar su bunker con...»",
+   "«¡Mi policía está sobre la pista de tu amiga!»\\«La encontrarás después. ¡Al trabajo!»",
+   "«¡Querido señor,tu no eres razonable!»\\«Nada más llegar, provocas el desorden...»",
+   "«¡Sin embargo el Imperio me había garantizado»\\«que podíamos tener confianza!»",
+   "«¡No vuelvas a tirar sobre mis guardias!»",
+   "«¡No faltan gamberros en Kaiser!»\\«¡Si quieres hacer un tiro al blanco!"
+  ],
+  "E": [
+   "Text Error",
+   "«Willkommen auf Kaiser!»\\« Ich bin Konrad Lonasi!»",
+   "«Ich hoffe, unsere Beziehungen mit dem»\\«Imperium bleiben weiterhin ausgezeichnet!»",
+   "«Nehmen Sie sich vor den Popen in acht!»\\«Die sind unberechenbar!»",
+   "«Die Technos haben die Kontrolle verloren!»\\«Die Roboter haben die Macht übernommen...»",
+   "«Vermeiden Sie jeden Kontakt mit General »\\«Massadeh! Er spinnt Ränke gegen mich!»",
+   "«Alles Gute und gehen Sie in Frieden!»",
+   "«Hab vom Unglück Ihrer Freundin Dale gehört.»\\«Die Polizei ist alarmiert! Nur Mut!»",
+   "«Guten Tag, immer noch nichts Neues »\\« von Ihrer Freundin...»",
+   "«Haben Sie Vertrauen, unsere Polizei»\\«ist sehr effizient!»",
+   "«Sie haben Dummheiten gemacht!»",
+   "«Sie verdienen eine Strafe!»\\«Ein Aufenthalt im Gefängnis wird Ihnen gut tun...»",
+   "«Strapazieren Sie meine Geduld nicht»\\«Dann wird's schon werden!»",
+   "«Die Untersuchung über die Entführung»\\«macht Fortschritte! Finger da rauslassen!»",
+   "«Sie haben mein kleines Geheimnis aufgedeckt!»\\«Ja, der Saa Sufi ist in Haft!»",
+   "«Sie stecken mit Massadeh unter einer»\\«Decke, wollen ihm eine Bombe liefern...»",
+   "«Zorn ist ein schlechter Ratgeber.»\\«Ich mach Ihnen einen Vorschlag zur Güte»",
+   "«Und zwar einen Vorschlag,»\\«den Sie nicht ablehnen können!...»",
+   "«Ich werd den Saa Sufi freilassen!»\\«Sie bekommen einen KYRO, also die Bombe...»",
+   "«Die liefern Sie an Massadeh, aber...»\\«damit werden Sie seinen Bunker sprengen...»",
+   "«Die Polizei hat die Spur Ihrer Freundin»\\«Sie sehen sie später. An die Arbeit!»",
+   "«Lieber Herr, wie unvernünftig von Ihnen!»\\«Kaum hier, schon stiften Sie Unruhe...»",
+   "«Dabei hat das Imperium mir garantiert»\\«das Sie eine Vertrauensperson sind!»",
+   "«Versuchen Sie nie wieder, meine Wache»\\«zu beschießen!»",
+   "«Wenn Sie Schießübungen wollen...»\\«Spitzbuben gibt's auf Kaiser genug!»"
+  ]
+ },
+ "_consumed": 1532,
+ "messages_trailing_bytes": {
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "D": 0,
+  "E": 0
+ },
+ "extern_calls": [
+  {
+   "pc": 198,
+   "sub": 5,
+   "a": 1,
+   "b": 1,
+   "meaning": "goto_level"
+  },
+  {
+   "pc": 214,
+   "sub": 5,
+   "a": 1,
+   "b": 0,
+   "meaning": "goto_level"
+  },
+  {
+   "pc": 227,
+   "sub": 5,
+   "a": 1,
+   "b": 1,
+   "meaning": "goto_level"
+  },
+  {
+   "pc": 383,
+   "sub": 5,
+   "a": 1,
+   "b": 1,
+   "meaning": "goto_level"
+  }
+ ]
+}

@@ -1,0 +1,642 @@
+{
+ "version": 15,
+ "game": "age",
+ "format": "age-3dw-15",
+ "scripts": [
+  {
+   "id": 653,
+   "bind": "object_id 653",
+   "code": [
+    {
+     "op": 45,
+     "name": "call_2ED1_000B(a,b,c,d)",
+     "a": 2,
+     "b": 2,
+     "c": 0,
+     "d": 0,
+     "pad": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 100,
+     "pad": 80
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 32
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 1701707621,
+     "b": 1207989358,
+     "c": 16729344,
+     "d": 89,
+     "pad": 8
+    }
+   ]
+  },
+  {
+   "id": 652,
+   "bind": "object_id 652",
+   "code": [
+    {
+     "op": 13,
+     "name": "hide_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 100,
+     "pad": 0
+    },
+    {
+     "op": 14,
+     "name": "show_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 0
+    },
+    {
+     "op": 45,
+     "name": "call_2ED1_000B(a,b,c,d)",
+     "a": 3,
+     "b": 3,
+     "c": 0,
+     "d": 0,
+     "pad": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 200,
+     "pad": 0
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 255
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -267321600,
+     "b": 3211043,
+     "c": 956236063,
+     "d": 17408,
+     "pad": 0
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "bind": "object_id 1",
+   "code": [
+    {
+     "op": 23,
+     "name": "event(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1,
+     "pad": 65
+    },
+    {
+     "op": 45,
+     "name": "call_2ED1_000B(a,b,c,d)",
+     "a": 1,
+     "b": 1,
+     "c": 0,
+     "d": 0,
+     "pad": 44
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 300,
+     "pad": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 1701707621,
+     "b": 1207989358,
+     "c": 16729344,
+     "d": 89,
+     "pad": 77
+    }
+   ]
+  }
+ ],
+ "header": {
+  "view_range": 10000,
+  "w2A": 20000,
+  "w2C": 10,
+  "w2E": 7,
+  "w30": 3,
+  "w32": 14,
+  "w34": 29,
+  "colour_38": 0,
+  "colour_36": 0,
+  "w3A": 0,
+  "w3C": 200
+ },
+ "header_meaning": {
+  "view_range": "world+0x28; AGE 400..20000 (GE 190..300); /3 at load in 3D levels with low detail (116C:1F9C)",
+  "w3A": "view pitch (world+0x3A): Up/Down keys +-16, clamped -100..400, recentres by 5/tick to [0x25F6] (07B9:08C3, 0B3D, 0D52)",
+  "w3C": "focal length (2C81:0247 arg)",
+  "colour_36/colour_38": "GE EGA fade colours; AGE values 0..11, reader not traced"
+ },
+ "models": [
+  "NULOS.3D",
+  "VAISSEAU.3D",
+  "VEHIC01.3D"
+ ],
+ "objects": [
+  {
+   "index": 0,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 1,
+   "pos": [
+    -14336,
+    0,
+    -385
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 1,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 1,
+   "pos": [
+    -16384,
+    0,
+    -4481
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 2,
+   "model_index": 1,
+   "model": "VAISSEAU.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 653,
+   "pos": [
+    -1900,
+    -900,
+    4000
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 3,
+   "model_index": 2,
+   "model": "VEHIC01.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 652,
+   "pos": [
+    -492,
+    -700,
+    2336
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "boxes": [],
+ "editor_path": "",
+ "editor_path_raw_hex": "003a5c4147455c50414c322e4c424d00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+ "zones": [],
+ "section7": [],
+ "polylines": [],
+ "segments": [],
+ "sequences": [
+  {
+   "id": 1,
+   "first_key": 0,
+   "count": 1
+  },
+  {
+   "id": 2,
+   "first_key": 1,
+   "count": 6
+  },
+  {
+   "id": 3,
+   "first_key": 7,
+   "count": 2
+  }
+ ],
+ "keyframes": [
+  {
+   "pos": [
+    0,
+    -5,
+    0
+   ],
+   "matrix": [
+    [
+     16298,
+     121,
+     -1495
+    ],
+    [
+     -126,
+     16382,
+     11
+    ],
+    [
+     1477,
+     -7,
+     16295
+    ]
+   ],
+   "w1E": 20
+  },
+  {
+   "pos": [
+    -1900,
+    -900,
+    4000
+   ],
+   "matrix": [
+    [
+     -16373,
+     0,
+     -2
+    ],
+    [
+     0,
+     16383,
+     0
+    ],
+    [
+     -11,
+     0,
+     -16382
+    ]
+   ],
+   "w1E": 50
+  },
+  {
+   "pos": [
+    -1260,
+    -900,
+    3488
+   ],
+   "matrix": [
+    [
+     -16373,
+     0,
+     -2
+    ],
+    [
+     0,
+     16383,
+     0
+    ],
+    [
+     -11,
+     0,
+     -16382
+    ]
+   ],
+   "w1E": 50
+  },
+  {
+   "pos": [
+    -492,
+    -730,
+    2336
+   ],
+   "matrix": [
+    [
+     -16373,
+     0,
+     -2
+    ],
+    [
+     0,
+     16383,
+     0
+    ],
+    [
+     -11,
+     0,
+     -16382
+    ]
+   ],
+   "w1E": 50
+  },
+  {
+   "pos": [
+    148,
+    -400,
+    1568
+   ],
+   "matrix": [
+    [
+     -16373,
+     0,
+     -2
+    ],
+    [
+     0,
+     16383,
+     0
+    ],
+    [
+     -11,
+     0,
+     -16382
+    ]
+   ],
+   "w1E": 50
+  },
+  {
+   "pos": [
+    1172,
+    -400,
+    1440
+   ],
+   "matrix": [
+    [
+     -16373,
+     0,
+     -2
+    ],
+    [
+     0,
+     16383,
+     0
+    ],
+    [
+     -11,
+     0,
+     -16382
+    ]
+   ],
+   "w1E": 50
+  },
+  {
+   "pos": [
+    2452,
+    -600,
+    1952
+   ],
+   "matrix": [
+    [
+     -16373,
+     0,
+     -2
+    ],
+    [
+     0,
+     16383,
+     0
+    ],
+    [
+     -11,
+     0,
+     -16382
+    ]
+   ],
+   "w1E": 50
+  },
+  {
+   "pos": [
+    -492,
+    -700,
+    2336
+   ],
+   "matrix": [
+    [
+     -16373,
+     0,
+     -2
+    ],
+    [
+     0,
+     16383,
+     0
+    ],
+    [
+     -11,
+     0,
+     -16382
+    ]
+   ],
+   "w1E": 100
+  },
+  {
+   "pos": [
+    50,
+    -5,
+    -20
+   ],
+   "matrix": [
+    [
+     2737,
+     16136,
+     -41
+    ],
+    [
+     16120,
+     -2747,
+     3
+    ],
+    [
+     -18,
+     -38,
+     -16383
+    ]
+   ],
+   "w1E": 100
+  }
+ ],
+ "trailing_bytes": [
+  1,
+  1,
+  0,
+  1
+ ],
+ "_raw": {
+  "model_name_slots_hex": [
+   "4e554c4f532e334400005cc906",
+   "56414953534541552e3344005c",
+   "564548494330312e33440000de"
+  ],
+  "name_terminator_hex": "0000",
+  "script_list_flag": 255,
+  "script_end_byte": 0
+ },
+ "_consumed": 879,
+ "_size": 883,
+ "_name": "M9_00",
+ "_source": "WORLD/M9_00.3DW",
+ "_missing_models": [],
+ "_sprite_models": [],
+ "sprite_sheets": [],
+ "palette": null,
+ "player_start": {
+  "obj_index": 0,
+  "model": "NULOS.3D",
+  "pos": [
+   -14336,
+   0,
+   -385
+  ],
+  "matrix": [
+   [
+    16384,
+    0,
+    0
+   ],
+   [
+    0,
+    16384,
+    0
+   ],
+   [
+    0,
+    0,
+    16384
+   ]
+  ],
+  "angles": [
+   0,
+   0,
+   0
+  ],
+  "eye_height_units": 0,
+  "source": "first .3DW object with id 1 (\"Moi introuvable.\" if none): hidden (flags &= 0x7FFF), camera placed at its position (116C:1E2C..1F5C, 07B9:0DD6); GE used id 99"
+ }
+}

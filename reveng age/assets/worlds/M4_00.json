@@ -1,0 +1,10668 @@
+{
+ "version": 15,
+ "scripts": [
+  {
+   "id": 1,
+   "bind": "object_id 1",
+   "code": [
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 23,
+     "name": "event(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 12,
+     "name": "set_pos(a,b,c)",
+     "a": 0,
+     "b": -15,
+     "c": -3480,
+     "d": 0
+    },
+    {
+     "op": 23,
+     "name": "event(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 5
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 2
+    },
+    {
+     "op": 23,
+     "name": "event(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 12,
+     "name": "set_pos(a,b,c)",
+     "a": -3480,
+     "b": -15,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 23,
+     "name": "event(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 5
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 3
+    },
+    {
+     "op": 23,
+     "name": "event(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 12,
+     "name": "set_pos(a,b,c)",
+     "a": 0,
+     "b": -15,
+     "c": 3480,
+     "d": 0
+    },
+    {
+     "op": 23,
+     "name": "event(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 5
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 4
+    },
+    {
+     "op": 23,
+     "name": "event(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 12,
+     "name": "set_pos(a,b,c)",
+     "a": 3480,
+     "b": -15,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 23,
+     "name": "event(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 5
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 5
+    },
+    {
+     "op": 23,
+     "name": "event(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 1,
+     "name": "set_velocity(a,b,c)",
+     "a": 0,
+     "b": 5,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 6
+    },
+    {
+     "op": 1,
+     "name": "set_velocity(a,b,c)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 23,
+     "name": "event(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 5
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 474760514,
+     "b": 610664830,
+     "c": 1112293704,
+     "d": -8160
+    }
+   ]
+  },
+  {
+   "id": 525,
+   "bind": "object_id 525",
+   "code": [
+    {
+     "op": 17,
+     "name": "set_angular_velocity(a,b,c)",
+     "a": 0,
+     "b": 5,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 10
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 1852795252,
+     "b": -47750112,
+     "c": -2113926027,
+     "d": 27760
+    }
+   ]
+  },
+  {
+   "id": 610,
+   "bind": "object_id 610",
+   "code": [
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 13,
+     "name": "hide_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 14,
+     "name": "show_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)?",
+     "a": 33,
+     "b": 33,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)?",
+     "a": 34,
+     "b": 34,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)?",
+     "a": 35,
+     "b": 35,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)?",
+     "a": 36,
+     "b": 36,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)?",
+     "a": 37,
+     "b": 37,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)?",
+     "a": 38,
+     "b": 38,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 7,
+     "name": "goto(label d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -1456013147,
+     "b": -619997952,
+     "c": -252181246,
+     "d": -8440
+    }
+   ]
+  },
+  {
+   "id": 603,
+   "bind": "object_id 603",
+   "code": [
+    {
+     "op": 13,
+     "name": "hide_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 28,
+     "name": "morph_setup(a->b)",
+     "a": 915,
+     "b": 916,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 29,
+     "name": "morph_frame(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 10,
+     "name": "start_actors(id d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 610
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 28,
+     "name": "morph_setup(a->b)",
+     "a": 915,
+     "b": 916,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 29,
+     "name": "morph_frame(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 14,
+     "name": "show_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 36,
+     "name": "block_until_done(d)?",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 4
+    },
+    {
+     "op": 13,
+     "name": "hide_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 7,
+     "name": "goto(label d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 13836294,
+     "b": 151050023,
+     "c": 178849499,
+     "d": 147
+    }
+   ]
+  },
+  {
+   "id": -144,
+   "bind": "object_index 144",
+   "code": [
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 376
+    },
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 375
+    },
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 374
+    },
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 21
+    },
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 19
+    },
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 313
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -318766848,
+     "b": 15857666,
+     "c": 289279,
+     "d": 3342
+    }
+   ]
+  },
+  {
+   "id": 527,
+   "bind": "object_id 527",
+   "code": [
+    {
+     "op": 28,
+     "name": "morph_setup(a->b)",
+     "a": 902,
+     "b": 903,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 29,
+     "name": "morph_frame(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 36,
+     "name": "block_until_done(d)?",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 4
+    },
+    {
+     "op": 36,
+     "name": "block_until_done(d)?",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": -4
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -16514048,
+     "b": 185207040,
+     "c": -14678975,
+     "d": 245
+    }
+   ]
+  },
+  {
+   "id": 605,
+   "bind": "object_id 605",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 1,
+     "name": "set_velocity(a,b,c)",
+     "a": 0,
+     "b": -1,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 33
+    },
+    {
+     "op": 1,
+     "name": "set_velocity(a,b,c)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 38,
+     "name": "clear_actor_5E",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 23,
+     "name": "event(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 5
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 2
+    },
+    {
+     "op": 1,
+     "name": "set_velocity(a,b,c)",
+     "a": 0,
+     "b": 1,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 33
+    },
+    {
+     "op": 1,
+     "name": "set_velocity(a,b,c)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 38,
+     "name": "clear_actor_5E",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 23,
+     "name": "event(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 5
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "bind": "object_id 10",
+   "code": [
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)?",
+     "a": 47,
+     "b": 49,
+     "c": 0,
+     "d": 2
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 7,
+     "name": "goto(label d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "bind": "object_id 5",
+   "code": [
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)?",
+     "a": 54,
+     "b": 56,
+     "c": 0,
+     "d": 2
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 7,
+     "name": "goto(label d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "bind": "object_id 9",
+   "code": [
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)?",
+     "a": 54,
+     "b": 56,
+     "c": 0,
+     "d": 2
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 7,
+     "name": "goto(label d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "bind": "object_id 11",
+   "code": [
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)?",
+     "a": 54,
+     "b": 56,
+     "c": 0,
+     "d": 2
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 7,
+     "name": "goto(label d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    }
+   ]
+  },
+  {
+   "id": 650,
+   "bind": "object_id 650",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 15,
+     "name": "set_forward_speed(a)",
+     "a": 25,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 17,
+     "name": "set_angular_velocity(a,b,c)",
+     "a": 0,
+     "b": 1,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 90
+    },
+    {
+     "op": 17,
+     "name": "set_angular_velocity(a,b,c)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 90
+    },
+    {
+     "op": 17,
+     "name": "set_angular_velocity(a,b,c)",
+     "a": 0,
+     "b": 1,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 90
+    },
+    {
+     "op": 17,
+     "name": "set_angular_velocity(a,b,c)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 90
+    },
+    {
+     "op": 17,
+     "name": "set_angular_velocity(a,b,c)",
+     "a": 0,
+     "b": 1,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 90
+    },
+    {
+     "op": 17,
+     "name": "set_angular_velocity(a,b,c)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 90
+    },
+    {
+     "op": 17,
+     "name": "set_angular_velocity(a,b,c)",
+     "a": 0,
+     "b": 1,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 90
+    },
+    {
+     "op": 17,
+     "name": "set_angular_velocity(a,b,c)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 90
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -1744805859,
+     "b": 8468233,
+     "c": -1834221513,
+     "d": 173
+    }
+   ]
+  },
+  {
+   "id": -291,
+   "bind": "object_index 291",
+   "code": [
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 376
+    },
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 375
+    },
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 374
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -16514048,
+     "b": 185207040,
+     "c": -14678975,
+     "d": 245
+    }
+   ]
+  }
+ ],
+ "header": {
+  "view_range_28": 800,
+  "w2A": 10000,
+  "w2C": 4,
+  "w2E": 6,
+  "w30": 1,
+  "w32": 9,
+  "w34": 24,
+  "w38": 9,
+  "w36": 3,
+  "pitch_3A": -32,
+  "focal_3C": 200
+ },
+ "models": [
+  "NULOS.3D",
+  "VEHIC01.3D",
+  "TECHTOUR.3D",
+  "RESERVE.3D",
+  "CASE01.3D",
+  "CLIPRIS.3D",
+  "ANTENN.3D",
+  "CASE02.3D",
+  "EXPLOS02.3D",
+  "EXPLOS01.3D",
+  "NBC3.3D",
+  "GROPOT41.3D",
+  "ROCHE.3D",
+  "QUARTZ.3D",
+  "GROPOT4D.3D",
+  "SAPIN.3D",
+  "GROPOT4C.3D",
+  "BALISE.3D",
+  "YODA.3D",
+  "GROPOTO4.3D",
+  "POIREAU.3D",
+  "ESCARGO.3D",
+  "DERRIK.3D",
+  "DERRIK2.3D",
+  "MONTAGNE.3D",
+  "DISROU1.3D",
+  "DISVER1.3D",
+  "CRAPAUD.3D",
+  "CLOPORT.3D",
+  "TORTUE.3D",
+  "BOUYON2.3D",
+  "CRABE2.3D",
+  "PIEUVRE2.3D",
+  "BOSSU2.3D",
+  "PRETRE2.3D",
+  "ROBOTBM2.3D",
+  "TECHNO3.3D",
+  "PONT00.3D",
+  "PONT01.3D",
+  "STAND02.3D",
+  "GROPOT4E.3D",
+  "GROPOT4F.3D",
+  "OXYFLY.3D"
+ ],
+ "objects": [
+  {
+   "index": 0,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 0,
+   "pos": [
+    -15360,
+    0,
+    0
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 1,
+   "model_index": 1,
+   "model": "VEHIC01.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 1,
+   "pos": [
+    -2432,
+    -15,
+    2880
+   ],
+   "matrix": [
+    [
+     -16347,
+     -2,
+     17
+    ],
+    [
+     0,
+     16321,
+     1427
+    ],
+    [
+     -24,
+     1425,
+     -16308
+    ]
+   ],
+   "angles": [
+    355,
+    180,
+    0
+   ]
+  },
+  {
+   "index": 2,
+   "model_index": 2,
+   "model": "TECHTOUR.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 523,
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "matrix": [
+    [
+     -16347,
+     0,
+     18
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     -24,
+     0,
+     -16370
+    ]
+   ],
+   "angles": [
+    0,
+    180,
+    0
+   ]
+  },
+  {
+   "index": 3,
+   "model_index": 3,
+   "model": "RESERVE.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 309,
+   "pos": [
+    -889,
+    0,
+    490
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 4,
+   "model_index": 4,
+   "model": "CASE01.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 309,
+   "pos": [
+    -249,
+    0,
+    682
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 5,
+   "model_index": 4,
+   "model": "CASE01.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 309,
+   "pos": [
+    -569,
+    0,
+    170
+   ],
+   "matrix": [
+    [
+     0,
+     0,
+     16384
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     -16384,
+     0,
+     0
+    ]
+   ],
+   "angles": [
+    0,
+    90,
+    0
+   ]
+  },
+  {
+   "index": 6,
+   "model_index": 4,
+   "model": "CASE01.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 309,
+   "pos": [
+    -793,
+    0,
+    842
+   ],
+   "matrix": [
+    [
+     0,
+     0,
+     16384
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     -16384,
+     0,
+     0
+    ]
+   ],
+   "angles": [
+    0,
+    90,
+    0
+   ]
+  },
+  {
+   "index": 7,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 799,
+   "pos": [
+    -14344,
+    0,
+    -1576
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 8,
+   "model_index": 5,
+   "model": "CLIPRIS.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 2,
+   "type_name": "yaw",
+   "id": 523,
+   "pos": [
+    0,
+    0,
+    -102
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 9,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 799,
+   "pos": [
+    -14336,
+    0,
+    -1576
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 10,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 799,
+   "pos": [
+    -14336,
+    0,
+    -1584
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 11,
+   "model_index": 6,
+   "model": "ANTENN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 525,
+   "pos": [
+    -968,
+    0,
+    -1396
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 12,
+   "model_index": 7,
+   "model": "CASE02.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 307,
+   "pos": [
+    -384,
+    0,
+    -628
+   ],
+   "matrix": [
+    [
+     0,
+     0,
+     -16384
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     16384,
+     0,
+     0
+    ]
+   ],
+   "angles": [
+    0,
+    270,
+    0
+   ]
+  },
+  {
+   "index": 13,
+   "model_index": 7,
+   "model": "CASE02.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 307,
+   "pos": [
+    576,
+    0,
+    -628
+   ],
+   "matrix": [
+    [
+     0,
+     0,
+     16384
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     -16384,
+     0,
+     0
+    ]
+   ],
+   "angles": [
+    0,
+    90,
+    0
+   ]
+  },
+  {
+   "index": 14,
+   "model_index": 7,
+   "model": "CASE02.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 307,
+   "pos": [
+    192,
+    0,
+    -884
+   ],
+   "matrix": [
+    [
+     -16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     -16384
+    ]
+   ],
+   "angles": [
+    0,
+    180,
+    0
+   ]
+  },
+  {
+   "index": 15,
+   "model_index": 6,
+   "model": "ANTENN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 525,
+   "pos": [
+    824,
+    0,
+    -884
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 16,
+   "model_index": 6,
+   "model": "ANTENN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 525,
+   "pos": [
+    -72,
+    0,
+    652
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 17,
+   "model_index": 6,
+   "model": "ANTENN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 525,
+   "pos": [
+    -1352,
+    0,
+    -116
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 18,
+   "model_index": 8,
+   "model": "EXPLOS02.3D",
+   "editor_byte": 13,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 916,
+   "pos": [
+    -14848,
+    0,
+    -1536
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 19,
+   "model_index": 9,
+   "model": "EXPLOS01.3D",
+   "editor_byte": 13,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 603,
+   "pos": [
+    -14820,
+    0,
+    -500
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 20,
+   "model_index": 9,
+   "model": "EXPLOS01.3D",
+   "editor_byte": 13,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 915,
+   "pos": [
+    -14848,
+    0,
+    -1024
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 21,
+   "model_index": 10,
+   "model": "NBC3.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 610,
+   "pos": [
+    -14820,
+    0,
+    -500
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 22,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -1344,
+    0,
+    -2484
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 23,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -1856,
+    0,
+    -1460
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 24,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -1600,
+    0,
+    -2100
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 25,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -2496,
+    0,
+    -1204
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 26,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -2496,
+    0,
+    -1716
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 27,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -2240,
+    0,
+    -1972
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 28,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    1216,
+    0,
+    -2420
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 29,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    1344,
+    0,
+    -1972
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 30,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    1600,
+    0,
+    -820
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 31,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    960,
+    0,
+    -1972
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 32,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    1344,
+    0,
+    -1716
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 33,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    704,
+    0,
+    -1332
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 34,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    320,
+    0,
+    -1844
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 35,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -320,
+    0,
+    -1332
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 36,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -448,
+    0,
+    -1716
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 37,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    320,
+    0,
+    -1460
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 38,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -1344,
+    0,
+    -692
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 39,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -1472,
+    0,
+    -1716
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 40,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    2240,
+    0,
+    -308
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 41,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    2240,
+    0,
+    204
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 42,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    2240,
+    0,
+    1612
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 43,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    1856,
+    0,
+    332
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 44,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    2240,
+    0,
+    1100
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 45,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    1728,
+    0,
+    588
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 46,
+   "model_index": 12,
+   "model": "ROCHE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 1,
+   "type_name": "fixed",
+   "id": 502,
+   "pos": [
+    -14592,
+    0,
+    2816
+   ]
+  },
+  {
+   "index": 47,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    1536,
+    0,
+    460
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 48,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    832,
+    0,
+    204
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 49,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    832,
+    0,
+    1484
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 50,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    1216,
+    0,
+    716
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 51,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    1792,
+    0,
+    -2420
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 52,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    192,
+    0,
+    1484
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 53,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    64,
+    0,
+    2124
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 54,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -192,
+    0,
+    972
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 55,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -192,
+    0,
+    1484
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 56,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -832,
+    0,
+    204
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 57,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -1088,
+    0,
+    1356
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 58,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -2240,
+    0,
+    1356
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 59,
+   "model_index": 13,
+   "model": "QUARTZ.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 1,
+   "type_name": "fixed",
+   "id": 504,
+   "pos": [
+    -14553,
+    0,
+    2045
+   ]
+  },
+  {
+   "index": 60,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -1600,
+    0,
+    716
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 61,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -1600,
+    0,
+    1356
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 62,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -2368,
+    0,
+    972
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 63,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -2624,
+    0,
+    716
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 64,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -2752,
+    0,
+    332
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 65,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -2240,
+    0,
+    -1076
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 66,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -2496,
+    0,
+    -308
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 67,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -2240,
+    0,
+    -436
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 68,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -2368,
+    0,
+    76
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 69,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -2432,
+    0,
+    2316
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 70,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -1472,
+    0,
+    204
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 71,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -1600,
+    0,
+    -564
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 72,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -576,
+    0,
+    716
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 73,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -1984,
+    0,
+    -948
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 74,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -1600,
+    0,
+    -52
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 75,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -832,
+    0,
+    -436
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 76,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -1600,
+    0,
+    1996
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 77,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -576,
+    0,
+    -1460
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 78,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    2368,
+    0,
+    -820
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 79,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    1344,
+    0,
+    -564
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 80,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -1856,
+    0,
+    -1972
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 81,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -64,
+    0,
+    -1972
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 82,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    1984,
+    0,
+    -2100
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 83,
+   "model_index": 14,
+   "model": "GROPOT4D.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    32,
+    0,
+    -2052
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 84,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -640,
+    0,
+    -1920
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 85,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -1712,
+    0,
+    -2420
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 86,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -1920,
+    0,
+    -1792
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 87,
+   "model_index": 17,
+   "model": "BALISE.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 526,
+   "pos": [
+    292,
+    0,
+    329
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 88,
+   "model_index": 18,
+   "model": "YODA.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 37,
+   "pos": [
+    -539,
+    -5,
+    -261
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 89,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -2104,
+    0,
+    2796
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 90,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -2168,
+    0,
+    1132
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 91,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -1784,
+    0,
+    1580
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 92,
+   "model_index": 20,
+   "model": "POIREAU.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 729,
+   "pos": [
+    -15200,
+    0,
+    -568
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 93,
+   "model_index": 21,
+   "model": "ESCARGO.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 5,
+   "pos": [
+    1248,
+    -1,
+    -664
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 94,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    -80,
+    0,
+    2246
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 95,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    368,
+    0,
+    2341
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 96,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    -440,
+    0,
+    -389
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 97,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    -867,
+    0,
+    -859
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 98,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    -2179,
+    0,
+    136
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 99,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    1709,
+    0,
+    -898
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 100,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    -1412,
+    0,
+    2342
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 101,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    863,
+    0,
+    894
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 102,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    2154,
+    0,
+    583
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 103,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    376,
+    0,
+    -387
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 104,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    1895,
+    0,
+    2719
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 105,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    2368,
+    0,
+    1638
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 106,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    1658,
+    0,
+    -1428
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 107,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    -708,
+    0,
+    -2541
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 108,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    1218,
+    0,
+    2259
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 109,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    -870,
+    0,
+    1679
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 110,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    -2233,
+    0,
+    -2355
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 111,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    -186,
+    0,
+    -1668
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 112,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    -350,
+    0,
+    1299
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 113,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 527,
+   "pos": [
+    120,
+    0,
+    1812
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 114,
+   "model_index": 22,
+   "model": "DERRIK.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 902,
+   "pos": [
+    -14584,
+    0,
+    -120
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 115,
+   "model_index": 23,
+   "model": "DERRIK2.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 903,
+   "pos": [
+    -14688,
+    0,
+    72
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 116,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    -2688,
+    0,
+    1536
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 117,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    1536,
+    0,
+    -2048
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 118,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    1344,
+    0,
+    1024
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 119,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    2240,
+    0,
+    768
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 120,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    2240,
+    0,
+    -64
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 121,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    1664,
+    0,
+    -512
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 122,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    2176,
+    0,
+    -2048
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 123,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    1280,
+    0,
+    -1408
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 124,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    512,
+    0,
+    1408
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 125,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    640,
+    0,
+    2048
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 126,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    -128,
+    0,
+    2816
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 127,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    -2304,
+    0,
+    256
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 128,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    -1280,
+    0,
+    640
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 129,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    -896,
+    0,
+    2816
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 130,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    2432,
+    0,
+    2816
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 131,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    896,
+    0,
+    2560
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 132,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    1920,
+    0,
+    -1024
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 133,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    256,
+    0,
+    -2176
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 134,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    -896,
+    0,
+    -2048
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 135,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    -1408,
+    0,
+    -1280
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 136,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    -128,
+    0,
+    -1536
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 137,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    -2432,
+    0,
+    -2048
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 138,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    2176,
+    0,
+    -1152
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 139,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    -1856,
+    0,
+    2112
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 140,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    -384,
+    0,
+    1792
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 141,
+   "model_index": 24,
+   "model": "MONTAGNE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 524,
+   "pos": [
+    1280,
+    0,
+    384
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 142,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -1656,
+    0,
+    1132
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 143,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -1784,
+    0,
+    364
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 144,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 520,
+   "pos": [
+    -2680,
+    0,
+    2476
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 145,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -2808,
+    0,
+    1132
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 146,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -1272,
+    0,
+    1132
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 147,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -2424,
+    0,
+    1900
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 148,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -1272,
+    0,
+    748
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 149,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -1272,
+    0,
+    1644
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 150,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -2424,
+    0,
+    492
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 151,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    392,
+    0,
+    2796
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 152,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    2184,
+    0,
+    -916
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 153,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    1544,
+    0,
+    748
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 154,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    1416,
+    0,
+    1772
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 155,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    392,
+    0,
+    1644
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 156,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    2312,
+    0,
+    2156
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 157,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    1800,
+    0,
+    1772
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 158,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    1928,
+    0,
+    1260
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 159,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    1800,
+    0,
+    2284
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 160,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    648,
+    0,
+    620
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 161,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    1544,
+    0,
+    1132
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 162,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    1032,
+    0,
+    -1428
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 163,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    648,
+    0,
+    -2196
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 164,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    776,
+    0,
+    -276
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 165,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    520,
+    0,
+    -916
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 166,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    1160,
+    0,
+    -1812
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 167,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    1288,
+    0,
+    -1044
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 168,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    1928,
+    0,
+    -1812
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 169,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -248,
+    0,
+    1644
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 170,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -376,
+    0,
+    -2068
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 171,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    648,
+    0,
+    -1812
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 172,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -2168,
+    0,
+    -916
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 173,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -2296,
+    0,
+    -1684
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 174,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -2424,
+    0,
+    -532
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 175,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -2808,
+    0,
+    -916
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 176,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -1784,
+    0,
+    -1172
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 177,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -1912,
+    0,
+    -532
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 178,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -2168,
+    0,
+    -1300
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 179,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -1784,
+    0,
+    -148
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 180,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -2808,
+    0,
+    -1556
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 181,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    2440,
+    0,
+    -1428
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 182,
+   "model_index": 25,
+   "model": "DISROU1.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 427,
+   "pos": [
+    -488,
+    0,
+    2388
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 183,
+   "model_index": 26,
+   "model": "DISVER1.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 427,
+   "pos": [
+    -2161,
+    0,
+    -142
+   ],
+   "matrix": [
+    [
+     13,
+     0,
+     16360
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     -16372,
+     0,
+     6
+    ]
+   ],
+   "angles": [
+    0,
+    90,
+    0
+   ]
+  },
+  {
+   "index": 184,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    848,
+    0,
+    1740
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 185,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    384,
+    0,
+    768
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 186,
+   "model_index": 14,
+   "model": "GROPOT4D.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -1952,
+    0,
+    892
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 187,
+   "model_index": 14,
+   "model": "GROPOT4D.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    544,
+    0,
+    1612
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 188,
+   "model_index": 14,
+   "model": "GROPOT4D.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -608,
+    0,
+    1868
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 189,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -2608,
+    0,
+    140
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 190,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    896,
+    0,
+    -512
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 191,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    2208,
+    0,
+    -500
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 192,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    1408,
+    0,
+    2560
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 193,
+   "model_index": 14,
+   "model": "GROPOT4D.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -2336,
+    0,
+    -1348
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 194,
+   "model_index": 14,
+   "model": "GROPOT4D.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    1504,
+    0,
+    -1140
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 195,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -512,
+    0,
+    -896
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 196,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    0,
+    0,
+    -512
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 197,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    0,
+    0,
+    -1024
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 198,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    80,
+    0,
+    -1588
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 199,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -1280,
+    0,
+    -2048
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 200,
+   "model_index": 14,
+   "model": "GROPOT4D.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    1248,
+    0,
+    -1604
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 201,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    640,
+    0,
+    -1664
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 202,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    1104,
+    0,
+    -2100
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 203,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    896,
+    0,
+    640
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 204,
+   "model_index": 14,
+   "model": "GROPOT4D.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    1760,
+    0,
+    -1140
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 205,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    1632,
+    0,
+    -1908
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 206,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    2016,
+    0,
+    -756
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 207,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    1888,
+    0,
+    -180
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 208,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    2176,
+    0,
+    384
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 209,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    1504,
+    0,
+    -372
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 210,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    2304,
+    0,
+    -1536
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 211,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    2272,
+    0,
+    1292
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 212,
+   "model_index": 14,
+   "model": "GROPOT4D.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    1824,
+    0,
+    780
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 213,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    1408,
+    0,
+    832
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 214,
+   "model_index": 14,
+   "model": "GROPOT4D.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    1056,
+    0,
+    1356
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 215,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    1152,
+    0,
+    1600
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 216,
+   "model_index": 14,
+   "model": "GROPOT4D.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    864,
+    0,
+    2252
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 217,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    1536,
+    0,
+    2176
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 218,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    272,
+    0,
+    2188
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 219,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    640,
+    0,
+    2560
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 220,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    0,
+    0,
+    2560
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 221,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -496,
+    0,
+    2700
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 222,
+   "model_index": 14,
+   "model": "GROPOT4D.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -1632,
+    0,
+    2636
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 223,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -1792,
+    0,
+    2944
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 224,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -512,
+    0,
+    3072
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 225,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -512,
+    0,
+    1536
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 226,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    256,
+    0,
+    1280
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 227,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -1840,
+    0,
+    1292
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 228,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -1072,
+    0,
+    1932
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 229,
+   "model_index": 15,
+   "model": "SAPIN.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -1408,
+    0,
+    384
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 230,
+   "model_index": 14,
+   "model": "GROPOT4D.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -1760,
+    0,
+    124
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 231,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -1584,
+    0,
+    -308
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 232,
+   "model_index": 14,
+   "model": "GROPOT4D.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -2336,
+    0,
+    -772
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 233,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -1584,
+    0,
+    -1012
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 234,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -1584,
+    0,
+    -1524
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 235,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -944,
+    0,
+    -1716
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 236,
+   "model_index": 27,
+   "model": "CRAPAUD.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 9,
+   "pos": [
+    1044,
+    -5,
+    2476
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 237,
+   "model_index": 28,
+   "model": "CLOPORT.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 10,
+   "pos": [
+    -2056,
+    -5,
+    -1756
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 238,
+   "model_index": 29,
+   "model": "TORTUE.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 11,
+   "pos": [
+    -1760,
+    -5,
+    2440
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 239,
+   "model_index": 30,
+   "model": "BOUYON2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 3,
+   "pos": [
+    1728,
+    -5,
+    -2156
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 240,
+   "model_index": 31,
+   "model": "CRABE2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 6,
+   "pos": [
+    1052,
+    -5,
+    -2320
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 241,
+   "model_index": 32,
+   "model": "PIEUVRE2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 4,
+   "pos": [
+    -224,
+    -5,
+    -384
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 242,
+   "model_index": 33,
+   "model": "BOSSU2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 36,
+   "pos": [
+    82,
+    -5,
+    -343
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 243,
+   "model_index": 34,
+   "model": "PRETRE2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 49,
+   "pos": [
+    -366,
+    -5,
+    361
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 244,
+   "model_index": 35,
+   "model": "ROBOTBM2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 48,
+   "pos": [
+    -238,
+    -5,
+    -279
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 245,
+   "model_index": 36,
+   "model": "TECHNO3.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 45,
+   "pos": [
+    274,
+    -5,
+    -23
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 246,
+   "model_index": 37,
+   "model": "PONT00.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 716,
+   "pos": [
+    1026,
+    0,
+    0
+   ],
+   "yaw": 270
+  },
+  {
+   "index": 247,
+   "model_index": 38,
+   "model": "PONT01.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 605,
+   "pos": [
+    1111,
+    0,
+    0
+   ],
+   "matrix": [
+    [
+     6,
+     0,
+     -16372
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     16360,
+     0,
+     13
+    ]
+   ],
+   "angles": [
+    0,
+    270,
+    0
+   ]
+  },
+  {
+   "index": 248,
+   "model_index": 38,
+   "model": "PONT01.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 605,
+   "pos": [
+    941,
+    0,
+    0
+   ],
+   "matrix": [
+    [
+     6,
+     0,
+     -16372
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     16360,
+     0,
+     13
+    ]
+   ],
+   "angles": [
+    0,
+    270,
+    0
+   ]
+  },
+  {
+   "index": 249,
+   "model_index": 30,
+   "model": "BOUYON2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 3,
+   "pos": [
+    1376,
+    -5,
+    -1100
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 250,
+   "model_index": 30,
+   "model": "BOUYON2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 3,
+   "pos": [
+    -2048,
+    -5,
+    -1260
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 251,
+   "model_index": 30,
+   "model": "BOUYON2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 3,
+   "pos": [
+    1472,
+    -5,
+    -300
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 252,
+   "model_index": 30,
+   "model": "BOUYON2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 3,
+   "pos": [
+    -1920,
+    -5,
+    2196
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 253,
+   "model_index": 21,
+   "model": "ESCARGO.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 5,
+   "pos": [
+    1056,
+    -1,
+    1672
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 254,
+   "model_index": 21,
+   "model": "ESCARGO.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 5,
+   "pos": [
+    2016,
+    -1,
+    1000
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 255,
+   "model_index": 21,
+   "model": "ESCARGO.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 5,
+   "pos": [
+    -2016,
+    -1,
+    1896
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 256,
+   "model_index": 21,
+   "model": "ESCARGO.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 5,
+   "pos": [
+    -2080,
+    -1,
+    -2136
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 257,
+   "model_index": 32,
+   "model": "PIEUVRE2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 4,
+   "pos": [
+    -352,
+    -5,
+    0
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 258,
+   "model_index": 32,
+   "model": "PIEUVRE2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 4,
+   "pos": [
+    32,
+    -5,
+    -128
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 259,
+   "model_index": 32,
+   "model": "PIEUVRE2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 4,
+   "pos": [
+    288,
+    -5,
+    -256
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 260,
+   "model_index": 32,
+   "model": "PIEUVRE2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 4,
+   "pos": [
+    416,
+    -5,
+    384
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 261,
+   "model_index": 29,
+   "model": "TORTUE.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 11,
+   "pos": [
+    -352,
+    -5,
+    2504
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 262,
+   "model_index": 29,
+   "model": "TORTUE.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 11,
+   "pos": [
+    1632,
+    -5,
+    392
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 263,
+   "model_index": 29,
+   "model": "TORTUE.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 11,
+   "pos": [
+    160,
+    -5,
+    -2552
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 264,
+   "model_index": 29,
+   "model": "TORTUE.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 11,
+   "pos": [
+    2016,
+    -5,
+    1992
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 265,
+   "model_index": 30,
+   "model": "BOUYON2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 3,
+   "pos": [
+    1408,
+    -5,
+    2644
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 266,
+   "model_index": 27,
+   "model": "CRAPAUD.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 9,
+   "pos": [
+    2068,
+    -5,
+    44
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 267,
+   "model_index": 27,
+   "model": "CRAPAUD.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 9,
+   "pos": [
+    -1388,
+    -5,
+    2220
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 268,
+   "model_index": 27,
+   "model": "CRAPAUD.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 9,
+   "pos": [
+    -1388,
+    -5,
+    -2324
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 269,
+   "model_index": 27,
+   "model": "CRAPAUD.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 9,
+   "pos": [
+    1876,
+    -5,
+    -2004
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 270,
+   "model_index": 27,
+   "model": "CRAPAUD.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 9,
+   "pos": [
+    1940,
+    -5,
+    172
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 271,
+   "model_index": 21,
+   "model": "ESCARGO.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 5,
+   "pos": [
+    1760,
+    -1,
+    -1752
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 272,
+   "model_index": 21,
+   "model": "ESCARGO.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 5,
+   "pos": [
+    1952,
+    -1,
+    2600
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 273,
+   "model_index": 31,
+   "model": "CRABE2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 6,
+   "pos": [
+    2012,
+    -5,
+    816
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 274,
+   "model_index": 31,
+   "model": "CRABE2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 6,
+   "pos": [
+    -1956,
+    -5,
+    2544
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 275,
+   "model_index": 31,
+   "model": "CRABE2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 6,
+   "pos": [
+    732,
+    -5,
+    2224
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 276,
+   "model_index": 31,
+   "model": "CRABE2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 6,
+   "pos": [
+    -1828,
+    -5,
+    -2256
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 277,
+   "model_index": 31,
+   "model": "CRABE2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 6,
+   "pos": [
+    1372,
+    -5,
+    1136
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 278,
+   "model_index": 31,
+   "model": "CRABE2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 6,
+   "pos": [
+    1372,
+    -5,
+    752
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 279,
+   "model_index": 28,
+   "model": "CLOPORT.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 10,
+   "pos": [
+    2168,
+    -5,
+    -220
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 280,
+   "model_index": 28,
+   "model": "CLOPORT.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 10,
+   "pos": [
+    1272,
+    -5,
+    -2332
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 281,
+   "model_index": 28,
+   "model": "CLOPORT.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 10,
+   "pos": [
+    1912,
+    -5,
+    -732
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 282,
+   "model_index": 28,
+   "model": "CLOPORT.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 10,
+   "pos": [
+    1880,
+    -5,
+    36
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 283,
+   "model_index": 28,
+   "model": "CLOPORT.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 10,
+   "pos": [
+    120,
+    -5,
+    2340
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 284,
+   "model_index": 28,
+   "model": "CLOPORT.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 10,
+   "pos": [
+    -40,
+    -5,
+    1700
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 285,
+   "model_index": 28,
+   "model": "CLOPORT.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 10,
+   "pos": [
+    -264,
+    -5,
+    -2268
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 286,
+   "model_index": 28,
+   "model": "CLOPORT.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 10,
+   "pos": [
+    -2056,
+    -5,
+    1316
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 287,
+   "model_index": 29,
+   "model": "TORTUE.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 11,
+   "pos": [
+    1632,
+    -5,
+    -120
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 288,
+   "model_index": 29,
+   "model": "TORTUE.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 11,
+   "pos": [
+    1888,
+    -5,
+    -248
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 289,
+   "model_index": 29,
+   "model": "TORTUE.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 11,
+   "pos": [
+    -1120,
+    -5,
+    -2296
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 290,
+   "model_index": 29,
+   "model": "TORTUE.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 11,
+   "pos": [
+    1696,
+    -5,
+    -2360
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 291,
+   "model_index": 39,
+   "model": "STAND02.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 315,
+   "pos": [
+    -928,
+    0,
+    -128
+   ],
+   "matrix": [
+    [
+     0,
+     0,
+     -16384
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     16384,
+     0,
+     0
+    ]
+   ],
+   "angles": [
+    0,
+    270,
+    0
+   ]
+  },
+  {
+   "index": 292,
+   "model_index": 39,
+   "model": "STAND02.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 315,
+   "pos": [
+    600,
+    0,
+    976
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 293,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    592,
+    -5,
+    960
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 294,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    600,
+    -5,
+    960
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 295,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    608,
+    -5,
+    960
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 296,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    -912,
+    -5,
+    -120
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 297,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    -912,
+    -5,
+    -128
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 298,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    -912,
+    -5,
+    -136
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 299,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 813,
+   "pos": [
+    -17649,
+    -5,
+    490
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 300,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 813,
+   "pos": [
+    -16433,
+    -5,
+    -774
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 301,
+   "model_index": 25,
+   "model": "DISROU1.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 427,
+   "pos": [
+    -360,
+    0,
+    -2444
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 302,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 12,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 837,
+   "pos": [
+    -14657,
+    -5,
+    -742
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 303,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 12,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 837,
+   "pos": [
+    -14785,
+    -5,
+    -742
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 304,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 12,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 837,
+   "pos": [
+    -14913,
+    -5,
+    -742
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 305,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 836,
+   "pos": [
+    -14273,
+    -5,
+    -742
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 306,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 836,
+   "pos": [
+    -14401,
+    -5,
+    -742
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 307,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 836,
+   "pos": [
+    -14529,
+    -5,
+    -742
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 308,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 12,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 837,
+   "pos": [
+    -13889,
+    -5,
+    -678
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 309,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 12,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 837,
+   "pos": [
+    -14017,
+    -5,
+    -678
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 310,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 12,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 837,
+   "pos": [
+    -14145,
+    -5,
+    -678
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 311,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 835,
+   "pos": [
+    -13889,
+    -5,
+    -550
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 312,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 817,
+   "pos": [
+    -13793,
+    -5,
+    -550
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 313,
+   "model_index": 16,
+   "model": "GROPOT4C.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -2288,
+    0,
+    2892
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 314,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -704,
+    0,
+    2124
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 315,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -1088,
+    0,
+    2252
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 316,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -1216,
+    0,
+    2636
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 317,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -1600,
+    0,
+    2764
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 318,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -1856,
+    0,
+    1740
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 319,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -2240,
+    0,
+    1868
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 320,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -2296,
+    0,
+    1516
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 321,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -1912,
+    0,
+    1516
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 322,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -1272,
+    0,
+    2284
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 323,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -760,
+    0,
+    2540
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 324,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -376,
+    0,
+    2284
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 325,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -120,
+    0,
+    1900
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 326,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -632,
+    0,
+    1388
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 327,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -2424,
+    0,
+    1388
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 328,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -2296,
+    0,
+    -20
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 329,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -1912,
+    0,
+    -788
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 330,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -1784,
+    0,
+    -2068
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 331,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -1528,
+    0,
+    -1940
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 332,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -760,
+    0,
+    -2196
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 333,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -760,
+    0,
+    -1684
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 334,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    136,
+    0,
+    -1812
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 335,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -120,
+    0,
+    -788
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 336,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    -1528,
+    0,
+    -788
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 337,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    392,
+    0,
+    -2068
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 338,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    904,
+    0,
+    -2452
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 339,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    8,
+    0,
+    -2452
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 340,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    1544,
+    0,
+    -2452
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 341,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    1416,
+    0,
+    -2196
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 342,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    1672,
+    0,
+    -1556
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 343,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    1928,
+    0,
+    -1428
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 344,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    1416,
+    0,
+    -788
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 345,
+   "model_index": 19,
+   "model": "GROPOTO4.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 520,
+   "pos": [
+    520,
+    0,
+    -2452
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 346,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    832,
+    0,
+    -2228
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 347,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -320,
+    0,
+    -1844
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 348,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    960,
+    0,
+    -1716
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 349,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -192,
+    0,
+    -2484
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 350,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -960,
+    0,
+    -2484
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 351,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -2112,
+    0,
+    -2484
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 352,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    -2240,
+    0,
+    -692
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 353,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    1728,
+    0,
+    1996
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 354,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    1088,
+    0,
+    1996
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 355,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    1344,
+    0,
+    1996
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 356,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    1728,
+    0,
+    1100
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 357,
+   "model_index": 11,
+   "model": "GROPOT41.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 522,
+   "pos": [
+    448,
+    0,
+    1996
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 358,
+   "model_index": 14,
+   "model": "GROPOT4D.3D",
+   "editor_byte": 10,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    1952,
+    0,
+    -436
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 359,
+   "model_index": 40,
+   "model": "GROPOT4E.3D",
+   "editor_byte": 1,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 526,
+   "pos": [
+    1632,
+    0,
+    908
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 360,
+   "model_index": 40,
+   "model": "GROPOT4E.3D",
+   "editor_byte": 1,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 526,
+   "pos": [
+    1376,
+    0,
+    588
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 361,
+   "model_index": 40,
+   "model": "GROPOT4E.3D",
+   "editor_byte": 1,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 526,
+   "pos": [
+    1568,
+    0,
+    268
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 362,
+   "model_index": 41,
+   "model": "GROPOT4F.3D",
+   "editor_byte": 1,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 526,
+   "pos": [
+    1760,
+    0,
+    -308
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 363,
+   "model_index": 41,
+   "model": "GROPOT4F.3D",
+   "editor_byte": 1,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 526,
+   "pos": [
+    1504,
+    0,
+    -500
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 364,
+   "model_index": 41,
+   "model": "GROPOT4F.3D",
+   "editor_byte": 1,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 526,
+   "pos": [
+    1312,
+    0,
+    -244
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 365,
+   "model_index": 40,
+   "model": "GROPOT4E.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 526,
+   "pos": [
+    -32,
+    0,
+    480
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 366,
+   "model_index": 40,
+   "model": "GROPOT4E.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 526,
+   "pos": [
+    1184,
+    0,
+    224
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 367,
+   "model_index": 40,
+   "model": "GROPOT4E.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 526,
+   "pos": [
+    1952,
+    0,
+    -288
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 368,
+   "model_index": 40,
+   "model": "GROPOT4E.3D",
+   "editor_byte": 1,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 526,
+   "pos": [
+    1888,
+    0,
+    544
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 369,
+   "model_index": 41,
+   "model": "GROPOT4F.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 526,
+   "pos": [
+    2048,
+    0,
+    -608
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 370,
+   "model_index": 41,
+   "model": "GROPOT4F.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 526,
+   "pos": [
+    1600,
+    0,
+    -672
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 371,
+   "model_index": 14,
+   "model": "GROPOT4D.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -1632,
+    0,
+    1868
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 372,
+   "model_index": 14,
+   "model": "GROPOT4D.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -1632,
+    0,
+    508
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 373,
+   "model_index": 14,
+   "model": "GROPOT4D.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 521,
+   "pos": [
+    -416,
+    0,
+    -1476
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 374,
+   "model_index": 42,
+   "model": "OXYFLY.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 650,
+   "pos": [
+    -2500,
+    -100,
+    1000
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 375,
+   "model_index": 42,
+   "model": "OXYFLY.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 650,
+   "pos": [
+    -2200,
+    -100,
+    800
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 376,
+   "model_index": 42,
+   "model": "OXYFLY.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 650,
+   "pos": [
+    -2800,
+    -100,
+    900
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "boxes": [],
+ "editor_path": "D:\\AGE\\1MOND2.LBM",
+ "zones": [
+  {
+   "x1": -3550,
+   "z1": 3500,
+   "x2": 3550,
+   "z2": 3550,
+   "id": 101,
+   "extra_word": 8224,
+   "prefix_byte": 11
+  },
+  {
+   "x1": 3500,
+   "z1": -3500,
+   "x2": 3550,
+   "z2": 3550,
+   "id": 102,
+   "extra_word": 8224,
+   "prefix_byte": 10
+  },
+  {
+   "x1": -3550,
+   "z1": -3550,
+   "x2": -3500,
+   "z2": 3500,
+   "id": 104,
+   "extra_word": 8224,
+   "prefix_byte": 13
+  },
+  {
+   "x1": -3500,
+   "z1": -3550,
+   "x2": 3550,
+   "z2": -3500,
+   "id": 103,
+   "extra_word": 8224,
+   "prefix_byte": 3
+  },
+  {
+   "x1": -3500,
+   "z1": -3500,
+   "x2": 3500,
+   "z2": 3500,
+   "id": 100,
+   "extra_word": 8224,
+   "prefix_byte": 10
+  },
+  {
+   "x1": 1095,
+   "z1": -49,
+   "x2": 1123,
+   "z2": 51,
+   "id": 105,
+   "extra_word": 551,
+   "prefix_byte": 14
+  },
+  {
+   "x1": 927,
+   "z1": -49,
+   "x2": 951,
+   "z2": 51,
+   "id": 106,
+   "extra_word": 551,
+   "prefix_byte": 14
+  },
+  {
+   "x1": 927,
+   "z1": -50,
+   "x2": 1123,
+   "z2": 50,
+   "id": 107,
+   "extra_word": 32462,
+   "prefix_byte": 14
+  },
+  {
+   "x1": -960,
+   "z1": -960,
+   "x2": 928,
+   "z2": 976,
+   "id": 108,
+   "extra_word": 61439,
+   "prefix_byte": 14
+  },
+  {
+   "x1": -1200,
+   "z1": -1200,
+   "x2": -992,
+   "z2": 1200,
+   "id": 109,
+   "extra_word": 61439,
+   "prefix_byte": 14
+  },
+  {
+   "x1": -1024,
+   "z1": 1008,
+   "x2": 1120,
+   "z2": 1200,
+   "id": 110,
+   "extra_word": 65535,
+   "prefix_byte": 14
+  },
+  {
+   "x1": 1496,
+   "z1": 1304,
+   "x2": 1904,
+   "z2": 1704,
+   "id": 110,
+   "extra_word": 5120,
+   "prefix_byte": 14
+  },
+  {
+   "x1": -992,
+   "z1": -1184,
+   "x2": 992,
+   "z2": -992,
+   "id": 112,
+   "extra_word": 63549,
+   "prefix_byte": 14
+  },
+  {
+   "x1": 952,
+   "z1": -1000,
+   "x2": 1090,
+   "z2": 1010,
+   "id": 111,
+   "extra_word": 551,
+   "prefix_byte": 14
+  }
+ ],
+ "section7": [],
+ "ground_polygons": [
+  {
+   "tag": 10,
+   "points": [
+    [
+     -1010,
+     -2400
+    ],
+    [
+     -1010,
+     -2300
+    ],
+    [
+     0,
+     -2300
+    ],
+    [
+     0,
+     -2400
+    ]
+   ]
+  },
+  {
+   "tag": 10,
+   "points": [
+    [
+     -1990,
+     -490
+    ],
+    [
+     -2100,
+     -490
+    ],
+    [
+     -2100,
+     -1500
+    ],
+    [
+     -1990,
+     -1500
+    ]
+   ]
+  },
+  {
+   "tag": 10,
+   "points": [
+    [
+     -1990,
+     -1490
+    ],
+    [
+     -2100,
+     -1490
+    ],
+    [
+     -2100,
+     -2400
+    ],
+    [
+     -1990,
+     -2400
+    ]
+   ]
+  },
+  {
+   "tag": 10,
+   "points": [
+    [
+     990,
+     -2400
+    ],
+    [
+     990,
+     -2300
+    ],
+    [
+     1784,
+     -2296
+    ],
+    [
+     1792,
+     -2400
+    ]
+   ]
+  },
+  {
+   "tag": 3,
+   "points": [
+    [
+     1688,
+     1712
+    ],
+    [
+     1480,
+     1680
+    ],
+    [
+     1472,
+     1504
+    ],
+    [
+     1480,
+     1344
+    ],
+    [
+     1696,
+     1296
+    ],
+    [
+     1904,
+     1360
+    ],
+    [
+     1896,
+     1528
+    ],
+    [
+     1880,
+     1696
+    ]
+   ]
+  },
+  {
+   "tag": 10,
+   "points": [
+    [
+     1864,
+     -1255
+    ],
+    [
+     1754,
+     -1255
+    ],
+    [
+     1754,
+     -40
+    ],
+    [
+     1860,
+     -31
+    ]
+   ]
+  },
+  {
+   "tag": 10,
+   "points": [
+    [
+     -10,
+     -2400
+    ],
+    [
+     -10,
+     -2300
+    ],
+    [
+     1000,
+     -2300
+    ],
+    [
+     1000,
+     -2400
+    ]
+   ]
+  },
+  {
+   "tag": 10,
+   "points": [
+    [
+     1752,
+     -2400
+    ],
+    [
+     1864,
+     -2392
+    ],
+    [
+     1868,
+     -1247
+    ],
+    [
+     1756,
+     -1247
+    ]
+   ]
+  },
+  {
+   "tag": 10,
+   "points": [
+    [
+     500,
+     500
+    ],
+    [
+     -500,
+     500
+    ],
+    [
+     -500,
+     -500
+    ],
+    [
+     500,
+     -500
+    ]
+   ]
+  },
+  {
+   "tag": 3,
+   "points": [
+    [
+     1000,
+     1000
+    ],
+    [
+     1000,
+     1200
+    ],
+    [
+     0,
+     1200
+    ],
+    [
+     0,
+     1000
+    ]
+   ]
+  },
+  {
+   "tag": 3,
+   "points": [
+    [
+     10,
+     1000
+    ],
+    [
+     10,
+     1200
+    ],
+    [
+     -1000,
+     1200
+    ],
+    [
+     -1000,
+     1000
+    ]
+   ]
+  },
+  {
+   "tag": 10,
+   "points": [
+    [
+     -1990,
+     1510
+    ],
+    [
+     -2100,
+     1510
+    ],
+    [
+     -2100,
+     500
+    ],
+    [
+     -1990,
+     500
+    ]
+   ]
+  },
+  {
+   "tag": 10,
+   "points": [
+    [
+     -1990,
+     510
+    ],
+    [
+     -2100,
+     510
+    ],
+    [
+     -2100,
+     -500
+    ],
+    [
+     -1990,
+     -500
+    ]
+   ]
+  },
+  {
+   "tag": 3,
+   "points": [
+    [
+     997,
+     -1176
+    ],
+    [
+     1000,
+     -1000
+    ],
+    [
+     0,
+     -1000
+    ],
+    [
+     -11,
+     -1176
+    ]
+   ]
+  },
+  {
+   "tag": 3,
+   "points": [
+    [
+     13,
+     -1176
+    ],
+    [
+     10,
+     -1000
+    ],
+    [
+     -1019,
+     -1000
+    ],
+    [
+     -1019,
+     -1176
+    ]
+   ]
+  },
+  {
+   "tag": 3,
+   "points": [
+    [
+     -995,
+     -1184
+    ],
+    [
+     -1203,
+     -1184
+    ],
+    [
+     -1200,
+     0
+    ],
+    [
+     -990,
+     0
+    ]
+   ]
+  },
+  {
+   "tag": 3,
+   "points": [
+    [
+     -990,
+     -10
+    ],
+    [
+     -1200,
+     -10
+    ],
+    [
+     -1200,
+     1200
+    ],
+    [
+     -990,
+     1200
+    ]
+   ]
+  },
+  {
+   "tag": 10,
+   "points": [
+    [
+     1100,
+     50
+    ],
+    [
+     1100,
+     -50
+    ],
+    [
+     2000,
+     -50
+    ],
+    [
+     2000,
+     50
+    ]
+   ]
+  },
+  {
+   "tag": 10,
+   "points": [
+    [
+     1990,
+     -50
+    ],
+    [
+     2100,
+     -50
+    ],
+    [
+     2100,
+     1000
+    ],
+    [
+     1990,
+     1000
+    ]
+   ]
+  },
+  {
+   "tag": 10,
+   "points": [
+    [
+     1990,
+     990
+    ],
+    [
+     2100,
+     990
+    ],
+    [
+     2100,
+     2000
+    ],
+    [
+     1990,
+     2000
+    ]
+   ]
+  },
+  {
+   "tag": 10,
+   "points": [
+    [
+     2100,
+     1990
+    ],
+    [
+     1990,
+     1990
+    ],
+    [
+     1990,
+     2500
+    ],
+    [
+     2100,
+     2500
+    ]
+   ]
+  },
+  {
+   "tag": 10,
+   "points": [
+    [
+     2000,
+     2500
+    ],
+    [
+     2000,
+     2400
+    ],
+    [
+     1000,
+     2400
+    ],
+    [
+     1000,
+     2500
+    ]
+   ]
+  },
+  {
+   "tag": 10,
+   "points": [
+    [
+     1010,
+     2500
+    ],
+    [
+     1010,
+     2400
+    ],
+    [
+     0,
+     2400
+    ],
+    [
+     0,
+     2500
+    ]
+   ]
+  },
+  {
+   "tag": 10,
+   "points": [
+    [
+     10,
+     2400
+    ],
+    [
+     10,
+     2500
+    ],
+    [
+     -1000,
+     2500
+    ],
+    [
+     -1000,
+     2400
+    ]
+   ]
+  },
+  {
+   "tag": 10,
+   "points": [
+    [
+     -990,
+     2400
+    ],
+    [
+     -990,
+     2500
+    ],
+    [
+     -2000,
+     2500
+    ],
+    [
+     -2000,
+     2400
+    ]
+   ]
+  },
+  {
+   "tag": 10,
+   "points": [
+    [
+     -1990,
+     2500
+    ],
+    [
+     -2100,
+     2500
+    ],
+    [
+     -2100,
+     1500
+    ],
+    [
+     -1990,
+     1500
+    ]
+   ]
+  },
+  {
+   "tag": 3,
+   "points": [
+    [
+     1096,
+     1200
+    ],
+    [
+     960,
+     1200
+    ],
+    [
+     954,
+     0
+    ],
+    [
+     1100,
+     0
+    ]
+   ]
+  },
+  {
+   "tag": 3,
+   "points": [
+    [
+     954,
+     8
+    ],
+    [
+     1100,
+     8
+    ],
+    [
+     1096,
+     -1176
+    ],
+    [
+     952,
+     -1176
+    ]
+   ]
+  },
+  {
+   "tag": 10,
+   "points": [
+    [
+     -2000,
+     -2400
+    ],
+    [
+     -2000,
+     -2300
+    ],
+    [
+     -1000,
+     -2300
+    ],
+    [
+     -1000,
+     -2400
+    ]
+   ]
+  }
+ ],
+ "segments": [],
+ "sequences": [],
+ "keyframes": [],
+ "trailing_bytes": [
+  1,
+  1,
+  0,
+  1
+ ],
+ "_consumed": 14850,
+ "_size": 14854,
+ "_name": "M4_00",
+ "_source": "WORLD/M4_00.3DW",
+ "_missing_models": [],
+ "_sprite_models": [
+  "BALISE.3D",
+  "BOSSU2.3D",
+  "BOUYON2.3D",
+  "CLOPORT.3D",
+  "CRABE2.3D",
+  "CRAPAUD.3D",
+  "ESCARGO.3D",
+  "GROPOT41.3D",
+  "GROPOT4C.3D",
+  "GROPOT4D.3D",
+  "GROPOT4E.3D",
+  "GROPOT4F.3D",
+  "GROPOTO4.3D",
+  "NBC3.3D",
+  "PIEUVRE2.3D",
+  "POIREAU.3D",
+  "PRETRE2.3D",
+  "QUARTZ.3D",
+  "ROBOTBM2.3D",
+  "ROCHE.3D",
+  "TECHNO3.3D",
+  "TORTUE.3D",
+  "YODA.3D"
+ ],
+ "_map_palette": "JOUR_4.CLT"
+}

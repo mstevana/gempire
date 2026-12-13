@@ -1,0 +1,513 @@
+# palette JOUR_1.CLT; p<i> = VGA palette index i (gradient faces shown with ramp shade 4)
+newmtl p0
+Kd 0.000 0.000 0.000
+newmtl p1
+Kd 1.000 0.000 0.000
+newmtl p2
+Kd 0.000 1.000 0.000
+newmtl p3
+Kd 0.000 0.000 1.000
+newmtl p4
+Kd 0.365 0.110 0.000
+newmtl p5
+Kd 0.557 0.220 0.000
+newmtl p6
+Kd 0.729 0.380 0.000
+newmtl p7
+Kd 0.922 0.588 0.000
+newmtl p8
+Kd 0.000 0.000 0.000
+newmtl p9
+Kd 0.286 0.125 0.286
+newmtl p10
+Kd 0.380 0.204 0.412
+newmtl p11
+Kd 0.475 0.318 0.541
+newmtl p12
+Kd 0.573 0.427 0.667
+newmtl p13
+Kd 0.682 0.557 0.780
+newmtl p14
+Kd 0.812 0.729 0.922
+newmtl p15
+Kd 0.890 0.890 0.890
+newmtl p16
+Kd 1.000 0.000 0.000
+newmtl p17
+Kd 0.937 0.000 0.000
+newmtl p18
+Kd 0.859 0.000 0.000
+newmtl p19
+Kd 0.796 0.000 0.000
+newmtl p20
+Kd 0.729 0.000 0.000
+newmtl p21
+Kd 0.667 0.000 0.000
+newmtl p22
+Kd 0.604 0.000 0.000
+newmtl p23
+Kd 0.525 0.000 0.000
+newmtl p24
+Kd 0.459 0.000 0.000
+newmtl p25
+Kd 0.396 0.000 0.000
+newmtl p26
+Kd 0.333 0.000 0.000
+newmtl p27
+Kd 0.271 0.000 0.000
+newmtl p28
+Kd 0.204 0.000 0.000
+newmtl p29
+Kd 0.125 0.000 0.000
+newmtl p30
+Kd 0.063 0.000 0.000
+newmtl p31
+Kd 0.000 0.000 0.000
+newmtl p32
+Kd 0.000 1.000 0.000
+newmtl p33
+Kd 0.000 0.937 0.000
+newmtl p34
+Kd 0.000 0.859 0.000
+newmtl p35
+Kd 0.000 0.796 0.000
+newmtl p36
+Kd 0.000 0.729 0.000
+newmtl p37
+Kd 0.000 0.667 0.000
+newmtl p38
+Kd 0.000 0.604 0.000
+newmtl p39
+Kd 0.000 0.525 0.000
+newmtl p40
+Kd 0.000 0.459 0.000
+newmtl p41
+Kd 0.000 0.396 0.000
+newmtl p42
+Kd 0.000 0.333 0.000
+newmtl p43
+Kd 0.000 0.271 0.000
+newmtl p44
+Kd 0.000 0.204 0.000
+newmtl p45
+Kd 0.000 0.125 0.000
+newmtl p46
+Kd 0.000 0.063 0.000
+newmtl p47
+Kd 0.000 0.000 0.000
+newmtl p48
+Kd 0.890 0.890 0.890
+newmtl p49
+Kd 0.827 0.827 0.827
+newmtl p50
+Kd 0.765 0.765 0.765
+newmtl p51
+Kd 0.714 0.714 0.714
+newmtl p52
+Kd 0.651 0.651 0.651
+newmtl p53
+Kd 0.588 0.588 0.588
+newmtl p54
+Kd 0.525 0.525 0.525
+newmtl p55
+Kd 0.475 0.475 0.475
+newmtl p56
+Kd 0.412 0.412 0.412
+newmtl p57
+Kd 0.349 0.349 0.349
+newmtl p58
+Kd 0.286 0.286 0.286
+newmtl p59
+Kd 0.235 0.235 0.235
+newmtl p60
+Kd 0.173 0.173 0.173
+newmtl p61
+Kd 0.110 0.110 0.110
+newmtl p62
+Kd 0.063 0.063 0.063
+newmtl p63
+Kd 0.000 0.000 0.000
+newmtl p64
+Kd 0.000 1.000 1.000
+newmtl p65
+Kd 0.000 0.937 0.937
+newmtl p66
+Kd 0.000 0.859 0.859
+newmtl p67
+Kd 0.000 0.796 0.796
+newmtl p68
+Kd 0.000 0.729 0.729
+newmtl p69
+Kd 0.000 0.667 0.667
+newmtl p70
+Kd 0.000 0.604 0.604
+newmtl p71
+Kd 0.000 0.525 0.525
+newmtl p72
+Kd 0.000 0.459 0.459
+newmtl p73
+Kd 0.000 0.396 0.396
+newmtl p74
+Kd 0.000 0.333 0.333
+newmtl p75
+Kd 0.000 0.271 0.271
+newmtl p76
+Kd 0.000 0.204 0.204
+newmtl p77
+Kd 0.000 0.125 0.125
+newmtl p78
+Kd 0.000 0.063 0.063
+newmtl p79
+Kd 0.000 0.000 0.000
+newmtl p80
+Kd 0.604 0.255 0.000
+newmtl p81
+Kd 0.557 0.235 0.000
+newmtl p82
+Kd 0.525 0.220 0.000
+newmtl p83
+Kd 0.475 0.204 0.000
+newmtl p84
+Kd 0.443 0.188 0.000
+newmtl p85
+Kd 0.396 0.173 0.000
+newmtl p86
+Kd 0.365 0.141 0.000
+newmtl p87
+Kd 0.318 0.125 0.000
+newmtl p88
+Kd 0.271 0.110 0.000
+newmtl p89
+Kd 0.235 0.094 0.000
+newmtl p90
+Kd 0.204 0.078 0.000
+newmtl p91
+Kd 0.157 0.063 0.000
+newmtl p92
+Kd 0.125 0.047 0.000
+newmtl p93
+Kd 0.078 0.031 0.000
+newmtl p94
+Kd 0.031 0.016 0.000
+newmtl p95
+Kd 0.000 0.000 0.000
+newmtl p96
+Kd 0.796 0.412 0.000
+newmtl p97
+Kd 0.745 0.380 0.000
+newmtl p98
+Kd 0.682 0.349 0.000
+newmtl p99
+Kd 0.635 0.318 0.000
+newmtl p100
+Kd 0.573 0.302 0.000
+newmtl p101
+Kd 0.525 0.271 0.000
+newmtl p102
+Kd 0.475 0.235 0.000
+newmtl p103
+Kd 0.427 0.220 0.000
+newmtl p104
+Kd 0.365 0.188 0.000
+newmtl p105
+Kd 0.318 0.157 0.000
+newmtl p106
+Kd 0.255 0.125 0.000
+newmtl p107
+Kd 0.204 0.110 0.000
+newmtl p108
+Kd 0.157 0.078 0.000
+newmtl p109
+Kd 0.110 0.047 0.000
+newmtl p110
+Kd 0.047 0.016 0.000
+newmtl p111
+Kd 0.000 0.000 0.000
+newmtl p112
+Kd 1.000 0.635 0.000
+newmtl p113
+Kd 1.000 0.588 0.000
+newmtl p114
+Kd 0.937 0.541 0.000
+newmtl p115
+Kd 0.875 0.541 0.000
+newmtl p116
+Kd 0.796 0.490 0.000
+newmtl p117
+Kd 0.745 0.443 0.000
+newmtl p118
+Kd 0.698 0.427 0.000
+newmtl p119
+Kd 0.635 0.380 0.000
+newmtl p120
+Kd 0.573 0.349 0.000
+newmtl p121
+Kd 0.510 0.318 0.000
+newmtl p122
+Kd 0.443 0.271 0.000
+newmtl p123
+Kd 0.380 0.235 0.000
+newmtl p124
+Kd 0.318 0.188 0.000
+newmtl p125
+Kd 0.220 0.125 0.000
+newmtl p126
+Kd 0.157 0.078 0.000
+newmtl p127
+Kd 0.000 0.000 0.000
+newmtl p128
+Kd 0.380 0.365 0.000
+newmtl p129
+Kd 0.349 0.349 0.000
+newmtl p130
+Kd 0.333 0.318 0.000
+newmtl p131
+Kd 0.302 0.302 0.000
+newmtl p132
+Kd 0.271 0.271 0.000
+newmtl p133
+Kd 0.255 0.255 0.000
+newmtl p134
+Kd 0.220 0.220 0.000
+newmtl p135
+Kd 0.204 0.204 0.000
+newmtl p136
+Kd 0.173 0.173 0.000
+newmtl p137
+Kd 0.157 0.141 0.000
+newmtl p138
+Kd 0.125 0.125 0.000
+newmtl p139
+Kd 0.094 0.094 0.000
+newmtl p140
+Kd 0.078 0.063 0.000
+newmtl p141
+Kd 0.047 0.047 0.000
+newmtl p142
+Kd 0.016 0.016 0.000
+newmtl p143
+Kd 0.000 0.000 0.000
+newmtl p144
+Kd 0.510 0.490 0.000
+newmtl p145
+Kd 0.475 0.459 0.000
+newmtl p146
+Kd 0.443 0.427 0.000
+newmtl p147
+Kd 0.396 0.396 0.000
+newmtl p148
+Kd 0.365 0.365 0.000
+newmtl p149
+Kd 0.333 0.333 0.000
+newmtl p150
+Kd 0.302 0.286 0.000
+newmtl p151
+Kd 0.271 0.255 0.000
+newmtl p152
+Kd 0.235 0.235 0.000
+newmtl p153
+Kd 0.204 0.204 0.000
+newmtl p154
+Kd 0.173 0.157 0.000
+newmtl p155
+Kd 0.125 0.125 0.000
+newmtl p156
+Kd 0.094 0.094 0.000
+newmtl p157
+Kd 0.063 0.063 0.000
+newmtl p158
+Kd 0.031 0.031 0.000
+newmtl p159
+Kd 0.000 0.000 0.000
+newmtl p160
+Kd 0.412 0.000 0.000
+newmtl p161
+Kd 0.380 0.000 0.000
+newmtl p162
+Kd 0.349 0.000 0.000
+newmtl p163
+Kd 0.333 0.000 0.000
+newmtl p164
+Kd 0.302 0.000 0.000
+newmtl p165
+Kd 0.271 0.000 0.000
+newmtl p166
+Kd 0.255 0.000 0.000
+newmtl p167
+Kd 0.220 0.000 0.000
+newmtl p168
+Kd 0.188 0.000 0.000
+newmtl p169
+Kd 0.157 0.000 0.000
+newmtl p170
+Kd 0.141 0.000 0.000
+newmtl p171
+Kd 0.110 0.000 0.000
+newmtl p172
+Kd 0.078 0.000 0.000
+newmtl p173
+Kd 0.047 0.000 0.000
+newmtl p174
+Kd 0.031 0.000 0.000
+newmtl p175
+Kd 0.000 0.000 0.000
+newmtl p176
+Kd 0.557 0.000 0.000
+newmtl p177
+Kd 0.510 0.000 0.000
+newmtl p178
+Kd 0.475 0.000 0.000
+newmtl p179
+Kd 0.443 0.000 0.000
+newmtl p180
+Kd 0.396 0.000 0.000
+newmtl p181
+Kd 0.365 0.000 0.000
+newmtl p182
+Kd 0.333 0.000 0.000
+newmtl p183
+Kd 0.286 0.000 0.000
+newmtl p184
+Kd 0.255 0.000 0.000
+newmtl p185
+Kd 0.220 0.000 0.000
+newmtl p186
+Kd 0.188 0.000 0.000
+newmtl p187
+Kd 0.141 0.000 0.000
+newmtl p188
+Kd 0.110 0.000 0.000
+newmtl p189
+Kd 0.078 0.000 0.000
+newmtl p190
+Kd 0.031 0.000 0.000
+newmtl p191
+Kd 0.000 0.000 0.000
+newmtl p192
+Kd 0.667 0.000 0.000
+newmtl p193
+Kd 0.620 0.000 0.000
+newmtl p194
+Kd 0.573 0.000 0.000
+newmtl p195
+Kd 0.525 0.000 0.000
+newmtl p196
+Kd 0.490 0.000 0.000
+newmtl p197
+Kd 0.443 0.000 0.000
+newmtl p198
+Kd 0.396 0.000 0.000
+newmtl p199
+Kd 0.349 0.000 0.000
+newmtl p200
+Kd 0.302 0.000 0.000
+newmtl p201
+Kd 0.271 0.000 0.000
+newmtl p202
+Kd 0.220 0.000 0.000
+newmtl p203
+Kd 0.173 0.000 0.000
+newmtl p204
+Kd 0.125 0.000 0.000
+newmtl p205
+Kd 0.094 0.000 0.000
+newmtl p206
+Kd 0.047 0.000 0.000
+newmtl p207
+Kd 0.000 0.000 0.000
+newmtl p208
+Kd 0.557 0.000 0.000
+newmtl p209
+Kd 0.510 0.000 0.000
+newmtl p210
+Kd 0.443 0.000 0.000
+newmtl p211
+Kd 0.396 0.000 0.000
+newmtl p212
+Kd 0.333 0.000 0.000
+newmtl p213
+Kd 0.271 0.000 0.000
+newmtl p214
+Kd 0.220 0.000 0.000
+newmtl p215
+Kd 0.173 0.000 0.000
+newmtl p216
+Kd 0.110 0.000 0.000
+newmtl p217
+Kd 0.047 0.000 0.000
+newmtl p218
+Kd 0.000 0.000 0.000
+newmtl p219
+Kd 0.843 0.000 0.000
+newmtl p220
+Kd 0.780 0.000 0.000
+newmtl p221
+Kd 0.729 0.000 0.000
+newmtl p222
+Kd 0.667 0.000 0.000
+newmtl p223
+Kd 0.620 0.000 0.000
+newmtl p224
+Kd 0.000 0.541 1.000
+newmtl p225
+Kd 0.016 0.541 1.000
+newmtl p226
+Kd 0.047 0.541 1.000
+newmtl p227
+Kd 0.078 0.541 1.000
+newmtl p228
+Kd 0.110 0.541 1.000
+newmtl p229
+Kd 0.157 0.541 1.000
+newmtl p230
+Kd 0.188 0.541 1.000
+newmtl p231
+Kd 0.220 0.557 1.000
+newmtl p232
+Kd 0.255 0.557 1.000
+newmtl p233
+Kd 0.286 0.573 1.000
+newmtl p234
+Kd 0.333 0.573 1.000
+newmtl p235
+Kd 0.365 0.588 1.000
+newmtl p236
+Kd 0.396 0.604 1.000
+newmtl p237
+Kd 0.427 0.620 1.000
+newmtl p238
+Kd 0.459 0.635 1.000
+newmtl p239
+Kd 0.510 0.651 1.000
+newmtl p240
+Kd 0.255 0.682 0.380
+newmtl p241
+Kd 0.204 0.714 0.427
+newmtl p242
+Kd 0.157 0.745 0.510
+newmtl p243
+Kd 0.110 0.796 0.604
+newmtl p244
+Kd 0.047 0.827 0.714
+newmtl p245
+Kd 0.000 0.843 0.843
+newmtl p246
+Kd 0.000 0.780 0.890
+newmtl p247
+Kd 0.000 0.682 0.906
+newmtl p248
+Kd 0.000 0.588 0.937
+newmtl p249
+Kd 0.000 0.475 0.953
+newmtl p250
+Kd 0.000 0.380 0.969
+newmtl p251
+Kd 0.000 0.271 1.000
+newmtl p252
+Kd 0.000 0.188 1.000
+newmtl p253
+Kd 0.000 0.125 1.000
+newmtl p254
+Kd 0.000 0.047 1.000
+newmtl p255
+Kd 0.000 0.000 1.000

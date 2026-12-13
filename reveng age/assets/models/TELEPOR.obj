@@ -1,0 +1,35 @@
+# TELEPOR  header [-1, 5, 19, 10, 1, 10, 0, 300, 0, -32704]
+mtllib vga.mtl
+v 0 0 0
+v 0 4 5
+v 0 4 -5
+v 0 3 3
+v 0 5 3
+v 0 5 -3
+v 0 3 -3
+v 0 4 -3
+v 0 4 3
+v 0 0 0
+v 5 4 0
+v -5 4 0
+v -3 5 0
+v -3 3 0
+v 3 3 0
+v 3 5 0
+v 3 4 0
+v -3 4 0
+v 0 3 0
+usemtl p2
+f 2 5 4
+f 3 7 6
+usemtl p3
+l 8 9
+usemtl p2
+f 12 13 14
+f 11 15 16
+usemtl p3
+l 17 18
+l 1 14
+l 1 7
+l 1 15
+l 4 1

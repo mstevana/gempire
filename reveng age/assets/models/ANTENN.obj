@@ -1,0 +1,33 @@
+# ANTENN  header [-1, 5, 12, 11, 3, 50, 0, 1000, 0, -32704]
+mtllib vga.mtl
+v 10 25 -10
+v -10 25 -10
+v -10 25 10
+v 10 25 10
+v 0 20 0
+v 0 35 0
+v -20 30 0
+v 20 30 0
+v 0 0 0
+v 0 28 0
+v 10 15 0
+v -10 15 0
+usemtl p10
+f 4 8 6
+usemtl p13
+f 8 1 6
+f 6 2 7
+usemtl p10
+f 6 7 3
+usemtl p14
+f 6 1 2
+usemtl p11
+f 6 3 4
+usemtl p9
+f 8 4 1
+f 2 3 7
+usemtl p212
+f 4 3 2 1
+usemtl p3
+l 8 9
+l 9 7

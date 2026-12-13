@@ -1,0 +1,48 @@
+[PLANET0]
+Dari
+Uninteressanter
+Planetoïd
+
+.
+
+[PLANET1]
+Kharma
+Riesige Gasansammlung
+Energiereserve des
+methischen Systems
+.
+
+[PLANET2]
+Kaiser
+Wichtigster Planet
+Ziel Ihres Auftrags
+Beherrscht  von S.M.
+Konrad Lonasi
+.
+
+[PLANET3]
+Stix
+Kaum ausgebeuteter
+Bergbauplanet
+.
+
+[PLANET4]
+Sabra
+öko-Schutzgebiet
+.
+
+[PLANET5]
+Falien
+Gefängniswelt
+.
+
+[PLANET6]
+RAA IV
+Grünstern
+.
+
+[TEST]
+Text
+Video
+.
+

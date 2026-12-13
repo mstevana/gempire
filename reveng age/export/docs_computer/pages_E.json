@@ -1,0 +1,507 @@
+{
+ "language": "de",
+ "letter": "E",
+ "menu": [
+  "Physcraft",
+  "Waffen",
+  "Karten",
+  "Systeme",
+  "Einführung"
+ ],
+ "welcome": [
+  "",
+  "VERBINDUNG MIT DER DOKUMENTATION",
+  "",
+  "Zur Auswahl Menü anklicken",
+  "",
+  "Zum Ausstieg Pfeil anklicken",
+  "",
+  "."
+ ],
+ "formec_menu": [
+  "AntiGrav",
+  "Schutzfunktionen",
+  "Lebenserhaltung",
+  "Antriebseinheit",
+  "Steuerorgane",
+  "Waffen"
+ ],
+ "formec": {
+  "ANTIGRAV": [
+   "ANTI-GRAV",
+   "Schwerkraft-",
+   "Abstoßung",
+   "mittlerer Stärke.",
+   "Feste Höhe =  120cm"
+  ],
+  "MOTEUR": [
+   "ANTRIEBSTEIL",
+   "Elektro-magnetischer",
+   "Wechselstrom-Modulator",
+   "mit integriertem",
+   "Kompensator",
+   "Geschwindigkeit=20 m/s"
+  ],
+  "MAINTIEN": [
+   "VITALERHALTUNG",
+   "Nach korrekter",
+   "Aufladung Vitalsphären",
+   "liefert das Gerät",
+   "Wasser, Nahrung und",
+   "Sauerstoff"
+  ],
+  "PROTECT": [
+   "ABSCHIRMUNG",
+   "Schild für Erhaltung",
+   "der Energiebilanz",
+   "regelbar, funktioniert",
+   "mit Kampfenergie",
+   "Schutz gegen Waffen",
+   "aller Art"
+  ],
+  "TABLEAU": [
+   "STEUERORGANE",
+   ""
+  ]
+ },
+ "weapons_menu": [
+  "LASER",
+  "SCHALLÄHMER",
+  "GASPROJEKTOR",
+  "FUSIONSGEWEHR",
+  "SPHÄROFROS",
+  "GRANATE",
+  "MINE"
+ ],
+ "weapons": {
+  "LASER": [
+   "LASER",
+   "Waffe mit Laserstrahl",
+   "Energieverbrauch: 10%",
+   "Einsatz: Zerstörung",
+   "Anmerkung: kann manche",
+   "Fallen auslösen"
+  ],
+  "ETOUR": [
+   "SCHALLÄHMER",
+   "Ultraschallwaffe",
+   "Energieverbrauch: 10%",
+   "Einsatz: zur Lähmung",
+   "Anmerkung: Wirkung",
+   "nur sehr kurz"
+  ],
+  "GAZ": [
+   "GASPROJEKTOR",
+   "Schleudert Kampfgas",
+   "Energieverbrauch: 20%",
+   "Einsatz: erstickend",
+   "Anmerkung: zerstört",
+   "Umgebungssauerstoff"
+  ],
+  "FUSION": [
+   "FUSIONSGEWEHR",
+   "Schleudert Plasma",
+   "Energieverbrauch: 30%",
+   "Einsatz: Zerstörung",
+   "Anmerkung: erhöht die",
+   "Innentemperatur"
+  ],
+  "SPHEROGEL": [
+   "SPHÄROFROS",
+   "Schleudert Kältegas",
+   "Energieverbrauch: 10%",
+   "Einsatz: zur Lähmung",
+   "Anmerkung: friert",
+   "Mechanikbauteile ein"
+  ],
+  "GRENADE": [
+   "GRANATE",
+   "A-Bombe, auswerfbar",
+   "Energieverbrauch: 0%",
+   "Einsatz: Vernichtung",
+   "Anmerkung: unwirksam",
+   "gegen Beta-Schilde"
+  ],
+  "MINE": [
+   "MINE",
+   "Neutronenbombe",
+   "Energieverbrauch: 0%",
+   "Einsatz: Vernichtung",
+   "Anmerkung: Auslösung",
+   "durch Näherungssensor"
+  ],
+  "TEST": [
+   "Aktion",
+   "Funktion"
+  ]
+ },
+ "planets_menu": [
+  "Dari",
+  "Kharma",
+  "Kaiser",
+  "Stix",
+  "Sabra",
+  "Falien",
+  "RAA IV"
+ ],
+ "planets": {
+  "PLANET0": [
+   "Dari",
+   "Uninteressanter",
+   "Planetoïd",
+   ""
+  ],
+  "PLANET1": [
+   "Kharma",
+   "Riesige Gasansammlung",
+   "Energiereserve des",
+   "methischen Systems"
+  ],
+  "PLANET2": [
+   "Kaiser",
+   "Wichtigster Planet",
+   "Ziel Ihres Auftrags",
+   "Beherrscht  von S.M.",
+   "Konrad Lonasi"
+  ],
+  "PLANET3": [
+   "Stix",
+   "Kaum ausgebeuteter",
+   "Bergbauplanet"
+  ],
+  "PLANET4": [
+   "Sabra",
+   "öko-Schutzgebiet"
+  ],
+  "PLANET5": [
+   "Falien",
+   "Gefängniswelt"
+  ],
+  "PLANET6": [
+   "RAA IV",
+   "Grünstern"
+  ],
+  "TEST": [
+   "Text",
+   "Video"
+  ]
+ },
+ "cities_menu": [
+  "Schatten-City",
+  "Massad-City",
+  "Teknopolis",
+  "Rachnou-Heimstatt"
+ ],
+ "antigrav": [
+  "ANTI-GRAV GENERATOR",
+  "Schwerkraft-",
+  "Abstoßungsfeld",
+  "mittlerer Stärke.",
+  "Feste Höhe =  120cm"
+ ],
+ "dashboard_help": [
+  {
+   "help_rect": 0,
+   "title": "KOMPASS",
+   "lines": [
+    "Der Kompass dient zur Erkennung",
+    "Ihrer Position in der Welt:",
+    "Norden=0# Osten=90# Süden=180# Westen=270#"
+   ]
+  },
+  {
+   "help_rect": 3,
+   "title": "HITZEALARM",
+   "lines": [
+    "Blinkt, wenn die Temperatur",
+    "in Ihrem Physcraft au weit ANSTEIGT.",
+    "REGUL'AIR zum Abkühlen einsetzen"
+   ]
+  },
+  {
+   "help_rect": 2,
+   "title": "THERMOMETER",
+   "lines": [
+    "Kursor im Zentrum = Optimale Temperatur",
+    "Vorherrschend rot = Hitze nimmt zu",
+    "Vorherrschend blau = Kälte verschärft sich"
+   ]
+  },
+  {
+   "help_rect": 1,
+   "title": "KÄLTEALARM",
+   "lines": [
+    "Blinkt, wenn die Temperatur",
+    "in Ihrem Physcraft zu weit ABSINKT",
+    "REGUL'AIR zum Aufheizen einsetzen"
+   ]
+  },
+  {
+   "help_rect": 4,
+   "title": "SAUERSTOFFALARM",
+   "lines": [
+    "Blinkt, wenn Ihr Sauerstoffvorrat",
+    "zur Neige geht",
+    "Sie müssen schleunigst eine Sauerstoff-",
+    "kugel oder einen Mediblock finden"
+   ]
+  },
+  {
+   "help_rect": 5,
+   "title": "SAUERSTOFFNIVEAU",
+   "lines": [
+    "Gibt Ihren Sauerstoffvorrat an",
+    "VORSICHT: der Verbrauch hängt von",
+    "der Umgebung ab, in der Sie sind"
+   ]
+  },
+  {
+   "help_rect": 6,
+   "title": "KAMPFDOSISALARM",
+   "lines": [
+    "Blinkt, wenn Ihre Abwehr- oder",
+    "Angriffskapazität zu",
+    "niedrig ist"
+   ]
+  },
+  {
+   "help_rect": 7,
+   "title": "KAMPFDOSISNIVEAU",
+   "lines": [
+    "Gibt Ihre Abwehr- oder Angriffs-",
+    "kapazität an. Das Niveau sinkt, wenn",
+    "Sie Ihre Waffen oder Schild einsetzen"
+   ]
+  },
+  {
+   "help_rect": 8,
+   "title": "üBERLEBENSANZEIGER",
+   "lines": [
+    "VORSICHT! Blinkt, wenn Ihre",
+    "Lebensenergie zu weit absinkt",
+    "Sie müssen rasch Abhilfe finden!"
+   ]
+  },
+  {
+   "help_rect": 9,
+   "title": "üBERLEBENSNIVEAU",
+   "lines": [
+    "Die grüne Anzeige gibt Ihre Lebens-",
+    "energie an - VORSICHT! Ständig überwachen!"
+   ]
+  },
+  {
+   "help_rect": 10,
+   "title": "DIALOGANZEIGER",
+   "lines": [
+    "Blinkt, wenn ein Gesprächspartner",
+    "mit Ihnen reden möchte",
+    "Daraufhin Knopf KOMMUNIKATION drücken"
+   ]
+  },
+  {
+   "help_rect": 11,
+   "title": "DIALOGANZEIGER",
+   "lines": [
+    "Blinkt, wenn ein Gesprächspartner",
+    "mit Ihnen reden möchte",
+    "Daraufhin Knopf KOMMUNIKATION drücken"
+   ]
+  },
+  {
+   "help_rect": 12,
+   "title": "KOMMUNIKATIONSFENSTER",
+   "lines": [
+    "Hier kommen Nachrichten von Ihrem",
+    "Bordcomputer an. Außerdem vielleicht",
+    "auch manche Nachrichten von Außen"
+   ]
+  },
+  {
+   "help_rect": 13,
+   "title": "ERKLÄRUNGEN ZUM ARMATURENBRETT",
+   "lines": [
+    "Mit der Maus an den Abschnitten des",
+    "ARMATURENBRETTES entlangfahren:",
+    "so erhalten Sie alle praktischen Infos"
+   ]
+  },
+  {
+   "help_rect": 14,
+   "title": "RADAR",
+   "lines": [
+    "Ihre Position ist der rote Punkt im",
+    "Zentrum. Blau = Wesen  Grün = Tier",
+    "Weiß = Sauerstoff in Umlaufbahn"
+   ]
+  },
+  {
+   "help_rect": 15,
+   "title": "VORHER GEWÄHLTER GEGENSTAND",
+   "lines": [
+    "Sie können dieses Objekt wählen,",
+    "indem Sie darauf klicken. Dann erscheint",
+    "es im Hauptwahlbereich"
+   ]
+  },
+  {
+   "help_rect": 16,
+   "title": "VORHER GEWÄHLTER GEGENSTAND",
+   "lines": [
+    "Sie können dieses Objekt wählen,",
+    "indem Sie darauf klicken. Dann erscheint",
+    "es im Hauptwahlbereich"
+   ]
+  },
+  {
+   "help_rect": 17,
+   "title": "HAUTWAHLBEREICH",
+   "lines": [
+    "Auf diesen Bildschirm klicken, um",
+    "das enthaltene Objekt zu aktivieren.",
+    "Entaktivieren: nochmals dort klicken"
+   ]
+  },
+  {
+   "help_rect": 18,
+   "title": "ZUR AUFNAHME EINES OBJEKTS INS INVENTAR",
+   "lines": [
+    "Wenn Sie das Objekt \"haben\", HIER",
+    "klicken. Zum sofortigen Einsatz auf",
+    "Hauptwahlbildschirm klicken"
+   ]
+  },
+  {
+   "help_rect": 19,
+   "title": "UM EIN OBJEKT LOSZUWERDEN",
+   "lines": [
+    "In den Hauptwahlbereich bringen,",
+    "dann HIER klicken"
+   ]
+  },
+  {
+   "help_rect": 20,
+   "title": "GESCHOSSMODUS",
+   "lines": [
+    "Um Sauerstoff aus der Umlaufbahn zu",
+    "erhalten, Laser anwählen und HIER",
+    "klicken. Ausstieg: Maus rechts klicken"
+   ]
+  },
+  {
+   "help_rect": 21,
+   "title": "ZUGANG ZUM INVENTAR",
+   "lines": [
+    "Auf ein Objekt klicken, um es ins In-",
+    "ventar oder die Wahlbereiche zu bringen",
+    "Rechts klicken zum Weiterspielen"
+   ]
+  },
+  {
+   "help_rect": 22,
+   "title": "SPIELMENü",
+   "lines": [
+    "NEW = neue Spielrunde",
+    "LOAD = gespeicherte Spielrunde laden",
+    "SAVE = eine laufende Partie speichern",
+    "QUIT = aus dem Spiel aussteigen",
+    "ABOUT = Informationen",
+    "PAUSE = vorläufige Unterbrechung"
+   ]
+  },
+  {
+   "help_rect": 23,
+   "title": "AUSSENANSICHT",
+   "lines": [
+    "Mit den Pfeilen können Sie",
+    "den Standort Ihrer Kamera verändern"
+   ]
+  },
+  {
+   "help_rect": 24,
+   "title": "DOKUMENTATION",
+   "lines": [
+    "Sie sind in der Abteilung Dokumentation",
+    "Um aus jeder Spielsituation anzufragen,",
+    "HIER klicken"
+   ]
+  },
+  {
+   "help_rect": 25,
+   "title": "KOMMUNIKATION",
+   "lines": [
+    "Um mit einem Gesprächspartner Kontakt",
+    "zu nehmen, auf ihn klicken, dann diesen",
+    "Knopf betätigen"
+   ]
+  },
+  {
+   "help_rect": 26,
+   "title": "SCHUTZSCHILD VERSTÄRKEN",
+   "lines": [
+    "Vorsicht! Je stärker der Schutzschild,",
+    "umso geringer Ihre Waffenwirkung...",
+    "Den Energieverbrauch genau überwachen!"
+   ]
+  },
+  {
+   "help_rect": 27,
+   "title": "SCHUTZSCHILD ABSCHWÄCHEN",
+   "lines": [
+    "Vorsicht! Je schwächer der Schild,",
+    "umso wirkungsvoller sind Ihre Waffen...",
+    "Aber Sie werden leichter verwundbar!"
+   ]
+  },
+  {
+   "help_rect": 29,
+   "title": "WAFFENSCHLAGKRAFT VERSTÄRKEN",
+   "lines": [
+    "Vorsicht! Je wirkungsvoller Ihre Waffe,",
+    "umso geringer der Schutzschild. Auch",
+    "ändert sich Verbrauch je nach Waffe!"
+   ]
+  },
+  {
+   "help_rect": 28,
+   "title": "WAFFENSCHLAGKRAFT VERRINGERN",
+   "lines": [
+    "Vorsicht! Je schwächer Ihre Waffe,",
+    "umso besser der Schutz. Auch ändert",
+    "sich der Verbrauch je nach Waffe!"
+   ]
+  },
+  {
+   "help_rect": 30,
+   "title": "STÄRKE DES SCHUTZSCHIRMS",
+   "lines": [
+    "Diese (in blau) ist gekoppelt",
+    "mit der Waffenstärke (in rot)"
+   ]
+  },
+  {
+   "help_rect": 31,
+   "title": "DURCHSCHLAGSKRAFT DER WAFFE",
+   "lines": [
+    "Diese (in rot) ist gekoppelt",
+    "mit der Schutzwirkung (in blau)"
+   ]
+  },
+  {
+   "help_rect": 32,
+   "title": "INFORMATION",
+   "lines": [
+    "Diese Bildschirmfenster gibt den",
+    "Namen des angewählten Objekts an."
+   ]
+  },
+  {
+   "help_rect": 33,
+   "title": "RADAR",
+   "lines": [
+    "Bildschirm zeigt die Objekte an,",
+    "die in Ihrer Umgebung vorhanden sind"
+   ]
+  }
+ ]
+}

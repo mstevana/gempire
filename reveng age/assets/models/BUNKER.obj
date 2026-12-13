@@ -1,0 +1,59 @@
+# BUNKER  header [-1, 5, 25, 17, 1, 100, 0, 1500, 0, -32704]
+mtllib vga.mtl
+v -30 20 30
+v 30 20 30
+v 30 20 -30
+v -30 20 -30
+v -50 40 50
+v 50 40 50
+v 50 40 -50
+v -50 40 -50
+v -20 120 20
+v 20 120 20
+v 20 120 -20
+v -20 120 -20
+v -40 40 50
+v 40 40 50
+v 50 40 -40
+v -50 40 -40
+v -50 40 40
+v 50 40 40
+v 40 40 -50
+v -40 40 -50
+v -70 0 70
+v 70 0 70
+v 70 0 -70
+v -70 0 -70
+v 0 34 0
+usemtl p9
+f 3 7 6 2
+usemtl p11
+f 3 4 8 7
+usemtl p13
+f 4 1 5 8
+usemtl p14
+f 8 5 9 12
+usemtl p12
+f 12 11 7 8
+usemtl p10
+f 11 10 6 7
+usemtl p12
+f 10 9 5 6
+usemtl p11
+f 1 2 6 5
+usemtl p4
+f 1 4 3 2
+usemtl p12
+f 7 23 19
+usemtl p10
+f 7 15 23
+f 6 22 18
+usemtl p12
+f 6 14 22
+usemtl p14
+f 5 17 21
+usemtl p12
+f 13 5 21
+f 20 24 8
+usemtl p14
+f 8 24 16

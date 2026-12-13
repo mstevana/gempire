@@ -1,0 +1,10 @@
+# DEPOBIS  header [-1, 5, 5, 2, 1, 25, 0, 500, 0, -32704]
+mtllib vga.mtl
+v 0 25 20
+v 0 25 -20
+v 20 0 0
+v -20 0 0
+v 0 16 0
+usemtl p2
+f 3 2 1
+f 2 4 1

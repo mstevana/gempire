@@ -1,0 +1,68 @@
+[LASER]
+LASER
+Arma de rayo laser
+Energía Utilizada: 10%
+Uso: destrucción
+Nota: puede destruir
+algunas trampas
+.
+
+[ETOUR]
+ATURDIDOR
+Arma de flujo sónico
+Energía Utilizada: 10%
+Uso: inmovilización
+Nota: efecto
+totalmente momentáneo
+.
+
+[GAZ]
+LANZA-GAS
+Proyector de gas fluo
+Energía Utilizada: 20%
+Uso: ahogo
+Nota: destruye el
+oxígeno del entorno
+.
+
+[FUSION]
+FUSIL DE FUSION
+Lanzador de plasma
+Energía Utilizada: 30%
+Uso: destrucción
+Nota: aumenta la
+temperatura interna
+.
+
+[SPHEROGEL]
+SPHEROGEL
+Proyector de gas cryo
+Energía Utilizada: 10%
+Uso: inmovilización
+Nota: puede helar los
+mecanismos frágiles
+.
+
+[GRENADE]
+GRANADA
+Bomba A arrojable
+Energía Utilizada: 0%
+Uso: destrucción
+Nota: ineficacia
+contra pantallas Beta
+.
+
+[MINE]
+MINA
+Bomba neutrogénica
+Energía Utilizada: 0%
+Uso: destrucción
+Nota: disparo por
+proximidad
+.
+
+[TEST]
+Acción
+Función
+.
+

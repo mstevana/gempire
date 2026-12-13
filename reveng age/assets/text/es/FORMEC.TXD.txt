@@ -1,0 +1,39 @@
+[ANTIGRAV]
+GENERADOR ANTIGRAV
+Repulsor de campo
+gravitatorio
+de potencia media
+Altitud fija =  120cm
+.
+
+[MOTEUR]
+BLOC MOTOR
+Modulador
+electro-magnético
+alternativo de
+compensador integrado
+Velocidad = 20 m/s
+.
+
+[MAINTIEN]
+CONSERVACION DE VIDA
+Aprovisionado
+por dos esferas de
+vida, este aparato
+proporciona agua,
+alimentos y oxígeno
+.
+
+[PROTECT]
+PROTECCION
+Pantalla de estasis
+regulable utilizando
+la energía de combate
+Protección contra
+todas las armas
+.
+
+[TABLEAU]
+COMANDOS
+
+.

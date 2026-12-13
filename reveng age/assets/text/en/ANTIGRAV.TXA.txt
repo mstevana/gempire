@@ -1,0 +1,6 @@
+ANTIGRAV GENERATOR
+Repulser of medium
+power gravity
+fields.
+Fixed altitude = 120cm
+

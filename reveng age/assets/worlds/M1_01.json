@@ -1,0 +1,1940 @@
+{
+ "version": 15,
+ "scripts": [
+  {
+   "id": 411,
+   "bind": "object_id 411",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 28,
+     "name": "morph_setup(a->b)",
+     "a": 909,
+     "b": 910,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 29,
+     "name": "morph_frame(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 36,
+     "name": "block_until_done(d)?",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 4
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 2
+    },
+    {
+     "op": 36,
+     "name": "block_until_done(d)?",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": -4
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -83883008,
+     "b": -235372543,
+     "c": 524291,
+     "d": -6626
+    }
+   ]
+  },
+  {
+   "id": -8,
+   "bind": "object_index 8",
+   "code": [
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 25
+    },
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 24
+    },
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 22
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -16514048,
+     "b": 185207040,
+     "c": -14678975,
+     "d": 245
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "bind": "object_id 50",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 5,
+     "name": "rotate_rel(a,b,c)",
+     "a": 0,
+     "b": -90,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 15,
+     "name": "set_forward_speed(a)",
+     "a": 3,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 45
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 2
+    },
+    {
+     "op": 6,
+     "name": "rotate_abs(a,b,c)",
+     "a": 0,
+     "b": 90,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 15,
+     "name": "set_forward_speed(a)",
+     "a": 3,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 45
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 1448366657,
+     "b": 1476329647,
+     "c": -1784217577,
+     "d": -17920
+    }
+   ]
+  },
+  {
+   "id": 641,
+   "bind": "object_id 641",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 15,
+     "name": "set_forward_speed(a)",
+     "a": 3,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 70
+    },
+    {
+     "op": 5,
+     "name": "rotate_rel(a,b,c)",
+     "a": 0,
+     "b": -90,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 30
+    },
+    {
+     "op": 5,
+     "name": "rotate_rel(a,b,c)",
+     "a": 0,
+     "b": -90,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 73
+    },
+    {
+     "op": 5,
+     "name": "rotate_rel(a,b,c)",
+     "a": 0,
+     "b": -90,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 30
+    },
+    {
+     "op": 5,
+     "name": "rotate_rel(a,b,c)",
+     "a": 0,
+     "b": -90,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 0,
+     "b": -90,
+     "c": 0,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "id": 603,
+   "bind": "object_id 603",
+   "code": [
+    {
+     "op": 13,
+     "name": "hide_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 28,
+     "name": "morph_setup(a->b)",
+     "a": 915,
+     "b": 916,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 29,
+     "name": "morph_frame(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 28,
+     "name": "morph_setup(a->b)",
+     "a": 915,
+     "b": 916,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 29,
+     "name": "morph_frame(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 10,
+     "name": "start_actors(id d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 611
+    },
+    {
+     "op": 14,
+     "name": "show_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 36,
+     "name": "block_until_done(d)?",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 4
+    },
+    {
+     "op": 13,
+     "name": "hide_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 7,
+     "name": "goto(label d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -1241233919,
+     "b": 2129664,
+     "c": 131264,
+     "d": -20733
+    }
+   ]
+  },
+  {
+   "id": 611,
+   "bind": "object_id 611",
+   "code": [
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 13,
+     "name": "hide_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 14,
+     "name": "show_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)?",
+     "a": 1,
+     "b": 1,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)?",
+     "a": 2,
+     "b": 2,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)?",
+     "a": 3,
+     "b": 3,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)?",
+     "a": 4,
+     "b": 4,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)?",
+     "a": 5,
+     "b": 5,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)?",
+     "a": 6,
+     "b": 6,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 7,
+     "name": "goto(label d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 235627522,
+     "b": 1711152141,
+     "c": 1325400834,
+     "d": 107
+    }
+   ]
+  },
+  {
+   "id": 733,
+   "bind": "object_id 733",
+   "code": [
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 40
+    },
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 37
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 1444941531,
+     "b": 1481983305,
+     "c": 0,
+     "d": 30564
+    }
+   ]
+  }
+ ],
+ "header": {
+  "view_range_28": 400,
+  "w2A": 20000,
+  "w2C": 10,
+  "w2E": 7,
+  "w30": 3,
+  "w32": 14,
+  "w34": 29,
+  "w38": 0,
+  "w36": 0,
+  "pitch_3A": 0,
+  "focal_3C": 250
+ },
+ "models": [
+  "NULOS.3D",
+  "VEHIC01.3D",
+  "PLAF.3D",
+  "CELULE.3D",
+  "CEL01.3D",
+  "CEL02.3D",
+  "CEL03.3D",
+  "CEL04.3D",
+  "CEL05.3D",
+  "CEL06.3D",
+  "PORCEL02.3D",
+  "PORCEL01.3D",
+  "ROBOT1.3D",
+  "GORE.3D",
+  "BONZE2.3D",
+  "NBC2.3D",
+  "EXPLOS01.3D",
+  "EXPLOS02.3D",
+  "MERDOS.3D"
+ ],
+ "objects": [
+  {
+   "index": 0,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 0,
+   "pos": [
+    -1440,
+    -5,
+    -128
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 1,
+   "model_index": 1,
+   "model": "VEHIC01.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 1,
+   "pos": [
+    455,
+    -15,
+    -100
+   ],
+   "matrix": [
+    [
+     6,
+     0,
+     -16372
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     16360,
+     0,
+     13
+    ]
+   ],
+   "angles": [
+    0,
+    270,
+    0
+   ]
+  },
+  {
+   "index": 2,
+   "model_index": 2,
+   "model": "PLAF.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 702,
+   "pos": [
+    0,
+    -80,
+    -192
+   ],
+   "yaw": 90
+  },
+  {
+   "index": 3,
+   "model_index": 2,
+   "model": "PLAF.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 702,
+   "pos": [
+    0,
+    -80,
+    8
+   ],
+   "yaw": 90
+  },
+  {
+   "index": 4,
+   "model_index": 2,
+   "model": "PLAF.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 702,
+   "pos": [
+    0,
+    -80,
+    -392
+   ],
+   "yaw": 90
+  },
+  {
+   "index": 5,
+   "model_index": 3,
+   "model": "CELULE.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 321,
+   "pos": [
+    -450,
+    0,
+    -100
+   ],
+   "yaw": 90
+  },
+  {
+   "index": 6,
+   "model_index": 3,
+   "model": "CELULE.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 321,
+   "pos": [
+    -450,
+    0,
+    -400
+   ],
+   "yaw": 90
+  },
+  {
+   "index": 7,
+   "model_index": 3,
+   "model": "CELULE.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 321,
+   "pos": [
+    -450,
+    0,
+    200
+   ],
+   "yaw": 90
+  },
+  {
+   "index": 8,
+   "model_index": 3,
+   "model": "CELULE.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 321,
+   "pos": [
+    450,
+    0,
+    -100
+   ],
+   "matrix": [
+    [
+     0,
+     0,
+     -16384
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     16384,
+     0,
+     0
+    ]
+   ],
+   "angles": [
+    0,
+    270,
+    0
+   ]
+  },
+  {
+   "index": 9,
+   "model_index": 3,
+   "model": "CELULE.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 321,
+   "pos": [
+    450,
+    0,
+    -400
+   ],
+   "yaw": 270
+  },
+  {
+   "index": 10,
+   "model_index": 3,
+   "model": "CELULE.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 321,
+   "pos": [
+    450,
+    0,
+    200
+   ],
+   "yaw": 270
+  },
+  {
+   "index": 11,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 799,
+   "pos": [
+    -1312,
+    -5,
+    -640
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 12,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 833,
+   "pos": [
+    -1264,
+    -5,
+    -623
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 13,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 799,
+   "pos": [
+    -1440,
+    -5,
+    -384
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 14,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 799,
+   "pos": [
+    -1312,
+    -5,
+    -384
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 15,
+   "model_index": 4,
+   "model": "CEL01.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 701,
+   "pos": [
+    -400,
+    -40,
+    200
+   ],
+   "yaw": 265
+  },
+  {
+   "index": 16,
+   "model_index": 5,
+   "model": "CEL02.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 701,
+   "pos": [
+    -400,
+    -40,
+    -100
+   ],
+   "yaw": 90
+  },
+  {
+   "index": 17,
+   "model_index": 6,
+   "model": "CEL03.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 701,
+   "pos": [
+    -400,
+    -40,
+    -400
+   ],
+   "yaw": 95
+  },
+  {
+   "index": 18,
+   "model_index": 7,
+   "model": "CEL04.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 701,
+   "pos": [
+    400,
+    -40,
+    -400
+   ],
+   "yaw": 280
+  },
+  {
+   "index": 19,
+   "model_index": 8,
+   "model": "CEL05.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 701,
+   "pos": [
+    400,
+    -40,
+    -100
+   ],
+   "yaw": 270
+  },
+  {
+   "index": 20,
+   "model_index": 9,
+   "model": "CEL06.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 701,
+   "pos": [
+    400,
+    -40,
+    200
+   ],
+   "yaw": 275
+  },
+  {
+   "index": 21,
+   "model_index": 10,
+   "model": "PORCEL02.3D",
+   "editor_byte": 14,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 910,
+   "pos": [
+    -1568,
+    0,
+    -25
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 22,
+   "model_index": 11,
+   "model": "PORCEL01.3D",
+   "editor_byte": 14,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 411,
+   "pos": [
+    -410,
+    0,
+    -100
+   ],
+   "matrix": [
+    [
+     6,
+     0,
+     -16372
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     16360,
+     0,
+     13
+    ]
+   ],
+   "angles": [
+    0,
+    270,
+    0
+   ]
+  },
+  {
+   "index": 23,
+   "model_index": 11,
+   "model": "PORCEL01.3D",
+   "editor_byte": 15,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 909,
+   "pos": [
+    -1483,
+    0,
+    0
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 24,
+   "model_index": 11,
+   "model": "PORCEL01.3D",
+   "editor_byte": 14,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 411,
+   "pos": [
+    -410,
+    0,
+    200
+   ],
+   "matrix": [
+    [
+     6,
+     0,
+     -16372
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     16360,
+     0,
+     13
+    ]
+   ],
+   "angles": [
+    0,
+    270,
+    0
+   ]
+  },
+  {
+   "index": 25,
+   "model_index": 11,
+   "model": "PORCEL01.3D",
+   "editor_byte": 14,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 411,
+   "pos": [
+    -410,
+    0,
+    -400
+   ],
+   "matrix": [
+    [
+     6,
+     0,
+     -16372
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     16360,
+     0,
+     13
+    ]
+   ],
+   "angles": [
+    0,
+    270,
+    0
+   ]
+  },
+  {
+   "index": 26,
+   "model_index": 11,
+   "model": "PORCEL01.3D",
+   "editor_byte": 14,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 411,
+   "pos": [
+    410,
+    0,
+    -100
+   ],
+   "matrix": [
+    [
+     11,
+     0,
+     16356
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     -16370,
+     0,
+     5
+    ]
+   ],
+   "angles": [
+    0,
+    90,
+    0
+   ]
+  },
+  {
+   "index": 27,
+   "model_index": 11,
+   "model": "PORCEL01.3D",
+   "editor_byte": 14,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 411,
+   "pos": [
+    410,
+    0,
+    200
+   ],
+   "matrix": [
+    [
+     11,
+     0,
+     16356
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     -16370,
+     0,
+     5
+    ]
+   ],
+   "angles": [
+    0,
+    90,
+    0
+   ]
+  },
+  {
+   "index": 28,
+   "model_index": 11,
+   "model": "PORCEL01.3D",
+   "editor_byte": 14,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 411,
+   "pos": [
+    410,
+    0,
+    -400
+   ],
+   "matrix": [
+    [
+     11,
+     0,
+     16356
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     -16370,
+     0,
+     5
+    ]
+   ],
+   "angles": [
+    0,
+    90,
+    0
+   ]
+  },
+  {
+   "index": 29,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 799,
+   "pos": [
+    -1312,
+    -5,
+    -512
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 30,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 832,
+   "pos": [
+    -1696,
+    -5,
+    -512
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 31,
+   "model_index": 12,
+   "model": "ROBOT1.3D",
+   "editor_byte": 245,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 641,
+   "pos": [
+    50,
+    0,
+    -384
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 32,
+   "model_index": 13,
+   "model": "GORE.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    176,
+    -5,
+    200
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 33,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 799,
+   "pos": [
+    -1440,
+    -5,
+    -640
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 34,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 799,
+   "pos": [
+    -1440,
+    -5,
+    -512
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 35,
+   "model_index": 2,
+   "model": "PLAF.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 702,
+   "pos": [
+    0,
+    -80,
+    208
+   ],
+   "yaw": 90
+  },
+  {
+   "index": 36,
+   "model_index": 14,
+   "model": "BONZE2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 41,
+   "pos": [
+    -144,
+    -5,
+    -96
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 37,
+   "model_index": 15,
+   "model": "NBC2.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 611,
+   "pos": [
+    -1680,
+    0,
+    -24
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 38,
+   "model_index": 16,
+   "model": "EXPLOS01.3D",
+   "editor_byte": 11,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 915,
+   "pos": [
+    -1680,
+    0,
+    -216
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 39,
+   "model_index": 17,
+   "model": "EXPLOS02.3D",
+   "editor_byte": 11,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 916,
+   "pos": [
+    -1680,
+    0,
+    -280
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 40,
+   "model_index": 16,
+   "model": "EXPLOS01.3D",
+   "editor_byte": 11,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 603,
+   "pos": [
+    -1616,
+    0,
+    -216
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 41,
+   "model_index": 18,
+   "model": "MERDOS.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 733,
+   "pos": [
+    368,
+    0,
+    -72
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "boxes": [],
+ "editor_path": "",
+ "zones": [],
+ "section7": [],
+ "ground_polygons": [
+  {
+   "tag": 11,
+   "points": [
+    [
+     -479,
+     226
+    ],
+    [
+     -476,
+     176
+    ],
+    [
+     -135,
+     178
+    ],
+    [
+     -135,
+     226
+    ]
+   ]
+  },
+  {
+   "tag": 11,
+   "points": [
+    [
+     133,
+     226
+    ],
+    [
+     133,
+     175
+    ],
+    [
+     479,
+     175
+    ],
+    [
+     477,
+     226
+    ]
+   ]
+  },
+  {
+   "tag": 11,
+   "points": [
+    [
+     -479,
+     -75
+    ],
+    [
+     -479,
+     -125
+    ],
+    [
+     -135,
+     -122
+    ],
+    [
+     -135,
+     -74
+    ]
+   ]
+  },
+  {
+   "tag": 11,
+   "points": [
+    [
+     133,
+     -74
+    ],
+    [
+     133,
+     -125
+    ],
+    [
+     479,
+     -125
+    ],
+    [
+     479,
+     -75
+    ]
+   ]
+  },
+  {
+   "tag": 11,
+   "points": [
+    [
+     -479,
+     -375
+    ],
+    [
+     -479,
+     -425
+    ],
+    [
+     -131,
+     -425
+    ],
+    [
+     -131,
+     -374
+    ]
+   ]
+  },
+  {
+   "tag": 11,
+   "points": [
+    [
+     133,
+     -374
+    ],
+    [
+     133,
+     -425
+    ],
+    [
+     479,
+     -425
+    ],
+    [
+     479,
+     -375
+    ]
+   ]
+  },
+  {
+   "tag": 11,
+   "points": [
+    [
+     -147,
+     247
+    ],
+    [
+     -148,
+     -444
+    ],
+    [
+     144,
+     -444
+    ],
+    [
+     145,
+     247
+    ]
+   ]
+  }
+ ],
+ "segments": [],
+ "sequences": [],
+ "keyframes": [],
+ "trailing_bytes": [
+  1,
+  1,
+  1,
+  1
+ ],
+ "_consumed": 3133,
+ "_size": 3137,
+ "_name": "M1_01",
+ "_source": "WORLD/M1_01.3DW",
+ "_missing_models": [],
+ "_sprite_models": [
+  "BONZE2.3D",
+  "GORE.3D",
+  "NBC2.3D"
+ ],
+ "_map_palette": "JOUR_1.CLT"
+}

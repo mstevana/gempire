@@ -1,0 +1,36 @@
+# 4X4  header [-1, 5, 13, 12, 1, 100, 0, 500, 0, -32704]
+mtllib vga.mtl
+v 20 1 -25
+v -20 1 -25
+v -20 1 25
+v 20 1 25
+v 25 -2 -20
+v -25 -2 -20
+v -25 -2 20
+v 25 -2 20
+v 30 4 -10
+v 30 4 20
+v -30 4 20
+v -30 4 -10
+v 0 1 0
+usemtl p10
+f 5 6 2 1
+usemtl p9
+f 4 3 7 8
+usemtl p8
+f 7 6 5 8
+usemtl p14
+f 4 1 2 3
+usemtl p11
+f 11 12 6 7
+f 8 5 9 10
+usemtl p13
+f 10 4 1 9
+f 3 11 12 2
+usemtl p3
+f 11 7 3
+usemtl p12
+f 12 2 6
+f 9 5 1
+usemtl p3
+f 4 8 10

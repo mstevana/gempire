@@ -1,0 +1,1138 @@
+{
+ "game": "age",
+ "format": "age-travel-1",
+ "engine_edges": [
+  {
+   "from": "*",
+   "to": "M9_00",
+   "how": "survival stat [0x20A] reaches 0: \"YOU'RE DEAD!\" 15 frames, then M9_00 (14D0:044C..04D3)"
+  },
+  {
+   "from": "M3_00",
+   "to": "M1_00",
+   "how": "Esc in the arrival scene (planet 3, 0357:0E4B)"
+  },
+  {
+   "from": "start",
+   "to": "M3_00",
+   "how": "default start level W3 ([0x245C] = 3, 10C3:0030)"
+  }
+ ],
+ "edges": [
+  {
+   "from": "M1_00",
+   "to": "M6_00",
+   "count": 1,
+   "cached": [
+    true
+   ],
+   "calls": [
+    {
+     "from": "M1_00",
+     "to": "M6_00",
+     "cache_current": true,
+     "pc": 1441,
+     "entered_by": [
+      {
+       "trigger": 75,
+       "event": "action",
+       "key": "obj#235 CLIPRIS.3D id=640 @[-88, 0, 1250]",
+       "param": "fresh entry (high detail) / use"
+      }
+     ],
+     "guards": []
+    }
+   ]
+  },
+  {
+   "from": "M1_00",
+   "to": "M6_01",
+   "count": 1,
+   "cached": [
+    true
+   ],
+   "calls": [
+    {
+     "from": "M1_00",
+     "to": "M6_01",
+     "cache_current": true,
+     "pc": 2221,
+     "entered_by": [
+      {
+       "trigger": 109,
+       "event": "action",
+       "key": "obj#230 BADGTECH.3D id=631 @[3356, -10, 4084]",
+       "param": "action 20"
+      }
+     ],
+     "guards": []
+    }
+   ]
+  },
+  {
+   "from": "M1_00",
+   "to": "M6_02",
+   "count": 3,
+   "cached": [
+    false,
+    true
+   ],
+   "calls": [
+    {
+     "from": "M1_00",
+     "to": "M6_02",
+     "cache_current": true,
+     "pc": 684,
+     "entered_by": [
+      {
+       "trigger": 35,
+       "event": "label",
+       "key": "label 13",
+       "param": 255,
+       "called_from": [
+        {
+         "trigger": 38,
+         "event": "action",
+         "key": "obj#17 BADGPARR.3D id=633 @[0, -8, -50]",
+         "param": "action 22",
+         "via": "0697"
+        }
+       ]
+      }
+     ],
+     "guards": []
+    },
+    {
+     "from": "M1_00",
+     "to": "M6_02",
+     "cache_current": false,
+     "pc": 2244,
+     "entered_by": [
+      {
+       "trigger": 111,
+       "event": "action",
+       "key": "obj#232 BADGPARR.3D id=633 @[4000, -8, -3040]",
+       "param": "action 22"
+      },
+      {
+       "trigger": 112,
+       "event": "action",
+       "key": "obj#232 BADGPARR.3D id=633 @[4000, -8, -3040]",
+       "param": "fresh entry (high detail) / use"
+      }
+     ],
+     "guards": []
+    },
+    {
+     "from": "M1_00",
+     "to": "M6_02",
+     "cache_current": true,
+     "pc": 5775,
+     "entered_by": [
+      {
+       "trigger": 281,
+       "event": "label",
+       "key": "label 15",
+       "param": 255,
+       "called_from": [
+        {
+         "trigger": 241,
+         "event": "hit",
+         "key": "obj#1 VEHIC01.3D id=1 @[-3744, -15, 3206]",
+         "param": "damage kind (0 = any)",
+         "via": "5341"
+        }
+       ]
+      }
+     ],
+     "guards": [
+      "5667 IF_VAR gvar70 == 1",
+      "5737 IF_VAR gvar29 == 1"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "M1_00",
+   "to": "M6_04",
+   "count": 1,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M1_00",
+     "to": "M6_04",
+     "cache_current": false,
+     "pc": 2234,
+     "entered_by": [
+      {
+       "trigger": 110,
+       "event": "action",
+       "key": "obj#231 BADGRACH.3D id=632 @[-3760, -8, -2993]",
+       "param": "action 19"
+      }
+     ],
+     "guards": []
+    }
+   ]
+  },
+  {
+   "from": "M1_01",
+   "to": "M6_03",
+   "count": 1,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M1_01",
+     "to": "M6_03",
+     "cache_current": false,
+     "pc": 175,
+     "entered_by": [
+      {
+       "trigger": 11,
+       "event": "label",
+       "key": "label 3",
+       "param": 255,
+       "called_from": [
+        {
+         "trigger": 10,
+         "event": "action",
+         "key": "obj#36 BONZE2.3D id=41 @[-144, -5, -96]",
+         "param": "communication (F6 twice on a Being)",
+         "via": "0123"
+        }
+       ]
+      }
+     ],
+     "guards": [
+      "0167 IF_VAR gvar24 == 2"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "M1_01",
+   "to": "M6_04",
+   "count": 1,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M1_01",
+     "to": "M6_04",
+     "cache_current": false,
+     "pc": 186,
+     "entered_by": [
+      {
+       "trigger": 11,
+       "event": "label",
+       "key": "label 3",
+       "param": 255,
+       "called_from": [
+        {
+         "trigger": 10,
+         "event": "action",
+         "key": "obj#36 BONZE2.3D id=41 @[-144, -5, -96]",
+         "param": "communication (F6 twice on a Being)",
+         "via": "0123"
+        }
+       ]
+      }
+     ],
+     "guards": [
+      "0167 IF_VAR gvar24 == 2"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "M2_00",
+   "to": "M2_01",
+   "count": 1,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M2_00",
+     "to": "M2_01",
+     "cache_current": false,
+     "pc": 3364,
+     "entered_by": [
+      {
+       "trigger": 137,
+       "event": "label",
+       "key": "label 11",
+       "param": 255,
+       "called_from": [
+        {
+         "trigger": 136,
+         "event": "item",
+         "key": "item 22 Gravitik bomb",
+         "param": "item event (1 taken, 2 dropped, 3 used...)",
+         "via": "3358"
+        }
+       ]
+      }
+     ],
+     "guards": []
+    }
+   ]
+  },
+  {
+   "from": "M3_00",
+   "to": "M1_00",
+   "count": 1,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M3_00",
+     "to": "M1_00",
+     "cache_current": false,
+     "pc": 28,
+     "entered_by": [
+      {
+       "trigger": 3,
+       "event": "seq_event_ES",
+       "key": "code 6",
+       "param": 255
+      }
+     ],
+     "guards": []
+    }
+   ]
+  },
+  {
+   "from": "M4_00",
+   "to": "M4_01",
+   "count": 1,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M4_00",
+     "to": "M4_01",
+     "cache_current": false,
+     "pc": 1971,
+     "entered_by": [
+      {
+       "trigger": 66,
+       "event": "action",
+       "key": "obj#8 CLIPRIS.3D id=523 @[0, 0, -102]",
+       "param": "fresh entry (high detail) / use"
+      }
+     ],
+     "guards": []
+    }
+   ]
+  },
+  {
+   "from": "M4_00",
+   "to": "M5_00",
+   "count": 1,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M4_00",
+     "to": "M5_00",
+     "cache_current": false,
+     "pc": 1904,
+     "entered_by": [
+      {
+       "trigger": 64,
+       "event": "label",
+       "key": "label 50",
+       "param": 255,
+       "called_from": [
+        {
+         "trigger": 63,
+         "event": "action",
+         "key": "obj#88 YODA.3D id=37 @[-539, -5, -261]",
+         "param": "communication (F6 twice on a Being)",
+         "via": "1879"
+        }
+       ]
+      }
+     ],
+     "guards": []
+    }
+   ]
+  },
+  {
+   "from": "M4_01",
+   "to": "M5_00",
+   "count": 1,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M4_01",
+     "to": "M5_00",
+     "cache_current": false,
+     "pc": 50,
+     "entered_by": [
+      {
+       "trigger": 6,
+       "event": "label",
+       "key": "label 15",
+       "param": 255,
+       "called_from": [
+        {
+         "trigger": 5,
+         "event": "action",
+         "key": "obj#52 CERBER.3D id=52 @[816, 0, -840]",
+         "param": "player event 1",
+         "via": "0030"
+        },
+        {
+         "trigger": 26,
+         "event": "hit",
+         "key": "obj#1 VEHIC01.3D id=1 @[-832, -15, 760]",
+         "param": "damage kind (0 = any)",
+         "via": "0710"
+        }
+       ]
+      }
+     ],
+     "guards": [
+      "0033 IF_VAR obj#52.var == 3"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "M5_00",
+   "to": "M2_00",
+   "count": 1,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M5_00",
+     "to": "M2_00",
+     "cache_current": false,
+     "pc": 106,
+     "entered_by": [
+      {
+       "trigger": 7,
+       "event": "seq_event_ES",
+       "key": "code 3",
+       "param": 255
+      }
+     ],
+     "guards": []
+    }
+   ]
+  },
+  {
+   "from": "M5_00",
+   "to": "M4_00",
+   "count": 1,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M5_00",
+     "to": "M4_00",
+     "cache_current": false,
+     "pc": 66,
+     "entered_by": [
+      {
+       "trigger": 5,
+       "event": "seq_event_ES",
+       "key": "code 2",
+       "param": 255
+      }
+     ],
+     "guards": []
+    }
+   ]
+  },
+  {
+   "from": "M5_00",
+   "to": "M6_01",
+   "count": 1,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M5_00",
+     "to": "M6_01",
+     "cache_current": false,
+     "pc": 93,
+     "entered_by": [
+      {
+       "trigger": 6,
+       "event": "seq_event_ES",
+       "key": "code 1",
+       "param": 255
+      }
+     ],
+     "guards": [
+      "0076 IF_VAR gvar45 == 1"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "M5_00",
+   "to": "M6_04",
+   "count": 1,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M5_00",
+     "to": "M6_04",
+     "cache_current": false,
+     "pc": 82,
+     "entered_by": [
+      {
+       "trigger": 6,
+       "event": "seq_event_ES",
+       "key": "code 1",
+       "param": 255
+      }
+     ],
+     "guards": [
+      "0076 IF_VAR gvar45 == 1"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "M6_00",
+   "to": "M1_00",
+   "count": 1,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M6_00",
+     "to": "M1_00",
+     "cache_current": false,
+     "pc": 435,
+     "entered_by": [
+      {
+       "trigger": 35,
+       "event": "label",
+       "key": "label 87",
+       "param": 255,
+       "called_from": [
+        {
+         "trigger": 23,
+         "event": "label",
+         "key": "label 50",
+         "param": 255,
+         "via": "0356"
+        },
+        {
+         "trigger": 25,
+         "event": "action",
+         "key": "2D hotspot 3",
+         "param": "action 50",
+         "via": "0371"
+        },
+        {
+         "trigger": 31,
+         "event": "action",
+         "key": "2D hotspot 8",
+         "param": "action 50",
+         "via": "0415"
+        },
+        {
+         "trigger": 45,
+         "event": "label",
+         "key": "label 106",
+         "param": 255,
+         "via": "0492"
+        },
+        {
+         "trigger": 52,
+         "event": "label",
+         "key": "label 115",
+         "param": 255,
+         "via": "0538"
+        },
+        {
+         "trigger": 64,
+         "event": "label",
+         "key": "label 134",
+         "param": 255,
+         "via": "0617"
+        },
+        {
+         "trigger": 70,
+         "event": "label",
+         "key": "label 144",
+         "param": 255,
+         "via": "0653"
+        },
+        {
+         "trigger": 77,
+         "event": "label",
+         "key": "label 155",
+         "param": 255,
+         "via": "0692"
+        }
+       ]
+      }
+     ],
+     "guards": []
+    }
+   ]
+  },
+  {
+   "from": "M6_01",
+   "to": "M1_00",
+   "count": 1,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M6_01",
+     "to": "M1_00",
+     "cache_current": false,
+     "pc": 193,
+     "entered_by": [
+      {
+       "trigger": 18,
+       "event": "label",
+       "key": "label 120",
+       "param": 255,
+       "called_from": [
+        {
+         "trigger": 6,
+         "event": "action",
+         "key": "2D hotspot 0",
+         "param": "action 50",
+         "via": "0106"
+        },
+        {
+         "trigger": 17,
+         "event": "label",
+         "key": "label 119",
+         "param": 255,
+         "via": "0175"
+        },
+        {
+         "trigger": 19,
+         "event": "action",
+         "key": "2D hotspot 2",
+         "param": "action 50",
+         "via": "0201"
+        },
+        {
+         "trigger": 23,
+         "event": "label",
+         "key": "label 133",
+         "param": 255,
+         "via": "0222"
+        }
+       ]
+      }
+     ],
+     "guards": []
+    }
+   ]
+  },
+  {
+   "from": "M6_01",
+   "to": "M5_00",
+   "count": 1,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M6_01",
+     "to": "M5_00",
+     "cache_current": false,
+     "pc": 267,
+     "entered_by": [
+      {
+       "trigger": 30,
+       "event": "label",
+       "key": "label 170",
+       "param": 255,
+       "called_from": [
+        {
+         "trigger": 24,
+         "event": "action",
+         "key": "2D hotspot 0",
+         "param": "action 51",
+         "via": "0232"
+        },
+        {
+         "trigger": 29,
+         "event": "label",
+         "key": "label 162",
+         "param": 255,
+         "via": "0263"
+        },
+        {
+         "trigger": 31,
+         "event": "action",
+         "key": "2D hotspot 0",
+         "param": "action 52",
+         "via": "0281"
+        },
+        {
+         "trigger": 32,
+         "event": "action",
+         "key": "2D hotspot 2",
+         "param": "action 52",
+         "via": "0289"
+        }
+       ]
+      }
+     ],
+     "guards": []
+    }
+   ]
+  },
+  {
+   "from": "M6_02",
+   "to": "M1_00",
+   "count": 1,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M6_02",
+     "to": "M1_00",
+     "cache_current": false,
+     "pc": 214,
+     "entered_by": [
+      {
+       "trigger": 20,
+       "event": "near_repeat",
+       "key": "global",
+       "param": 0
+      }
+     ],
+     "guards": [
+      "0206 IF_VAR gvar22 == 3"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "M6_02",
+   "to": "M1_01",
+   "count": 3,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M6_02",
+     "to": "M1_01",
+     "cache_current": false,
+     "pc": 198,
+     "entered_by": [
+      {
+       "trigger": 18,
+       "event": "action",
+       "key": "world",
+       "param": "2D right click"
+      },
+      {
+       "trigger": 19,
+       "event": "label",
+       "key": "label 3",
+       "param": 255,
+       "called_from": [
+        {
+         "trigger": 24,
+         "event": "label",
+         "key": "label 2",
+         "param": 255,
+         "via": "0269"
+        }
+       ]
+      }
+     ],
+     "guards": [
+      "0188 IF_VAR gvar22 == 3"
+     ]
+    },
+    {
+     "from": "M6_02",
+     "to": "M1_01",
+     "cache_current": false,
+     "pc": 227,
+     "entered_by": [],
+     "guards": []
+    },
+    {
+     "from": "M6_02",
+     "to": "M1_01",
+     "cache_current": false,
+     "pc": 383,
+     "entered_by": [
+      {
+       "trigger": 33,
+       "event": "label",
+       "key": "label 0",
+       "param": 255,
+       "called_from": [
+        {
+         "trigger": 32,
+         "event": "label",
+         "key": "label 136",
+         "param": 255,
+         "via": "0375"
+        }
+       ]
+      }
+     ],
+     "guards": []
+    }
+   ]
+  },
+  {
+   "from": "M6_03",
+   "to": "M1_00",
+   "count": 3,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M6_03",
+     "to": "M1_00",
+     "cache_current": false,
+     "pc": 159,
+     "entered_by": [
+      {
+       "trigger": 10,
+       "event": "label",
+       "key": "label 108",
+       "param": 255,
+       "called_from": [
+        {
+         "trigger": 11,
+         "event": "action",
+         "key": "2D hotspot 0",
+         "param": "action 50",
+         "via": "0167"
+        }
+       ]
+      }
+     ],
+     "guards": []
+    },
+    {
+     "from": "M6_03",
+     "to": "M1_00",
+     "cache_current": false,
+     "pc": 297,
+     "entered_by": [
+      {
+       "trigger": 21,
+       "event": "label",
+       "key": "label 128",
+       "param": 255,
+       "called_from": [
+        {
+         "trigger": 11,
+         "event": "action",
+         "key": "2D hotspot 0",
+         "param": "action 50",
+         "via": "0167"
+        },
+        {
+         "trigger": 22,
+         "event": "action",
+         "key": "2D hotspot 0",
+         "param": "action 51",
+         "via": "0305"
+        }
+       ]
+      }
+     ],
+     "guards": []
+    },
+    {
+     "from": "M6_03",
+     "to": "M1_00",
+     "cache_current": false,
+     "pc": 313,
+     "entered_by": [
+      {
+       "trigger": 23,
+       "event": "label",
+       "key": "label 0",
+       "param": 255,
+       "called_from": [
+        {
+         "trigger": 9,
+         "event": "label",
+         "key": "label 107",
+         "param": 255,
+         "via": "0149"
+        },
+        {
+         "trigger": 20,
+         "event": "label",
+         "key": "label 127",
+         "param": 255,
+         "via": "0287"
+        }
+       ]
+      }
+     ],
+     "guards": []
+    }
+   ]
+  },
+  {
+   "from": "M6_04",
+   "to": "M1_00",
+   "count": 1,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M6_04",
+     "to": "M1_00",
+     "cache_current": false,
+     "pc": 365,
+     "entered_by": [
+      {
+       "trigger": 35,
+       "event": "label",
+       "key": "label 0",
+       "param": 255,
+       "called_from": [
+        {
+         "trigger": 13,
+         "event": "label",
+         "key": "label 106",
+         "param": 255,
+         "via": "0150"
+        },
+        {
+         "trigger": 20,
+         "event": "label",
+         "key": "label 115",
+         "param": 255,
+         "via": "0216"
+        },
+        {
+         "trigger": 27,
+         "event": "label",
+         "key": "label 124",
+         "param": 255,
+         "via": "0271"
+        },
+        {
+         "trigger": 32,
+         "event": "label",
+         "key": "label 133",
+         "param": 255,
+         "via": "0307"
+        }
+       ]
+      }
+     ],
+     "guards": [
+      "0339 IF_VAR gvar23 == 0",
+      "0350 IF_VAR gvar23 == 1",
+      "0361 IF_VAR gvar23 == 2"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "M6_04",
+   "to": "M5_00",
+   "count": 3,
+   "cached": [
+    false
+   ],
+   "calls": [
+    {
+     "from": "M6_04",
+     "to": "M5_00",
+     "cache_current": false,
+     "pc": 343,
+     "entered_by": [
+      {
+       "trigger": 35,
+       "event": "label",
+       "key": "label 0",
+       "param": 255,
+       "called_from": [
+        {
+         "trigger": 13,
+         "event": "label",
+         "key": "label 106",
+         "param": 255,
+         "via": "0150"
+        },
+        {
+         "trigger": 20,
+         "event": "label",
+         "key": "label 115",
+         "param": 255,
+         "via": "0216"
+        },
+        {
+         "trigger": 27,
+         "event": "label",
+         "key": "label 124",
+         "param": 255,
+         "via": "0271"
+        },
+        {
+         "trigger": 32,
+         "event": "label",
+         "key": "label 133",
+         "param": 255,
+         "via": "0307"
+        }
+       ]
+      }
+     ],
+     "guards": [
+      "0339 IF_VAR gvar23 == 0"
+     ]
+    },
+    {
+     "from": "M6_04",
+     "to": "M5_00",
+     "cache_current": false,
+     "pc": 354,
+     "entered_by": [
+      {
+       "trigger": 35,
+       "event": "label",
+       "key": "label 0",
+       "param": 255,
+       "called_from": [
+        {
+         "trigger": 13,
+         "event": "label",
+         "key": "label 106",
+         "param": 255,
+         "via": "0150"
+        },
+        {
+         "trigger": 20,
+         "event": "label",
+         "key": "label 115",
+         "param": 255,
+         "via": "0216"
+        },
+        {
+         "trigger": 27,
+         "event": "label",
+         "key": "label 124",
+         "param": 255,
+         "via": "0271"
+        },
+        {
+         "trigger": 32,
+         "event": "label",
+         "key": "label 133",
+         "param": 255,
+         "via": "0307"
+        }
+       ]
+      }
+     ],
+     "guards": [
+      "0339 IF_VAR gvar23 == 0",
+      "0350 IF_VAR gvar23 == 1"
+     ]
+    },
+    {
+     "from": "M6_04",
+     "to": "M5_00",
+     "cache_current": false,
+     "pc": 376,
+     "entered_by": [
+      {
+       "trigger": 35,
+       "event": "label",
+       "key": "label 0",
+       "param": 255,
+       "called_from": [
+        {
+         "trigger": 13,
+         "event": "label",
+         "key": "label 106",
+         "param": 255,
+         "via": "0150"
+        },
+        {
+         "trigger": 20,
+         "event": "label",
+         "key": "label 115",
+         "param": 255,
+         "via": "0216"
+        },
+        {
+         "trigger": 27,
+         "event": "label",
+         "key": "label 124",
+         "param": 255,
+         "via": "0271"
+        },
+        {
+         "trigger": 32,
+         "event": "label",
+         "key": "label 133",
+         "param": 255,
+         "via": "0307"
+        }
+       ]
+      }
+     ],
+     "guards": [
+      "0339 IF_VAR gvar23 == 0",
+      "0350 IF_VAR gvar23 == 1",
+      "0361 IF_VAR gvar23 == 2",
+      "0372 IF_VAR gvar23 == 3"
+     ]
+    }
+   ]
+  }
+ ],
+ "levels": [
+  "M1_00",
+  "M1_01",
+  "M2_00",
+  "M2_01",
+  "M3_00",
+  "M4_00",
+  "M4_01",
+  "M5_00",
+  "M6_00",
+  "M6_01",
+  "M6_02",
+  "M6_03",
+  "M6_04",
+  "M9_00"
+ ]
+}

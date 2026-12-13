@@ -1,0 +1,57 @@
+# RESERVE  header [-1, 5, 25, 17, 5, 100, 0, 1500, 0, -32704]
+mtllib vga.mtl
+v 5 30 -5
+v -5 30 -5
+v -30 50 -30
+v 30 50 -30
+v -5 30 5
+v -30 50 30
+v 5 30 5
+v 30 50 30
+v -30 70 -30
+v 30 70 -30
+v 30 70 30
+v -30 70 30
+v -20 80 -20
+v 20 80 -20
+v -20 80 20
+v 20 80 20
+v -25 0 -25
+v 25 0 -25
+v 25 0 25
+v -25 0 25
+v 0 56 0
+v 27 25 -27
+v 27 25 27
+v -27 25 -27
+v -27 25 27
+usemtl p4
+f 1 2 3 4
+usemtl p5
+f 2 5 6 3
+usemtl p6
+f 5 7 8 6
+usemtl p5
+f 7 1 4 8
+f 9 10 4 3
+usemtl p6
+f 11 8 4 10
+usemtl p7
+f 11 12 6 8
+usemtl p6
+f 6 12 9 3
+usemtl p4
+f 13 14 10 9
+usemtl p5
+f 13 9 12 15
+usemtl p6
+f 15 12 11 16
+usemtl p5
+f 11 10 14 16
+usemtl p9
+f 1 7 5 2
+usemtl p14
+l 4 18
+l 8 19
+l 17 3
+l 20 6

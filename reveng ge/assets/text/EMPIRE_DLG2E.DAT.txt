@@ -1,0 +1,255 @@
+@0006C [=] Hallo Soldat... / Kann ich mal mit Ihnen reden?   {C1c2C3c3C2c1a3}
+@000B9 [=] Tag, Herr Soldat! / Ich hoffe, ich störe nicht!?!   {c2A4a8A4C2a3}
+@000FC ['] Guten Tag, Herr Soldat!   {C1c2C3c3C2c1a3}
+@0012E [6] Grüα Dich, / mein schmucker Gardeoffizier!   {c1B1b3B2C1a3}
+@0016F [$] He, Du Uniformträger!...   {a4c2C2A4a3}
+@00199 [9] Hallo Soldat... / Zeit für ein Schwätzchen?   {C1c2C3c3C2c1a3}
+@001E2 [<] Tag, Herr Soldat! / Ich stör doch nicht, oder..?   {c2A4a8A4C2a3}
+@00224 [%] Guten Tag, Gefreiter!   {C1c2C3c3C2c1a3}
+@00254 [B] Olala, schmucke Uniformen / geben die Euch! Wie gehts?   {c1B1b3B2C1a3}
+@002A1 [*] He Du, tapferer Zinnsoldat!...   {a4c2C2A4a3}
+@002D1 [ ] Tag, der Herr...   {C1c2C3c3C2c1a3}
+@00301 [8] Guten Tag! Ich stör / Sie vielleicht, oder??   {c2A4a8A4C2a3}
+@0033F [)] Na wie gehts uns denn so?   {C1c2C3c3C2c1a3}
+@00373 [>] Na, wie sieht's aus, / mein kleiner Gardeoffizier?   {c1B1b3B2C1a3}
+@003BC [%] Hallo, Du armes Uniformschwein!   {c1a3}
+@003E7 [] Sie wünschen...?   {c1B2b2b2B2C1}
+@00415 [C] Hier treiben sich Grüne rum! / Besser, Sie hauen ab hier!   {c2a4A8a4C2}
+@0045E [I] In Ihrem eigenen Interesse / sollten Sie hier nicht rumtrödeln!   {c1B1b2B1C1}
+@004B2 [7] Netter Spaziergang / in der Gegend hier, was?   {c2B2b4B2C3}
+@004F4 [.] Nicht stehenbleiben! / Los weiter...   {c2a4A8a4C2}
+@00528 [E] Ja, guten Tag, der Herr! / Können Sie sich bitte ausweisen?   {c1B1b3B2C1}
+@0057D [(] Wer sind Sie denn überhaupt?   {c1B1b3B2C1}
+@005AB [4] Tag, der Herr! / Zeigen Sie mal Ihren Paα!   {c1B1b3B2C1}
+@005EA [4] Und wie steht's / eigentlich mit Ihren Papieren?   {c1C1}
+@00629 [] Ausweis! Aber flott!   {c1C1}
+@00649 [F] Sie sind anscheinend nicht / von hier! Einer von den Grünen?   {c1B1b3B2C1}
+@0069F [#] Haben Sie Waffen dabei?   {c1B1b3B2C1}
+@006C8 [] Grün oder Rot?   {C1}
+@006E5 [:] Sind wohl ein lieber Freund / von Voltar, nicht wahr?...   {C1}
+@0072A [=] Keine Bewegung! Ihnen trau / ich keinen Millimeter weit!...   {c1}
+@0076D [*] Aber bitte, / wie geht es Ihnen!   {c1B1b3B2C1}
+@007A7 [4] Ich glaub, wir kennen / uns noch nicht, mein Herr!   {c1}
+@007E1 ["] Wie gehts uns denn so?   {c1B1b3B2C1}
+@0080E [-] He, wohl / auf Abenteuersuche, was?   {c1B1b3B2C1}
+@00846 [ ] Wo brennst denn, Sie Flegel?   {c1}
+@0086C [0] %s,  / Auslandsreporter von Cosmopolis...   {c1C1*04}
+@008AC [] %s  / von Cosmopolis...   {c1C1*04}
+@008D0 [2] %s! Ich mach ne / Reportage für Cosmopolis!   {c1C1*04}
+@0090D [B] Sie haben sicher von mir gehört: / ich bin der berühmte %s!   {c1C1*04}
+@0095A [] %s, von Cosmopolis!   {c1C1*04}
+@0097C [/] %s, / ich bin neutral in diesem Krieg...   {c1C1*04}
+@009BB [3] Ich bin %s, / ein Journalist von auswärts...   {c1C1*04}
+@009F4 ['] %s! / Ich bin fremd auf Ether...   {c1C1*04}
+@00A26 [6] Ich heiαe %s! / und bin keiner von den "Roten"!   {c1C1*04}
+@00A67 [9] Laα mich bloα in Ruhe, / sonst kannst Du was erleben!   {c1C1}
+@00AA6 [H] Darf mich vorstellen: %s,  / Galaxiskorrespondent von Cosmopolis!   {c1C1*04}
+@00AFE [B] Ich werd Sie ja nicht lange / aufhalten! %s von Cosmopolis!   {c1C1*04}
+@00B46 [:] Der Name ist %s! / Ich bin Reporter für Cosmopolis!   {c1C1*04}
+@00B8B [?] Cosmopolis ist Ihnen sicher ein / Begriff, oder? Und %s?   {c1C1*04}
+@00BD5 [B] %s, von Cosmopolis! / Und jetzt antworten Sie gefälligst!!!   {c1C1*04}
+@00C1D [J] Journalist? Dann rat ich Ihnen: / besser gleich zurück zum Astroport!   {C2*99}
+@00C77 [H] Sie sehen doch, daα Sie stören! / Der Feind treibt sich hier rum...   {C2*99}
+@00CC5 [ ] Nicht hier stehenbleiben!   {c1*99}
+@00CF0 [;] Hier gibt's keine Fremdenführer! / Weiter, aber dalli!   {c3*99}
+@00D36 [A] Haun Se bloα ab hier!! / Oder soll ich Ihnen Beine machen?!?   {c3*99}
+@00D7D [O] Ein Staatsbürger des Imperiums?... / Moment, erst mal die Kontrolle!   {a2A2$006*11}
+@00DD2 [(] Wir sind Freunde des Imperiums!...   {c1C1}
+@00E0A [M] Da gibts nur 2 Möglichkeiten: für / das Imperium, oder für die Rothauben!   {c1C1}
+@00E5D [>] Sie sollten sich uns anschlieαen / mein imperialer Freund!   {c1C1}
+@00EA6 [>] Fragen's mal die Rothauben, / ob die Imperialinskis mögen!   {a2A2}
+@00EEF [I] Verduften Sie gefälligst...! / Ich hasse es, wenn man kiebietzt!   {a3C2c2*99}
+@00F3E [L] Ein Journalist, das ist ja toll! / Was interessiert Sie denn?...   {C1c2C3c3C2c1}
+@00F9A [P] Mit Journalisten von auswärts reden / Ist mir zu gefährlich! Adieu!   {c2a4A8a4C2*99}
+@00FF0 [4] O.K., aber 5 Minuten / und keine Sekunde länger!   {a3A3}
+@0102F [R] Irre! Auf unserem ruhigen / Planeten einen Journalisten zu treffen...!   {C1c2C3c3C2c1}
+@0108C [O] Sie gehn mir aufn Wecker... / Weg hier, oder ich ruf die Soldaten!   {c2a4A8a4C2*99}
+@010E1 [*] In dem Bürgerkrieg hier bin neutral...   {C1}
+@01111 [M] Ich brauch genaue INFORMATIONEN / über die Vorgänge in Ihrer Stadt!   {b2B2A3$021}
+@0116E [N] Könnten wir mal über diesen / schrecklichen BüRGERKRIEG sprechen...?   {c3C2A3$031}
+@011C2 [>] Was ist Ihre Meinung zu der / Position, des IMPERIUMS?   {C1A3$041}
+@0120B [I] Und wenn wir mal zur Abwechslung / von GESCHÄFTEN reden würden!   {b2B2A3$051}
+@0125F [;] HöREN SIE AUF MICH! / dann geht das schon in Ordnung!   {c2$061}
+@012A0 [N] Dann brauchen Sie ja gar keine / Waffen! Und jetzt weiter, aber fix!...   {A3b3*99}
+@012F4 [6] Ah, ich kenn Sie doch... / Und, was gibts Neues?   {a3c3C3}
+@0133A [M] Guten Tag, ich bins nochmal... / Hätten Sie nochmal 5 Minuten für mich?   {a3c3C3}
+@0138D [%] Wie gehts Ihnen, mein Lieber!   {a3c3C3}
+@013BD ["] Hallo, Kumpel! Alles klar?   {a3c3C3}
+@013EA [3] Sie schon wieder! / Sie Schnüffelschwein!!...   {a3c3C3}
+@01423 [=] Jetzt reichts aber... / Verdrück Dich bloα ganz schnell!   {C3*99}
+@01466 [1] Wie gehts Ihnen denn so, / mein lieber %s?   {B2b2*04}
+@014A7 [%] Sie schon wieder, / Herr %s!?!   {a5A2*04}
+@014D2 [] Tag Herr %s!   {C1*04}
+@014F0 [Q] He, Sie sind immer noch lebendig! / Journalisten sind zähe Viecher...   {C1c2C3c3C2c1}
+@0154C [8] Ich will meine Ruhe haben! / Auf Nimmerwiedersehen!   {A6*99}
+@0158A [R] Würden Sie mir bitte noch ein wenig / von Ihrer kostbaren Zeit widmen?   {C1c2C3c3C2c1}
+@015EC [J] Sorry, ich stör schon wieder, / aber ich fasse mich kurz...   {C1c2C3c3C2c1*98}
+@0163C [/] Ich muα unbeding mit Ihnen reden!   {C1c2C3c3C2c1}
+@01676 [R] Unsere Leser hätten gern noch / ein paar zusätzliche Informationen!   {C1c2C3c3C2c1*98}
+@016D3 [U] Hören Sie mal gut zu! Dann / haben Sie später sicher weniger Ärger!...   {C1c2C3c3C2c1*98}
+@0172E [0] Bitte, ich / stehe zu Ihrer Verfügung!   {C1c3C2$004}
+@0176E [>] Nein, bitte Vorsicht! / Wenn uns jemand zusammen sieht...   {A6*99}
+@017B2 [] Ich bin ganz Ohr...   {C2c2$004}
+@017DA [F] Sie kleiner Witzbold! / Los jetzt... Raus mit der Sprache!   {B2C2b2c2$004}
+@0182B [E] Sie nerven mich, Schnüffler, / dreckiger! Und jetzt Schluα!...   {c3A5*99}
+@01876 [6] Womit kann ich Ihnen / behilflich sein?...   {c1B1b3B2C1a3}
+@018BC [] Wie Sie wünschen!   {a3c1B1b3B2C1}
+@018E1 [$] O.K.! Geht in Ordnung!   {a3c1B1b3B2C1}
+@01910 [)] Ja, könnte ja amüsant sein!   {a3c1B1b3B2C1}
+@01944 [@] Ich bin doch kein Informant! / Verpiα Dich bloα!!   {A3c1B1b3B2C1*99}
+@0198A [>] Sie sind ja anscheinend / ganz ausgezeichnet informiert...   {b2B2}
+@019D8 [T] Vertrauen, das gibts leider seit / dem Krieg nicht mehr, Sie verstehn?   {c1A3B2a3b2$033}
+@01A32 [T] Verstehen Sie, im Imperium / weiα man gar nichts mehr über Ether...   {C1c3C2&C1c3C2$043}
+@01A91 [L] Ganz schön happig, hier / irgendwas Vernünftiges aufzutreiben,was!   {C1c3C2$051}
+@01AE8 [>] Ich will jetzt ALLES / hören, was Sie wissen! Kapiert?   {B2b2$061}
+@01B2C [D] Alarmstufe 1! Journalisten / sind hier garnicht gern gesehen!...   {b2B2}
+@01B80 [F] Wenn Sie intelligent sind, / nehmen Sie das nächste Raumschiff!...   {C2c3}
+@01BCC [=] Bürgerkrieg ist wirklich / das Schlimmste, was es gibt!   {a1A4a3}
+@01C14 [A] Wenn Sie Nervenkitzel suchen, / dann sind Sie hier richtig!   {C1c3C3}
+@01C60 [I] Ich hab wirklich keine / Zeit für Plauderstündchen! Hau ab!!   {A2c1a4c1A4*99}
+@01CAF [J] Machen Sie sich keine Sorgen... / Ich halt meine Informanten geheim...   {b2B2}
+@01D09 [;] Eher 'ne unsicher Gegend hier, / finden Sie nicht auch?   {B2b2}
+@01D4A [3] Das Leben ist / kein Zuckerlecken hier, oder?   {c3C5c2}
+@01D88 [E] Nicht grade Sun, Sex and Sea / hier! Fürn Urlaub nicht das Wahre!   {b2B2}
+@01DD8 [>] Bitte sagen Sie mir, / wo all die Fallen versteckt sind!   {c3C4c1}
+@01E1C [V] Sind Sie für die Grünen, / oder für die Rothauben? Na, wie steht's? J/N   {a1C1*03,141,145}
+@01E78 [J] Sind Sie etwa gegen die "Roten" / und für diese Grünen? J/N   {a1C1*03,145,141}
+@0208C [P] Ich geb Ihnen einen Sticker, / damit Sie rauskommen können! Wiedersehn!   {A3*08,090}
+@020E2 [B] Die Malkuts sind letztens / ganz komisch geworden - Seltsam!   {A3$090}
+@0212A [L] Passen Sie gut auf! Manche Häuser / sind jetzt mit Fallen gespickt!...   {A3$090}
+@0217C [D] Ein guter Rat, besorgen Sie sich / schleunigst ein paar Waffen!   {A3*99}
+@021C6 [H] Vorsicht vor der schwarzen Polizei! / Die nehmen alle Waffen weg!!   {A3$090}
+@02214 [O] Die rote Miliz ist ganz nervös -  / die haben auch schon böse reagiert...   {A3$090}
+@02269 [R] In den Häusern ist es manchmal durch- / aus drin, Tauschgeschäfte zu machen!   {A3$090}
+@022C1 [D] Die Fallen können von den / grünen Lasern ausgelöst werden!...   {A3$090}
+@0230B [M] Wenn Sie wirklich 'n Agent sind, / wie ich glaube, kriegen Sie Trouble!   {A3$090}
+@0235E [L] Fliegen Sie wieder nach Hause! / Das wär' sicher besser für Sie! Adieu!   {c2*99}
+@023B0 [T] Ist ganz fürchterlich...Kein Ver- / gleich zu der schönen Vorkriegszeit!   {c1B1b3B2C1a3}
+@02414 [L] Vor ALLEN muα man sich hüten! / Normales Leben - damit ists aus!   {c1B1b3B2C1a3}
+@02466 [<] Haben Sie schon mal mitten / innem Bürgerkrieg gearbeitet?   {a3}
+@024AD [K] Die Blumen blühen, die Sonne lacht. / Jofel!...Alles in Butter!   {a3c1B1b3B2C1}
+@02503 [U] Aasgeier rotte ich am liebsten / sofort aus! Verdufte schnell sonst...   {A4c1B1b3B2C1*99}
+@0255E [?] Sie sehen so aus, als wüssten / Sie eine ganze Menge...   {b2B2$023}
+@025AD [L] Vertrauen können Sie NIEMAND... / Ist eben Krieg, verstehn Sie?...   {C1A3B2a3b2}
+@025FF [H] über Ether gibts gar keine / Informationen im Imperium mehr...   {C1c3C2$043}
+@02652 [L] Kein Kinderspiel, sich hier / mit dem Nötigsten einzudecken, oder?   {C1c3C2$051}
+@026A9 [4] Jetzt will ich aber ALLES / hören, sonst...!   {B2b2$061}
+@026E3 [C] Dieser Voltar, der Oberrote, / der wollte Ether ganz isolieren...   {c1}
+@02731 [;] Alles wegen diesem Diktator / Voltar und den Rotenhauben!   {c1}
+@0278B [@] Dieser Oberschurke Voltar / hat alle Verbindungen abgebrochen!   {c1}
+@027D1 [] Na und?   {C1}
+@027E2 [J] Als die Grünen im Imperium bleiben / wollten, brach der Krieg aus!   {A4c1$090}
+@02837 [I] Die Grünen ham Widerstand gemacht / und seitdem ist Krieg! Basta!   {A4c1$090}
+@0288B [M] Die "Exxies" und Grünen bekämpften / Voltar! Damit war alles zu spät!   {A4c1$090}
+@028ED [L] Ich hab den Verdacht, daα Sie / so'n Provokateur sind? Stimmts?...   {A4a3C2$090}
+@0293F [H] Weiα ich ja alles schon!... / Haben Sie mir sonst nichts zu sagen?   {C1$025}
+@0298D [D] Seit der Blockade ist für / uns das Imperium weit weg...   {a3c1B1b3B2C1}
+@029E1 [5] Das Imperium / hat uns im Stich gelassen!   {a3c1B1b3B2C1}
+@02A1C [9] Ich frag mich, / wann das Imperium eingreifen wird.   {a3b2B2}
+@02A60 [<] Das Imperium, gibt's  / das denn überhaupt noch?   {a3c1B1b3B2C1}
+@02AA7 [O] Das Imperium hat uns doch / alles eingebrockt! Und damit Tschüs!   {A4c1B1b3B2C1*99}
+@02AFC [I] Ich hab den Eindruck, Sie sind / ganz besonders gut informiert...   {b2B2$023}
+@02B55 [E] Seit Krieg ist, ist aus / mit Vertrauen, Sie verstehen?   {C1A3B2a3b2$033}
+@02BA0 [@] Im Imperium haben wir gar keine / Infos mehr über Ether...   {C1c3C2}
+@02BEB [:] Ganz schön hart, / sich hier einzudecken, was?!?   {C1c3C2$051}
+@02C30 [/] Ich will ALLES hören, / was Sie wissen!   {B2b2$061}
+@02C65 [5] Die Rothauben waren immer / Feinde des Imperiums...   {c1}
+@02CA5 [>] Voltar und die Roten / haben den Fremden die Schuld gegeben!   {c1}
+@02CEE [@] Entweder sind Sie für Voltar hier, / oder für das Imperium!...   {c1}
+@02D39 [?] Als Auswärtiger sollten Sie sich / vor der roten Miliz hüten!   {C1}
+@02D83 [2] Schluα jetzt! / Ich trau Lockspitzeln nicht!   {c2$090}
+@02DBB [] Na und! Was soll's!!!   {C1}
+@02DDA [C] Die Grünen wollten im Imperium / bleiben - damit war Krieg!   {c1A4$090}
+@02E28 [H] Ganz einfach: die Grünen waren / dagegen, und seitdem ist Krieg!   {c1A4$090}
+@02E7B [C] Die Grünen haben sich mit den / Exxies gegen ihn verbündet!   {c1A4$090}
+@02ED3 [C] Sind Sie etwa ein Lockspitzel? / Raus mit der Sprache!...   {A4a3C2$090}
+@02F1C [@] Das ist nix Neues!... / Hamm'Se nicht was Interessanteres?   {C1$025}
+@02F62 [-] Da läαt sich bestimmt was machen!   {c1B1b3B2C1}
+@02F9F ['] Müαte man mal drüber reden!   {c1B1b3B2C1}
+@02FCC [8] Und wenn wir mal über / Business reden würden!   {c1B1b3B2C1}
+@0300F [3] Ganz wie das Herz / beliebt, mein Schatz!   {c1B1b3B2C1}
+@0304D [<] Ich hab doch auch / noch was Anderes zu erledigen!   {c1B1b3B2C1}
+@0308F [N] Wären Sie denn evtl. so nett, / mir ein Objekt zu überlassen?   {c1B1b3B2C1*09,131}
+@030ED [H] Ich brauch ganz dringend / Sachen für meine Ausrüstung!   {c1B1b3B2C1*09,131}
+@0313B [6] Ich suche Ausrüstung für die Reise!   {c1B1b3B2C1*09,131}
+@0317C [I] Hättest Du nicht zufällig / Lust, irgendwas loszuwerden?   {c2A4a8A4C2*09,131}
+@031D0 [K] Rück sofort was raus! / Und wehe Dir, wenn ich warten muα!   {c2A4a8A4C2*09,131}
+@03221 [9] Gar kein Problem... / Ich mach Ihnen ein Geschenk!   {*08,070}
+@03381 [F] Kann ich mich Ihnen denn / mit irgendwas erkenntlich zeigen?   {c1B1b3B2C1}
+@033D7 [I] Ja, vielleicht brauchen Sie selbst / auch was ganz dringend?...   {c1B1b3B2C1}
+@03426 [9] Was möchten Sie / denn als Gegenleistung haben?   {c1B1b3B2C1}
+@0346A [?] Was begehrt Ihr Herz? / Ihr Wunsch sei mir Befehl!...   {c1B1b3B2C1}
+@034B4 [=] 5 Sekunden geb ich Dir Miαgeburt! / Eins... Zwei... Drei...   {c1}
+@03732 [K] Ich muα leider ganz dringend / was erledigen! Wirklich schade!   {c1B1b3B2C1*99}
+@0378D [L] Bei Ihnen hat wohl ein Schräubchen / ausgehakt! Ich sag Tschau!   {c1B1b3B2C1*99}
+@037DF [D] Wärmsten Dank, mein lieber! / Und bist bald, hoffe ich!   {c1B1b3B2C1*99}
+@0382E [J] Oho, der Herr belieben zu / scherzen - ich empfehl mich dann!   {c1B1b3B2C1*99}
+@03883 [F] Sie verduften jetzt, / oder ich zerreiα' Sie in der Luft!   {c1B1b3B2C1*99}
+@03B52 [H] Also Rente auf 'nem Ferienplaneten, / das wirst Du wohl nie erleben...   {c1}
+@03BAA [F] Schade um Dich, mein Lieber! / Eigentlich fand ich Dich sympathisch!   {c1}
+@03BF6 [,] Na ja, Du hast / es Dir ja eingebrockt!...   {c1}
+@03C2D [=] Sag doch bitte Jesus und den / Aposteln 'n schönen Gruα!...   {c1}
+@03F5A [C] Schnell mach Dein Testament! / Ich kann's garnicht erwarten!   {a4c4*99}
+@03FAD [9] Wir haben uns wohl / weiter nix mehr zu sagen...   {A3b2C2*99}
+@03FEC [] Wiederschaun!   {c2*99}
+@0400B [F] Herrliches Wetter für 'ne / Himmelfahrt! Finden Sie nicht auch?   {a3C2*99}
+@0405C [A] Du wirst das aber bedauern, / je geboren zu sein! Wart...!   {a3c3*99}
+@040A3 [?] War doch nur ein Scherz! / Moment, ich mach ja schon...   {b3B3$070}
+@040F2 [F] Wenn Sie das SO sehen...dann / mach ich schon, was Sie wollen...   {c1$070}
+@0413E [8] Ja, ja! Sachte... Ich / tu ALLES, was Sie sagen...   {c1$070}
+@04181 [F] Nervöses Kerlchen, Sie! / Machen wir dann doch, wie Se wollen...   {c1$070}
+@041D2 [3] Der Klügere gibt nach!... / Ich ergeb mich...   {c1$070}
+@0420B [:] Das wär ungeheuer nett, / denn ich hab überhaupt nix...!   {C1}
+@04255 [A] Tut mir echt leid, aber / ich kann Ihnen nichts dafür geben!...   {c1}
+@0429C [G] Irgendwann bald werd ich mich / sicher dafür erkenntlich zeigen!...   {b2B2}
+@042EE [3] Glaub mir, daα / Ding dient einem guten Zweck!...   {C1}
+@0432C [=] Los, beeil Dich, denn / wenn ich mal die Nerven verlier!...   {c1}
+@0436F [:] Ist doch gar kein Problem! / Alles wie in Butter!!   {b2B2$070}
+@043B9 [E] Ganz schön hart! Ich hab Sie / noch nie gesehen! Und ich?!?   {c1b2B2$080}
+@04404 [D] Lassen's mich in Ruh! Geschäfte / sind OK, aber die Wohlfahrt!   {A2$080}
+@04453 [1] Wo gehobelt wird, / fallen auch Späne!...   {b2B2$070}
+@0448F [M] Hälst mich wohl für bekloppt! Seh / ich etwa wie'n TROTTEL aus!!!   {a1A1a1A1$080}
+@044E2 [@] Würd' mich ja freuen, aber / ich habe keinerlei Ausrüstung!   {C2*99}
+@04532 [?] Schade...wenn ich ja selbst / was hätte, dann... Glückauf!   {c2*99}
+@04577 [E] Wenden Sie sich an jemand anders / ich hab nichts zuviel, Adieu!   {A2*99}
+@045C7 [I] Verehrtester Freund, bedaure... / selbst völlig auf dem Trockenen!   {a3C2*99}
+@0461B [:] Kommt gar nicht in Frage... / Such Dir 'nen Dümmeren!   {c3*99}
+@0465B [>] Eigentlich müsste ich / Sie sofort kaltstellen!   {A1c1*10,+05,+05}
+@04717 [O] Gut, in Ordnung! Aber Vorsicht! / Die Stadt ist sehr gefährlich!   {A1c1*10,-05,-05}
+@0476C [-] Bis bald denn! / Ich hoff's wenigstens!   {C1c3C2}
+@0499E [=] Ein verrücktes Huhn bist Du / schon, mein Alter!! Adieu!   {C1*99}
+@049EB [:] Hoffentlich laufen Sie / mir bloα nie mehr übern Weg!   {c1*99}
+@04A52 [I] Ich seh schon, daα Sie auf / Ether nicht alt werden...Grüαgott dann!   {C1*99}
+@04AA6 [;] Fahr zur Hölle, die / haben für Dich schon vorgeheizt!   {c1*99}
+@04AE7 [E] War mir ein echtes Vergnügen, / mich mit Ihnen zu unterhalten...   {C1*99}
+@04B3C [A] Wir finden sicher noch / einen gemeinsamen Nenner! Auf bald!   {c1*99}
+@04BAA [J] Ich steh tief in Ihrer Schuld, / Ihre Exzellenz! Grüαgott auch schön!   {C1*99}
+@04BFF [J] Bist schon ein harter Knochen, / bis nächstens, aber ich warn Dich...   {c1*99}
+@04C4F [F] Sie machen sich jetzt / aber jetzt besser schnell auf die Socken!   {C1*99}
+@04CA5 [<] Ich kann nicht zulang / mit Ihnen reden! Bis nächstens!   {c1*99}
+@04D0B [>] Auf ein Neues.... / falls Du das noch erleben solltest...   {C1*99}
+@04D54 [H] Kapiern Sie doch endlich: Sie / bringen uns beide in Gefahr! Adieu!   {c1*99}
+@04DA2 [] Auf bald, mein Lieber!   {C1*99}
+@04DCF ["] Lebwohl, und viel Glück...!   {c1*99}
+@04E17 [I] Ciao! Und vergiα den Schal nicht! / Laut Wetterbericht gibt's Frost!   {C1*99}
+@04E6B [!] Der Teufel soll Sie holen!   {c1*99}
+@04E92 [I] Sie sind ein gefährlicher Kerl! / Hoffentlich auf Nimmerwiedersehen!   {C1*99}
+@04EEB [-] Sie sind ja verrückt! / Ich sag Lebwohl!   {c1*99}
+@04F37 [@] Das ist ja alles ganz schön, / aber ich muα jetzt weiter...   {C1*99}
+@04F82 [4] Kommen Sie mir bloα / nie mehr in die Quere...!   {c1*99}
+@04FBC [.] Tschüs, und passen's  / gut auf sich auf!   {C1*99}
+@04FFA [A] Ich hoffe ja nur, daα man / uns nicht beobachtet hat! Adieu!   {c1*99}
+@05078 [0] Viel Glück denn, / Sie Zirkusfigur, Sie!...   {C1*99}
+@050B3 [?] Sie landen im Kittchen, / wenn Sie mich nicht Ruhe lassen!   {c1*99}
+@050F8 [?] Lieber Mann, Sie riskieren / eine ganze Menge! Viel Glück!   {C1*99}
+@05147 [@] Sie haben keine Ahnung, / wie gefährlich das ist! Lebewohl!   {c1*99}
+@051A8 ['] Adios, amigo! / Und Waidmannsheil!   {C1*99}
+@051DA [/] Je schneller Du verduftest, / umso besser!   {c1*99}
+@0520F [%] Viel Glück bei Ihrem Vorhaben!   {C1*99}
+@05244 [/] Höchste Alarmstufe  ! / Feind hört mit...!   {c1*99}
+@0528F [$] Bis zum nächsten Mal dann...!   {C1*99}
+@052BE [?] Versuch doch mal, ob Du's / ins Paradies mitnehmen kannst!   {c1*99}
+@05303 [,] Würd' mich freuen, / Sie wiederzusehen!   {C1*99}
+@0533F [=] Jetzt aber nix wie weg! / Denken's an Ihren Schutzengel!   {c1*99}
+@053A1 [=] Sie bringen mich jedesmal zum / Lachen! Bis bald, Junge!   {C1*99}
+@053E9 ['] Das nächste Mal leg ich Dich um!   {c1*99}

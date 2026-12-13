@@ -1,0 +1,62 @@
+# BAR  header [-1, 5, 22, 20, 2, 100, 800, 1500, 1, -32704]
+mtllib vga.mtl
+v -36 0 36
+v 36 0 36
+v 36 31 36
+v -36 31 36
+v 36 0 -36
+v -36 0 -36
+v -36 31 -36
+v 36 31 -36
+v -72 62 -72
+v 72 62 -72
+v 72 62 72
+v -72 62 72
+v -72 69 72
+v 72 69 72
+v 72 69 -72
+v -72 69 -72
+v -44 124 -44
+v 44 124 -44
+v 44 124 44
+v -44 124 44
+v 0 56 0
+v 0 49 0
+usemtl p212
+f 16 15 10 9
+usemtl p10
+f 18 15 16 17
+usemtl p9
+f 18 19 14 15
+usemtl p212
+f 11 10 15 14
+usemtl p8
+f 19 20 13 14
+usemtl p9
+f 20 17 16 13
+usemtl p212
+f 12 13 16 9
+usemtl p9
+f 9 10 8 7
+usemtl p8
+f 9 7 4 12
+usemtl p0
+f 12 4 3 11
+usemtl p8
+f 11 3 8 10
+usemtl p212
+f 13 12 11 14
+usemtl p4
+f 1 2 3 4
+usemtl p5
+f 1 4 7 6
+usemtl p6
+f 6 7 8 5
+usemtl p5
+f 8 3 2 5
+usemtl p9
+f 3 7 9 17
+f 8 10 18 20
+usemtl p6
+f 2 6 7 3
+f 4 1 5 8

@@ -1,0 +1,1126 @@
+{
+ "file": "M6_03.DAT",
+ "size": 1253,
+ "planet": 6,
+ "sublevel": 3,
+ "level_code": 603,
+ "strings_lang": "A",
+ "header": {
+  "byte0": 140,
+  "byte1": 140,
+  "mode": "2D view, window height 140 px"
+ },
+ "creature_species": [
+  {
+   "id": 2,
+   "name_str": 38,
+   "name": null,
+   "f02": 0,
+   "f03": 4,
+   "hp": 26,
+   "f06": 50,
+   "f07": 13,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 16,
+   "f0B": 15,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "26 00 00 04 1a 00 32 0d 03 00 10 0f 0f 00"
+  },
+  {
+   "id": 3,
+   "name_str": 23,
+   "name": null,
+   "f02": 4,
+   "f03": 0,
+   "hp": 40,
+   "f06": 15,
+   "f07": 20,
+   "f08": 3,
+   "f09": 15,
+   "f0A": 47,
+   "f0B": 49,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "17 00 04 00 28 00 0f 14 03 0f 2f 31 0f 00"
+  },
+  {
+   "id": 4,
+   "name_str": 27,
+   "name": null,
+   "f02": 4,
+   "f03": 246,
+   "hp": 30,
+   "f06": 20,
+   "f07": 15,
+   "f08": 3,
+   "f09": 8,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "1b 00 04 f6 1e 00 14 0f 03 08 36 38 0f 00"
+  },
+  {
+   "id": 5,
+   "name_str": 19,
+   "name": null,
+   "f02": 2,
+   "f03": 0,
+   "hp": 70,
+   "f06": 20,
+   "f07": 35,
+   "f08": 3,
+   "f09": 15,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 5,
+   "f0D": 0,
+   "raw": "13 00 02 00 46 00 14 23 03 0f 36 38 05 00"
+  },
+  {
+   "id": 6,
+   "name_str": 26,
+   "name": null,
+   "f02": 5,
+   "f03": 0,
+   "hp": 80,
+   "f06": 25,
+   "f07": 40,
+   "f08": 3,
+   "f09": 8,
+   "f0A": 47,
+   "f0B": 49,
+   "f0C": 20,
+   "f0D": 0,
+   "raw": "1a 00 05 00 50 00 19 28 03 08 2f 31 14 00"
+  },
+  {
+   "id": 7,
+   "name_str": 34,
+   "name": null,
+   "f02": 5,
+   "f03": 251,
+   "hp": 60,
+   "f06": 15,
+   "f07": 30,
+   "f08": 3,
+   "f09": 10,
+   "f0A": 4,
+   "f0B": 12,
+   "f0C": 1,
+   "f0D": 0,
+   "raw": "22 00 05 fb 3c 00 0f 1e 03 0a 04 0c 01 00"
+  },
+  {
+   "id": 8,
+   "name_str": 36,
+   "name": null,
+   "f02": 5,
+   "f03": 246,
+   "hp": 24,
+   "f06": 10,
+   "f07": 12,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 4,
+   "f0B": 12,
+   "f0C": 10,
+   "f0D": 0,
+   "raw": "24 00 05 f6 18 00 0a 0c 03 00 04 0c 0a 00"
+  },
+  {
+   "id": 9,
+   "name_str": 20,
+   "name": null,
+   "f02": 4,
+   "f03": 0,
+   "hp": 60,
+   "f06": 25,
+   "f07": 30,
+   "f08": 3,
+   "f09": 15,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "14 00 04 00 3c 00 19 1e 03 0f 36 38 0f 00"
+  },
+  {
+   "id": 10,
+   "name_str": 21,
+   "name": null,
+   "f02": 5,
+   "f03": 0,
+   "hp": 90,
+   "f06": 25,
+   "f07": 45,
+   "f08": 3,
+   "f09": 18,
+   "f0A": 47,
+   "f0B": 49,
+   "f0C": 5,
+   "f0D": 0,
+   "raw": "15 00 05 00 5a 00 19 2d 03 12 2f 31 05 00"
+  },
+  {
+   "id": 11,
+   "name_str": 22,
+   "name": null,
+   "f02": 4,
+   "f03": 0,
+   "hp": 100,
+   "f06": 25,
+   "f07": 50,
+   "f08": 3,
+   "f09": 18,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 25,
+   "f0D": 0,
+   "raw": "16 00 04 00 64 00 19 32 03 12 36 38 19 00"
+  },
+  {
+   "id": 12,
+   "name_str": 38,
+   "name": null,
+   "f02": 4,
+   "f03": 0,
+   "hp": 22,
+   "f06": 50,
+   "f07": 11,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 11,
+   "f0B": 13,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "26 00 04 00 16 00 32 0b 03 00 0b 0d 0f 00"
+  }
+ ],
+ "segment_repeaters": [],
+ "list_27ce": [],
+ "list_27f0": [],
+ "word_27d0": 1525,
+ "params": [
+  900,
+  25,
+  20,
+  10,
+  575,
+  75,
+  580,
+  30,
+  200,
+  100,
+  10,
+  100,
+  700,
+  10,
+  10,
+  5,
+  120,
+  60,
+  45,
+  90,
+  48,
+  224,
+  1,
+  0,
+  256,
+  70,
+  25,
+  100,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "npcs": [],
+ "sounds": [],
+ "strings": [
+  "Text Error",
+  "«Welcome to the interrogation room!»",
+  "«Hope it suits»\\«an imperial noble like you...»",
+  "«You've been really stupid,»\\«so you'll have to be punished!»",
+  "«Come on, it's not so painful!...»",
+  "«Another little dose!?!»",
+  "«You don't want to start again?...»\\«Will you behave, now?» Y/N",
+  "«Good! You are reasonable!»\\«Will you obey Konrad Lonasi?» Y/N",
+  "«Good, so now we'll free you!...»\\«Goodbye, I hope...»",
+  "«You again?!?»\\«Hey, you really like it?...»"
+ ],
+ "code_size": 321,
+ "triggers": [
+  {
+   "index": 0,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 98,
+   "offset": 0
+  },
+  {
+   "index": 1,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 99,
+   "offset": 0
+  },
+  {
+   "index": 2,
+   "key": 100,
+   "key_ref": 100,
+   "w2_reload": 10,
+   "w4_filter_or_counter": 10,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 44
+  },
+  {
+   "index": 3,
+   "key": 101,
+   "key_ref": 101,
+   "w2_reload": 12,
+   "w4_filter_or_counter": 12,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 51
+  },
+  {
+   "index": 4,
+   "key": 102,
+   "key_ref": 102,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 60
+  },
+  {
+   "index": 5,
+   "key": 103,
+   "key_ref": 103,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 79
+  },
+  {
+   "index": 6,
+   "key": 104,
+   "key_ref": 104,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 88
+  },
+  {
+   "index": 7,
+   "key": 105,
+   "key_ref": 105,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 107
+  },
+  {
+   "index": 8,
+   "key": 106,
+   "key_ref": 106,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 122
+  },
+  {
+   "index": 9,
+   "key": 107,
+   "key_ref": 107,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 137
+  },
+  {
+   "index": 10,
+   "key": 108,
+   "key_ref": 108,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 153
+  },
+  {
+   "index": 11,
+   "key": -1000,
+   "key_ref": "hotspot0",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 50,
+   "offset": 167
+  },
+  {
+   "index": 12,
+   "key": 0,
+   "key_ref": "global",
+   "w2_reload": 10,
+   "w4_filter_or_counter": 10,
+   "event": 41,
+   "event_name": "near_repeat",
+   "param": 0,
+   "offset": 175
+  },
+  {
+   "index": 13,
+   "key": 120,
+   "key_ref": 120,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 182
+  },
+  {
+   "index": 14,
+   "key": 121,
+   "key_ref": 121,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 189
+  },
+  {
+   "index": 15,
+   "key": 122,
+   "key_ref": 122,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 198
+  },
+  {
+   "index": 16,
+   "key": 123,
+   "key_ref": 123,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 217
+  },
+  {
+   "index": 17,
+   "key": 124,
+   "key_ref": 124,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 226
+  },
+  {
+   "index": 18,
+   "key": 125,
+   "key_ref": 125,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 245
+  },
+  {
+   "index": 19,
+   "key": 126,
+   "key_ref": 126,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 260
+  },
+  {
+   "index": 20,
+   "key": 127,
+   "key_ref": 127,
+   "w2_reload": 4,
+   "w4_filter_or_counter": 4,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 275
+  },
+  {
+   "index": 21,
+   "key": 128,
+   "key_ref": 128,
+   "w2_reload": 30,
+   "w4_filter_or_counter": 30,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 291
+  },
+  {
+   "index": 22,
+   "key": -1000,
+   "key_ref": "hotspot0",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 51,
+   "offset": 305
+  },
+  {
+   "index": 23,
+   "key": 0,
+   "key_ref": 0,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 313
+  }
+ ],
+ "script": [
+  {
+   "pc": 0,
+   "op": 60,
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 2,
+   "op": 35,
+   "text": "SET_VAR obj#1 0"
+  },
+  {
+   "pc": 6,
+   "op": 68,
+   "text": "SET_CLICK_ACTION gvar24+50"
+  },
+  {
+   "pc": 9,
+   "op": 36,
+   "text": "IF_VAR gvar24 == 0"
+  },
+  {
+   "pc": 13,
+   "op": 37,
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 15,
+   "op": 37,
+   "text": "SKIP 3"
+  },
+  {
+   "pc": 17,
+   "op": 51,
+   "text": "ANIM_START 1 1 0"
+  },
+  {
+   "pc": 21,
+   "op": 51,
+   "text": "ANIM_START 5 4 0"
+  },
+  {
+   "pc": 25,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 26,
+   "op": 36,
+   "text": "IF_VAR gvar24 == 1"
+  },
+  {
+   "pc": 30,
+   "op": 37,
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 32,
+   "op": 37,
+   "text": "SKIP 3"
+  },
+  {
+   "pc": 34,
+   "op": 51,
+   "text": "ANIM_START 5 4 0"
+  },
+  {
+   "pc": 38,
+   "op": 51,
+   "text": "ANIM_START 3 1 0"
+  },
+  {
+   "pc": 42,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 43,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 44,
+   "op": 51,
+   "text": "ANIM_START 5 0 0"
+  },
+  {
+   "pc": 48,
+   "op": 2,
+   "text": "MSG \"«Welcome to the interrogation room!»\""
+  },
+  {
+   "pc": 50,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 51,
+   "op": 53,
+   "text": "ANIM_STOP 1"
+  },
+  {
+   "pc": 53,
+   "op": 51,
+   "text": "ANIM_START 0 2 1"
+  },
+  {
+   "pc": 57,
+   "op": 2,
+   "text": "MSG \"«Hope it suits»\\«an imperial noble like you...»\""
+  },
+  {
+   "pc": 59,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 60,
+   "op": 51,
+   "text": "ANIM_START 5 0 0"
+  },
+  {
+   "pc": 64,
+   "op": 2,
+   "text": "MSG \"«You've been really stupid,»\\«so you'll have to be punished!»\""
+  },
+  {
+   "pc": 66,
+   "op": 51,
+   "text": "ANIM_START 6 0 0"
+  },
+  {
+   "pc": 70,
+   "op": 51,
+   "text": "ANIM_START 7 0 0"
+  },
+  {
+   "pc": 74,
+   "op": 51,
+   "text": "ANIM_START 8 0 0"
+  },
+  {
+   "pc": 78,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 79,
+   "op": 53,
+   "text": "ANIM_STOP 1"
+  },
+  {
+   "pc": 81,
+   "op": 51,
+   "text": "ANIM_START 0 2 1"
+  },
+  {
+   "pc": 85,
+   "op": 2,
+   "text": "MSG \"«Come on, it's not so painful!...»\""
+  },
+  {
+   "pc": 87,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 88,
+   "op": 51,
+   "text": "ANIM_START 5 0 0"
+  },
+  {
+   "pc": 92,
+   "op": 2,
+   "text": "MSG \"«Another little dose!?!»\""
+  },
+  {
+   "pc": 94,
+   "op": 51,
+   "text": "ANIM_START 6 0 0"
+  },
+  {
+   "pc": 98,
+   "op": 51,
+   "text": "ANIM_START 7 0 0"
+  },
+  {
+   "pc": 102,
+   "op": 51,
+   "text": "ANIM_START 8 0 0"
+  },
+  {
+   "pc": 106,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 107,
+   "op": 53,
+   "text": "ANIM_STOP 1"
+  },
+  {
+   "pc": 109,
+   "op": 51,
+   "text": "ANIM_START 0 2 1"
+  },
+  {
+   "pc": 113,
+   "op": 2,
+   "text": "MSG \"«You don't want to start again?...»\\«Will you behave, now?» Y/N\""
+  },
+  {
+   "pc": 115,
+   "op": 38,
+   "text": "IF_YESNO 0"
+  },
+  {
+   "pc": 117,
+   "op": 35,
+   "text": "SET_VAR obj#1 3"
+  },
+  {
+   "pc": 121,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 122,
+   "op": 53,
+   "text": "ANIM_STOP 1"
+  },
+  {
+   "pc": 124,
+   "op": 51,
+   "text": "ANIM_START 0 2 1"
+  },
+  {
+   "pc": 128,
+   "op": 2,
+   "text": "MSG \"«Good! You are reasonable!»\\«Will you obey Konrad Lonasi?» Y/N\""
+  },
+  {
+   "pc": 130,
+   "op": 38,
+   "text": "IF_YESNO 0"
+  },
+  {
+   "pc": 132,
+   "op": 35,
+   "text": "SET_VAR obj#1 3"
+  },
+  {
+   "pc": 136,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 137,
+   "op": 53,
+   "text": "ANIM_STOP 1"
+  },
+  {
+   "pc": 139,
+   "op": 51,
+   "text": "ANIM_START 0 2 1"
+  },
+  {
+   "pc": 143,
+   "op": 51,
+   "text": "ANIM_START 9 4 0"
+  },
+  {
+   "pc": 147,
+   "op": 2,
+   "text": "MSG \"«Good, so now we'll free you!...»\\«Goodbye, I hope...»\""
+  },
+  {
+   "pc": 149,
+   "op": 70,
+   "text": "AFTER 3 0"
+  },
+  {
+   "pc": 152,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 153,
+   "op": 65,
+   "text": "SET_GVAR gvar24 = 1"
+  },
+  {
+   "pc": 156,
+   "op": 65,
+   "text": "SET_GVAR gvar40 = 0"
+  },
+  {
+   "pc": 159,
+   "op": 20,
+   "text": "EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 166,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 167,
+   "op": 66,
+   "text": "CALL_VAR label(obj#1.var + 100)"
+  },
+  {
+   "pc": 171,
+   "op": 67,
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 174,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 175,
+   "op": 53,
+   "text": "ANIM_STOP 4"
+  },
+  {
+   "pc": 177,
+   "op": 51,
+   "text": "ANIM_START 4 0 0"
+  },
+  {
+   "pc": 181,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 182,
+   "op": 51,
+   "text": "ANIM_START 5 0 0"
+  },
+  {
+   "pc": 186,
+   "op": 2,
+   "text": "MSG \"«Welcome to the interrogation room!»\""
+  },
+  {
+   "pc": 188,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 189,
+   "op": 53,
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 191,
+   "op": 51,
+   "text": "ANIM_START 2 2 3"
+  },
+  {
+   "pc": 195,
+   "op": 2,
+   "text": "MSG \"«Hope it suits»\\«an imperial noble like you...»\""
+  },
+  {
+   "pc": 197,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 198,
+   "op": 51,
+   "text": "ANIM_START 5 0 0"
+  },
+  {
+   "pc": 202,
+   "op": 2,
+   "text": "MSG \"«You've been really stupid,»\\«so you'll have to be punished!»\""
+  },
+  {
+   "pc": 204,
+   "op": 51,
+   "text": "ANIM_START 6 0 0"
+  },
+  {
+   "pc": 208,
+   "op": 51,
+   "text": "ANIM_START 7 0 0"
+  },
+  {
+   "pc": 212,
+   "op": 51,
+   "text": "ANIM_START 8 0 0"
+  },
+  {
+   "pc": 216,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 217,
+   "op": 53,
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 219,
+   "op": 51,
+   "text": "ANIM_START 2 2 3"
+  },
+  {
+   "pc": 223,
+   "op": 2,
+   "text": "MSG \"«Come on, it's not so painful!...»\""
+  },
+  {
+   "pc": 225,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 226,
+   "op": 51,
+   "text": "ANIM_START 5 0 0"
+  },
+  {
+   "pc": 230,
+   "op": 2,
+   "text": "MSG \"«Another little dose!?!»\""
+  },
+  {
+   "pc": 232,
+   "op": 51,
+   "text": "ANIM_START 6 0 0"
+  },
+  {
+   "pc": 236,
+   "op": 51,
+   "text": "ANIM_START 7 0 0"
+  },
+  {
+   "pc": 240,
+   "op": 51,
+   "text": "ANIM_START 8 0 0"
+  },
+  {
+   "pc": 244,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 245,
+   "op": 53,
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 247,
+   "op": 51,
+   "text": "ANIM_START 2 2 3"
+  },
+  {
+   "pc": 251,
+   "op": 2,
+   "text": "MSG \"«You don't want to start again?...»\\«Will you behave, now?» Y/N\""
+  },
+  {
+   "pc": 253,
+   "op": 38,
+   "text": "IF_YESNO 0"
+  },
+  {
+   "pc": 255,
+   "op": 35,
+   "text": "SET_VAR obj#1 3"
+  },
+  {
+   "pc": 259,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 260,
+   "op": 53,
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 262,
+   "op": 51,
+   "text": "ANIM_START 2 2 3"
+  },
+  {
+   "pc": 266,
+   "op": 2,
+   "text": "MSG \"«Good! You are reasonable!»\\«Will you obey Konrad Lonasi?» Y/N\""
+  },
+  {
+   "pc": 268,
+   "op": 38,
+   "text": "IF_YESNO 0"
+  },
+  {
+   "pc": 270,
+   "op": 35,
+   "text": "SET_VAR obj#1 3"
+  },
+  {
+   "pc": 274,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 275,
+   "op": 53,
+   "text": "ANIM_STOP 3"
+  },
+  {
+   "pc": 277,
+   "op": 51,
+   "text": "ANIM_START 2 2 3"
+  },
+  {
+   "pc": 281,
+   "op": 51,
+   "text": "ANIM_START 9 4 0"
+  },
+  {
+   "pc": 285,
+   "op": 2,
+   "text": "MSG \"«Good, so now we'll free you!...»\\«Goodbye, I hope...»\""
+  },
+  {
+   "pc": 287,
+   "op": 70,
+   "text": "AFTER 3 0"
+  },
+  {
+   "pc": 290,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 291,
+   "op": 65,
+   "text": "SET_GVAR gvar24 = 1"
+  },
+  {
+   "pc": 294,
+   "op": 65,
+   "text": "SET_GVAR gvar40 = 0"
+  },
+  {
+   "pc": 297,
+   "op": 20,
+   "text": "EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 304,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 305,
+   "op": 66,
+   "text": "CALL_VAR label(obj#1.var + 120)"
+  },
+  {
+   "pc": 309,
+   "op": 67,
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 312,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 313,
+   "op": 20,
+   "text": "EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 320,
+   "op": 0,
+   "text": "END"
+  }
+ ]
+}

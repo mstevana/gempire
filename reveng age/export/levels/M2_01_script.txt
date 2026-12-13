@@ -1,0 +1,20 @@
+; M2_01.DAT (2d, 760 bytes): 0 entities, 7 species, 3 triggers, 15 bytes of bytecode; strings: English (A)
+;   species id2  hp=26  name=None
+;   species id3  hp=40  name=None
+;   species id4  hp=30  name=None
+;   species id6  hp=80  name=None
+;   species id7  hp=60  name=None
+;   species id8  hp=24  name=None
+;   species id12 hp=22  name=None
+
+T0   on action key=-999 (world) param=98 (fresh entry (low detail))
+
+T1   on action key=-999 (world) param=99 (fresh entry (high detail) / use)
+  0000  SAY dlg900 radius=10000
+  0005  ACTOR_GOTO obj#2 1
+  0009  VIEW_MODE 0
+  0011  END
+
+T2   on seq_event_ES key=1 (code 1) param=255 ()
+  0012  VIEW_MODE 2
+  0014  END

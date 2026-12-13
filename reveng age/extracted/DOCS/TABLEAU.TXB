@@ -1,0 +1,312 @@
+0
+BOUSSOLE
+
+La boussole sert … connaŒtre 
+
+votre orientation dans le monde: 
+
+Nord = 0# Est = 90# Sud = 180# Ouest = 270#
+.
+3
+AVERTISSEUR CHALEUR
+
+Il clignote si la temp‚rature est
+
+trop FORTE dans votre formec 
+
+Il faut la refroidir avec un REGUL'AIR
+.
+2
+THERMOMETRE
+
+Curseur au centre = temp‚rature id‚ale
+
+Dominante rouge = la chaleur monte
+
+Dominante bleue = le froid augmente
+.
+1
+AVERTISSEUR FROID
+
+Il clignote si la temp‚rature est
+
+trop BASSE dans votre formec
+
+Il faut la r‚chauffer avec un REGUL'AIR
+.
+4
+AVERTISSEUR OXYGENE
+
+Il clignote quand vous manquez d'oxygŠne
+
+Il faut trouver rapidement 
+
+une sphŠre d'oxygŠne ou un m‚dibloc
+.
+5
+NIVEAU D'OXYGENE
+
+Il indique votre niveau d'oxygŠne
+
+ATTENTION: la consommation varie selon
+
+l'endroit o— vous ˆtes
+.
+6
+AVERTISSEUR DE DOSE COMBAT
+
+Il clignote quand votre capacit‚ 
+
+offensive ou d‚fensive
+
+est trop basse
+.
+7
+NIVEAU DE DOSE COMBAT
+
+Il indique votre capacit‚ offensive ou 
+
+d‚fensive. Ce niveau baisse quand vous 
+
+utilisez vos armes ou votre ‚cran protecteur
+.
+8
+AVERTISSEUR DE SURVIE
+
+ATTENTION! Il clignote 
+
+quand votre ‚nergie vitale est trop basse
+
+Il faut rapidement la remonter!
+.
+9
+NIVEAU DE SURVIE
+
+
+Le niveau vert indique votre ‚nergie vitale
+
+TRES IMPORTANT! A surveiller de prŠs!
+.
+10
+AVERTISSEUR DE MESSAGE
+
+Il clignote quand un interlocuteur 
+
+cherche … vous parler
+
+Cliquez alors sur le bouton COMMUNICATION
+.
+11
+AVERTISSEUR DE MESSAGE
+
+Il clignote quand un interlocuteur 
+
+cherche … vous parler
+
+Cliquez alors sur le bouton COMMUNICATION
+.
+12
+FENETRE DE COMMUNICATION
+
+C'est ici que vous parviennent les messages
+
+de votre biordinateur de bord 
+
+Certains messages ext‚rieurs ‚galement
+.
+13
+EXPLICATIONS DU TABLEAU DE BORD
+
+Promenez la SOURIS sur les diff‚rentes
+
+parties de votre TABLEAU DE BORD: 
+
+vous recevrez toutes les informations utiles
+.
+14
+RADAR
+
+Vous ˆtes le point rouge au centre
+
+Bleu = Etre   Vert = Animal
+
+Blanc = oxygŠne en orbite
+.
+15
+OBJET PRESELECTIONNE
+
+Vous pouvez s‚lectionner cet objet
+
+en cliquant dessus. Il apparaŒtra alors
+
+dans le s‚lecteur principal
+.
+16
+OBJET PRESELECTIONNE
+
+Vous pouvez s‚lectionner cet objet
+
+en cliquant dessus. Il apparaŒtra alors
+
+dans le s‚lecteur principal
+.
+17
+SELECTEUR PRINCIPAL D'OBJET
+
+Il faut cliquer sur cet ‚cran 
+
+pour activer l'objet qu'il contient
+
+Pour le d‚sactiver cliquer … nouveau
+.
+18
+POUR POSER UN OBJET DANS L'INVENTAIRE
+
+Quand vous le tenez cliquez ICI
+
+Pour l'utiliser imm‚diatement 
+
+cliquez sur le s‚lecteur principal
+.
+19
+POUR JETER DEHORS UN OBJET
+
+
+Mettez-le dans le s‚lecteur principal
+
+puis cliquez ICI
+
+.
+20
+MODE MISSILE
+
+Pour r‚cup‚rer l'oxygŠne en orbite
+
+S‚lectionnez un laser puis cliquez ICI
+
+Pour quitter ce mode, cliquez souris droite
+.
+21
+ACCES A L'INVENTAIRE
+
+Cliquez sur un objet pour le d‚placer 
+
+dans l'inventaire ou sur les s‚lecteurs
+
+Cliquez … droite pour revenir au jeu
+.
+22
+MENU DE JEU
+
+NEW = nouvelle partie
+LOAD = charge une partie sauvegard‚e
+SAVE = sauvegarde une partie en cours
+QUIT = quitte le jeu
+ABOUT = informations
+PAUSE = interruption provisoire
+.
+23
+VUE EXTERIEURE
+
+
+Agissez sur les flŠches pour changer
+
+le point de vue de votre cam‚ra
+
+.
+24
+DOCUMENTATION
+
+Vous ˆtes au service de documentation
+
+Pour l'atteindre partout dans le jeu
+
+Cliquez ICI
+.
+25
+COMMUNICATION
+
+
+Pour parler … un interlocuteur
+
+cliquez sur lui puis actionnez ce bouton 
+.
+26
+AUGMENTER L'ECRAN PROTECTEUR
+
+Attention! Plus l'‚cran est puissant
+
+moins vos armes seront efficaces...
+
+De plus, surveillez la consommation!
+.
+27
+DIMINUER L'ECRAN PROTECTEUR
+
+Attention! Moins l'‚cran est puissant,
+
+plus vos armes seront efficaces...
+
+Mais vous serez plus vuln‚rable!
+.
+29
+AUGMENTER LA PUISSANCE DES ARMES
+
+Attention! Plus votre arme est puissante
+
+moins vous serez prot‚g‚. De plus
+
+la consommation diffŠre selon l'arme!
+
+.
+28
+DIMINUER LA PUISSANCE DES ARMES
+
+Attention! Moins votre arme est puissante
+
+plus vous serez prot‚g‚. De plus
+
+la consommation diffŠre selon l'arme!
+
+.
+30
+NIVEAU DE L'ECRAN PROTECTEUR
+
+Ce niveau (en bleu) est coupl‚
+
+avec celui de l'arme (en rouge)
+
+.
+31
+
+NIVEAU DE PUISSANCE DE L'ARME
+
+Ce niveau (en rouge) est coupl‚ 
+
+avec celui de l'armure (en bleu)
+
+.
+32
+INFORMATION 
+
+
+Dans cette fenˆtre apparaŒt le nom
+
+de l'objet que vous avez s‚lectionn‚
+.
+33
+RADAR
+
+Sur cet ‚cran apparaissent 
+
+les objets qui vous entourent
+
+.
+-1
+
+
+
+
+
+CLIQUEZ pour quitter la DOCUMENTATION
+.

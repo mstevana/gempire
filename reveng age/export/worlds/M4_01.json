@@ -1,0 +1,2307 @@
+{
+ "version": 15,
+ "game": "age",
+ "format": "age-3dw-15",
+ "scripts": [
+  {
+   "id": 603,
+   "bind": "object_id 603",
+   "code": [
+    {
+     "op": 13,
+     "name": "hide_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 54
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 128
+    },
+    {
+     "op": 28,
+     "name": "morph_setup(a->b)",
+     "a": 915,
+     "b": 916,
+     "c": 0,
+     "d": 0,
+     "pad": 200
+    },
+    {
+     "op": 29,
+     "name": "morph_frame(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 255
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 255
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1,
+     "pad": 247
+    },
+    {
+     "op": 10,
+     "name": "start_actors(id d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 610,
+     "pad": 255
+    },
+    {
+     "op": 28,
+     "name": "morph_setup(a->b)",
+     "a": 915,
+     "b": 916,
+     "c": 0,
+     "d": 0,
+     "pad": 255
+    },
+    {
+     "op": 29,
+     "name": "morph_frame(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 240
+    },
+    {
+     "op": 14,
+     "name": "show_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 255
+    },
+    {
+     "op": 36,
+     "name": "block_until_done(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 4,
+     "pad": 255
+    },
+    {
+     "op": 13,
+     "name": "hide_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 240
+    },
+    {
+     "op": 7,
+     "name": "goto(label d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 255
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 327690,
+     "b": 720881,
+     "c": 15,
+     "d": 10,
+     "pad": 255
+    }
+   ]
+  },
+  {
+   "id": 610,
+   "bind": "object_id 610",
+   "code": [
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1,
+     "pad": 255
+    },
+    {
+     "op": 13,
+     "name": "hide_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 255
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 0
+    },
+    {
+     "op": 14,
+     "name": "show_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 255
+    },
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)",
+     "a": 33,
+     "b": 33,
+     "c": 0,
+     "d": 1,
+     "pad": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1,
+     "pad": 0
+    },
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)",
+     "a": 34,
+     "b": 34,
+     "c": 0,
+     "d": 1,
+     "pad": 73
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1,
+     "pad": 255
+    },
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)",
+     "a": 35,
+     "b": 35,
+     "c": 0,
+     "d": 1,
+     "pad": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1,
+     "pad": 128
+    },
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)",
+     "a": 36,
+     "b": 36,
+     "c": 0,
+     "d": 1,
+     "pad": 128
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1,
+     "pad": 0
+    },
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)",
+     "a": 37,
+     "b": 37,
+     "c": 0,
+     "d": 1,
+     "pad": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1,
+     "pad": 140
+    },
+    {
+     "op": 43,
+     "name": "play_sequence(a,b,c,d)",
+     "a": 38,
+     "b": 38,
+     "c": 0,
+     "d": 1,
+     "pad": 128
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1,
+     "pad": 49
+    },
+    {
+     "op": 7,
+     "name": "goto(label d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1,
+     "pad": 128
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 538976288,
+     "b": 265217,
+     "c": 84612371,
+     "d": 8224,
+     "pad": 128
+    }
+   ]
+  },
+  {
+   "id": 732,
+   "bind": "object_id 732",
+   "code": [
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 51,
+     "pad": 0
+    },
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 47,
+     "pad": 0
+    },
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 46,
+     "pad": 0
+    },
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 48,
+     "pad": 0
+    },
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 42,
+     "pad": 0
+    },
+    {
+     "op": 44,
+     "name": "set_actor_64(id d = a)",
+     "a": 1,
+     "b": 0,
+     "c": 0,
+     "d": 45,
+     "pad": 255
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -318766848,
+     "b": 15857666,
+     "c": 289279,
+     "d": 3342,
+     "pad": 0
+    }
+   ]
+  },
+  {
+   "id": -48,
+   "bind": "object_index 48",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 2,
+     "d": 0,
+     "pad": 32
+    },
+    {
+     "op": 1,
+     "name": "set_velocity(a,b,c)",
+     "a": 0,
+     "b": 0,
+     "c": 2,
+     "d": 0,
+     "pad": 11
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 400,
+     "pad": 1
+    },
+    {
+     "op": 1,
+     "name": "set_velocity(a,b,c)",
+     "a": 0,
+     "b": 0,
+     "c": -2,
+     "d": 0,
+     "pad": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 400,
+     "pad": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -83556353,
+     "b": -42371801,
+     "c": -1090382848,
+     "d": 28005,
+     "pad": 0
+    }
+   ]
+  },
+  {
+   "id": -46,
+   "bind": "object_index 46",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 2,
+     "d": 0,
+     "pad": 32
+    },
+    {
+     "op": 1,
+     "name": "set_velocity(a,b,c)",
+     "a": 2,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 11
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 400,
+     "pad": 1
+    },
+    {
+     "op": 1,
+     "name": "set_velocity(a,b,c)",
+     "a": -2,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 400,
+     "pad": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -83556353,
+     "b": -42371801,
+     "c": -1090382848,
+     "d": 28005,
+     "pad": 0
+    }
+   ]
+  },
+  {
+   "id": -47,
+   "bind": "object_index 47",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 2,
+     "d": 0,
+     "pad": 0
+    },
+    {
+     "op": 1,
+     "name": "set_velocity(a,b,c)",
+     "a": 0,
+     "b": 0,
+     "c": -2,
+     "d": 0,
+     "pad": 255
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 400,
+     "pad": 0
+    },
+    {
+     "op": 1,
+     "name": "set_velocity(a,b,c)",
+     "a": 0,
+     "b": 0,
+     "c": 2,
+     "d": 0,
+     "pad": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 400,
+     "pad": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -83556353,
+     "b": -42371801,
+     "c": -1090382848,
+     "d": 28005,
+     "pad": 15
+    }
+   ]
+  },
+  {
+   "id": -51,
+   "bind": "object_index 51",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 2,
+     "d": 0,
+     "pad": 32
+    },
+    {
+     "op": 1,
+     "name": "set_velocity(a,b,c)",
+     "a": 2,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 11
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 400,
+     "pad": 1
+    },
+    {
+     "op": 1,
+     "name": "set_velocity(a,b,c)",
+     "a": -2,
+     "b": 0,
+     "c": 0,
+     "d": 0,
+     "pad": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 400,
+     "pad": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -83556353,
+     "b": -42371801,
+     "c": -1090382848,
+     "d": 28005,
+     "pad": 0
+    }
+   ]
+  }
+ ],
+ "header": {
+  "view_range": 600,
+  "w2A": 20000,
+  "w2C": 10,
+  "w2E": 7,
+  "w30": 3,
+  "w32": 14,
+  "w34": 29,
+  "colour_38": 0,
+  "colour_36": 0,
+  "w3A": 0,
+  "w3C": 200
+ },
+ "header_meaning": {
+  "view_range": "world+0x28; AGE 400..20000 (GE 190..300); /3 at load in 3D levels with low detail (116C:1F9C)",
+  "w3A": "view pitch (world+0x3A): Up/Down keys +-16, clamped -100..400, recentres by 5/tick to [0x25F6] (07B9:08C3, 0B3D, 0D52)",
+  "w3C": "focal length (2C81:0247 arg)",
+  "colour_36/colour_38": "GE EGA fade colours; AGE values 0..11, reader not traced"
+ },
+ "models": [
+  "NULOS.3D",
+  "VEHIC01.3D",
+  "COLONE.3D",
+  "coin.3D",
+  "NBC3.3D",
+  "EXPLOS01.3D",
+  "EXPLOS02.3D",
+  "ROBY.3D",
+  "ROBOTBM2.3D",
+  "ROBOT1.3D",
+  "ROBOT2.3D",
+  "CERBER.3D"
+ ],
+ "objects": [
+  {
+   "index": 0,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 0,
+   "pos": [
+    -1552,
+    0,
+    736
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 1,
+   "model_index": 1,
+   "model": "VEHIC01.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 1,
+   "pos": [
+    -832,
+    -15,
+    760
+   ],
+   "matrix": [
+    [
+     -16347,
+     0,
+     18
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     -24,
+     0,
+     -16370
+    ]
+   ],
+   "angles": [
+    0,
+    180,
+    0
+   ]
+  },
+  {
+   "index": 2,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    -320,
+    0,
+    450
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 3,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    0,
+    0,
+    450
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 4,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    320,
+    0,
+    450
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 5,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    560,
+    0,
+    450
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 6,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 732,
+   "pos": [
+    -560,
+    0,
+    460
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 7,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    -320,
+    0,
+    160
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 8,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    0,
+    0,
+    160
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 9,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    320,
+    0,
+    160
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 10,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    560,
+    0,
+    160
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 11,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    -560,
+    0,
+    160
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 12,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    -320,
+    0,
+    -160
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 13,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    0,
+    0,
+    -160
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 14,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    320,
+    0,
+    -160
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 15,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    560,
+    0,
+    -160
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 16,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    -560,
+    0,
+    -160
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 17,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    -320,
+    0,
+    -420
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 18,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    0,
+    0,
+    -420
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 19,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    320,
+    0,
+    -420
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 20,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    560,
+    0,
+    -420
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 21,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    -560,
+    0,
+    -420
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 22,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    -320,
+    0,
+    -700
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 23,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    0,
+    0,
+    -700
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 24,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    320,
+    0,
+    -700
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 25,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    560,
+    0,
+    -700
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 26,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    -560,
+    0,
+    -700
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 27,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    -320,
+    0,
+    700
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 28,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    0,
+    0,
+    700
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 29,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    320,
+    0,
+    700
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 30,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    560,
+    0,
+    700
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 31,
+   "model_index": 2,
+   "model": "COLONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 730,
+   "pos": [
+    -560,
+    0,
+    700
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 32,
+   "model_index": 3,
+   "model": "coin.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 731,
+   "pos": [
+    -460,
+    -60,
+    570
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 33,
+   "model_index": 3,
+   "model": "coin.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 731,
+   "pos": [
+    -460,
+    -60,
+    0
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 34,
+   "model_index": 3,
+   "model": "coin.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 731,
+   "pos": [
+    -460,
+    -60,
+    -570
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 35,
+   "model_index": 3,
+   "model": "coin.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 731,
+   "pos": [
+    450,
+    -60,
+    570
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 36,
+   "model_index": 3,
+   "model": "coin.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 731,
+   "pos": [
+    450,
+    -60,
+    0
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 37,
+   "model_index": 3,
+   "model": "coin.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 731,
+   "pos": [
+    450,
+    -60,
+    -570
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 38,
+   "model_index": 3,
+   "model": "coin.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 731,
+   "pos": [
+    -150,
+    -60,
+    300
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 39,
+   "model_index": 3,
+   "model": "coin.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 731,
+   "pos": [
+    150,
+    -60,
+    300
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 40,
+   "model_index": 3,
+   "model": "coin.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 731,
+   "pos": [
+    -150,
+    -60,
+    -300
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 41,
+   "model_index": 3,
+   "model": "coin.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 731,
+   "pos": [
+    150,
+    -60,
+    -300
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 42,
+   "model_index": 4,
+   "model": "NBC3.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 610,
+   "pos": [
+    -4256,
+    -5,
+    328
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 43,
+   "model_index": 5,
+   "model": "EXPLOS01.3D",
+   "editor_byte": 11,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 915,
+   "pos": [
+    -4256,
+    -5,
+    72
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 44,
+   "model_index": 6,
+   "model": "EXPLOS02.3D",
+   "editor_byte": 11,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 916,
+   "pos": [
+    -4256,
+    -5,
+    -440
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 45,
+   "model_index": 5,
+   "model": "EXPLOS01.3D",
+   "editor_byte": 11,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 603,
+   "pos": [
+    -3744,
+    -5,
+    72
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 46,
+   "model_index": 7,
+   "model": "ROBY.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 42,
+   "pos": [
+    -598,
+    -5,
+    12
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 47,
+   "model_index": 7,
+   "model": "ROBY.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 42,
+   "pos": [
+    -150,
+    -5,
+    332
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 48,
+   "model_index": 8,
+   "model": "ROBOTBM2.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 48,
+   "pos": [
+    448,
+    -5,
+    -436
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 49,
+   "model_index": 8,
+   "model": "ROBOTBM2.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 48,
+   "pos": [
+    128,
+    -5,
+    204
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 50,
+   "model_index": 9,
+   "model": "ROBOT1.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 38,
+   "pos": [
+    -128,
+    0,
+    588
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 51,
+   "model_index": 10,
+   "model": "ROBOT2.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 39,
+   "pos": [
+    -512,
+    0,
+    -564
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 52,
+   "model_index": 11,
+   "model": "CERBER.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 52,
+   "pos": [
+    816,
+    0,
+    -840
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "boxes": [],
+ "editor_path": "D:\\AGE\\1MOND2.LBM",
+ "editor_path_raw_hex": "443a5c4147455c314d4f4e44322e4c424d0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+ "zones": [],
+ "section7": [],
+ "polylines": [
+  {
+   "tag": 9,
+   "points": [
+    [
+     120,
+     -740
+    ],
+    [
+     480,
+     -740
+    ],
+    [
+     480,
+     -800
+    ],
+    [
+     120,
+     -800
+    ]
+   ]
+  },
+  {
+   "tag": 9,
+   "points": [
+    [
+     120,
+     -743
+    ],
+    [
+     184,
+     -743
+    ],
+    [
+     184,
+     753
+    ],
+    [
+     120,
+     753
+    ]
+   ]
+  },
+  {
+   "tag": 9,
+   "points": [
+    [
+     -600,
+     33
+    ],
+    [
+     600,
+     33
+    ],
+    [
+     600,
+     -23
+    ],
+    [
+     -600,
+     -23
+    ]
+   ]
+  },
+  {
+   "tag": 9,
+   "points": [
+    [
+     -800,
+     601
+    ],
+    [
+     600,
+     601
+    ],
+    [
+     600,
+     545
+    ],
+    [
+     -800,
+     545
+    ]
+   ]
+  },
+  {
+   "tag": 9,
+   "points": [
+    [
+     790,
+     -540
+    ],
+    [
+     850,
+     -540
+    ],
+    [
+     850,
+     -800
+    ],
+    [
+     790,
+     -800
+    ]
+   ]
+  },
+  {
+   "tag": 9,
+   "points": [
+    [
+     190,
+     540
+    ],
+    [
+     190,
+     600
+    ],
+    [
+     600,
+     600
+    ],
+    [
+     600,
+     540
+    ]
+   ]
+  },
+  {
+   "tag": 9,
+   "points": [
+    [
+     700,
+     -790
+    ],
+    [
+     940,
+     -790
+    ],
+    [
+     940,
+     -900
+    ],
+    [
+     700,
+     -900
+    ]
+   ]
+  },
+  {
+   "tag": 9,
+   "points": [
+    [
+     -600,
+     337
+    ],
+    [
+     600,
+     337
+    ],
+    [
+     600,
+     273
+    ],
+    [
+     -600,
+     273
+    ]
+   ]
+  },
+  {
+   "tag": 9,
+   "points": [
+    [
+     -480,
+     752
+    ],
+    [
+     -424,
+     752
+    ],
+    [
+     -424,
+     -744
+    ],
+    [
+     -480,
+     -744
+    ]
+   ]
+  },
+  {
+   "tag": 9,
+   "points": [
+    [
+     -590,
+     -322
+    ],
+    [
+     -650,
+     -322
+    ],
+    [
+     -650,
+     38
+    ],
+    [
+     -590,
+     38
+    ]
+   ]
+  },
+  {
+   "tag": 9,
+   "points": [
+    [
+     -600,
+     -263
+    ],
+    [
+     -600,
+     -327
+    ],
+    [
+     600,
+     -327
+    ],
+    [
+     600,
+     -263
+    ]
+   ]
+  },
+  {
+   "tag": 9,
+   "points": [
+    [
+     416,
+     753
+    ],
+    [
+     480,
+     753
+    ],
+    [
+     480,
+     -743
+    ],
+    [
+     416,
+     -743
+    ]
+   ]
+  },
+  {
+   "tag": 9,
+   "points": [
+    [
+     -180,
+     740
+    ],
+    [
+     180,
+     740
+    ],
+    [
+     180,
+     800
+    ],
+    [
+     -180,
+     800
+    ]
+   ]
+  },
+  {
+   "tag": 9,
+   "points": [
+    [
+     420,
+     740
+    ],
+    [
+     600,
+     740
+    ],
+    [
+     600,
+     800
+    ],
+    [
+     420,
+     800
+    ]
+   ]
+  },
+  {
+   "tag": 9,
+   "points": [
+    [
+     -600,
+     -535
+    ],
+    [
+     600,
+     -535
+    ],
+    [
+     600,
+     -599
+    ],
+    [
+     -600,
+     -599
+    ]
+   ]
+  },
+  {
+   "tag": 9,
+   "points": [
+    [
+     590,
+     800
+    ],
+    [
+     650,
+     800
+    ],
+    [
+     650,
+     540
+    ],
+    [
+     590,
+     540
+    ]
+   ]
+  },
+  {
+   "tag": 9,
+   "points": [
+    [
+     590,
+     -600
+    ],
+    [
+     590,
+     -540
+    ],
+    [
+     800,
+     -540
+    ],
+    [
+     800,
+     -600
+    ]
+   ]
+  },
+  {
+   "tag": 9,
+   "points": [
+    [
+     -184,
+     753
+    ],
+    [
+     -120,
+     753
+    ],
+    [
+     -120,
+     -743
+    ],
+    [
+     -184,
+     -743
+    ]
+   ]
+  },
+  {
+   "tag": 9,
+   "points": [
+    [
+     -790,
+     540
+    ],
+    [
+     -860,
+     540
+    ],
+    [
+     -860,
+     800
+    ],
+    [
+     -790,
+     800
+    ]
+   ]
+  },
+  {
+   "tag": 9,
+   "points": [
+    [
+     590,
+     338
+    ],
+    [
+     650,
+     338
+    ],
+    [
+     650,
+     -22
+    ],
+    [
+     590,
+     -22
+    ]
+   ]
+  }
+ ],
+ "segments": [],
+ "sequences": [],
+ "keyframes": [],
+ "trailing_bytes": [
+  1,
+  1,
+  0,
+  1
+ ],
+ "_raw": {
+  "model_name_slots_hex": [
+   "4e554c4f532e3344008052d606",
+   "564548494330312e334400ffce",
+   "434f4c4f4e452e33440001081e",
+   "636f696e2e33440008ae0700ff",
+   "4e4243332e334400aaed0600ff",
+   "4558504c4f5330312e33440050",
+   "4558504c4f5330322e33440012",
+   "524f42592e334400f8cb070052",
+   "524f424f54424d322e334400cc",
+   "524f424f54312e33440038cc07",
+   "524f424f54322e3344000400ff",
+   "4345524245522e334400ffff0c"
+  ],
+  "name_terminator_hex": "0000",
+  "script_list_flag": 255,
+  "script_end_byte": 0
+ },
+ "_consumed": 3423,
+ "_size": 3427,
+ "_name": "M4_01",
+ "_source": "WORLD/M4_01.3DW",
+ "_missing_models": [],
+ "_sprite_models": [
+  "NBC3.3D",
+  "ROBOTBM2.3D",
+  "ROBY.3D"
+ ],
+ "sprite_sheets": [
+  "1MOND2"
+ ],
+ "palette": {
+  "day": "JOUR_4.CLT",
+  "night": "NUIT_4.CLT"
+ },
+ "player_start": {
+  "obj_index": 1,
+  "model": "VEHIC01.3D",
+  "pos": [
+   -832,
+   -15,
+   760
+  ],
+  "matrix": [
+   [
+    -16347,
+    0,
+    18
+   ],
+   [
+    0,
+    16384,
+    0
+   ],
+   [
+    -24,
+    0,
+    -16370
+   ]
+  ],
+  "angles": [
+   0,
+   180,
+   0
+  ],
+  "eye_height_units": 15,
+  "source": "first .3DW object with id 1 (\"Moi introuvable.\" if none): hidden (flags &= 0x7FFF), camera placed at its position (116C:1E2C..1F5C, 07B9:0DD6); GE used id 99"
+ }
+}

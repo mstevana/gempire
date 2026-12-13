@@ -1,0 +1,265 @@
+@0006C [6] Bonjour Soldat... / Je peux vous parler?   {C1c2C3c3C2c1a3}
+@000B2 [5] Bonjour Soldat! / Je ne vous dérange pas?   {c2A4a8A4C2a3}
+@000ED [] Bonjour Soldat!   {C1c2C3c3C2c1a3}
+@00117 [&] Salut, aimable troufion!   {c1B1b3B2C1a3}
+@00148 [#] Salut, le militaire!...   {a4c2C2A4a3}
+@00171 [#] Bonjour Monsieur...   {C1c2C3c3C2c1a3}
+@001A4 [.] Bonjour, je ne vous dérange pas?   {c2A4a8A4C2a3}
+@001D8 ["] Bonjour chez vous!   {C1c2C3c3C2c1a3}
+@00205 [ ] Salut, petit gars!   {c1B1b3B2C1a3}
+@00230 [] Salut pauvre type!...   {c1a3}
+@00251 [] Je vous écoute...   {c1B1b3B2C1}
+@0027E [4] Je suis en service passez  / votre chemin!   {c2A4a8A4C2}
+@002B8 [0] Vous ne devriez pas traîner par ici!   {c1B1b3B2C1}
+@002F3 [$] Alors! On se promène?...   {c1B1b3B2C1}
+@00322 [] Circulez!   {c2A4a8A4C2}
+@0033D [5] Bonjour Monsieur!  / Votre identité, S.V.P?   {c1B1b3B2C1}
+@00382 [] Qui êtes-vous?   {c1B1b3B2C1}
+@003A2 [+] Bonjour Monsieur!  / Vos papiers?   {c1B1b3B2C1}
+@003D8 [] Vous avez des papiers?   {c1C1}
+@003FF [] Papiers! Et vite!   {c1C1}
+@0041C [A] Avez vous quelque chose /  à déclarer, je vous prie?   {c1B1b3B2C1*11}
+@0046D [#] Avez-vous des armes?   {c1B1b3B2C1*11}
+@00496 [] Rien à déclarer?   {C1*11}
+@004B8 [$] J'inspecte votre matériel!...   {C1*11}
+@004E7 [2] Ne bougez pas! / Je vous passe au scanner!...   {c1*11}
+@0051F [.] Je vous en prie, / bonjour Monsieur!   {c1B1b3B2C1}
+@0055D [%] Je ne vous connais pas, Monsieur!   {c1}
+@00588 [] Bonjour chez vous!   {c1B1b3B2C1}
+@005B1 [] Salut!   {c1B1b3B2C1}
+@005CE [!] Qu'est-ce que vous me voulez?   {c1}
+@005F5 [-] %s,  / grand reporter au Cosmopolis...   {c1C1*04}
+@00632 [] %s  / du Cosmopolis...   {c1C1*04}
+@00655 [3] %s! / Je fais une enquête pour Cosmopolis...   {c1C1*04}
+@00693 [ ] Je suis  / le célèbre %s!   {c1C1*04}
+@006BE [] %s, du Cosmopolis!   {c1C1*04}
+@006DF [0] Je n'ai rien sur moi / qui vous intéresse...   {c1C1}
+@0071F [ ] Je n'ai rien à déclarer...   {c1C1}
+@00745 [] Rien à déclarer...   {c1C1}
+@00768 [9] A part mon immense talent, / je n'ai rien à déclarer!   {c1C1}
+@007AC [#] Cherchez, vous verrez bien...   {c1C1}
+@007D5 [<] Je me présente %s,  / grand reporter au Cosmopolis...   {c1C1*04}
+@00821 [>] Je ne vous ennuierai pas longtemps! / %s du Cosmopolis!   {c1C1*04}
+@00865 [=] Mon nom est %s! / Je fais une enquête pour Cosmopolis!   {c1C1*04}
+@008AD [>] Vous connaissez le Cosmopolis? / Je suis le célèbre %s!   {c1C1*04}
+@008F6 [5] %s, du Cosmopolis! / Répondez à mes questions!   {c1C1*04}
+@00931 [7] Un journaliste?  / Passez à la douane ou circulez!   {C2*99}
+@00978 [N] Les journalistes étrangers doivent / impérativement aller à la douane!...   {C2*99}
+@009CC [] Circulez!   {c1*99}
+@009E7 [;] Ne traînez pas par ici! / circulez, et vite! Circulez!   {c3*99}
+@00A2D [.] Foutez le camp tout de suite! / Circulez!   {c3*99}
+@00A84 [V] Voilà la carte du lien laser / activez-la et touchez le générateur...   {c1B1b3B2C1*08,004}
+@00AE0 [E] Retournez chez vous! On n'a pas / besoin de fouinards ici!...   {a2A2$006}
+@00B2B [7] Nous sommes obligés de vous / confisquer les armes!   {c1C1}
+@00B72 [*] Désolé,  / nous gardons les armes ici!   {c1C1}
+@00BA2 [] Nous gardons les armes...   {c1C1}
+@00BCC [,] Des armes?  / C'est dangereux par ici...   {a2A2}
+@00C03 [1] Nous, ici, / on confisque toutes les armes!   {a3C2c2}
+@00C3A [L] Un journaliste, c'est formidable! / Que voulez-vous savoir?...   {C1c2C3c3C2c1A3}
+@00C96 [J] C'est dangereux de fréquenter / les journalistes étrangers!...   {c2A4a8A4C2A3}
+@00CE6 [&] O.K., mais cinq minutes maximum!   {a3A6}
+@00D17 [O] Pas croyable! Un journaliste!... / Sur une planète si tranquille!   {C1c2C3c3C2c1A3}
+@00D71 [F] Vous m'emmerdez, laissez moi ou  / j'appelle les soldats!   {c2A4a8A4C2*99}
+@00DBD [] Merci...   {C1}
+@00DCF [] O.K...   {C1*11}
+@00DE2 [C] J'ai besoin de RENSEIGNEMENTS précis / sur votre planète!   {b2B2A3$021}
+@00E35 [K] Je voudrais parler avec vous / de cette terrible GUERRE civile...   {c3C2A3$031}
+@00E86 [@] Que pensez-vous de la position / de l'EMPIRE galactique?   {C1A3$041}
+@00ED1 [&] Si nous parlions AFFAIRES!   {b2B2A3$051}
+@00F02 [&] OBEISSEZ-MOI et tout ira bien!   {c2$061}
+@00F2E [>] Allez au bâtiment Nord  / pour la fouille, au revoir!   {A3b2C2*99}
+@00F7C [;] Présentez-vous vite / au bâtiment Nord, au revoir!   {A3b2C2*99}
+@00FBD [8] Allez maintenant / au bâtiment Nord, au revoir!   {A3b2C2*99}
+@01000 [6] Journaliste, hein?... / Bâtiment Nord! Salut!   {A3b2C2*99}
+@01041 [)] Bâtiment Nord! / Et dépêchez-vous!   {A3b3*99}
+@01093 [K] Voilà un badge qui vous servira / pour passer les barrières...   {c1B1b3B2C1*99}
+@010E4 [9] Vous avez une sale tête... / Foutez-moi le camp!   {A3b3C2*99}
+@01123 [] C'est un malentendu!   {a3b2C2}
+@0114A [] Ce n'est pas possible!   {a3b2C2}
+@01173 [] Comment?!?   {a3b2C2}
+@01190 [] Tu rigoles!...   {a3b2C2}
+@011B1 [] De quoi?...   {a3b2C2}
+@011CA [9] Vous avez une sale tête... / Foutez-moi le camp!   {A5B2c5*99}
+@01209 [G] Rebonjour cher ami... Comment / allez-vous depuis tout à l'heure?   {a3c3C3}
+@01260 [A] C'est encore moi, Monsieur... / Vous avez encore 5 minutes?   {a3c3C3}
+@012A7 [] Bonjour mon ami!   {a3c3C3}
+@012CA [] Salut, mon pote!   {a3c3C3}
+@012ED [%] C'est encore moi, crapule!...   {a3c3C3}
+@01318 [] Circulez!   {C3*99}
+@0132F [(] Bâtiment Nord! Ne restez pas ici!   {C3*99}
+@0135D [] Ne restez pas ici!   {C3*99}
+@0137C [&] Comment allez-vous,  / cher %s?   {B2b2*04}
+@013B2 [$] Encore vous, / Monsieur %s!?!   {a5A2*04}
+@013DC [] Bonjour %s!   {C1*04}
+@013F9 [N] Tiens, vous êtes encore vivant? / Les reporters ont la vie dure...   {C1c2C3c3C2c1}
+@01452 [%] Laissez-moi tranquille, / Adieu!   {A6*99}
+@0147D [L] J'ai encore besoin d'un peu de / votre précieux temps, cher ami!   {C1c2C3c3C2c1}
+@014D9 [N] Désolé de vous déranger à nouveau, / j'essaierai d'être bref...   {C1c2C3c3C2c1*98}
+@0152D [+] J'ai besoin de vous parler...   {C1c2C3c3C2c1}
+@01563 [>] Nos lecteurs veulent encore / plus d'informations!   {C1c2C3c3C2c1}
+@015AC [<] Ecoutez-moi! / Ca vous évitera des ennuis!...   {C1c2C3c3C2c1*98}
+@015EE [0] Je suis à votre entière disposition!   {C1c3C2$004}
+@0162E [0] Non, par pitié, /  on pourrait nous voir...   {A6*99}
+@01664 [] Je vous écoute...   {C2c2$004}
+@0168A [?] Vous me faites rire! / Allez... Crachez le morceau!   {B2C2b2c2$004}
+@016D4 [E] Vous m'emmerdez, sale fouinard! / Je coupe la communication...   {c3A5*99}
+@0171F [,] Si je peux vous être utile?...   {c1B1b3B2C1a3}
+@0175B [ ] Comme vous voulez!   {a3c1B1b3B2C1}
+@01781 [] O.K.!   {a3c1B1b3B2C1}
+@0179F [] Pourquoi pas?   {a3c1B1b3B2C1}
+@017C5 [D] Je ne suis pas un mouchard! / Allez vous faire voir!!   {A3c1B1b3B2C1*99}
+@0180F [%] Vous avez l'air bien informé...   {b2B2}
+@01844 [O] Avec la guerre, on ne peut / faire confiance à personne, hein?...   {c1A3B2a3b2$033}
+@01899 [J] Vous savez, dans l'Empire, / on ne sait rien sur Ether...   {C1c3C2&C1c3C2$043}
+@018EE [9] Ca doit être dur de / trouver du matos par ici?   {C1c3C2$051}
+@01932 [+] Dites-moi tout ce que vous savez!   {B2b2$061}
+@01963 [?] Attention! Les journalistes / ne sont pas aimés par ici!...   {b2B2}
+@019B2 [C] Si vous étiez prudent, vous / prendriez le premier astronef!...   {C2c3}
+@019FB [;] La guerre civile est la pire / de toutes les guerres!   {a1A4a3}
+@01A41 [7] Si vous aimez le danger, vous / allez être servi!   {C1c3C3}
+@01A83 [7] Je n'ai pas le temps / de bavarder! Adieu!   {A2c1a4c1A4*99}
+@01AC0 [4] Ne craignez rien!... / Je protège mes sources...   {b2B2}
+@01B04 [*] C'est un coin plutôt / dangereux, non?   {B2b2}
+@01B34 [*] La vie est difficile / par ici, non?   {c3C5c2}
+@01B69 [*] Pas le coin rêvé  / pour des vacances?   {b2B2}
+@01B9E [5] Dites-moi tous les pièges / que je dois éviter!   {c3C4c1}
+@01BD9 [=] Je vais vous donner le badge / de sortie. Au revoir!   {A3*08,090}
+@01C1C [J] Le marchand qui donne le badge / de sortie est au nord-ouest! Salut!   {A3$090}
+@01C6C [K] Dans le bâtiment bleu, il y une / carte à prendre, mais attention!...   {A3$090}
+@01CBD [:] Un conseil, procurez-vous / vite des armes!... Adieu!   {A3*99}
+@01CFD [J] Faites attention, au bâtiment Nord, / ils prennent toutes les armes!   {A3$090}
+@01D4D [A] Les soldats rouges sont nerveux, / il y a eu des bavures...   {A3$090}
+@01D94 [J] Même si vous aimez les bêtes, / ne traînez pas dans l'enclos du sud!   {A3$090}
+@01DE4 [J] Le marchand qui donne le badge / de sortie est au nord-ouest! Salut!   {A3$090}
+@01E34 [K] Dans le bâtiment bleu, il y une / carte à prendre, mais attention!...   {A3$090}
+@01E85 [:] Un conseil, procurez-vous / vite des armes!... Adieu!   {A3*99}
+@01EC5 [J] Faites attention, au bâtiment Nord, / ils prennent toutes les armes!   {A3$090}
+@01F15 [A] Les soldats rouges sont nerveux, / il y a eu des bavures...   {A3$090}
+@01F5C [>] Dans les maisons, vous pouvez / parfois faire du troc...   {A3$090}
+@01FA0 [J] Même si vous aimez les bêtes, / ne traînez pas dans l'enclos du sud!   {A3$090}
+@01FF0 [H] Si vous êtes un espion, comme / je crois, vous aurez des ennuis...   {A3$090}
+@0203E [G] Allez m'attendre près de la maison / au sud de la douane... Salut!   {c2*99}
+@0208B [;] C'est affreux... / Rien n'est plus comme avant!   {c1B1b3B2C1a3}
+@020D6 [G] La vie normale est impossible! / Il faut se méfier de tous!   {c1B1b3B2C1a3}
+@02123 [-] Vous avez déjà couvert / une guerre civile?   {a3}
+@0215B [5] La vie est belle, / les oiseaux chantent!   {a3c1B1b3B2C1}
+@0219B [0] Je déteste les vautours! Adieu!   {A4c1B1b3B2C1*99}
+@021D1 [)] Vous avez l'air bien informé...   {b2B2$023}
+@0220A [K] Avec la guerre, on ne peut / faire confiance à personne, hein?...   {C1A3B2a3b2}
+@0225B [C] Vous savez, dans l'Empire, / on ne sait rien sur Ether...   {C1c3C2$043}
+@022A9 [9] Ca doit être dur de trouver / du matos par ici?   {C1c3C2$051}
+@022ED [+] Dites-moi tout ce que vous savez!   {B2b2$061}
+@0231E [>] Voltar, le chef des Ecarlates / a voulu fermer la planète...   {c1}
+@02367 [;] C'est à cause des Ecarlates / et de Voltar, le dictateur!   {c1}
+@023C1 [=] Ce salaud de Voltar a décrété / la fermeture de la planète!   {c1}
+@02404 [] Et alors!   {C1}
+@02417 [I] Les Verts voulaient rester / dans l'Empire... Et c'est la guerre!   {A4c1$090}
+@0246B [I] Les Verts s'y opposent et / c'est la guerre depuis... C'est tout!   {A4c1$090}
+@024BF [E] Les Verts et les non-humains / sont alliés contre lui, voilà!   {A4c1$090}
+@02519 [=] Dites-donc, vous ne seriez pas / un provocateur?...   {A4a3C2$090}
+@0255C [4] Depuis l'embargo, / l'Empire est loin...   {a3c1B1b3B2C1}
+@025A0 [%] L'Empire nous a lâchés!   {a3c1B1b3B2C1}
+@025CB [3] Je me demande quand / l'Empire va intervenir?   {a3b2B2}
+@02609 [+] L'Empire? Ca existe toujours?   {a3c1B1b3B2C1}
+@0263F [A] C'est l'Empire qui a tout foutu / en l'air! Salut!   {A4c1B1b3B2C1*99}
+@02686 [)] Vous avez l'air bien informé...   {b2B2$023}
+@026BF [O] Avec la guerre, on ne peut / faire confiance à personne, hein?...   {C1A3B2a3b2$033}
+@02714 [?] Vous savez, dans l'Empire, / on ne sait rien sur Ether...   {C1c3C2}
+@0275E [9] Ca doit être dur de trouver / du matos par ici?   {C1c3C2$051}
+@027A2 [+] Dites-moi tout ce que vous savez!   {B2b2$061}
+@027D3 [5] Les Ecarlates ont toujours / été contre l'Empire...   {c1}
+@02813 [D] Voltar et ses Ecarlates ont / accusés les "étrangers" de l'Empire!   {c1}
+@02862 [/] Ici on est avec Voltar / ou avec l'Empire!...   {c1}
+@0289C [=] Un étranger comme vous devrait / éviter les soldats rouges!   {C1}
+@028E4 [1] C'est tout! / Je me méfie des provocateurs!   {c2$090}
+@0291B [] Et alors!   {C1}
+@0292E [I] Les Verts voulaient rester / dans l'Empire... Et c'est la guerre!   {c1A4$090}
+@02982 [I] Les Verts s'y opposent et / c'est la guerre depuis... C'est tout!   {c1A4$090}
+@029D6 [E] Les Verts et les non-humains / sont alliés contre lui, voilà!   {c1A4$090}
+@02A30 [=] Dites-donc, vous ne seriez pas / un provocateur?...   {A4a3C2$090}
+@02A73 ['] C'est tout à fait possible!   {c1B1b3B2C1}
+@02AAA [] Ca peut se faire!   {c1B1b3B2C1}
+@02ACD [] Parlons affaires!   {c1B1b3B2C1}
+@02AF5 [] Pourquoi pas?   {c1B1b3B2C1}
+@02B19 ['] Je n'ai pas que ça à faire!   {c1B1b3B2C1}
+@02B46 [A] Auriez-vous l'amabilité / de me donner un objet?   {c1B1b3B2C1*09,131}
+@02B97 [7] J'ai cruellement besoin / de matériel!   {c1B1b3B2C1*09,131}
+@02BD4 [*] Je cherche du matériel!   {c1B1b3B2C1*09,131}
+@02C09 [?] Tu n'aurais pas un objet en trop / par hasard?   {c2A4a8A4C2*09,131}
+@02C53 [H] Donne-moi quelque chose / et tout de suite! Sinon gare!   {c2A4a8A4C2*09,131}
+@02CA1 [7] Pas de problème! je vais / vous faire un cadeau!   {*08,070}
+@02DA6 [C] Y-a-t-il un cadeau que je puisse / vous faire en échange?   {c1B1b3B2C1}
+@02DF9 [E] Peut-être avez_vous vous-même / besoin de quelque chose?...   {c1B1b3B2C1}
+@02E44 ['] Que voulez-vous en échange?   {c1B1b3B2C1}
+@02E76 [/] Qu'est-ce qui te ferait plaisir?...   {c1B1b3B2C1}
+@02EB0 [1] Tu as 5 secondes pour t'exécuter, / minable!...   {c1}
+@030CD [7] Désolé, j'ai une course / urgente à faire!   {c1B1b3B2C1*99}
+@03114 [$] Vous êtes fou! Adieu!   {c1B1b3B2C1*99}
+@0313E ['] Au revoir cher Monsieur!   {c1B1b3B2C1*99}
+@03170 [)] Vous plaisantez?... Adios!   {c1B1b3B2C1*99}
+@031A4 [C] Laissez-moi tranquille  / ou je vais me fâcher! Adieu!   {c1B1b3B2C1*99}
+@033D6 [6] Tu ne vivras pas vieux si / tu continues comme ça...   {c1}
+@0341C [,] Désolé, mon vieux... / Je t'aimais bien...   {c1}
+@0344E [#] C'est bon, tu l'auras voulu!...   {c1}
+@0347C [%] Dis bonjour à Dieu de ma part!...   {c1}
+@036FC [3] Ca sera un plaisir de vous tuer!... / Adieu!   {a4c4*99}
+@0373F [>] Désolé, mais nous n'avons plus rien / à nous dire!...   {A3b2C2*99}
+@03783 [] Adieu!   {c2*99}
+@0379B [<] C'est un bon jour pour mourir, / vous ne trouvez pas?   {a3C2*99}
+@037E2 [$] Tu vas regretter d'être né!   {a3c3*99}
+@0380C [G] Je plaisantais, bien sûr! / Je vais faire ce que vous voulez...   {b3B3$070}
+@03863 [9] Si vous le prenez comme ça, / je vais vous obéir...   {c1$070}
+@038A2 [9] O.K., j'abandonne!... / On fera comme vous dites...   {c1$070}
+@038E6 [D] Vous êtes un nerveux, vous! / On va faire comme vous voulez...   {c1$070}
+@03935 [-] Vous êtes le plus fort!... / Je cède...   {c1$070}
+@03968 [C] Vous seriez gentil car je ne possède / vraiment aucun matériel...   {C1}
+@039BB [?] Ca me gène, mais je ne peux rien / vous donner en échange!...   {c1}
+@03A00 [)] Je vous revaudrai ça  / plus tard!...   {b2B2}
+@03A34 [.] Je te promets que j'en ferai / bon usage!...   {C1}
+@03A6D [9] Dépèche-toi de me le donner / avant que je m'énerve!...   {c1}
+@03AAC [>] Mais ce n'est pas un problème!... / Tout va très bien!   {b2B2$070}
+@03AFA [O] Vous exagérez.. Je ne vous connais / pas après tout. La vie est dure!   {c1b2B2$080}
+@03B4F [M] Passez votre chemin! Je veux bien / faire des affaires, pas la charité!   {A2$080}
+@03BA7 [+] A la guerre comme à la guerre!...   {b2B2$070}
+@03BDD [M] Tu me prends vraiment pour un con! / C'est pas écrit "PIGEON" là!   {a1A1a1A1$080}
+@03C30 [F] Ce serait avec plaisir,mais / je n'ai pas de matériel, au revoir!   {C2*99}
+@03C86 [>] Je suis désolé...Je n'ai rien  / à vous donner!... Adieu!   {c2*99}
+@03CCA [:] Passez votre chemin! Je n'ai / rien pour vous, adieu!   {A2*99}
+@03D0F [=] Mon pauvre ami, je suis / complètement à sec... Salut!   {a3C2*99}
+@03D57 [*] Pas question!  / Va mendier ailleurs!   {c3*99}
+@03D87 [1] Vous êtes un drôle de type,  / l'ami! Adieu!   {C1*99}
+@03DC8 [4] J'espère ne plus jamais avoir / affaire à vous!   {c1*99}
+@03E17 [M] Je pense que vous ne survivrez pas / longtemps sur cette planète, adieu!   {C1*99}
+@03E6F [] Le diable vous emporte!   {c1*99}
+@03E93 [2] Ce fut un plaisir de converser / avec vous...   {C1*99}
+@03ED5 [<] Nous finirons bien par nous / entendre! A la prochaîne!   {c1*99}
+@03F38 [4] Je suis votre obligé, / Monseigneur! A bientôt!   {C1*99}
+@03F77 [9] Vous êtes un sacré fils de pute, / à la prochaine...   {c1*99}
+@03FB6 [-] Vous feriez mieux de filer / maintenant!   {C1*99}
+@03FF3 [A] Je ne veux pas rester trop longtemps / avec vous! Au revoir!   {c1*99}
+@0405C [.] A la prochaine fois! / S'il y en a une...   {C1*99}
+@04095 [B] Vous nous faites courir des risques / à tous les deux, adieu!   {c1*99}
+@040DD [] Au revoir, cher ami!   {C1*99}
+@04108 [] Adieu!   {c1*99}
+@04136 [M] Au revoir! Et n'oubliez pas votre / écharpe, le fond de l'air est frais!   {C1*99}
+@0418E [] Allez au diable!   {c1*99}
+@041AB [+] Vous êtes un type dangereux,  / adieu!   {C1*99}
+@041E6 [] Vous êtes fou, adieu!   {c1*99}
+@0421D [7] C'est pas tout ça, mais il faut / que j'y aille...   {C1*99}
+@0425F ['] Ne croisez plus jamais ma route!   {c1*99}
+@0428C [(] Adieu et faites attention à vous!   {C1*99}
+@042C4 [1] Pourvu que personne ne nous ai vus! / Adieu!   {c1*99}
+@0431C [0] Vous êtes un drôle de pistolet!... / Adieu!   {C1*99}
+@04357 [=] Vous allez nous faire arrêter! / Laissez-moi tranquille!   {c1*99}
+@0439A [/] Vous courez au-devant des ennuis, / salut!   {C1*99}
+@043D9 [9] Vous ne vous rendez pas compte / des risques! Adieu!   {c1*99}
+@0442D [] Adieu l'ami!   {C1*99}
+@0444B [] Allez vous faire foutre!   {c1*99}
+@04470 [] Bonne chance!   {C1*99}
+@04494 [;] Faites très attention! / Les murs ont des oreilles!...   {c1*99}
+@044EE [] A la prochaine!...   {C1*99}
+@04512 [,] Vous ne l'emporterez pas  / au Paradis!   {c1*99}
+@04544 [!] Au plaisir de vous revoir!   {C1*99}
+@04575 [] Partez vite! Adieu!   {c1*99}
+@045AE [+] Vous me ferez toujours rire,  / salut!   {C1*99}
+@045E4 [)] La prochaine fois, je vous tuerai!   {c1*99}

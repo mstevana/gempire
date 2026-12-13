@@ -1,0 +1,63 @@
+# CERBER  header [-1, 5, 22, 21, 2, 25, 0, -1, 0, -32704]
+mtllib vga.mtl
+v 7 0 10
+v 3 10 4
+v -3 10 4
+v -7 0 10
+v 7 0 -9
+v -7 0 -9
+v -3 10 -3
+v 3 10 -3
+v 9 6 0
+v -9 6 0
+v 0 5 0
+v -6 15 -5
+v 5 15 -5
+v 7 20 -3
+v 11 15 -5
+v -11 15 -5
+v -7 20 -3
+v -7 20 6
+v 7 20 6
+v 11 15 8
+v -11 15 8
+v 0 15 0
+usemtl p10
+f 1 2 3 4
+usemtl p11
+f 5 6 7 8
+usemtl p8
+f 9 1 5
+usemtl p13
+f 9 5 8
+usemtl p11
+f 9 2 1
+usemtl p12
+f 9 8 2
+f 7 10 3
+usemtl p13
+f 7 6 10
+usemtl p11
+f 3 10 4
+usemtl p8
+f 4 10 6
+usemtl p11
+f 14 15 16 17
+usemtl p4
+f 14 17 18 19
+usemtl p10
+f 14 19 20 15
+f 17 16 21 18
+usemtl p11
+f 20 19 18 21
+usemtl p8
+f 15 20 2 8
+usemtl p9
+f 20 21 3 2
+usemtl p8
+f 3 21 16 7
+usemtl p212
+f 13 8 7 12
+usemtl p13
+f 15 8 13
+f 12 7 16

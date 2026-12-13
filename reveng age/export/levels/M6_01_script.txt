@@ -1,0 +1,223 @@
+; M6_01.DAT (2d, 1379 bytes): 0 entities, 11 species, 34 triggers, 347 bytes of bytecode; strings: English (A)
+;   species id2  hp=26  name=None
+;   species id3  hp=40  name=«Many thanks!»
+;   species id4  hp=30  name=None
+;   species id5  hp=70  name=«The Teknopopesse won't like it...»
+;   species id6  hp=80  name=«Thanks again, and Good luck»\«with your friend Dale!...»
+;   species id7  hp=60  name=None
+;   species id8  hp=24  name=None
+;   species id9  hp=60  name=«Bring us a DARC to Tekno city»\«and save us from the robots!»
+;   species id10 hp=90  name=«Don't stay there!»\«They'll find you!»
+;   species id11 hp=100 name=«Wow, great! We've won!»
+;   species id12 hp=22  name=None
+
+T0   on action key=-999 (world) param=99 (fresh entry (high detail) / use)
+
+T1   on action key=-999 (world) param=98 (fresh entry (low detail))
+  0000  FX_OBJ self bit=99 val=99
+  0005  VIEW_MODE 1
+  0007  SET_VAR obj#1 0
+  0011  SET_VAR obj#2 0
+  0015  SET_CLICK_ACTION gvar21+50
+  0018  HOTSPOT 2 0
+  0021  ANIM_START 0 1 0
+  0025  ANIM_START 1 1 0
+  0029  ANIM_START 5 1 0
+  0033  ANIM_START 6 1 0
+  0037  ANIM_START 7 0 0
+  0041  ANIM_START 8 1 0
+  0045  SET_GLOBAL_TIMERS 0
+  0047  IF_VAR gvar21 == 2
+  0051  SKIP 1
+  0053  END
+  0054  ANIM_START 9 4 10
+  0058  HOTSPOT 2 1
+  0061  END
+
+T2   on label key=100 (label 100) param=255 () w2=10 w4=10 ()
+  0062  ANIM_START 3 2 7
+  0066  MSG "«You can't enter here!»\«If a robot sees you...»"
+  0068  END
+
+T3   on label key=101 (label 101) param=255 () w2=12 w4=12 ()
+  0069  ANIM_START 3 2 7
+  0073  MSG "«Here the robots are»\«in control...»"
+  0075  VIEW_MODE 0
+  0077  ANIM_STOP 1
+  0079  ANIM_START 2 1 0
+  0083  SET_GLOBAL_TIMERS 1
+  0085  END
+
+T4   on label key=102 (label 102) param=255 ()
+  0086  ANIM_START 3 2 7
+  0090  MSG "«They took over 3 months ago...»"
+  0092  END
+
+T5   on label key=103 (label 103) param=255 ()
+  0093  ANIM_START 3 2 7
+  0097  MSG "«Since then, the robots force us»\«to work like animals!»"
+  0099  SET_GLOBAL_TIMERS 1
+  0101  VIEW_MODE 0
+  0103  END
+
+T6   on action key=-1000 (2D hotspot 0) param=50 (action 50)
+  0104  ANIM_STOP 7
+  0106  CALL_VAR label(obj#1.var + 100)
+  0110  INC_VAR obj#1
+  0113  END
+
+T7   on label key=1 (label 1) param=255 ()
+  0114  IF_VAR obj#2.var == 0
+  0118  MSG "«The Teknopopesse will see you!»\«Activate the monitor!»"
+  0120  ANIM_SET 7 1 0
+  0124  END
+
+T8   on label key=110 (label 110) param=255 ()
+  0125  MSG "«I'm Karin Gestalt, Teknopopesse.»"
+  0127  SET_VAR obj#2 1
+  0131  END
+
+T9   on label key=111 (label 111) param=255 ()
+  0132  MSG "«You want a Gravitik bomb»\«to get back your friend?»"
+  0134  END
+
+T10  on label key=112 (label 112) param=255 ()
+  0135  MSG "«I'd be delighted»\«to give you one...»"
+  0137  END
+
+T11  on label key=113 (label 113) param=255 ()
+  0138  MSG "«A Teckno gift for the Empire...»\«But...»"
+  0140  END
+
+T12  on label key=114 (label 114) param=255 ()
+  0141  MSG "«In return, you must help us»\«to fix the robots!»"
+  0143  END
+
+T13  on label key=115 (label 115) param=255 ()
+  0144  MSG "«It seems that Saar Soufi»\«has got a DARC!»"
+  0146  END
+
+T14  on label key=116 (label 116) param=255 ()
+  0147  MSG "«It's an anti-robot disruptor!»"
+  0149  END
+
+T15  on label key=117 (label 117) param=255 ()
+  0150  MSG "«Bring us the DARC»\«and I'll give you a Gravitik bomb...»"
+  0152  END
+
+T16  on label key=118 (label 118) param=255 ()
+  0153  MSG "«You understand the terms»\«of the bargain?» (Yes/No)"
+  0155  IF_YESNO 1
+  0157  SKIP 3
+  0159  SET_VAR obj#1 5
+  0163  MSG "«It seems that Saar Soufi»\«has got a DARC!»"
+  0165  END
+  0166  MSG "«As soon as you get the DARC,»\«go to Tekno city!»"
+  0168  END
+
+T17  on label key=119 (label 119) param=255 ()
+  0169  MSG "«Here's a fusion gun!...»\«Good luck, may the science guide you...»"
+  0171  ITEM_PUT item9
+  0173  VIEW_MODE 0
+  0175  AFTER 4 120
+  0178  END
+
+T18  on label key=120 (label 120) param=255 ()
+  0179  MSG <clear>
+  0181  SET_GVAR gvar21 = 1
+  0184  SET_GVAR gvar20 = 2
+  0187  SET_GVAR gvar90 = 1
+  0190  SET_GVAR gvar24 = 0
+  0193  EXTERN 5 1 0   ; goto_level(p=a,n=b)
+  0200  END
+
+T19  on action key=-1002 (2D hotspot 2) param=50 (action 50)
+  0201  CALL_VAR label(obj#1.var + 110)
+  0205  INC_VAR obj#1
+  0208  END
+
+T20  on label key=130 (label 130) param=255 ()
+  0209  MSG "«You again!»\«You haven't got the DARC..»"
+  0211  END
+
+T21  on label key=131 (label 131) param=255 ()
+  0212  MSG "«The Teknopopesse won't like it...»"
+  0214  END
+
+T22  on label key=132 (label 132) param=255 ()
+  0215  MSG "«Bring us a DARC to Tekno city»\«and save us from the robots!»"
+  0217  END
+
+T23  on label key=133 (label 133) param=255 ()
+  0218  MSG "«Don't stay there!»\«They'll find you!»"
+  0220  VIEW_MODE 0
+  0222  AFTER 4 120
+  0225  END
+
+T24  on action key=-1000 (2D hotspot 0) param=51 (action 51)
+  0226  ANIM_STOP 7
+  0228  ANIM_START 3 2 7
+  0232  CALL_VAR label(obj#1.var + 130)
+  0236  INC_VAR obj#1
+  0239  END
+
+T25  on label key=150 (label 150) param=255 ()
+  0240  MSG "«Wow, great! We've won!»"
+  0242  END
+
+T26  on label key=151 (label 151) param=255 ()
+  0243  MSG "«Many thanks!»"
+  0245  END
+
+T27  on label key=160 (label 160) param=255 ()
+  0246  MSG "«Dear Friend, what a victory!»"
+  0248  END
+
+T28  on label key=161 (label 161) param=255 ()
+  0249  MSG "«I took the DARC and the Gravitik»\«is in your inventory...»"
+  0251  ITEM_TAKE item5
+  0253  ITEM_PUT item22
+  0255  END
+
+T29  on label key=162 (label 162) param=255 ()
+  0256  MSG "«Thanks again, and Good luck»\«with your friend Dale!...»"
+  0258  VIEW_MODE 0
+  0260  SET_GVAR gvar21 = 3
+  0263  AFTER 4 170
+  0266  END
+
+T30  on label key=170 (label 170) param=255 ()
+  0267  EXTERN 5 5 0   ; goto_level(p=a,n=b)
+  0274  END
+
+T31  on action key=-1000 (2D hotspot 0) param=52 (action 52)
+  0275  IF_VAR obj#1.var == 2
+  0279  SKIP 2
+  0281  CALL_VAR label(obj#1.var + 150)
+  0285  INC_VAR obj#1
+  0288  END
+
+T32  on action key=-1002 (2D hotspot 2) param=52 (action 52)
+  0289  CALL_VAR label(obj#2.var + 160)
+  0293  INC_VAR obj#2
+  0296  END
+
+T33  on near_repeat key=0 (global) param=0 () w2=4 w4=4 (counter)
+  0297  SET_GLOBAL_TIMERS 0
+  0299  IF_VAR obj#1.var == 4
+  0303  SKIP 7
+  0305  ANIM_STOP 7
+  0307  ANIM_STOP 2
+  0309  ANIM_START 1 1 0
+  0313  ANIM_START 3 2 7
+  0317  MSG "«Careful, I can see one!»"
+  0319  VIEW_MODE 1
+  0321  END
+  0322  ANIM_START 9 6 3
+  0326  ANIM_SET 3 2 7
+  0330  ANIM_SET 7 9 1
+  0334  HOTSPOT 0 0
+  0337  HOTSPOT 2 1
+  0340  VIEW_MODE 1
+  0342  SET_VAR obj#1 0
+  0346  END

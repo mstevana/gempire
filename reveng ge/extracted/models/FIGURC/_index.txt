@@ -1,0 +1,4 @@
+FIGURC1.3D    off=      90 stored=   1522 packed=0 out=1522
+FIGURC2.3D    off=    1612 stored=   1522 packed=0 out=1522
+FIGURC3.3D    off=    3134 stored=   1522 packed=0 out=1522
+FIGURC4.3D    off=    4656 stored=   1522 packed=0 out=1522

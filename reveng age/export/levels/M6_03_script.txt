@@ -1,0 +1,177 @@
+; M6_03.DAT (2d, 1253 bytes): 0 entities, 11 species, 24 triggers, 321 bytes of bytecode; strings: English (A)
+;   species id2  hp=26  name=None
+;   species id3  hp=40  name=None
+;   species id4  hp=30  name=None
+;   species id5  hp=70  name=None
+;   species id6  hp=80  name=None
+;   species id7  hp=60  name=None
+;   species id8  hp=24  name=None
+;   species id9  hp=60  name=None
+;   species id10 hp=90  name=None
+;   species id11 hp=100 name=None
+;   species id12 hp=22  name=None
+
+T0   on action key=-999 (world) param=98 (fresh entry (low detail))
+
+T1   on action key=-999 (world) param=99 (fresh entry (high detail) / use)
+  0000  VIEW_MODE 1
+  0002  SET_VAR obj#1 0
+  0006  SET_CLICK_ACTION gvar24+50
+  0009  IF_VAR gvar24 == 0
+  0013  SKIP 1
+  0015  SKIP 3
+  0017  ANIM_START 1 1 0
+  0021  ANIM_START 5 4 0
+  0025  END
+  0026  IF_VAR gvar24 == 1
+  0030  SKIP 1
+  0032  SKIP 3
+  0034  ANIM_START 5 4 0
+  0038  ANIM_START 3 1 0
+  0042  END
+  0043  END
+
+T2   on label key=100 (label 100) param=255 () w2=10 w4=10 ()
+  0044  ANIM_START 5 0 0
+  0048  MSG "«Welcome to the interrogation room!»"
+  0050  END
+
+T3   on label key=101 (label 101) param=255 () w2=12 w4=12 ()
+  0051  ANIM_STOP 1
+  0053  ANIM_START 0 2 1
+  0057  MSG "«Hope it suits»\«an imperial noble like you...»"
+  0059  END
+
+T4   on label key=102 (label 102) param=255 ()
+  0060  ANIM_START 5 0 0
+  0064  MSG "«You've been really stupid,»\«so you'll have to be punished!»"
+  0066  ANIM_START 6 0 0
+  0070  ANIM_START 7 0 0
+  0074  ANIM_START 8 0 0
+  0078  END
+
+T5   on label key=103 (label 103) param=255 ()
+  0079  ANIM_STOP 1
+  0081  ANIM_START 0 2 1
+  0085  MSG "«Come on, it's not so painful!...»"
+  0087  END
+
+T6   on label key=104 (label 104) param=255 ()
+  0088  ANIM_START 5 0 0
+  0092  MSG "«Another little dose!?!»"
+  0094  ANIM_START 6 0 0
+  0098  ANIM_START 7 0 0
+  0102  ANIM_START 8 0 0
+  0106  END
+
+T7   on label key=105 (label 105) param=255 ()
+  0107  ANIM_STOP 1
+  0109  ANIM_START 0 2 1
+  0113  MSG "«You don't want to start again?...»\«Will you behave, now?» Y/N"
+  0115  IF_YESNO 0
+  0117  SET_VAR obj#1 3
+  0121  END
+
+T8   on label key=106 (label 106) param=255 ()
+  0122  ANIM_STOP 1
+  0124  ANIM_START 0 2 1
+  0128  MSG "«Good! You are reasonable!»\«Will you obey Konrad Lonasi?» Y/N"
+  0130  IF_YESNO 0
+  0132  SET_VAR obj#1 3
+  0136  END
+
+T9   on label key=107 (label 107) param=255 ()
+  0137  ANIM_STOP 1
+  0139  ANIM_START 0 2 1
+  0143  ANIM_START 9 4 0
+  0147  MSG "«Good, so now we'll free you!...»\«Goodbye, I hope...»"
+  0149  AFTER 3 0
+  0152  END
+
+T10  on label key=108 (label 108) param=255 ()
+  0153  SET_GVAR gvar24 = 1
+  0156  SET_GVAR gvar40 = 0
+  0159  EXTERN 5 1 0   ; goto_level(p=a,n=b)
+  0166  END
+
+T11  on action key=-1000 (2D hotspot 0) param=50 (action 50)
+  0167  CALL_VAR label(obj#1.var + 100)
+  0171  INC_VAR obj#1
+  0174  END
+
+T12  on near_repeat key=0 (global) param=0 () w2=10 w4=10 (counter)
+  0175  ANIM_STOP 4
+  0177  ANIM_START 4 0 0
+  0181  END
+
+T13  on label key=120 (label 120) param=255 ()
+  0182  ANIM_START 5 0 0
+  0186  MSG "«Welcome to the interrogation room!»"
+  0188  END
+
+T14  on label key=121 (label 121) param=255 ()
+  0189  ANIM_STOP 3
+  0191  ANIM_START 2 2 3
+  0195  MSG "«Hope it suits»\«an imperial noble like you...»"
+  0197  END
+
+T15  on label key=122 (label 122) param=255 ()
+  0198  ANIM_START 5 0 0
+  0202  MSG "«You've been really stupid,»\«so you'll have to be punished!»"
+  0204  ANIM_START 6 0 0
+  0208  ANIM_START 7 0 0
+  0212  ANIM_START 8 0 0
+  0216  END
+
+T16  on label key=123 (label 123) param=255 ()
+  0217  ANIM_STOP 3
+  0219  ANIM_START 2 2 3
+  0223  MSG "«Come on, it's not so painful!...»"
+  0225  END
+
+T17  on label key=124 (label 124) param=255 ()
+  0226  ANIM_START 5 0 0
+  0230  MSG "«Another little dose!?!»"
+  0232  ANIM_START 6 0 0
+  0236  ANIM_START 7 0 0
+  0240  ANIM_START 8 0 0
+  0244  END
+
+T18  on label key=125 (label 125) param=255 ()
+  0245  ANIM_STOP 3
+  0247  ANIM_START 2 2 3
+  0251  MSG "«You don't want to start again?...»\«Will you behave, now?» Y/N"
+  0253  IF_YESNO 0
+  0255  SET_VAR obj#1 3
+  0259  END
+
+T19  on label key=126 (label 126) param=255 ()
+  0260  ANIM_STOP 3
+  0262  ANIM_START 2 2 3
+  0266  MSG "«Good! You are reasonable!»\«Will you obey Konrad Lonasi?» Y/N"
+  0268  IF_YESNO 0
+  0270  SET_VAR obj#1 3
+  0274  END
+
+T20  on label key=127 (label 127) param=255 () w2=4 w4=4 ()
+  0275  ANIM_STOP 3
+  0277  ANIM_START 2 2 3
+  0281  ANIM_START 9 4 0
+  0285  MSG "«Good, so now we'll free you!...»\«Goodbye, I hope...»"
+  0287  AFTER 3 0
+  0290  END
+
+T21  on label key=128 (label 128) param=255 () w2=30 w4=30 ()
+  0291  SET_GVAR gvar24 = 1
+  0294  SET_GVAR gvar40 = 0
+  0297  EXTERN 5 1 0   ; goto_level(p=a,n=b)
+  0304  END
+
+T22  on action key=-1000 (2D hotspot 0) param=51 (action 51)
+  0305  CALL_VAR label(obj#1.var + 120)
+  0309  INC_VAR obj#1
+  0312  END
+
+T23  on label key=0 (label 0) param=255 ()
+  0313  EXTERN 5 1 0   ; goto_level(p=a,n=b)
+  0320  END

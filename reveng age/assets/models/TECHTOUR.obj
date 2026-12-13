@@ -1,0 +1,58 @@
+# TECHTOUR  header [-1, 5, 22, 18, 1, 150, 0, 1500, 0, -32704]
+mtllib vga.mtl
+v -90 30 100
+v 90 30 100
+v 90 30 -100
+v -90 30 -100
+v -48 100 48
+v 48 100 48
+v 48 100 -48
+v -48 100 -48
+v -84 100 84
+v 84 100 84
+v 84 100 -84
+v -84 100 -84
+v 0 200 0
+v -20 30 -100
+v 20 30 -100
+v 20 0 -100
+v -20 0 -100
+v 90 0 -100
+v -90 0 -100
+v -90 0 100
+v 90 0 100
+v 0 67 -11
+usemtl p14
+f 18 16 15 3
+usemtl p6
+f 16 17 14 15
+usemtl p14
+f 17 19 4 14
+usemtl p13
+f 21 18 3 2
+usemtl p12
+f 2 1 20 21
+usemtl p13
+f 1 4 19 20
+usemtl p12
+f 3 7 6 2
+usemtl p13
+f 7 3 4 8
+usemtl p12
+f 8 4 1 5
+usemtl p11
+f 2 6 5 1
+usemtl p13
+f 13 11 12
+usemtl p12
+f 13 10 11
+f 13 12 9
+usemtl p11
+f 13 9 10
+f 12 8 7 11
+usemtl p10
+f 11 7 6 10
+usemtl p9
+f 6 5 9 10
+usemtl p10
+f 8 12 9 5

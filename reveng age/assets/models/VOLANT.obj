@@ -1,0 +1,40 @@
+# VOLANT  header [-1, 5, 16, 13, 4, 100, 0, -1, 0, -32704]
+mtllib vga.mtl
+v -6 3 20
+v 6 3 20
+v -6 7 15
+v 6 7 15
+v 6 7 0
+v -6 7 0
+v 0 0 -20
+v 25 0 10
+v -25 0 10
+v 0 4 6
+v 25 0 0
+v -25 0 0
+v 0 0 -28
+v 25 0 5
+v -25 0 5
+v 0 0 -24
+usemtl p3
+f 5 7 6
+usemtl p4
+f 5 4 2
+usemtl p7
+f 2 7 5
+f 6 7 1
+usemtl p4
+f 6 1 3
+usemtl p6
+f 6 3 4 5
+f 1 7 2
+usemtl p212
+f 1 2 4 3
+usemtl p5
+f 8 5 4
+f 6 9 3
+usemtl p1
+l 8 11
+l 9 12
+usemtl p7
+l 7 13

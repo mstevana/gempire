@@ -1,0 +1,22 @@
+# BADGE  header: -1 3 8 6 1 80 100 120 160 -32704
+mtllib ega.mtl
+v 0 8 0
+v 0 0 0
+v -5 0 0
+v -5 8 0
+v 5 0 0
+v 5 8 0
+v 0 4 -4
+v 0 4 -2
+usemtl c13
+f 6 7 4
+usemtl c8
+f 4 7 3
+usemtl c8
+f 5 7 6
+usemtl c13
+f 3 7 5
+usemtl c6
+f 4 3 2 1
+usemtl c5
+f 1 2 5 6

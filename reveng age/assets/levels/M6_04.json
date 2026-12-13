@@ -1,0 +1,1438 @@
+{
+ "file": "M6_04.DAT",
+ "size": 1436,
+ "planet": 6,
+ "sublevel": 4,
+ "level_code": 604,
+ "strings_lang": "A",
+ "header": {
+  "byte0": 141,
+  "byte1": 141,
+  "mode": "2D view, window height 141 px"
+ },
+ "creature_species": [
+  {
+   "id": 2,
+   "name_str": 38,
+   "name": null,
+   "f02": 0,
+   "f03": 4,
+   "hp": 26,
+   "f06": 50,
+   "f07": 13,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 16,
+   "f0B": 15,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "26 00 00 04 1a 00 32 0d 03 00 10 0f 0f 00"
+  },
+  {
+   "id": 3,
+   "name_str": 23,
+   "name": null,
+   "f02": 4,
+   "f03": 0,
+   "hp": 40,
+   "f06": 15,
+   "f07": 20,
+   "f08": 3,
+   "f09": 15,
+   "f0A": 47,
+   "f0B": 49,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "17 00 04 00 28 00 0f 14 03 0f 2f 31 0f 00"
+  },
+  {
+   "id": 4,
+   "name_str": 27,
+   "name": null,
+   "f02": 4,
+   "f03": 246,
+   "hp": 30,
+   "f06": 20,
+   "f07": 15,
+   "f08": 3,
+   "f09": 8,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "1b 00 04 f6 1e 00 14 0f 03 08 36 38 0f 00"
+  },
+  {
+   "id": 5,
+   "name_str": 19,
+   "name": "«Go, my son, and don't forget...»\\«A spoonful of oil before dinner!»",
+   "f02": 2,
+   "f03": 0,
+   "hp": 70,
+   "f06": 20,
+   "f07": 35,
+   "f08": 3,
+   "f09": 15,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 5,
+   "f0D": 0,
+   "raw": "13 00 02 00 46 00 14 23 03 0f 36 38 05 00"
+  },
+  {
+   "id": 6,
+   "name_str": 26,
+   "name": null,
+   "f02": 5,
+   "f03": 0,
+   "hp": 80,
+   "f06": 25,
+   "f07": 40,
+   "f08": 3,
+   "f09": 8,
+   "f0A": 47,
+   "f0B": 49,
+   "f0C": 20,
+   "f0D": 0,
+   "raw": "1a 00 05 00 50 00 19 28 03 08 2f 31 14 00"
+  },
+  {
+   "id": 7,
+   "name_str": 34,
+   "name": null,
+   "f02": 5,
+   "f03": 251,
+   "hp": 60,
+   "f06": 15,
+   "f07": 30,
+   "f08": 3,
+   "f09": 10,
+   "f0A": 4,
+   "f0B": 12,
+   "f0C": 1,
+   "f0D": 0,
+   "raw": "22 00 05 fb 3c 00 0f 1e 03 0a 04 0c 01 00"
+  },
+  {
+   "id": 8,
+   "name_str": 36,
+   "name": null,
+   "f02": 5,
+   "f03": 246,
+   "hp": 24,
+   "f06": 10,
+   "f07": 12,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 4,
+   "f0B": 12,
+   "f0C": 10,
+   "f0D": 0,
+   "raw": "24 00 05 f6 18 00 0a 0c 03 00 04 0c 0a 00"
+  },
+  {
+   "id": 9,
+   "name_str": 20,
+   "name": null,
+   "f02": 4,
+   "f03": 0,
+   "hp": 60,
+   "f06": 25,
+   "f07": 30,
+   "f08": 3,
+   "f09": 15,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "14 00 04 00 3c 00 19 1e 03 0f 36 38 0f 00"
+  },
+  {
+   "id": 10,
+   "name_str": 21,
+   "name": null,
+   "f02": 5,
+   "f03": 0,
+   "hp": 90,
+   "f06": 25,
+   "f07": 45,
+   "f08": 3,
+   "f09": 18,
+   "f0A": 47,
+   "f0B": 49,
+   "f0C": 5,
+   "f0D": 0,
+   "raw": "15 00 05 00 5a 00 19 2d 03 12 2f 31 05 00"
+  },
+  {
+   "id": 11,
+   "name_str": 22,
+   "name": null,
+   "f02": 4,
+   "f03": 0,
+   "hp": 100,
+   "f06": 25,
+   "f07": 50,
+   "f08": 3,
+   "f09": 18,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 25,
+   "f0D": 0,
+   "raw": "16 00 04 00 64 00 19 32 03 12 36 38 19 00"
+  },
+  {
+   "id": 12,
+   "name_str": 38,
+   "name": null,
+   "f02": 4,
+   "f03": 0,
+   "hp": 22,
+   "f06": 50,
+   "f07": 11,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 11,
+   "f0B": 13,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "26 00 04 00 16 00 32 0b 03 00 0b 0d 0f 00"
+  }
+ ],
+ "segment_repeaters": [],
+ "list_27ce": [],
+ "list_27f0": [],
+ "word_27d0": 1525,
+ "params": [
+  900,
+  25,
+  20,
+  10,
+  575,
+  75,
+  580,
+  30,
+  200,
+  100,
+  10,
+  100,
+  700,
+  10,
+  10,
+  5,
+  120,
+  60,
+  45,
+  90,
+  48,
+  224,
+  1,
+  0,
+  256,
+  70,
+  25,
+  100,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "npcs": [],
+ "sounds": [],
+ "strings": [
+  "Text Error",
+  "«Nice day, imperial brother!»",
+  "«Mother Lio sent me »\\«a telepathic message...»",
+  "«You want a DARC from the Teknos...»\\«Excellent idea!»",
+  "«Unfortunately, our great priest,»\\«Saar Soufi has disappeared...»",
+  "«In his absence, only Monh»\\«the hermit, controls the DARC!»",
+  "«He's on an island in the desert»\\«with his pet octopuses!»",
+  "«Your vessel will take you!»\\«If Rachnou guides you, you'll find it!»",
+  "«Mohn told us you'd returned!»",
+  "«To find Saar Soufi you must...»\\«face the palace guards!»",
+  "«Konrad Lonasi has Saar in prison.»",
+  "«If you defeat his guards,»\\«he'll make you a proposition...»",
+  "«Good luck,»\\«and may Rachnou keep you happy!»",
+  "«You must go to the West»\\«and defeat the palace guards!»",
+  "«No other way to free Saar Soufi!»",
+  "«We salute you, great hero!»",
+  "«You've freed our spiritual chief.»",
+  "«Now Rachnou loves you!»",
+  "«Find Monh in the desert»\\«and the DARC is yours!»",
+  "«Go, my son, and don't forget...»\\«A spoonful of oil before dinner!»"
+ ],
+ "code_size": 384,
+ "triggers": [
+  {
+   "index": 0,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 99,
+   "offset": 0
+  },
+  {
+   "index": 1,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 98,
+   "offset": 0
+  },
+  {
+   "index": 2,
+   "key": 99,
+   "key_ref": 99,
+   "w2_reload": 10,
+   "w4_filter_or_counter": 10,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 73
+  },
+  {
+   "index": 3,
+   "key": 90,
+   "key_ref": 90,
+   "w2_reload": 12,
+   "w4_filter_or_counter": 12,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 84
+  },
+  {
+   "index": 4,
+   "key": 98,
+   "key_ref": 98,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 91
+  },
+  {
+   "index": 5,
+   "key": 91,
+   "key_ref": 91,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 100
+  },
+  {
+   "index": 6,
+   "key": 80,
+   "key_ref": 80,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 107
+  },
+  {
+   "index": 7,
+   "key": 100,
+   "key_ref": 100,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 112
+  },
+  {
+   "index": 8,
+   "key": 101,
+   "key_ref": 101,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 115
+  },
+  {
+   "index": 9,
+   "key": 102,
+   "key_ref": 102,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 118
+  },
+  {
+   "index": 10,
+   "key": 103,
+   "key_ref": 103,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 121
+  },
+  {
+   "index": 11,
+   "key": 104,
+   "key_ref": 104,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 138
+  },
+  {
+   "index": 12,
+   "key": 105,
+   "key_ref": 105,
+   "w2_reload": 10,
+   "w4_filter_or_counter": 10,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 141
+  },
+  {
+   "index": 13,
+   "key": 106,
+   "key_ref": 106,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 144
+  },
+  {
+   "index": 14,
+   "key": -1000,
+   "key_ref": "hotspot0",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 50,
+   "offset": 154
+  },
+  {
+   "index": 15,
+   "key": 110,
+   "key_ref": 110,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 168
+  },
+  {
+   "index": 16,
+   "key": 111,
+   "key_ref": 111,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 171
+  },
+  {
+   "index": 17,
+   "key": 112,
+   "key_ref": 112,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 174
+  },
+  {
+   "index": 18,
+   "key": 113,
+   "key_ref": 113,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 177
+  },
+  {
+   "index": 19,
+   "key": 114,
+   "key_ref": 114,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 192
+  },
+  {
+   "index": 20,
+   "key": 115,
+   "key_ref": 115,
+   "w2_reload": 4,
+   "w4_filter_or_counter": 4,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 195
+  },
+  {
+   "index": 21,
+   "key": -1002,
+   "key_ref": "hotspot2",
+   "w2_reload": 30,
+   "w4_filter_or_counter": 30,
+   "event": 16,
+   "event_name": "action",
+   "param": 51,
+   "offset": 220
+  },
+  {
+   "index": 22,
+   "key": 82,
+   "key_ref": 82,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 232
+  },
+  {
+   "index": 23,
+   "key": 120,
+   "key_ref": 120,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 237
+  },
+  {
+   "index": 24,
+   "key": 121,
+   "key_ref": 121,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 240
+  },
+  {
+   "index": 25,
+   "key": 122,
+   "key_ref": 122,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 243
+  },
+  {
+   "index": 26,
+   "key": 123,
+   "key_ref": 123,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 258
+  },
+  {
+   "index": 27,
+   "key": 124,
+   "key_ref": 124,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 261
+  },
+  {
+   "index": 28,
+   "key": -1000,
+   "key_ref": "hotspot0",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 52,
+   "offset": 275
+  },
+  {
+   "index": 29,
+   "key": 130,
+   "key_ref": 130,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 289
+  },
+  {
+   "index": 30,
+   "key": 131,
+   "key_ref": 131,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 292
+  },
+  {
+   "index": 31,
+   "key": 132,
+   "key_ref": 132,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 295
+  },
+  {
+   "index": 32,
+   "key": 133,
+   "key_ref": 133,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 298
+  },
+  {
+   "index": 33,
+   "key": -1002,
+   "key_ref": "hotspot2",
+   "w2_reload": 4,
+   "w4_filter_or_counter": 4,
+   "event": 16,
+   "event_name": "action",
+   "param": 53,
+   "offset": 311
+  },
+  {
+   "index": 34,
+   "key": -1000,
+   "key_ref": "hotspot0",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 53,
+   "offset": 323
+  },
+  {
+   "index": 35,
+   "key": 0,
+   "key_ref": 0,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 339
+  }
+ ],
+ "script": [
+  {
+   "pc": 0,
+   "op": 65,
+   "text": "SET_GVAR gvar24 = 0"
+  },
+  {
+   "pc": 3,
+   "op": 60,
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 5,
+   "op": 35,
+   "text": "SET_VAR obj#1 0"
+  },
+  {
+   "pc": 9,
+   "op": 68,
+   "text": "SET_CLICK_ACTION gvar23+50"
+  },
+  {
+   "pc": 12,
+   "op": 51,
+   "text": "ANIM_START 11 0 0"
+  },
+  {
+   "pc": 16,
+   "op": 51,
+   "text": "ANIM_START 0 1 0"
+  },
+  {
+   "pc": 20,
+   "op": 60,
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 22,
+   "op": 36,
+   "text": "IF_VAR gvar23 == 0"
+  },
+  {
+   "pc": 26,
+   "op": 37,
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 28,
+   "op": 37,
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 30,
+   "op": 51,
+   "text": "ANIM_START 11 8 99"
+  },
+  {
+   "pc": 34,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 35,
+   "op": 36,
+   "text": "IF_VAR gvar23 == 1"
+  },
+  {
+   "pc": 39,
+   "op": 37,
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 41,
+   "op": 37,
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 43,
+   "op": 60,
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 45,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 46,
+   "op": 36,
+   "text": "IF_VAR gvar23 == 2"
+  },
+  {
+   "pc": 50,
+   "op": 37,
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 52,
+   "op": 37,
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 54,
+   "op": 51,
+   "text": "ANIM_START 11 8 99"
+  },
+  {
+   "pc": 58,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 59,
+   "op": 36,
+   "text": "IF_VAR gvar23 == 3"
+  },
+  {
+   "pc": 63,
+   "op": 37,
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 65,
+   "op": 37,
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 67,
+   "op": 51,
+   "text": "ANIM_START 11 8 98"
+  },
+  {
+   "pc": 71,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 72,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 73,
+   "op": 60,
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 75,
+   "op": 51,
+   "text": "ANIM_START 9 2 1"
+  },
+  {
+   "pc": 79,
+   "op": 52,
+   "text": "ANIM_SET 1 8 90"
+  },
+  {
+   "pc": 83,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 84,
+   "op": 51,
+   "text": "ANIM_START 8 1 0"
+  },
+  {
+   "pc": 88,
+   "op": 60,
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 90,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 91,
+   "op": 51,
+   "text": "ANIM_START 9 2 3"
+  },
+  {
+   "pc": 95,
+   "op": 52,
+   "text": "ANIM_SET 3 8 91"
+  },
+  {
+   "pc": 99,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 100,
+   "op": 51,
+   "text": "ANIM_START 7 1 0"
+  },
+  {
+   "pc": 104,
+   "op": 60,
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 106,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 107,
+   "op": 54,
+   "text": "ANIM_RESUME 8"
+  },
+  {
+   "pc": 109,
+   "op": 60,
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 111,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 112,
+   "op": 2,
+   "text": "MSG \"«Nice day, imperial brother!»\""
+  },
+  {
+   "pc": 114,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 115,
+   "op": 2,
+   "text": "MSG \"«Mother Lio sent me »\\«a telepathic message...»\""
+  },
+  {
+   "pc": 117,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 118,
+   "op": 2,
+   "text": "MSG \"«You want a DARC from the Teknos...»\\«Excellent idea!»\""
+  },
+  {
+   "pc": 120,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 121,
+   "op": 2,
+   "text": "MSG \"«Unfortunately, our great priest,»\\«Saar Soufi has disappeared...»\""
+  },
+  {
+   "pc": 123,
+   "op": 53,
+   "text": "ANIM_STOP 8"
+  },
+  {
+   "pc": 125,
+   "op": 53,
+   "text": "ANIM_STOP 6"
+  },
+  {
+   "pc": 127,
+   "op": 60,
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 129,
+   "op": 51,
+   "text": "ANIM_START 3 2 4"
+  },
+  {
+   "pc": 133,
+   "op": 52,
+   "text": "ANIM_SET 4 8 80"
+  },
+  {
+   "pc": 137,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 138,
+   "op": 2,
+   "text": "MSG \"«In his absence, only Monh»\\«the hermit, controls the DARC!»\""
+  },
+  {
+   "pc": 140,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 141,
+   "op": 2,
+   "text": "MSG \"«He's on an island in the desert»\\«with his pet octopuses!»\""
+  },
+  {
+   "pc": 143,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 144,
+   "op": 2,
+   "text": "MSG \"«Your vessel will take you!»\\«If Rachnou guides you, you'll find it!»\""
+  },
+  {
+   "pc": 146,
+   "op": 35,
+   "text": "SET_VAR obj#1 5"
+  },
+  {
+   "pc": 150,
+   "op": 70,
+   "text": "AFTER 3 0"
+  },
+  {
+   "pc": 153,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 154,
+   "op": 53,
+   "text": "ANIM_STOP 8"
+  },
+  {
+   "pc": 156,
+   "op": 51,
+   "text": "ANIM_START 6 2 8"
+  },
+  {
+   "pc": 160,
+   "op": 66,
+   "text": "CALL_VAR label(obj#1.var + 100)"
+  },
+  {
+   "pc": 164,
+   "op": 67,
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 167,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 168,
+   "op": 2,
+   "text": "MSG \"«Nice day, imperial brother!»\""
+  },
+  {
+   "pc": 170,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 171,
+   "op": 2,
+   "text": "MSG \"«Mohn told us you'd returned!»\""
+  },
+  {
+   "pc": 173,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 174,
+   "op": 2,
+   "text": "MSG \"«To find Saar Soufi you must...»\\«face the palace guards!»\""
+  },
+  {
+   "pc": 176,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 177,
+   "op": 2,
+   "text": "MSG \"«Konrad Lonasi has Saar in prison.»\""
+  },
+  {
+   "pc": 179,
+   "op": 51,
+   "text": "ANIM_START 9 2 3"
+  },
+  {
+   "pc": 183,
+   "op": 52,
+   "text": "ANIM_SET 3 2 4"
+  },
+  {
+   "pc": 187,
+   "op": 52,
+   "text": "ANIM_SET 4 0 0"
+  },
+  {
+   "pc": 191,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 192,
+   "op": 2,
+   "text": "MSG \"«If you defeat his guards,»\\«he'll make you a proposition...»\""
+  },
+  {
+   "pc": 194,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 195,
+   "op": 2,
+   "text": "MSG \"«Good luck,»\\«and may Rachnou keep you happy!»\""
+  },
+  {
+   "pc": 197,
+   "op": 35,
+   "text": "SET_VAR obj#1 4"
+  },
+  {
+   "pc": 201,
+   "op": 65,
+   "text": "SET_GVAR gvar23 = 2"
+  },
+  {
+   "pc": 204,
+   "op": 65,
+   "text": "SET_GVAR gvar25 = 1"
+  },
+  {
+   "pc": 207,
+   "op": 65,
+   "text": "SET_GVAR gvar22 = 4"
+  },
+  {
+   "pc": 210,
+   "op": 65,
+   "text": "SET_GVAR gvar20 = 4"
+  },
+  {
+   "pc": 213,
+   "op": 65,
+   "text": "SET_GVAR gvar14 = 1"
+  },
+  {
+   "pc": 216,
+   "op": 70,
+   "text": "AFTER 3 0"
+  },
+  {
+   "pc": 219,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 220,
+   "op": 51,
+   "text": "ANIM_START 10 0 0"
+  },
+  {
+   "pc": 224,
+   "op": 66,
+   "text": "CALL_VAR label(obj#1.var + 110)"
+  },
+  {
+   "pc": 228,
+   "op": 67,
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 231,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 232,
+   "op": 60,
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 234,
+   "op": 54,
+   "text": "ANIM_RESUME 6"
+  },
+  {
+   "pc": 236,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 237,
+   "op": 2,
+   "text": "MSG \"«Nice day, imperial brother!»\""
+  },
+  {
+   "pc": 239,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 240,
+   "op": 2,
+   "text": "MSG \"«You must go to the West»\\«and defeat the palace guards!»\""
+  },
+  {
+   "pc": 242,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 243,
+   "op": 2,
+   "text": "MSG \"«No other way to free Saar Soufi!»\""
+  },
+  {
+   "pc": 245,
+   "op": 53,
+   "text": "ANIM_STOP 6"
+  },
+  {
+   "pc": 247,
+   "op": 60,
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 249,
+   "op": 51,
+   "text": "ANIM_START 3 2 4"
+  },
+  {
+   "pc": 253,
+   "op": 52,
+   "text": "ANIM_SET 4 8 82"
+  },
+  {
+   "pc": 257,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 258,
+   "op": 2,
+   "text": "MSG \"«If you defeat his guards,»\\«he'll make you a proposition...»\""
+  },
+  {
+   "pc": 260,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 261,
+   "op": 2,
+   "text": "MSG \"«Good luck,»\\«and may Rachnou keep you happy!»\""
+  },
+  {
+   "pc": 263,
+   "op": 35,
+   "text": "SET_VAR id23 2"
+  },
+  {
+   "pc": 267,
+   "op": 35,
+   "text": "SET_VAR obj#1 3"
+  },
+  {
+   "pc": 271,
+   "op": 70,
+   "text": "AFTER 3 0"
+  },
+  {
+   "pc": 274,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 275,
+   "op": 53,
+   "text": "ANIM_STOP 8"
+  },
+  {
+   "pc": 277,
+   "op": 51,
+   "text": "ANIM_START 6 2 8"
+  },
+  {
+   "pc": 281,
+   "op": 66,
+   "text": "CALL_VAR label(obj#1.var + 120)"
+  },
+  {
+   "pc": 285,
+   "op": 67,
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 288,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 289,
+   "op": 2,
+   "text": "MSG \"«We salute you, great hero!»\""
+  },
+  {
+   "pc": 291,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 292,
+   "op": 2,
+   "text": "MSG \"«You've freed our spiritual chief.»\""
+  },
+  {
+   "pc": 294,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 295,
+   "op": 2,
+   "text": "MSG \"«Now Rachnou loves you!»\""
+  },
+  {
+   "pc": 297,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 298,
+   "op": 2,
+   "text": "MSG \"«Find Monh in the desert»\\«and the DARC is yours!»\""
+  },
+  {
+   "pc": 300,
+   "op": 35,
+   "text": "SET_VAR obj#1 2"
+  },
+  {
+   "pc": 304,
+   "op": 65,
+   "text": "SET_GVAR gvar25 = 2"
+  },
+  {
+   "pc": 307,
+   "op": 70,
+   "text": "AFTER 3 0"
+  },
+  {
+   "pc": 310,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 311,
+   "op": 51,
+   "text": "ANIM_START 10 0 0"
+  },
+  {
+   "pc": 315,
+   "op": 66,
+   "text": "CALL_VAR label(obj#1.var + 130)"
+  },
+  {
+   "pc": 319,
+   "op": 67,
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 322,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 323,
+   "op": 53,
+   "text": "ANIM_STOP 7"
+  },
+  {
+   "pc": 325,
+   "op": 51,
+   "text": "ANIM_START 4 0 0"
+  },
+  {
+   "pc": 329,
+   "op": 2,
+   "text": "MSG \"«Go, my son, and don't forget...»\\«A spoonful of oil before dinner!»\""
+  },
+  {
+   "pc": 331,
+   "op": 35,
+   "text": "SET_VAR obj#1 2"
+  },
+  {
+   "pc": 335,
+   "op": 65,
+   "text": "SET_GVAR gvar25 = 2"
+  },
+  {
+   "pc": 338,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 339,
+   "op": 36,
+   "text": "IF_VAR gvar23 == 0"
+  },
+  {
+   "pc": 343,
+   "op": 20,
+   "text": "EXTERN 5 5 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 350,
+   "op": 36,
+   "text": "IF_VAR gvar23 == 1"
+  },
+  {
+   "pc": 354,
+   "op": 20,
+   "text": "EXTERN 5 5 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 361,
+   "op": 36,
+   "text": "IF_VAR gvar23 == 2"
+  },
+  {
+   "pc": 365,
+   "op": 20,
+   "text": "EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 372,
+   "op": 36,
+   "text": "IF_VAR gvar23 == 3"
+  },
+  {
+   "pc": 376,
+   "op": 20,
+   "text": "EXTERN 5 5 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 383,
+   "op": 0,
+   "text": "END"
+  }
+ ]
+}

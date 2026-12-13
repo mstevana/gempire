@@ -1,0 +1,85 @@
+0000   4686 ins   75.3% shared  0000:3036 2ED1:207 1631:202
+03A5   5934 ins   10.8% shared  2011:100 0600:99 07B9:53
+07A4   3619 ins   49.5% shared  07B9:735 1A7E:182 0C52:180
+0A2F   2730 ins   50.9% shared  0AD9:843 0BC7:99 0FA4:48
+0C0D   3749 ins   20.4% shared  0C52:114 116C:109 14D0:40
+0E4F   2787 ins   59.7% shared  1631:1010 116C:39 2ED1:26
+102F   3889 ins   37.9% shared  1A7E:572 14D0:135 0C52:133
+12CE   4327 ins   55.3% shared  0FA4:885 1A7E:567 0C52:548
+1585   3451 ins   23.1% shared  2011:328 2ED1:100 1631:68
+17E4   4773 ins   32.2% shared  0A2D:327 14D0:319 0C52:313
+1B4D    282 ins   28.7% shared  2B22:26 327B:7 2D24:2
+1B7D   4275 ins   39.0% shared  14D0:328 116C:247 0C52:201
+1E5D   1564 ins   39.8% shared  10C3:226 0C52:110 116C:88
+1F65   2152 ins   52.9% shared  0600:705 1DEE:54 2ED1:36
+20C2   2249 ins   40.2% shared  0A2D:207 0C52:146 1DEE:130
+2243   2827 ins   36.5% shared  1DEE:349 0600:214 14D0:138
+242D    220 ins   89.5% shared  2A59:165 29DF:105 26BD:103
+24B4    119 ins   31.9% shared  2B17:19 2883:11 26BD:7
+24C8   1579 ins   16.0% shared  260B:28 2620:23 0BC7:8
+25AC     38 ins  100.0% shared  2A56:29
+25AF    480 ins   11.7% shared  2ED1:24 0510:15 2620:14
+2615    165 ins    7.9% shared  2ED1:4 26BD:4 0000:4
+2638    648 ins   95.1% shared  2A59:552 29DF:127 26BD:99
+2700      4 ins    0.0% shared  
+2701   1983 ins   40.8% shared  2B22:557 1A7E:11 327B:9
+2851    214 ins   48.1% shared  2C81:40
+2877   1216 ins   44.5% shared  2CAA:371 1DEE:4 0600:4
+2953   1727 ins   74.1% shared  2D24:944 0510:61 04B4:33
+2A8E   1810 ins   79.6% shared  2ED1:1103 1631:228 0510:154
+2C67    430 ins   79.3% shared  318F:257 2011:5 327B:3
+2CB1    550 ins   36.4% shared  31D2:110 2524:3 14D0:3
+2D0F    292 ins   87.7% shared  324A:187 21A9:3 2524:1
+2D3F    689 ins    5.4% shared  327B:8 2B22:8 0600:2
+2DAF   1411 ins   71.4% shared  350F:811 26BD:46 2ED1:45
+2EB6    394 ins   66.8% shared  32D0:143 0357:5 21A9:2
+2EF9    232 ins   89.7% shared  3664:149 2ED1:29 33B9:29
+2F39    893 ins   96.6% shared  3316:772 34A6:4 26BD:2
+2FCC    100 ins    0.0% shared  
+2FDE    318 ins   22.0% shared  0C52:16 116C:16 0357:15
+300E    144 ins   41.0% shared  2524:25 0C52:7 1631:7
+302C     33 ins   97.0% shared  21A9:12 0BC7:9
+3030    290 ins   81.4% shared  1DCB:157 031F:9 2ED1:7
+3067     67 ins   25.4% shared  2ED1:8 33B9:8 0000:8
+307F     59 ins   84.7% shared  24FB:41 2A59:39 2ED1:39
+30AF    815 ins   34.7% shared  28A5:136 25C1:16 0C52:16
+312F    135 ins  100.0% shared  292E:126
+3148    711 ins   83.8% shared  342E:416 0AD9:11 33F6:5
+31C0    671 ins   82.1% shared  0BE3:404 0357:23 0C52:16
+3236    863 ins   59.4% shared  2947:330 28A5:5 0C52:5
+32C6    163 ins   85.9% shared  15F7:95 0C52:19 116C:15
+32E0     35 ins  100.0% shared  29D7:26
+32E5    562 ins    5.0% shared  28A5:5 25C1:4 0C52:4
+333F     22 ins   90.9% shared  29DD:11
+3341    199 ins  100.0% shared  29DF:190 2A59:122 26BD:95
+33B7   2858 ins   36.2% shared  21A9:529 0C52:11 249B:9
+359A      6 ins    0.0% shared  
+359B    213 ins   33.3% shared  23B2:25 02B9:1
+35C2    150 ins   17.3% shared  23D7:8
+35DC    329 ins   73.9% shared  276C:165 26BD:11 21A9:9
+360E     12 ins   91.7% shared  279C:2
+3610     97 ins   37.1% shared  21A9:17
+361E    177 ins   27.1% shared  23B2:20 2524:1
+363D    877 ins   31.8% shared  2524:112 32D0:8 1631:6
+36C9    121 ins   77.7% shared  25C1:42 28A5:4 283C:3
+36E1    172 ins   69.2% shared  32D0:18 15F7:15 0000:14
+370A    315 ins  100.0% shared  27B1:288 2B17:7 2883:7
+3740    181 ins  100.0% shared  27E7:171 26BD:3 2B17:3
+3760    158 ins   65.2% shared  281C:58 0C52:1 116C:1
+377D    450 ins   37.1% shared  24BA:101 0357:8 116C:8
+37CA    247 ins   61.1% shared  249B:61 21A9:23 24BA:8
+37F4    371 ins   93.3% shared  34A6:250 02B9:250 26BD:250
+3906     13 ins    0.0% shared  
+3909    446 ins   63.5% shared  2620:150 2ED1:6 26BD:6
+395C    444 ins   79.5% shared  26BD:267 2ED1:54 0000:54
+39E0    420 ins    8.6% shared  241B:6 2B22:3
+3A27    102 ins   52.9% shared  25C1:36
+3A38    151 ins   31.1% shared  2B17:20 2883:11 26BD:7
+3A50      3 ins    0.0% shared  
+3A51      9 ins    0.0% shared  
+3A52    251 ins   10.0% shared  249B:4 24BA:4 21A9:4
+3A7F    631 ins  100.0% shared  34A6:622 2A59:622 02B9:622
+3CF6    285 ins   21.4% shared  34A6:52 2A59:52 02B9:52
+3D51      1 ins    0.0% shared  
+3D52      2 ins    0.0% shared  
+TOTAL 83067 ins, 45.3% covered by shared 10-instruction windows

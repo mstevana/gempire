@@ -1,0 +1,418 @@
+[1] (M1_00 r=200, M1_00 r=200, M1_00 r=200, M1_00 r=200, M1_00 r=200, M1_00 r=200, M2_00 r=200, M2_00 r=200, M2_00 r=200, M4_00 r=200)
+  npc            Hi there, folks!
+  npc            OVER AND OUT!
+[2] (M1_00 r=200)
+  npc            Greetings, Citizen!
+  npc            You must go to see the governor!
+  npc            He likes to see the new arrivals!...
+  npc            I'll give you a badge...
+  npc            Activate it on the express station!
+  npc            OVER AND OUT!
+[3] (M1_00 r=200)
+  npc            Greetings, Sir!
+  npc            Allow me to show you this stand!
+  npc            He proposes you use a gas mask!
+  npc            It's the latest galactic model.
+  npc            It's yours for 1000 credits...
+  npc            Take it! It's really cheap!
+  npc            OVER AND OUT!
+[4] (M1_00 r=200)
+  npc            Greetings, Sir!
+  npc            This device neutralizes animal gas...
+  npc            I'm sure you'll really like it!
+  npc            Your credit has already been debited!
+  npc            OVER AND OUT!
+[5] (M1_00 r=200)
+  npc            Hello, stranger!
+  npc            Take care when crossing the lake!
+  npc            Keep far away from the shark-lions...
+  npc            Let me pass you this decompressor...
+  npc            Make good use of it!
+  npc            OVER AND OUT!
+[6] (M2_00 r=200)
+  npc            Hail, noble imperial lord!
+  npc            May Rachnou and the gods be with you!
+  npc            May wisdom go with you!
+  npc            OVER AND OUT!
+[7] (M1_00 r=200)
+  npc            Hail, noble imperial lord!
+  npc            I'll increase the power of your laser!
+  npc            You'll find that really useful...
+  npc            It comes straight off your account!
+  npc            OVER AND OUT!
+[8] (M1_00 r=200, M1_00 r=200, M1_00 r=200)
+  npc            See you at the Centaurians Bar!
+  npc            OVER AND OUT!
+[9] (M1_00 r=200)
+  npc            Welcome to Garage Matos!
+  npc            We're the exhaust pipe experts!
+  npc            We're the authorized formec garage...
+  npc            OVER AND OUT!
+[10] (M1_00 r=200)
+  npc            You'll like the new formec.
+  npc            Hi there, folks!
+  npc            OVER AND OUT!
+[11] (M1_00 r=150)
+  npc            Welcome to the Safe Deposit service!
+  npc            We're here to serve you..
+  npc            Your weapons are really safe with us!
+  npc            It's a free service!
+  npc            To make a deposit, click on me!
+  npc            OVER AND OUT!
+[12] (M1_00 r=150)
+  npc            There! Your weapons are now safe!
+  npc            The receipt is in your inventory:
+  npc            You get your weapons back, over there!
+  npc            OVER AND OUT!
+[13] (M1_00 r=150)
+  npc            Welcome! Safe Deposit, Return service!
+  npc            You've come back for your weapons?
+  npc            No problem! Your receipt, please.
+  npc            The weapons are back in the inventory!
+  npc            OVER AND OUT!
+[14] (M1_00 r=150)
+  npc            Sorry, Citizen, but you've no receipt!
+  npc            Impossible to get your weapons back!
+  npc            OVER AND OUT!
+[15] (M1_00 r=200)
+  npc            Greetings, Citizen!
+  npc            To get through this gate...
+  npc            You must have a Rachnou Passcard!...
+  npc            OVER AND OUT!
+[16] (M1_00 r=200)
+  npc            Greetings, Citizen!
+  npc            Do you know about the express service?
+  npc            With a TK from the administration,
+  npc            you can get around the town fast!
+  npc            I mean, for the authorized places!...
+  npc            OVER AND OUT!
+[17] (M1_00 r=200)
+  npc            Greetings, Citizen!
+  npc            You can't go any further!...
+  npc            This is the central prison...
+  npc            Go away from here, please!
+  npc            OVER AND OUT!
+[18] (M1_00 r=200)
+  npc            Goodbye, Citizen!
+  npc            Hope you enjoyed your stay!
+  npc            OVER AND OUT!
+[19] (M1_00 r=200)
+  npc            Greetings, stranger!
+  npc            The visionight will restore the light!
+  npc            Good luck!
+  npc            OVER AND OUT!
+[20] (unreferenced)
+  npc            Do you know the Centaurians Bar?
+  npc            Always friends and contacts there!
+  npc            OVER AND OUT!
+[21] (M1_00 r=200)
+  npc            Hi, handsome stranger!
+  npc            Why are you near the Tekno factory?
+  npc            To open the gate, shoot the pigeon!
+  npc            Good luck!
+  npc            OVER AND OUT!
+[22] (M1_00 r=200)
+  npc            Well done! The Tekno factory is near.
+  npc            But be careful of the Krabs.
+  npc            OVER AND OUT!
+[23] (M1_00 r=200)
+  npc            Greetings, stranger!
+  npc            I'll activate your TK!
+  npc            So you can come back more quickly!
+  npc            OVER AND OUT!
+[24] (M1_00 r=200)
+  npc            Greetings, stranger!
+  npc            You've got no TK?
+  npc            Go to the central administration!
+  npc            Then come back to see me!
+  npc            OVER AND OUT!
+[25] (M1_00 r=200)
+  npc            Lovely day, imperial brother!
+  npc            Mother Lio asked me to wait for you...
+  npc            Watch out for the mine.
+  npc            Konrad Lonasi had it put there...
+  npc            to discourage the faithful!
+  npc            May Rachnou keep you safe!
+  npc            OVER AND OUT!
+[26] (M1_00 r=200)
+  npc            Hi there, imperial brother!
+  npc            It's a long way to the palace...
+  npc            I'll increase your laser's power!
+  npc            Don't take a life for no good reason!
+  npc            Be careful and Rachnou'll protect you!
+  npc            OVER AND OUT!
+[27] (M1_00 r=150)
+  npc            Welcome! Safe Deposit, Return service!
+  npc            Just opposite, to deposit weapons!
+  npc            OVER AND OUT!
+[28] (M1_00 r=150)
+  npc            Welcome to the Safe Deposit service!
+  npc            You've already deposited your weapons!
+  npc            Just over there, to take them out!
+  npc            OVER AND OUT!
+[29] (M1_00 r=200)
+  npc            Hail, noble imperial lord!
+  npc            Please accept this stunner!
+  npc            You'll find it really useful...
+  npc            I'll debit it from your account!
+  npc            OVER AND OUT!
+[30] (M1_00 r=200, M1_00 r=200, M4_00 r=200)
+  npc            Hi there, imperial brother!
+  npc            Could you spare some money?
+  npc            It's for Rachnou!...
+[100] (M1_01 r=500)
+  npc            You're a prisoner here, Citizen!
+  npc            At the signal, go into your cell!
+  npc            OVER AND OUT!
+[101] (M1_01 r=200)
+  npc            Lovely day, son!
+  npc            I see you're an imperial citizen...
+  npc            I am the Saar Soufi!
+  npc            They're holding me here by force...
+  npc            May Rachnou keep you safe...
+  npc            Above all, don't forget:
+  npc            Swallow a spoonful of oil at dinner!
+  npc            OVER AND OUT!
+[102] (M1_01 r=200)
+  npc            Take heart, noble imperial son...
+  npc            Rachnou is looking after us!
+  npc            Only an intervention of Konrad Lonasi
+  npc            Could get me out of here.
+  npc            Go and find him, if you can...
+  npc            And intercede in my favour...
+  npc            May Rachnou keep you safe...
+  npc            Above all, don't forget:
+  npc            Swallow a spoonful of oil at dinner!
+  npc            OVER AND OUT!
+[103] (M1_01 r=200)
+  npc            Hi, there!
+  npc            Wow, that's really great armor!...
+  npc            I used to have some like that!
+  npc            I was a captain in Massadeh's army...
+  npc            I tried to kill Konrad Lonasi...But...
+  npc            We'll get him eventually!
+  npc            Can I use your armor if you go out?.
+  npc            OVER AND OUT!
+[104] (M1_01 r=200)
+  npc            So you'll give me your armor, eh?...
+  npc            OVER AND OUT!
+[105] (M1_01 r=200)
+  npc            My dear, dear son!
+  npc            You were able to get me out!
+  npc            Let's go straight to my church...
+  npc            And NEVER forget:
+  npc            A spoonful of oil at dinner, always!
+  npc            OVER AND OUT!
+[106] (M1_01 r=500)
+  npc            Welcome, Citizen!
+  npc            Bring the Saar Soufi!
+  npc            OVER AND OUT!
+[200] (M2_00 r=200)
+  npc            Halt, Citizen!
+  npc            To go in and see General Massadeh,
+  npc            you need a pass!
+  npc            If you haven't got one...
+  npc            I advise you to turn back...
+  npc            OVER AND OUT!
+[201] (M2_00 r=200)
+  npc            Thanks for the present...
+  npc            You're going to need another pass
+  npc            To continue on. Here's one!
+  npc            Good luck, comrade!
+  npc            OVER AND OUT!
+[202] (M2_00 r=200)
+  npc            Greetings, O Being,
+  npc            Careful with this guy, he's violent!
+  npc            Notice there's a distributor near.
+  npc            But to activate it, you have to...
+  npc            Give the right answer. Careful!...
+  npc            Wrong answers'll shorten your life!
+  npc            Watch out for the weapon thief!
+  npc            OVER AND OUT!
+[203] (M2_00 r=200)
+  npc            I can't tell you any more.
+  npc            Solve the enigma, it's your destiny...
+  npc            OVER AND OUT!
+[204] (M2_00 r=200)
+  npc            Hello, stranger!
+  npc            I'm an agent of Karin Gestalt!
+  npc            Your badge for the rest of the way...
+  npc            OVER AND OUT!
+[205] (M2_00 r=200)
+  npc            Greetings, Citizen!...
+  npc            I'm the boss here!
+  npc            Even if you've got a pass...
+  npc            You'll have to pay to go through!
+  npc            Hand over that medikit, or else...
+  npc            OVER AND OUT!
+[206] (M2_00 r=500)
+  npc            Greetings, my imperial son!
+  npc            I send you an astral projection !
+  npc            I've come to warn you to be careful!
+  npc            You'll have to go across a minefield.
+  npc            Find their trajectory before you move.
+  npc            There's also an object to find!...
+  npc            May Rachnou keep you safe...
+  npc            But don't forget:
+  npc            A spoonful of oil at dinner, always!
+  npc            OVER AND OUT!
+[207] (M2_00 r=200)
+  npc            Greetings, O Being,
+  npc            I've been told to inform you:
+  npc            feeding the animals is forbidden!
+  npc            If you get yourself killed...
+  npc            I'll throw your body into the crusher!
+  npc            OVER AND OUT!
+[208] (M2_00 r=200)
+  npc            Good day, dear noble friend!
+  npc            You'd better be careful.
+  npc            Go back to the main path or
+  npc            your life will be in danger...
+  npc            Safe journey!
+  npc            OVER AND OUT!
+[209] (unreferenced)
+  npc            Good luck, friend!
+  npc            OVER AND OUT!
+[210] (M2_00 r=200)
+  npc            Wait, friend!
+  npc            Haven't you seen the charming girl...
+  npc            you're about to leave behind!
+  npc            She could well be your fiancée...
+  npc            Save her from her dreadful destiny!
+  npc            OVER AND OUT!
+[211] (M2_00 r=200)
+  npc            It's your destiny!...
+  npc            OVER AND OUT!
+[212] (M2_00 r=200)
+  npc            Excuse me!
+  npc            Anybody can make a mistake! No?
+  npc            OVER AND OUT!
+[213] (unreferenced)
+  computer       Careful!
+  computer       We're getting you out of the formec!
+  computer       The bomb is about to explode!
+  computer       Everything's under C{robot}ntr{robot}l!
+[400] (M4_00 r=200)
+  npc            Good day, imperial brother!
+  npc            The man you're after is a holy hermit.
+  npc            He lives far from Beings in a desert!
+  npc            To find him, go on to the cape 0°!...
+  npc            I'll give you a tracer locked on him.
+  npc            You'll see him in red on your radar!
+  npc            He lives on Octopus Island...
+  npc            I'll increase your laser's power!
+  npc            May Rachnou keep you safe!
+  npc            OVER AND OUT!
+[401] (M4_00 r=200)
+  npc            You've found me after much wanderings.
+  npc            Only too happy to grant your request,
+  npc            and give you a DARC!... But...
+  npc            You know, our great spiritual leader,
+  npc            the Saar Soufi, he's disappeared!...
+  npc            I suspect Konrad Lonasi, the governor!
+  npc            Find the Saar Soufi!
+  npc            Bring him back to our Church.
+  npc            If you do, in the name of Rachnou,
+  npc            you'll have the DARC!
+  npc            But I can do nothing for your fiancée,
+  npc            Don't trust Konrad Lonasi!...
+  npc            Go, and may Rachnou go with you!
+  npc            Your spaceship is coming!
+  npc            OVER AND OUT!
+[402] (M4_00 r=200)
+  npc            You've succeeded in your mission..
+  npc            May Rachnou protect you!
+  npc            You really deserve this DARC!
+  npc            Go, and carry out your duty!...
+  npc            One last piece of advice:
+  npc            Don't trust Konrad Lonasi!...
+  npc            Now you must return to the Teknotour!
+  npc            Keep walking towards the east, 90°°!
+  npc            May Rachnou go with you!
+  npc            OVER AND OUT!
+[403] (M4_00 r=200)
+  npc            Greetings, stranger!
+  npc            I'll increase your laser's power!
+  npc            I can't talk for long...
+  npc            because of the robots!
+  npc            If you want to enter Tekno,
+  npc            go to the central tower!
+  npc            OVER AND OUT!
+[500] (M3_00 r=10000)
+  computer       C{robot}ntr{robot}l here, your computer friend!
+  computer       We're flying over the city of Shade!
+  computer       It's the capital of Kaiser.
+  computer       Many enemies are waiting for you... / But also some allies!
+  computer       Our vessel is arriving safely!
+  computer       You'll have to find your way / in the labyrinth of Shade...
+  computer       The vessel will put you down / near the astroshuttle...
+[499] (M3_00 r=10000)
+  computer       I'll stay in contact with you / for the start of your mission...
+  computer       Listen carefully to the / advice I give you!
+  computer       Then I'll let you get on with it!
+[501] (M1_00 r=300)
+  computer       Pick up the object you can see!
+  computer       It's a laser left by our agents!...
+[502] (M1_00 r=200)
+  computer       Put it in the control screen!
+[503] (M1_00 r=200)
+  computer_alert Why didn't you take it, it's useful!
+[504] (M1_00 r=300)
+  computer_alert Careful! Activate the laser!
+  computer_alert It's an ugly beast! Defend yourself!
+[505] (M1_00 r=300)
+  computer       Look! There's a medibloc at 180°°!
+[506] (M1_00 r=300)
+  computer       Click on it with the electron cursor!
+[507] (M1_00 r=200)
+  computer       Now all the levels are at maximum!
+[508] (M1_00 r=300)
+  computer       For the express station use a TK!...
+  computer       You'll find one in the town centre!
+[509] (M1_00 r=600)
+  computer       Hey, there's oxygen at this altitude!
+  computer       Laser activated + "Missile" key!
+  computer       Try to shoot down the spheres!
+[510] (M1_00 r=300)
+  computer       Careful, the stand has an object!
+  computer       Take it and speak to the merchant!
+[511] (M1_00 r=300)
+  computer_alert Go back and take what he gives you!
+[512] (M1_00 r=300)
+  computer_alert Speak to the merchant!
+  computer       Don't neglect any information!
+[513] (M1_00 r=300)
+  computer_alert You shouldn't have killed him!
+  computer_alert It's a waste of ammunition!...
+[514] (M1_00 r=300)
+  computer_alert Watch the radar! More beasts!...
+[515] (M1_00 r=300)
+  computer       Well, well! Must be the famous bar!
+[516] (M1_00 r=300)
+  computer_alert Careful, an automatic laser!
+  computer       Reinforce your armor!
+  computer       You've no weapon to neutralize it!
+[517] (M1_00 r=500)
+  computer       Perfect! You did really well!
+  computer       Find Dale at the Centaurians Bar!
+  computer       Now you can manage on your own!
+[518] (M1_00 r=200)
+  computer       Hope you enjoyed your trip!
+  computer       To return to the centre, use the TK!
+[519] (M1_00 r=300)
+  computer       Now the  Tekno factory is in sight!
+[520] (M1_00 r=300)
+  computer       Looks like a religious site!...
+[521] (M1_00 r=300)
+  computer       Here we are! Lonasi's palace!
+[522] (M4_00 r=200, M4_00 r=200, M4_00 r=200, M4_00 r=200)
+  computer       Almost there!... Good luck!!!
+[900] (M2_01 r=10000)
+  computer       You've accomplished your mission!
+  computer       The Empire has got rid of a pest...
+  computer       We get on really well with Lonasi!
+  computer       Dale has been waiting in the vessel!
+  computer       But you had to finish the job first!
+  computer       You'll get a promotion!
+  computer       Congratulations, Major!
+  -              

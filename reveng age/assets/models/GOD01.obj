@@ -1,0 +1,26 @@
+# GOD01  header [-1, 5, 11, 7, 1, 100, 0, 900, 0, -32704]
+mtllib vga.mtl
+v -50 0 0
+v 50 0 0
+v -30 0 -10
+v -30 0 10
+v 30 0 10
+v 30 0 -10
+v 0 50 0
+v -40 60 0
+v 40 60 0
+v 0 60 0
+v 0 24 0
+usemtl p6
+f 7 5 6
+f 3 4 7
+usemtl p5
+f 7 3 1
+usemtl p7
+f 7 1 4
+usemtl p5
+f 7 2 6
+usemtl p7
+f 7 5 2
+usemtl p6
+f 10 9 7 8

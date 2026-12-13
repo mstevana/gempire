@@ -1,0 +1,6242 @@
+{
+ "file": "M4_00.DAT",
+ "size": 5123,
+ "planet": 4,
+ "sublevel": 0,
+ "level_code": 400,
+ "strings_lang": "A",
+ "header": {
+  "byte0": 0,
+  "byte1": 0,
+  "mode": "3D world"
+ },
+ "creature_species": [
+  {
+   "id": 2,
+   "name_str": 38,
+   "name": "Object can't be used!",
+   "f02": 0,
+   "f03": 4,
+   "hp": 26,
+   "f06": 50,
+   "f07": 13,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 16,
+   "f0B": 15,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "26 00 00 04 1a 00 32 0d 03 00 10 0f 0f 00"
+  },
+  {
+   "id": 3,
+   "name_str": 23,
+   "name": "Bouyonkub",
+   "f02": 4,
+   "f03": 0,
+   "hp": 40,
+   "f06": 15,
+   "f07": 20,
+   "f08": 3,
+   "f09": 15,
+   "f0A": 47,
+   "f0B": 49,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "17 00 04 00 28 00 0f 14 03 0f 2f 31 0f 00"
+  },
+  {
+   "id": 4,
+   "name_str": 27,
+   "name": "Octopus",
+   "f02": 4,
+   "f03": 246,
+   "hp": 30,
+   "f06": 20,
+   "f07": 15,
+   "f08": 3,
+   "f09": 8,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "1b 00 04 f6 1e 00 14 0f 03 08 36 38 0f 00"
+  },
+  {
+   "id": 5,
+   "name_str": 19,
+   "name": "Snail",
+   "f02": 2,
+   "f03": 0,
+   "hp": 70,
+   "f06": 20,
+   "f07": 35,
+   "f08": 3,
+   "f09": 15,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 5,
+   "f0D": 0,
+   "raw": "13 00 02 00 46 00 14 23 03 0f 36 38 05 00"
+  },
+  {
+   "id": 6,
+   "name_str": 26,
+   "name": "Krab",
+   "f02": 5,
+   "f03": 0,
+   "hp": 80,
+   "f06": 25,
+   "f07": 40,
+   "f08": 3,
+   "f09": 8,
+   "f0A": 47,
+   "f0B": 49,
+   "f0C": 20,
+   "f0D": 0,
+   "raw": "1a 00 05 00 50 00 19 28 03 08 2f 31 14 00"
+  },
+  {
+   "id": 7,
+   "name_str": 34,
+   "name": "1MOND2B.CMP",
+   "f02": 5,
+   "f03": 251,
+   "hp": 60,
+   "f06": 15,
+   "f07": 30,
+   "f08": 3,
+   "f09": 10,
+   "f0A": 4,
+   "f0B": 12,
+   "f0C": 1,
+   "f0D": 0,
+   "raw": "22 00 05 fb 3c 00 0f 1e 03 0a 04 0c 01 00"
+  },
+  {
+   "id": 8,
+   "name_str": 36,
+   "name": "Welcome to the Teknotour!",
+   "f02": 5,
+   "f03": 246,
+   "hp": 24,
+   "f06": 10,
+   "f07": 12,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 4,
+   "f0B": 12,
+   "f0C": 10,
+   "f0D": 0,
+   "raw": "24 00 05 f6 18 00 0a 0c 03 00 04 0c 0a 00"
+  },
+  {
+   "id": 9,
+   "name_str": 20,
+   "name": "Kräpô",
+   "f02": 4,
+   "f03": 0,
+   "hp": 60,
+   "f06": 25,
+   "f07": 30,
+   "f08": 3,
+   "f09": 15,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "14 00 04 00 3c 00 19 1e 03 0f 36 38 0f 00"
+  },
+  {
+   "id": 10,
+   "name_str": 21,
+   "name": "Cockroach",
+   "f02": 5,
+   "f03": 0,
+   "hp": 90,
+   "f06": 25,
+   "f07": 45,
+   "f08": 3,
+   "f09": 18,
+   "f0A": 47,
+   "f0B": 49,
+   "f0C": 5,
+   "f0D": 0,
+   "raw": "15 00 05 00 5a 00 19 2d 03 12 2f 31 05 00"
+  },
+  {
+   "id": 11,
+   "name_str": 22,
+   "name": "Turtle",
+   "f02": 4,
+   "f03": 0,
+   "hp": 100,
+   "f06": 25,
+   "f07": 50,
+   "f08": 3,
+   "f09": 18,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 25,
+   "f0D": 0,
+   "raw": "16 00 04 00 64 00 19 32 03 12 36 38 19 00"
+  },
+  {
+   "id": 12,
+   "name_str": 38,
+   "name": "Object can't be used!",
+   "f02": 4,
+   "f03": 0,
+   "hp": 22,
+   "f06": 50,
+   "f07": 11,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 11,
+   "f0B": 13,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "26 00 04 00 16 00 32 0b 03 00 0b 0d 0f 00"
+  }
+ ],
+ "segment_repeaters": [],
+ "list_27ce": [],
+ "list_27f0": [],
+ "word_27d0": 1525,
+ "params": [
+  33,
+  12,
+  6,
+  10,
+  500,
+  100,
+  12,
+  150,
+  250,
+  100,
+  10,
+  80,
+  900,
+  15,
+  20,
+  20,
+  120,
+  60,
+  45,
+  90,
+  48,
+  224,
+  0,
+  0,
+  256,
+  5,
+  100,
+  30,
+  250,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "npcs": [
+  {
+   "index": 0,
+   "hp": 1000,
+   "rt_bob": 0,
+   "rt_sway": 0,
+   "obj_index": 88,
+   "rt_dx32": 0,
+   "rt_dz32": 0,
+   "rt_heading": 0,
+   "sway_period": 4,
+   "rt_freeze": 0,
+   "rt_fire_count": 0,
+   "rt_fire_delay": 0,
+   "speed": 1,
+   "fire_period": 5,
+   "shot_param": 100,
+   "shot_type": 7,
+   "f1E": 0,
+   "f1F": 47,
+   "f20": 49,
+   "f21": 7,
+   "mode": 2,
+   "held_item": 99,
+   "rt_dormant": 0,
+   "name_str": 18,
+   "name": "Monh the hermit",
+   "raw": "e8 03 00 00 00 00 00 00 00 00 58 00 00 00 00 00 00 00 00 00 00 00 04 00 00 00 01 05 64 07 00 2f 31 07 02 63 00 12"
+  },
+  {
+   "index": 1,
+   "hp": 800,
+   "rt_bob": 0,
+   "rt_sway": 0,
+   "obj_index": 242,
+   "rt_dx32": 0,
+   "rt_dz32": 0,
+   "rt_heading": 0,
+   "sway_period": 4,
+   "rt_freeze": 0,
+   "rt_fire_count": 0,
+   "rt_fire_delay": 0,
+   "speed": 8,
+   "fire_period": 15,
+   "shot_param": 18,
+   "shot_type": 5,
+   "f1E": 0,
+   "f1F": 54,
+   "f20": 56,
+   "f21": 7,
+   "mode": 0,
+   "held_item": 99,
+   "rt_dormant": 0,
+   "name_str": 24,
+   "name": "Hunchback",
+   "raw": "20 03 00 00 00 00 00 00 00 00 f2 00 00 00 00 00 00 00 00 00 00 00 04 00 00 00 08 0f 12 05 00 36 38 07 00 63 00 18"
+  },
+  {
+   "index": 2,
+   "hp": 50,
+   "rt_bob": 0,
+   "rt_sway": 0,
+   "obj_index": 243,
+   "rt_dx32": 0,
+   "rt_dz32": 0,
+   "rt_heading": 0,
+   "sway_period": 4,
+   "rt_freeze": 0,
+   "rt_fire_count": 0,
+   "rt_fire_delay": 0,
+   "speed": 2,
+   "fire_period": 40,
+   "shot_param": 8,
+   "shot_type": 1,
+   "f1E": 0,
+   "f1F": 47,
+   "f20": 49,
+   "f21": 7,
+   "mode": 2,
+   "held_item": 33,
+   "rt_dormant": 0,
+   "name_str": 25,
+   "name": "Priest",
+   "raw": "32 00 00 00 00 00 00 00 00 00 f3 00 00 00 00 00 00 00 00 00 00 00 04 00 00 00 02 28 08 01 00 2f 31 07 02 21 00 19"
+  },
+  {
+   "index": 3,
+   "hp": 800,
+   "rt_bob": 0,
+   "rt_sway": 0,
+   "obj_index": 244,
+   "rt_dx32": 0,
+   "rt_dz32": 0,
+   "rt_heading": 0,
+   "sway_period": 4,
+   "rt_freeze": 0,
+   "rt_fire_count": 0,
+   "rt_fire_delay": 0,
+   "speed": 4,
+   "fire_period": 10,
+   "shot_param": 15,
+   "shot_type": 13,
+   "f1E": 0,
+   "f1F": 47,
+   "f20": 49,
+   "f21": 7,
+   "mode": 0,
+   "held_item": 99,
+   "rt_dormant": 0,
+   "name_str": 28,
+   "name": "Robot",
+   "raw": "20 03 00 00 00 00 00 00 00 00 f4 00 00 00 00 00 00 00 00 00 00 00 04 00 00 00 04 0a 0f 0d 00 2f 31 07 00 63 00 1c"
+  },
+  {
+   "index": 4,
+   "hp": 100,
+   "rt_bob": 0,
+   "rt_sway": 0,
+   "obj_index": 245,
+   "rt_dx32": 0,
+   "rt_dz32": 0,
+   "rt_heading": 0,
+   "sway_period": 4,
+   "rt_freeze": 0,
+   "rt_fire_count": 0,
+   "rt_fire_delay": 0,
+   "speed": 4,
+   "fire_period": 20,
+   "shot_param": 7,
+   "shot_type": 12,
+   "f1E": 0,
+   "f1F": 54,
+   "f20": 56,
+   "f21": 7,
+   "mode": 2,
+   "held_item": 99,
+   "rt_dormant": 0,
+   "name_str": 29,
+   "name": "Tekno",
+   "raw": "64 00 00 00 00 00 00 00 00 00 f5 00 00 00 00 00 00 00 00 00 00 00 04 00 00 00 04 14 07 0c 00 36 38 07 02 63 00 1d"
+  }
+ ],
+ "sounds": [
+  "",
+  "2ETOU.SND",
+  "1LASER5.SND"
+ ],
+ "strings": [
+  "",
+  "╚ Hunt missile launched!Ã",
+  "╚ Target hit: oxygen stored!Ã",
+  "╚ Exploratory missile launched!Ã",
+  "Mine activated",
+  "1MOND2.CMP",
+  "1HYODA.CMP",
+  "1BESCAR.CMP",
+  "1BCRAPO.CMP",
+  "1HCLOPOR.CMP",
+  "1BTORTUE.CMP",
+  "1HBOUYON.CMP",
+  "1BBOSSU.CMP",
+  "1HPRETRE.CMP",
+  "1BPIEU.CMP",
+  "1HROBOBM.CMP",
+  "1BTECHNO.CMP",
+  "1HCRABE.CMP",
+  "Monh the hermit",
+  "Snail",
+  "Kräpô",
+  "Cockroach",
+  "Turtle",
+  "Bouyonkub",
+  "Hunchback",
+  "Priest",
+  "Krab",
+  "Octopus",
+  "Robot",
+  "Tekno",
+  "Tracer activated: find red spot!",
+  "Help yourself!",
+  "Distributor empty!",
+  "The mothership will take you!",
+  "1MOND2B.CMP",
+  "1MOND2C.CMP",
+  "Welcome to the Teknotour!",
+  "SERVICE CARRIED OUT!",
+  "Object can't be used!",
+  "TEMPERATURE STABILIZED!",
+  "ANTI-GAS SCREEN CONNECTED!",
+  "ANTI-GAS SCREEN DISCONNECTED!"
+ ],
+ "code_size": 2988,
+ "triggers": [
+  {
+   "index": 0,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 98,
+   "offset": 0
+  },
+  {
+   "index": 1,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 99,
+   "offset": 0
+  },
+  {
+   "index": 2,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 88,
+   "offset": 6
+  },
+  {
+   "index": 3,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 89,
+   "offset": 6
+  },
+  {
+   "index": 4,
+   "key": 15,
+   "key_ref": 15,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 27
+  },
+  {
+   "index": 5,
+   "key": 813,
+   "key_ref": "id813",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 84,
+   "offset": 53
+  },
+  {
+   "index": 6,
+   "key": 813,
+   "key_ref": "id813",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 85,
+   "offset": 57
+  },
+  {
+   "index": 7,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 1,
+   "offset": 61
+  },
+  {
+   "index": 8,
+   "key": 98,
+   "key_ref": 98,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 91
+  },
+  {
+   "index": 9,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 2,
+   "offset": 170
+  },
+  {
+   "index": 10,
+   "key": 650,
+   "key_ref": "id650",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 0,
+   "offset": 180
+  },
+  {
+   "index": 11,
+   "key": 99,
+   "key_ref": 99,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 191
+  },
+  {
+   "index": 12,
+   "key": 97,
+   "key_ref": 97,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 273
+  },
+  {
+   "index": 13,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 100,
+   "offset": 309
+  },
+  {
+   "index": 14,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 101,
+   "offset": 320
+  },
+  {
+   "index": 15,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 102,
+   "offset": 331
+  },
+  {
+   "index": 16,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 103,
+   "offset": 346
+  },
+  {
+   "index": 17,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 104,
+   "offset": 357
+  },
+  {
+   "index": 18,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 105,
+   "offset": 372
+  },
+  {
+   "index": 19,
+   "key": 101,
+   "key_ref": 101,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 26,
+   "event_name": "zone_enter",
+   "param": 255,
+   "offset": 383
+  },
+  {
+   "index": 20,
+   "key": 102,
+   "key_ref": 102,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 26,
+   "event_name": "zone_enter",
+   "param": 255,
+   "offset": 426
+  },
+  {
+   "index": 21,
+   "key": 103,
+   "key_ref": 103,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 26,
+   "event_name": "zone_enter",
+   "param": 255,
+   "offset": 469
+  },
+  {
+   "index": 22,
+   "key": 104,
+   "key_ref": 104,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 26,
+   "event_name": "zone_enter",
+   "param": 255,
+   "offset": 512
+  },
+  {
+   "index": 23,
+   "key": 0,
+   "key_ref": 0,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 555
+  },
+  {
+   "index": 24,
+   "key": 1,
+   "key_ref": 1,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 722
+  },
+  {
+   "index": 25,
+   "key": 2,
+   "key_ref": 2,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 889
+  },
+  {
+   "index": 26,
+   "key": 108,
+   "key_ref": 108,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 26,
+   "event_name": "zone_enter",
+   "param": 255,
+   "offset": 1056
+  },
+  {
+   "index": 27,
+   "key": 108,
+   "key_ref": 108,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 27,
+   "event_name": "zone_leave",
+   "param": 255,
+   "offset": 1088
+  },
+  {
+   "index": 28,
+   "key": 3,
+   "key_ref": 3,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1091
+  },
+  {
+   "index": 29,
+   "key": 4,
+   "key_ref": 4,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1119
+  },
+  {
+   "index": 30,
+   "key": -182,
+   "key_ref": "obj#182",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 99,
+   "offset": 1144
+  },
+  {
+   "index": 31,
+   "key": 32,
+   "key_ref": 32,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1160
+  },
+  {
+   "index": 32,
+   "key": 41,
+   "key_ref": 41,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1179
+  },
+  {
+   "index": 33,
+   "key": 42,
+   "key_ref": 42,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1199
+  },
+  {
+   "index": 34,
+   "key": 43,
+   "key_ref": 43,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1219
+  },
+  {
+   "index": 35,
+   "key": -183,
+   "key_ref": "obj#183",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 99,
+   "offset": 1239
+  },
+  {
+   "index": 36,
+   "key": 33,
+   "key_ref": 33,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1255
+  },
+  {
+   "index": 37,
+   "key": 44,
+   "key_ref": 44,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1274
+  },
+  {
+   "index": 38,
+   "key": 45,
+   "key_ref": 45,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1294
+  },
+  {
+   "index": 39,
+   "key": 46,
+   "key_ref": 46,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1314
+  },
+  {
+   "index": 40,
+   "key": -301,
+   "key_ref": "obj#301",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 99,
+   "offset": 1334
+  },
+  {
+   "index": 41,
+   "key": 34,
+   "key_ref": 34,
+   "w2_reload": 0,
+   "w4_filter_or_counter": -1,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1350
+  },
+  {
+   "index": 42,
+   "key": 47,
+   "key_ref": 47,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1369
+  },
+  {
+   "index": 43,
+   "key": 48,
+   "key_ref": 48,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1389
+  },
+  {
+   "index": 44,
+   "key": 49,
+   "key_ref": 49,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1409
+  },
+  {
+   "index": 45,
+   "key": -292,
+   "key_ref": "obj#292",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 99,
+   "offset": 1429
+  },
+  {
+   "index": 46,
+   "key": 30,
+   "key_ref": 30,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1445
+  },
+  {
+   "index": 47,
+   "key": 35,
+   "key_ref": 35,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1464
+  },
+  {
+   "index": 48,
+   "key": 36,
+   "key_ref": 36,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1484
+  },
+  {
+   "index": 49,
+   "key": 37,
+   "key_ref": 37,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1504
+  },
+  {
+   "index": 50,
+   "key": -291,
+   "key_ref": "obj#291",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 99,
+   "offset": 1524
+  },
+  {
+   "index": 51,
+   "key": 31,
+   "key_ref": 31,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1540
+  },
+  {
+   "index": 52,
+   "key": 38,
+   "key_ref": 38,
+   "w2_reload": 0,
+   "w4_filter_or_counter": -1,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1559
+  },
+  {
+   "index": 53,
+   "key": 39,
+   "key_ref": 39,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1579
+  },
+  {
+   "index": 54,
+   "key": 40,
+   "key_ref": 40,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1599
+  },
+  {
+   "index": 55,
+   "key": 105,
+   "key_ref": 105,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 26,
+   "event_name": "zone_enter",
+   "param": 255,
+   "offset": 1619
+  },
+  {
+   "index": 56,
+   "key": 106,
+   "key_ref": 106,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 26,
+   "event_name": "zone_enter",
+   "param": 255,
+   "offset": 1678
+  },
+  {
+   "index": 57,
+   "key": 107,
+   "key_ref": 107,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 27,
+   "event_name": "zone_leave",
+   "param": 255,
+   "offset": 1737
+  },
+  {
+   "index": 58,
+   "key": 109,
+   "key_ref": 109,
+   "w2_reload": 0,
+   "w4_filter_or_counter": -1,
+   "event": 1,
+   "event_name": "zone_contact",
+   "param": 99,
+   "offset": 1763
+  },
+  {
+   "index": 59,
+   "key": 110,
+   "key_ref": 110,
+   "w2_reload": 0,
+   "w4_filter_or_counter": -1,
+   "event": 1,
+   "event_name": "zone_contact",
+   "param": 255,
+   "offset": 1772
+  },
+  {
+   "index": 60,
+   "key": 111,
+   "key_ref": 111,
+   "w2_reload": 0,
+   "w4_filter_or_counter": -1,
+   "event": 1,
+   "event_name": "zone_contact",
+   "param": 255,
+   "offset": 1781
+  },
+  {
+   "index": 61,
+   "key": 112,
+   "key_ref": 112,
+   "w2_reload": 0,
+   "w4_filter_or_counter": -1,
+   "event": 1,
+   "event_name": "zone_contact",
+   "param": 255,
+   "offset": 1790
+  },
+  {
+   "index": 62,
+   "key": -243,
+   "key_ref": "obj#243",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 77,
+   "offset": 1799
+  },
+  {
+   "index": 63,
+   "key": -88,
+   "key_ref": "obj#88",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 77,
+   "offset": 1858
+  },
+  {
+   "index": 64,
+   "key": 50,
+   "key_ref": 50,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1904
+  },
+  {
+   "index": 65,
+   "key": -245,
+   "key_ref": "obj#245",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 77,
+   "offset": 1912
+  },
+  {
+   "index": 66,
+   "key": -8,
+   "key_ref": "obj#8",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 99,
+   "offset": 1971
+  },
+  {
+   "index": 67,
+   "key": 13,
+   "key_ref": 13,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 1981
+  },
+  {
+   "index": 68,
+   "key": 14,
+   "key_ref": 14,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 2000
+  },
+  {
+   "index": 69,
+   "key": 832,
+   "key_ref": "id832",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 84,
+   "offset": 2030
+  },
+  {
+   "index": 70,
+   "key": 421,
+   "key_ref": "id421",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 1,
+   "offset": 2037
+  },
+  {
+   "index": 71,
+   "key": 30,
+   "key_ref": 30,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 21,
+   "event_name": "item",
+   "param": 2,
+   "offset": 2048
+  },
+  {
+   "index": 72,
+   "key": 848,
+   "key_ref": "id848",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 84,
+   "offset": 2059
+  },
+  {
+   "index": 73,
+   "key": 838,
+   "key_ref": "id838",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 84,
+   "offset": 2077
+  },
+  {
+   "index": 74,
+   "key": 838,
+   "key_ref": "id838",
+   "w2_reload": 0,
+   "w4_filter_or_counter": -1,
+   "event": 16,
+   "event_name": "action",
+   "param": 85,
+   "offset": 2165
+  },
+  {
+   "index": 75,
+   "key": 841,
+   "key_ref": "id841",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 84,
+   "offset": 2176
+  },
+  {
+   "index": 76,
+   "key": 16,
+   "key_ref": 16,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 2218
+  },
+  {
+   "index": 77,
+   "key": 17,
+   "key_ref": 17,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 2321
+  },
+  {
+   "index": 78,
+   "key": 999,
+   "key_ref": "id999(any creature 2..30)",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 5,
+   "offset": 2330
+  },
+  {
+   "index": 79,
+   "key": 999,
+   "key_ref": "id999(any creature 2..30)",
+   "w2_reload": 5,
+   "w4_filter_or_counter": 5,
+   "event": 15,
+   "event_name": "hit",
+   "param": 8,
+   "offset": 2333
+  },
+  {
+   "index": 80,
+   "key": 999,
+   "key_ref": "id999(any creature 2..30)",
+   "w2_reload": 10,
+   "w4_filter_or_counter": 10,
+   "event": 15,
+   "event_name": "hit",
+   "param": 7,
+   "offset": 2333
+  },
+  {
+   "index": 81,
+   "key": 999,
+   "key_ref": "id999(any creature 2..30)",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 98,
+   "offset": 2336
+  },
+  {
+   "index": 82,
+   "key": 999,
+   "key_ref": "id999(any creature 2..30)",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 96,
+   "offset": 2336
+  },
+  {
+   "index": 83,
+   "key": -1,
+   "key_ref": "obj#1",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 1,
+   "offset": 2342
+  },
+  {
+   "index": 84,
+   "key": -1,
+   "key_ref": "obj#1",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 3,
+   "offset": 2447
+  },
+  {
+   "index": 85,
+   "key": -1,
+   "key_ref": "obj#1",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 5,
+   "offset": 2564
+  },
+  {
+   "index": 86,
+   "key": -1,
+   "key_ref": "obj#1",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 7,
+   "offset": 2672
+  },
+  {
+   "index": 87,
+   "key": -1,
+   "key_ref": "obj#1",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 8,
+   "offset": 2672
+  },
+  {
+   "index": 88,
+   "key": -1,
+   "key_ref": "obj#1",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 9,
+   "offset": 2681
+  },
+  {
+   "index": 89,
+   "key": -1,
+   "key_ref": "obj#1",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 12,
+   "offset": 2699
+  },
+  {
+   "index": 90,
+   "key": -1,
+   "key_ref": "obj#1",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 13,
+   "offset": 2699
+  },
+  {
+   "index": 91,
+   "key": -1,
+   "key_ref": "obj#1",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 96,
+   "offset": 2714
+  },
+  {
+   "index": 92,
+   "key": -1,
+   "key_ref": "obj#1",
+   "w2_reload": 1,
+   "w4_filter_or_counter": 1,
+   "event": 15,
+   "event_name": "hit",
+   "param": 98,
+   "offset": 2720
+  },
+  {
+   "index": 93,
+   "key": 88,
+   "key_ref": "id88(any NPC 31..99)",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 1,
+   "offset": 2726
+  },
+  {
+   "index": 94,
+   "key": 88,
+   "key_ref": "id88(any NPC 31..99)",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 3,
+   "offset": 2732
+  },
+  {
+   "index": 95,
+   "key": 88,
+   "key_ref": "id88(any NPC 31..99)",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 5,
+   "offset": 2738
+  },
+  {
+   "index": 96,
+   "key": 88,
+   "key_ref": "id88(any NPC 31..99)",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 7,
+   "offset": 2744
+  },
+  {
+   "index": 97,
+   "key": 88,
+   "key_ref": "id88(any NPC 31..99)",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 8,
+   "offset": 2750
+  },
+  {
+   "index": 98,
+   "key": 88,
+   "key_ref": "id88(any NPC 31..99)",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 9,
+   "offset": 2756
+  },
+  {
+   "index": 99,
+   "key": 88,
+   "key_ref": "id88(any NPC 31..99)",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 13,
+   "offset": 2762
+  },
+  {
+   "index": 100,
+   "key": 88,
+   "key_ref": "id88(any NPC 31..99)",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 12,
+   "offset": 2762
+  },
+  {
+   "index": 101,
+   "key": 88,
+   "key_ref": "id88(any NPC 31..99)",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 96,
+   "offset": 2768
+  },
+  {
+   "index": 102,
+   "key": 88,
+   "key_ref": "id88(any NPC 31..99)",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 98,
+   "offset": 2768
+  },
+  {
+   "index": 103,
+   "key": 800,
+   "key_ref": "id800(800..809)",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 84,
+   "offset": 2777
+  },
+  {
+   "index": 104,
+   "key": 800,
+   "key_ref": "id800(800..809)",
+   "w2_reload": 0,
+   "w4_filter_or_counter": -167,
+   "event": 15,
+   "event_name": "hit",
+   "param": 98,
+   "offset": 2787
+  },
+  {
+   "index": 105,
+   "key": 800,
+   "key_ref": "id800(800..809)",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 1,
+   "offset": 2800
+  },
+  {
+   "index": 106,
+   "key": 800,
+   "key_ref": "id800(800..809)",
+   "w2_reload": 0,
+   "w4_filter_or_counter": -167,
+   "event": 15,
+   "event_name": "hit",
+   "param": 0,
+   "offset": 2812
+  },
+  {
+   "index": 107,
+   "key": 810,
+   "key_ref": "id810",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 0,
+   "offset": 2822
+  },
+  {
+   "index": 108,
+   "key": 0,
+   "key_ref": "self",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 1,
+   "offset": 2828
+  },
+  {
+   "index": 109,
+   "key": 0,
+   "key_ref": "self",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 2,
+   "offset": 2838
+  },
+  {
+   "index": 110,
+   "key": 0,
+   "key_ref": "self",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 3,
+   "offset": 2845
+  },
+  {
+   "index": 111,
+   "key": 0,
+   "key_ref": "self",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 5,
+   "offset": 2861
+  },
+  {
+   "index": 112,
+   "key": 0,
+   "key_ref": "self",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 7,
+   "offset": 2874
+  },
+  {
+   "index": 113,
+   "key": 0,
+   "key_ref": "self",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 9,
+   "offset": 2886
+  },
+  {
+   "index": 114,
+   "key": 0,
+   "key_ref": "self",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 12,
+   "offset": 2893
+  },
+  {
+   "index": 115,
+   "key": 0,
+   "key_ref": "self",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 15,
+   "event_name": "hit",
+   "param": 13,
+   "offset": 2903
+  },
+  {
+   "index": 116,
+   "key": 81,
+   "key_ref": 81,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 2913
+  },
+  {
+   "index": 117,
+   "key": 83,
+   "key_ref": 83,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 2922
+  },
+  {
+   "index": 118,
+   "key": 85,
+   "key_ref": 85,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 2937
+  },
+  {
+   "index": 119,
+   "key": 87,
+   "key_ref": 87,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 2952
+  },
+  {
+   "index": 120,
+   "key": 88,
+   "key_ref": 88,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 2958
+  },
+  {
+   "index": 121,
+   "key": 89,
+   "key_ref": 89,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 2964
+  },
+  {
+   "index": 122,
+   "key": 92,
+   "key_ref": 92,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 2976
+  }
+ ],
+ "script": [
+  {
+   "pc": 0,
+   "op": 36,
+   "text": "IF_VAR gvar25 == 2"
+  },
+  {
+   "pc": 4,
+   "op": 12,
+   "text": "CALL 15"
+  },
+  {
+   "pc": 6,
+   "op": 57,
+   "text": "SOUND_LOAD 1"
+  },
+  {
+   "pc": 8,
+   "op": 57,
+   "text": "SOUND_LOAD 2"
+  },
+  {
+   "pc": 10,
+   "op": 65,
+   "text": "SET_GVAR gvar90 = 0"
+  },
+  {
+   "pc": 13,
+   "op": 18,
+   "text": "FX_OBJ id810 bit=0 val=0"
+  },
+  {
+   "pc": 18,
+   "op": 12,
+   "text": "CALL 13"
+  },
+  {
+   "pc": 20,
+   "op": 36,
+   "text": "IF_VAR gvar30 == 1"
+  },
+  {
+   "pc": 24,
+   "op": 12,
+   "text": "CALL 3"
+  },
+  {
+   "pc": 26,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 27,
+   "op": 25,
+   "text": "MOVE obj#1 (-450,-15,-260)"
+  },
+  {
+   "pc": 42,
+   "op": 7,
+   "text": "ACTION WORLD 103"
+  },
+  {
+   "pc": 46,
+   "op": 65,
+   "text": "SET_GVAR gvar30 = 1"
+  },
+  {
+   "pc": 49,
+   "op": 65,
+   "text": "SET_GVAR gvar28 = 1"
+  },
+  {
+   "pc": 52,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 53,
+   "op": 65,
+   "text": "SET_GVAR gvar15 = 1"
+  },
+  {
+   "pc": 56,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 57,
+   "op": 65,
+   "text": "SET_GVAR gvar15 = 0"
+  },
+  {
+   "pc": 60,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 61,
+   "op": 4,
+   "text": "ZONE_OFF 194"
+  },
+  {
+   "pc": 63,
+   "op": 64,
+   "text": "SAY_CLEAR"
+  },
+  {
+   "pc": 64,
+   "op": 3,
+   "text": "SOUND 2(1LASER5.SND) count=1 rate=1500"
+  },
+  {
+   "pc": 69,
+   "op": 12,
+   "text": "CALL 98"
+  },
+  {
+   "pc": 71,
+   "op": 36,
+   "text": "IF_VAR gvar15 == 0"
+  },
+  {
+   "pc": 75,
+   "op": 37,
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 77,
+   "op": 2,
+   "text": "MSG \"╚ Hunt missile launched!Ã\""
+  },
+  {
+   "pc": 79,
+   "op": 18,
+   "text": "FX_OBJ id650 bit=0 val=99"
+  },
+  {
+   "pc": 84,
+   "op": 10,
+   "text": "STAT_SUB 5 10"
+  },
+  {
+   "pc": 87,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 88,
+   "op": 2,
+   "text": "MSG \"╚ Exploratory missile launched!Ã\""
+  },
+  {
+   "pc": 90,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 91,
+   "op": 46,
+   "text": "PALETTE 4 8 8 8 1"
+  },
+  {
+   "pc": 97,
+   "op": 46,
+   "text": "PALETTE 5 14 14 14 1"
+  },
+  {
+   "pc": 103,
+   "op": 46,
+   "text": "PALETTE 6 22 22 22 1"
+  },
+  {
+   "pc": 109,
+   "op": 46,
+   "text": "PALETTE 7 32 32 32 1"
+  },
+  {
+   "pc": 115,
+   "op": 46,
+   "text": "PALETTE 8 0 0 0 1"
+  },
+  {
+   "pc": 121,
+   "op": 46,
+   "text": "PALETTE 9 6 6 6 1"
+  },
+  {
+   "pc": 127,
+   "op": 46,
+   "text": "PALETTE 10 12 12 12 1"
+  },
+  {
+   "pc": 133,
+   "op": 46,
+   "text": "PALETTE 11 18 18 18 1"
+  },
+  {
+   "pc": 139,
+   "op": 46,
+   "text": "PALETTE 12 26 26 26 1"
+  },
+  {
+   "pc": 145,
+   "op": 46,
+   "text": "PALETTE 13 36 36 36 1"
+  },
+  {
+   "pc": 151,
+   "op": 46,
+   "text": "PALETTE 14 48 48 48 1"
+  },
+  {
+   "pc": 157,
+   "op": 46,
+   "text": "PALETTE 21 60 36 19 1"
+  },
+  {
+   "pc": 163,
+   "op": 46,
+   "text": "PALETTE 22 33 4 3 1"
+  },
+  {
+   "pc": 169,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 170,
+   "op": 46,
+   "text": "PALETTE 20 0 0 0 0"
+  },
+  {
+   "pc": 176,
+   "op": 74,
+   "text": "AFTER2 1 97"
+  },
+  {
+   "pc": 179,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 180,
+   "op": 2,
+   "text": "MSG \"╚ Target hit: oxygen stored!Ã\""
+  },
+  {
+   "pc": 182,
+   "op": 17,
+   "text": "FX bit=0 val=0"
+  },
+  {
+   "pc": 185,
+   "op": 67,
+   "text": "INC_VAR gvar13"
+  },
+  {
+   "pc": 188,
+   "op": 12,
+   "text": "CALL 99"
+  },
+  {
+   "pc": 190,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 191,
+   "op": 46,
+   "text": "PALETTE 4 26 8 46 1"
+  },
+  {
+   "pc": 197,
+   "op": 46,
+   "text": "PALETTE 5 35 16 46 1"
+  },
+  {
+   "pc": 203,
+   "op": 46,
+   "text": "PALETTE 6 41 24 46 1"
+  },
+  {
+   "pc": 209,
+   "op": 46,
+   "text": "PALETTE 7 46 32 46 1"
+  },
+  {
+   "pc": 215,
+   "op": 46,
+   "text": "PALETTE 8 1 1 1 1"
+  },
+  {
+   "pc": 221,
+   "op": 46,
+   "text": "PALETTE 9 14 6 20 1"
+  },
+  {
+   "pc": 227,
+   "op": 46,
+   "text": "PALETTE 10 17 11 29 1"
+  },
+  {
+   "pc": 233,
+   "op": 46,
+   "text": "PALETTE 11 22 17 37 1"
+  },
+  {
+   "pc": 239,
+   "op": 46,
+   "text": "PALETTE 12 26 24 46 1"
+  },
+  {
+   "pc": 245,
+   "op": 46,
+   "text": "PALETTE 13 33 35 54 1"
+  },
+  {
+   "pc": 251,
+   "op": 46,
+   "text": "PALETTE 14 44 48 63 1"
+  },
+  {
+   "pc": 257,
+   "op": 46,
+   "text": "PALETTE 21 20 20 40 1"
+  },
+  {
+   "pc": 263,
+   "op": 46,
+   "text": "PALETTE 22 10 10 30 1"
+  },
+  {
+   "pc": 269,
+   "op": 74,
+   "text": "AFTER2 6 98"
+  },
+  {
+   "pc": 272,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 273,
+   "op": 46,
+   "text": "PALETTE 20 0 0 0 0"
+  },
+  {
+   "pc": 279,
+   "op": 36,
+   "text": "IF_VAR gvar13 == 1"
+  },
+  {
+   "pc": 283,
+   "op": 9,
+   "text": "STAT_ADD 2 13"
+  },
+  {
+   "pc": 286,
+   "op": 36,
+   "text": "IF_VAR gvar13 == 2"
+  },
+  {
+   "pc": 290,
+   "op": 9,
+   "text": "STAT_ADD 2 26"
+  },
+  {
+   "pc": 293,
+   "op": 36,
+   "text": "IF_VAR gvar13 == 3"
+  },
+  {
+   "pc": 297,
+   "op": 9,
+   "text": "STAT_ADD 2 39"
+  },
+  {
+   "pc": 300,
+   "op": 65,
+   "text": "SET_GVAR gvar13 = 0"
+  },
+  {
+   "pc": 303,
+   "op": 18,
+   "text": "FX_OBJ id650 bit=0 val=99"
+  },
+  {
+   "pc": 308,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 309,
+   "op": 59,
+   "text": "PICTURE \"1HBOUYON.CMP\" y=68 h=66"
+  },
+  {
+   "pc": 313,
+   "op": 59,
+   "text": "PICTURE \"1BCRAPO.CMP\" y=134 h=66"
+  },
+  {
+   "pc": 317,
+   "op": 62,
+   "text": "SET_ENTRY 100"
+  },
+  {
+   "pc": 319,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 320,
+   "op": 59,
+   "text": "PICTURE \"1HPRETRE.CMP\" y=68 h=66"
+  },
+  {
+   "pc": 324,
+   "op": 59,
+   "text": "PICTURE \"1BBOSSU.CMP\" y=134 h=66"
+  },
+  {
+   "pc": 328,
+   "op": 62,
+   "text": "SET_ENTRY 101"
+  },
+  {
+   "pc": 330,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 331,
+   "op": 59,
+   "text": "PICTURE \"1MOND2B.CMP\" y=0 h=67"
+  },
+  {
+   "pc": 335,
+   "op": 59,
+   "text": "PICTURE \"1HCRABE.CMP\" y=68 h=66"
+  },
+  {
+   "pc": 339,
+   "op": 59,
+   "text": "PICTURE \"1BESCAR.CMP\" y=134 h=66"
+  },
+  {
+   "pc": 343,
+   "op": 62,
+   "text": "SET_ENTRY 102"
+  },
+  {
+   "pc": 345,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 346,
+   "op": 59,
+   "text": "PICTURE \"1HYODA.CMP\" y=68 h=66"
+  },
+  {
+   "pc": 350,
+   "op": 59,
+   "text": "PICTURE \"1BPIEU.CMP\" y=134 h=66"
+  },
+  {
+   "pc": 354,
+   "op": 62,
+   "text": "SET_ENTRY 103"
+  },
+  {
+   "pc": 356,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 357,
+   "op": 59,
+   "text": "PICTURE \"1MOND2C.CMP\" y=0 h=67"
+  },
+  {
+   "pc": 361,
+   "op": 59,
+   "text": "PICTURE \"1HCLOPOR.CMP\" y=68 h=66"
+  },
+  {
+   "pc": 365,
+   "op": 59,
+   "text": "PICTURE \"1BTORTUE.CMP\" y=134 h=66"
+  },
+  {
+   "pc": 369,
+   "op": 62,
+   "text": "SET_ENTRY 104"
+  },
+  {
+   "pc": 371,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 372,
+   "op": 59,
+   "text": "PICTURE \"1HROBOBM.CMP\" y=68 h=66"
+  },
+  {
+   "pc": 376,
+   "op": 59,
+   "text": "PICTURE \"1BTECHNO.CMP\" y=134 h=66"
+  },
+  {
+   "pc": 380,
+   "op": 62,
+   "text": "SET_ENTRY 105"
+  },
+  {
+   "pc": 382,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 383,
+   "op": 63,
+   "text": "SAY dlg522 radius=200"
+  },
+  {
+   "pc": 388,
+   "op": 12,
+   "text": "CALL 14"
+  },
+  {
+   "pc": 390,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 0"
+  },
+  {
+   "pc": 394,
+   "op": 12,
+   "text": "CALL 0"
+  },
+  {
+   "pc": 396,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 1"
+  },
+  {
+   "pc": 400,
+   "op": 12,
+   "text": "CALL 1"
+  },
+  {
+   "pc": 402,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 2"
+  },
+  {
+   "pc": 406,
+   "op": 12,
+   "text": "CALL 2"
+  },
+  {
+   "pc": 408,
+   "op": 25,
+   "text": "MOVE obj#1 (0,-15,-3480)"
+  },
+  {
+   "pc": 423,
+   "op": 5,
+   "text": "ZONE_ON 108"
+  },
+  {
+   "pc": 425,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 426,
+   "op": 63,
+   "text": "SAY dlg522 radius=200"
+  },
+  {
+   "pc": 431,
+   "op": 12,
+   "text": "CALL 14"
+  },
+  {
+   "pc": 433,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 0"
+  },
+  {
+   "pc": 437,
+   "op": 12,
+   "text": "CALL 0"
+  },
+  {
+   "pc": 439,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 1"
+  },
+  {
+   "pc": 443,
+   "op": 12,
+   "text": "CALL 1"
+  },
+  {
+   "pc": 445,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 2"
+  },
+  {
+   "pc": 449,
+   "op": 12,
+   "text": "CALL 2"
+  },
+  {
+   "pc": 451,
+   "op": 25,
+   "text": "MOVE obj#1 (-3480,-15,0)"
+  },
+  {
+   "pc": 466,
+   "op": 5,
+   "text": "ZONE_ON 108"
+  },
+  {
+   "pc": 468,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 469,
+   "op": 63,
+   "text": "SAY dlg522 radius=200"
+  },
+  {
+   "pc": 474,
+   "op": 12,
+   "text": "CALL 14"
+  },
+  {
+   "pc": 476,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 0"
+  },
+  {
+   "pc": 480,
+   "op": 12,
+   "text": "CALL 0"
+  },
+  {
+   "pc": 482,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 1"
+  },
+  {
+   "pc": 486,
+   "op": 12,
+   "text": "CALL 1"
+  },
+  {
+   "pc": 488,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 2"
+  },
+  {
+   "pc": 492,
+   "op": 12,
+   "text": "CALL 2"
+  },
+  {
+   "pc": 494,
+   "op": 25,
+   "text": "MOVE obj#1 (0,-15,3480)"
+  },
+  {
+   "pc": 509,
+   "op": 5,
+   "text": "ZONE_ON 108"
+  },
+  {
+   "pc": 511,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 512,
+   "op": 63,
+   "text": "SAY dlg522 radius=200"
+  },
+  {
+   "pc": 517,
+   "op": 12,
+   "text": "CALL 14"
+  },
+  {
+   "pc": 519,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 0"
+  },
+  {
+   "pc": 523,
+   "op": 12,
+   "text": "CALL 0"
+  },
+  {
+   "pc": 525,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 1"
+  },
+  {
+   "pc": 529,
+   "op": 12,
+   "text": "CALL 1"
+  },
+  {
+   "pc": 531,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 2"
+  },
+  {
+   "pc": 535,
+   "op": 12,
+   "text": "CALL 2"
+  },
+  {
+   "pc": 537,
+   "op": 25,
+   "text": "MOVE obj#1 (3480,-15,0)"
+  },
+  {
+   "pc": 552,
+   "op": 5,
+   "text": "ZONE_ON 108"
+  },
+  {
+   "pc": 554,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 555,
+   "op": 20,
+   "text": "EXTERN 12 0 0   ; hide_dead_npcs_and_creatures"
+  },
+  {
+   "pc": 562,
+   "op": 18,
+   "text": "FX_OBJ id307 bit=0 val=0"
+  },
+  {
+   "pc": 567,
+   "op": 32,
+   "text": "SOLID_OFF id307"
+  },
+  {
+   "pc": 570,
+   "op": 18,
+   "text": "FX_OBJ id309 bit=0 val=99"
+  },
+  {
+   "pc": 575,
+   "op": 31,
+   "text": "SOLID_ON id309"
+  },
+  {
+   "pc": 578,
+   "op": 18,
+   "text": "FX_OBJ id520 bit=0 val=99"
+  },
+  {
+   "pc": 583,
+   "op": 32,
+   "text": "SOLID_OFF id520"
+  },
+  {
+   "pc": 586,
+   "op": 18,
+   "text": "FX_OBJ id521 bit=0 val=0"
+  },
+  {
+   "pc": 591,
+   "op": 32,
+   "text": "SOLID_OFF id521"
+  },
+  {
+   "pc": 594,
+   "op": 18,
+   "text": "FX_OBJ id522 bit=0 val=99"
+  },
+  {
+   "pc": 599,
+   "op": 32,
+   "text": "SOLID_OFF id522"
+  },
+  {
+   "pc": 602,
+   "op": 18,
+   "text": "FX_OBJ id523 bit=0 val=0"
+  },
+  {
+   "pc": 607,
+   "op": 32,
+   "text": "SOLID_OFF id523"
+  },
+  {
+   "pc": 610,
+   "op": 18,
+   "text": "FX_OBJ id524 bit=0 val=0"
+  },
+  {
+   "pc": 615,
+   "op": 32,
+   "text": "SOLID_OFF id524"
+  },
+  {
+   "pc": 618,
+   "op": 18,
+   "text": "FX_OBJ id525 bit=0 val=0"
+  },
+  {
+   "pc": 623,
+   "op": 32,
+   "text": "SOLID_OFF id525"
+  },
+  {
+   "pc": 626,
+   "op": 18,
+   "text": "FX_OBJ id526 bit=0 val=99"
+  },
+  {
+   "pc": 631,
+   "op": 31,
+   "text": "SOLID_ON id526"
+  },
+  {
+   "pc": 634,
+   "op": 18,
+   "text": "FX_OBJ id527 bit=0 val=0"
+  },
+  {
+   "pc": 639,
+   "op": 32,
+   "text": "SOLID_OFF id527"
+  },
+  {
+   "pc": 642,
+   "op": 18,
+   "text": "FX_OBJ id3 bit=0 val=99"
+  },
+  {
+   "pc": 647,
+   "op": 18,
+   "text": "FX_OBJ id9 bit=0 val=99"
+  },
+  {
+   "pc": 652,
+   "op": 18,
+   "text": "FX_OBJ id36 bit=0 val=99"
+  },
+  {
+   "pc": 657,
+   "op": 18,
+   "text": "FX_OBJ id49 bit=0 val=99"
+  },
+  {
+   "pc": 662,
+   "op": 18,
+   "text": "FX_OBJ id6 bit=0 val=0"
+  },
+  {
+   "pc": 667,
+   "op": 18,
+   "text": "FX_OBJ id5 bit=0 val=0"
+  },
+  {
+   "pc": 672,
+   "op": 18,
+   "text": "FX_OBJ id37 bit=0 val=0"
+  },
+  {
+   "pc": 677,
+   "op": 18,
+   "text": "FX_OBJ id4 bit=0 val=0"
+  },
+  {
+   "pc": 682,
+   "op": 18,
+   "text": "FX_OBJ id10 bit=0 val=0"
+  },
+  {
+   "pc": 687,
+   "op": 18,
+   "text": "FX_OBJ id11 bit=0 val=0"
+  },
+  {
+   "pc": 692,
+   "op": 18,
+   "text": "FX_OBJ id48 bit=0 val=0"
+  },
+  {
+   "pc": 697,
+   "op": 18,
+   "text": "FX_OBJ id45 bit=0 val=0"
+  },
+  {
+   "pc": 702,
+   "op": 7,
+   "text": "ACTION WORLD 100"
+  },
+  {
+   "pc": 706,
+   "op": 35,
+   "text": "SET_VAR id315 0"
+  },
+  {
+   "pc": 710,
+   "op": 35,
+   "text": "SET_VAR id427 0"
+  },
+  {
+   "pc": 714,
+   "op": 20,
+   "text": "EXTERN 12 0 0   ; hide_dead_npcs_and_creatures"
+  },
+  {
+   "pc": 721,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 722,
+   "op": 20,
+   "text": "EXTERN 12 0 0   ; hide_dead_npcs_and_creatures"
+  },
+  {
+   "pc": 729,
+   "op": 18,
+   "text": "FX_OBJ id307 bit=0 val=0"
+  },
+  {
+   "pc": 734,
+   "op": 32,
+   "text": "SOLID_OFF id307"
+  },
+  {
+   "pc": 737,
+   "op": 18,
+   "text": "FX_OBJ id309 bit=0 val=0"
+  },
+  {
+   "pc": 742,
+   "op": 32,
+   "text": "SOLID_OFF id309"
+  },
+  {
+   "pc": 745,
+   "op": 18,
+   "text": "FX_OBJ id520 bit=0 val=0"
+  },
+  {
+   "pc": 750,
+   "op": 32,
+   "text": "SOLID_OFF id520"
+  },
+  {
+   "pc": 753,
+   "op": 18,
+   "text": "FX_OBJ id521 bit=0 val=99"
+  },
+  {
+   "pc": 758,
+   "op": 32,
+   "text": "SOLID_OFF id521"
+  },
+  {
+   "pc": 761,
+   "op": 18,
+   "text": "FX_OBJ id522 bit=0 val=0"
+  },
+  {
+   "pc": 766,
+   "op": 32,
+   "text": "SOLID_OFF id522"
+  },
+  {
+   "pc": 769,
+   "op": 18,
+   "text": "FX_OBJ id523 bit=0 val=0"
+  },
+  {
+   "pc": 774,
+   "op": 32,
+   "text": "SOLID_OFF id523"
+  },
+  {
+   "pc": 777,
+   "op": 18,
+   "text": "FX_OBJ id524 bit=0 val=99"
+  },
+  {
+   "pc": 782,
+   "op": 31,
+   "text": "SOLID_ON id524"
+  },
+  {
+   "pc": 785,
+   "op": 18,
+   "text": "FX_OBJ id525 bit=0 val=0"
+  },
+  {
+   "pc": 790,
+   "op": 32,
+   "text": "SOLID_OFF id525"
+  },
+  {
+   "pc": 793,
+   "op": 18,
+   "text": "FX_OBJ id526 bit=0 val=0"
+  },
+  {
+   "pc": 798,
+   "op": 32,
+   "text": "SOLID_OFF id526"
+  },
+  {
+   "pc": 801,
+   "op": 18,
+   "text": "FX_OBJ id527 bit=0 val=0"
+  },
+  {
+   "pc": 806,
+   "op": 32,
+   "text": "SOLID_OFF id527"
+  },
+  {
+   "pc": 809,
+   "op": 18,
+   "text": "FX_OBJ id3 bit=0 val=0"
+  },
+  {
+   "pc": 814,
+   "op": 18,
+   "text": "FX_OBJ id9 bit=0 val=0"
+  },
+  {
+   "pc": 819,
+   "op": 18,
+   "text": "FX_OBJ id36 bit=0 val=0"
+  },
+  {
+   "pc": 824,
+   "op": 18,
+   "text": "FX_OBJ id49 bit=0 val=0"
+  },
+  {
+   "pc": 829,
+   "op": 18,
+   "text": "FX_OBJ id6 bit=0 val=99"
+  },
+  {
+   "pc": 834,
+   "op": 18,
+   "text": "FX_OBJ id5 bit=0 val=99"
+  },
+  {
+   "pc": 839,
+   "op": 18,
+   "text": "FX_OBJ id37 bit=0 val=99"
+  },
+  {
+   "pc": 844,
+   "op": 18,
+   "text": "FX_OBJ id4 bit=0 val=99"
+  },
+  {
+   "pc": 849,
+   "op": 18,
+   "text": "FX_OBJ id10 bit=0 val=0"
+  },
+  {
+   "pc": 854,
+   "op": 18,
+   "text": "FX_OBJ id11 bit=0 val=0"
+  },
+  {
+   "pc": 859,
+   "op": 18,
+   "text": "FX_OBJ id48 bit=0 val=0"
+  },
+  {
+   "pc": 864,
+   "op": 18,
+   "text": "FX_OBJ id45 bit=0 val=0"
+  },
+  {
+   "pc": 869,
+   "op": 7,
+   "text": "ACTION WORLD 102"
+  },
+  {
+   "pc": 873,
+   "op": 35,
+   "text": "SET_VAR id315 0"
+  },
+  {
+   "pc": 877,
+   "op": 35,
+   "text": "SET_VAR id427 0"
+  },
+  {
+   "pc": 881,
+   "op": 20,
+   "text": "EXTERN 12 0 0   ; hide_dead_npcs_and_creatures"
+  },
+  {
+   "pc": 888,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 889,
+   "op": 20,
+   "text": "EXTERN 12 0 0   ; hide_dead_npcs_and_creatures"
+  },
+  {
+   "pc": 896,
+   "op": 18,
+   "text": "FX_OBJ id307 bit=0 val=99"
+  },
+  {
+   "pc": 901,
+   "op": 31,
+   "text": "SOLID_ON id307"
+  },
+  {
+   "pc": 904,
+   "op": 18,
+   "text": "FX_OBJ id309 bit=0 val=0"
+  },
+  {
+   "pc": 909,
+   "op": 32,
+   "text": "SOLID_OFF id309"
+  },
+  {
+   "pc": 912,
+   "op": 18,
+   "text": "FX_OBJ id520 bit=0 val=0"
+  },
+  {
+   "pc": 917,
+   "op": 32,
+   "text": "SOLID_OFF id520"
+  },
+  {
+   "pc": 920,
+   "op": 18,
+   "text": "FX_OBJ id521 bit=0 val=0"
+  },
+  {
+   "pc": 925,
+   "op": 32,
+   "text": "SOLID_OFF id521"
+  },
+  {
+   "pc": 928,
+   "op": 18,
+   "text": "FX_OBJ id522 bit=0 val=0"
+  },
+  {
+   "pc": 933,
+   "op": 32,
+   "text": "SOLID_OFF id522"
+  },
+  {
+   "pc": 936,
+   "op": 18,
+   "text": "FX_OBJ id523 bit=0 val=99"
+  },
+  {
+   "pc": 941,
+   "op": 31,
+   "text": "SOLID_ON id523"
+  },
+  {
+   "pc": 944,
+   "op": 18,
+   "text": "FX_OBJ id524 bit=0 val=0"
+  },
+  {
+   "pc": 949,
+   "op": 32,
+   "text": "SOLID_OFF id524"
+  },
+  {
+   "pc": 952,
+   "op": 18,
+   "text": "FX_OBJ id525 bit=0 val=99"
+  },
+  {
+   "pc": 957,
+   "op": 32,
+   "text": "SOLID_OFF id525"
+  },
+  {
+   "pc": 960,
+   "op": 18,
+   "text": "FX_OBJ id526 bit=0 val=99"
+  },
+  {
+   "pc": 965,
+   "op": 32,
+   "text": "SOLID_OFF id526"
+  },
+  {
+   "pc": 968,
+   "op": 18,
+   "text": "FX_OBJ id527 bit=0 val=99"
+  },
+  {
+   "pc": 973,
+   "op": 31,
+   "text": "SOLID_ON id527"
+  },
+  {
+   "pc": 976,
+   "op": 18,
+   "text": "FX_OBJ id3 bit=0 val=0"
+  },
+  {
+   "pc": 981,
+   "op": 18,
+   "text": "FX_OBJ id9 bit=0 val=0"
+  },
+  {
+   "pc": 986,
+   "op": 18,
+   "text": "FX_OBJ id36 bit=0 val=0"
+  },
+  {
+   "pc": 991,
+   "op": 18,
+   "text": "FX_OBJ id49 bit=0 val=0"
+  },
+  {
+   "pc": 996,
+   "op": 18,
+   "text": "FX_OBJ id6 bit=0 val=0"
+  },
+  {
+   "pc": 1001,
+   "op": 18,
+   "text": "FX_OBJ id5 bit=0 val=0"
+  },
+  {
+   "pc": 1006,
+   "op": 18,
+   "text": "FX_OBJ id37 bit=0 val=0"
+  },
+  {
+   "pc": 1011,
+   "op": 18,
+   "text": "FX_OBJ id4 bit=0 val=0"
+  },
+  {
+   "pc": 1016,
+   "op": 18,
+   "text": "FX_OBJ id10 bit=0 val=99"
+  },
+  {
+   "pc": 1021,
+   "op": 18,
+   "text": "FX_OBJ id11 bit=0 val=99"
+  },
+  {
+   "pc": 1026,
+   "op": 18,
+   "text": "FX_OBJ id48 bit=0 val=99"
+  },
+  {
+   "pc": 1031,
+   "op": 18,
+   "text": "FX_OBJ id45 bit=0 val=99"
+  },
+  {
+   "pc": 1036,
+   "op": 7,
+   "text": "ACTION WORLD 104"
+  },
+  {
+   "pc": 1040,
+   "op": 35,
+   "text": "SET_VAR id315 0"
+  },
+  {
+   "pc": 1044,
+   "op": 35,
+   "text": "SET_VAR id427 0"
+  },
+  {
+   "pc": 1048,
+   "op": 20,
+   "text": "EXTERN 12 0 0   ; hide_dead_npcs_and_creatures"
+  },
+  {
+   "pc": 1055,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1056,
+   "op": 36,
+   "text": "IF_VAR gvar28 == 2"
+  },
+  {
+   "pc": 1060,
+   "op": 37,
+   "text": "SKIP 8"
+  },
+  {
+   "pc": 1062,
+   "op": 36,
+   "text": "IF_VAR gvar28 == 1"
+  },
+  {
+   "pc": 1066,
+   "op": 37,
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 1068,
+   "op": 36,
+   "text": "IF_VAR gvar28 == 0"
+  },
+  {
+   "pc": 1072,
+   "op": 37,
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 1074,
+   "op": 65,
+   "text": "SET_GVAR gvar28 = 2"
+  },
+  {
+   "pc": 1077,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1078,
+   "op": 65,
+   "text": "SET_GVAR gvar28 = 1"
+  },
+  {
+   "pc": 1081,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1082,
+   "op": 65,
+   "text": "SET_GVAR gvar28 = 0"
+  },
+  {
+   "pc": 1085,
+   "op": 4,
+   "text": "ZONE_OFF 108"
+  },
+  {
+   "pc": 1087,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1088,
+   "op": 4,
+   "text": "ZONE_OFF 108"
+  },
+  {
+   "pc": 1090,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1091,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 0"
+  },
+  {
+   "pc": 1095,
+   "op": 7,
+   "text": "ACTION WORLD 101"
+  },
+  {
+   "pc": 1099,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 1"
+  },
+  {
+   "pc": 1103,
+   "op": 7,
+   "text": "ACTION WORLD 103"
+  },
+  {
+   "pc": 1107,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 2"
+  },
+  {
+   "pc": 1111,
+   "op": 7,
+   "text": "ACTION WORLD 105"
+  },
+  {
+   "pc": 1115,
+   "op": 65,
+   "text": "SET_GVAR gvar30 = 1"
+  },
+  {
+   "pc": 1118,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1119,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 0"
+  },
+  {
+   "pc": 1123,
+   "op": 7,
+   "text": "ACTION WORLD 100"
+  },
+  {
+   "pc": 1127,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 1"
+  },
+  {
+   "pc": 1131,
+   "op": 7,
+   "text": "ACTION WORLD 102"
+  },
+  {
+   "pc": 1135,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 2"
+  },
+  {
+   "pc": 1139,
+   "op": 7,
+   "text": "ACTION WORLD 104"
+  },
+  {
+   "pc": 1143,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1144,
+   "op": 36,
+   "text": "IF_VAR self.var == 1"
+  },
+  {
+   "pc": 1148,
+   "op": 37,
+   "text": "SKIP 3"
+  },
+  {
+   "pc": 1150,
+   "op": 12,
+   "text": "CALL 32"
+  },
+  {
+   "pc": 1152,
+   "op": 35,
+   "text": "SET_VAR self 1"
+  },
+  {
+   "pc": 1156,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1157,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1159,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1160,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 0"
+  },
+  {
+   "pc": 1164,
+   "op": 12,
+   "text": "CALL 41"
+  },
+  {
+   "pc": 1166,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 1"
+  },
+  {
+   "pc": 1170,
+   "op": 12,
+   "text": "CALL 42"
+  },
+  {
+   "pc": 1172,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 2"
+  },
+  {
+   "pc": 1176,
+   "op": 12,
+   "text": "CALL 43"
+  },
+  {
+   "pc": 1178,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1179,
+   "op": 36,
+   "text": "IF_VAR gvar71 == 1"
+  },
+  {
+   "pc": 1183,
+   "op": 37,
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 1185,
+   "op": 2,
+   "text": "MSG \"Help yourself!\""
+  },
+  {
+   "pc": 1187,
+   "op": 45,
+   "text": "MOVE_TO_OBJ obj#302 182"
+  },
+  {
+   "pc": 1192,
+   "op": 65,
+   "text": "SET_GVAR gvar71 = 1"
+  },
+  {
+   "pc": 1195,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1196,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1198,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1199,
+   "op": 36,
+   "text": "IF_VAR gvar72 == 1"
+  },
+  {
+   "pc": 1203,
+   "op": 37,
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 1205,
+   "op": 2,
+   "text": "MSG \"Help yourself!\""
+  },
+  {
+   "pc": 1207,
+   "op": 45,
+   "text": "MOVE_TO_OBJ obj#303 182"
+  },
+  {
+   "pc": 1212,
+   "op": 65,
+   "text": "SET_GVAR gvar72 = 1"
+  },
+  {
+   "pc": 1215,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1216,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1218,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1219,
+   "op": 36,
+   "text": "IF_VAR gvar73 == 1"
+  },
+  {
+   "pc": 1223,
+   "op": 37,
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 1225,
+   "op": 2,
+   "text": "MSG \"Help yourself!\""
+  },
+  {
+   "pc": 1227,
+   "op": 45,
+   "text": "MOVE_TO_OBJ obj#304 182"
+  },
+  {
+   "pc": 1232,
+   "op": 65,
+   "text": "SET_GVAR gvar73 = 1"
+  },
+  {
+   "pc": 1235,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1236,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1238,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1239,
+   "op": 36,
+   "text": "IF_VAR self.var == 1"
+  },
+  {
+   "pc": 1243,
+   "op": 37,
+   "text": "SKIP 3"
+  },
+  {
+   "pc": 1245,
+   "op": 12,
+   "text": "CALL 33"
+  },
+  {
+   "pc": 1247,
+   "op": 35,
+   "text": "SET_VAR self 1"
+  },
+  {
+   "pc": 1251,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1252,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1254,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1255,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 0"
+  },
+  {
+   "pc": 1259,
+   "op": 12,
+   "text": "CALL 44"
+  },
+  {
+   "pc": 1261,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 1"
+  },
+  {
+   "pc": 1265,
+   "op": 12,
+   "text": "CALL 45"
+  },
+  {
+   "pc": 1267,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 2"
+  },
+  {
+   "pc": 1271,
+   "op": 12,
+   "text": "CALL 46"
+  },
+  {
+   "pc": 1273,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1274,
+   "op": 36,
+   "text": "IF_VAR gvar75 == 1"
+  },
+  {
+   "pc": 1278,
+   "op": 37,
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 1280,
+   "op": 2,
+   "text": "MSG \"Help yourself!\""
+  },
+  {
+   "pc": 1282,
+   "op": 45,
+   "text": "MOVE_TO_OBJ obj#305 183"
+  },
+  {
+   "pc": 1287,
+   "op": 65,
+   "text": "SET_GVAR gvar75 = 1"
+  },
+  {
+   "pc": 1290,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1291,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1293,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1294,
+   "op": 36,
+   "text": "IF_VAR gvar76 == 1"
+  },
+  {
+   "pc": 1298,
+   "op": 37,
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 1300,
+   "op": 2,
+   "text": "MSG \"Help yourself!\""
+  },
+  {
+   "pc": 1302,
+   "op": 45,
+   "text": "MOVE_TO_OBJ obj#306 183"
+  },
+  {
+   "pc": 1307,
+   "op": 65,
+   "text": "SET_GVAR gvar76 = 1"
+  },
+  {
+   "pc": 1310,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1311,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1313,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1314,
+   "op": 36,
+   "text": "IF_VAR gvar77 == 1"
+  },
+  {
+   "pc": 1318,
+   "op": 37,
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 1320,
+   "op": 2,
+   "text": "MSG \"Help yourself!\""
+  },
+  {
+   "pc": 1322,
+   "op": 45,
+   "text": "MOVE_TO_OBJ obj#307 183"
+  },
+  {
+   "pc": 1327,
+   "op": 65,
+   "text": "SET_GVAR gvar77 = 1"
+  },
+  {
+   "pc": 1330,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1331,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1333,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1334,
+   "op": 36,
+   "text": "IF_VAR self.var == 1"
+  },
+  {
+   "pc": 1338,
+   "op": 37,
+   "text": "SKIP 3"
+  },
+  {
+   "pc": 1340,
+   "op": 12,
+   "text": "CALL 34"
+  },
+  {
+   "pc": 1342,
+   "op": 35,
+   "text": "SET_VAR self 1"
+  },
+  {
+   "pc": 1346,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1347,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1349,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1350,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 0"
+  },
+  {
+   "pc": 1354,
+   "op": 12,
+   "text": "CALL 47"
+  },
+  {
+   "pc": 1356,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 1"
+  },
+  {
+   "pc": 1360,
+   "op": 12,
+   "text": "CALL 48"
+  },
+  {
+   "pc": 1362,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 2"
+  },
+  {
+   "pc": 1366,
+   "op": 12,
+   "text": "CALL 49"
+  },
+  {
+   "pc": 1368,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1369,
+   "op": 36,
+   "text": "IF_VAR gvar79 == 1"
+  },
+  {
+   "pc": 1373,
+   "op": 37,
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 1375,
+   "op": 2,
+   "text": "MSG \"Help yourself!\""
+  },
+  {
+   "pc": 1377,
+   "op": 45,
+   "text": "MOVE_TO_OBJ obj#308 301"
+  },
+  {
+   "pc": 1382,
+   "op": 65,
+   "text": "SET_GVAR gvar79 = 1"
+  },
+  {
+   "pc": 1385,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1386,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1388,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1389,
+   "op": 36,
+   "text": "IF_VAR gvar80 == 1"
+  },
+  {
+   "pc": 1393,
+   "op": 37,
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 1395,
+   "op": 2,
+   "text": "MSG \"Help yourself!\""
+  },
+  {
+   "pc": 1397,
+   "op": 45,
+   "text": "MOVE_TO_OBJ obj#309 301"
+  },
+  {
+   "pc": 1402,
+   "op": 65,
+   "text": "SET_GVAR gvar80 = 1"
+  },
+  {
+   "pc": 1405,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1406,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1408,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1409,
+   "op": 36,
+   "text": "IF_VAR gvar81 == 1"
+  },
+  {
+   "pc": 1413,
+   "op": 37,
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 1415,
+   "op": 2,
+   "text": "MSG \"Help yourself!\""
+  },
+  {
+   "pc": 1417,
+   "op": 45,
+   "text": "MOVE_TO_OBJ obj#310 301"
+  },
+  {
+   "pc": 1422,
+   "op": 65,
+   "text": "SET_GVAR gvar81 = 1"
+  },
+  {
+   "pc": 1425,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1426,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1428,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1429,
+   "op": 36,
+   "text": "IF_VAR self.var == 1"
+  },
+  {
+   "pc": 1433,
+   "op": 37,
+   "text": "SKIP 3"
+  },
+  {
+   "pc": 1435,
+   "op": 12,
+   "text": "CALL 30"
+  },
+  {
+   "pc": 1437,
+   "op": 35,
+   "text": "SET_VAR self 1"
+  },
+  {
+   "pc": 1441,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1442,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1444,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1445,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 0"
+  },
+  {
+   "pc": 1449,
+   "op": 12,
+   "text": "CALL 35"
+  },
+  {
+   "pc": 1451,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 1"
+  },
+  {
+   "pc": 1455,
+   "op": 12,
+   "text": "CALL 36"
+  },
+  {
+   "pc": 1457,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 2"
+  },
+  {
+   "pc": 1461,
+   "op": 12,
+   "text": "CALL 37"
+  },
+  {
+   "pc": 1463,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1464,
+   "op": 36,
+   "text": "IF_VAR gvar83 == 1"
+  },
+  {
+   "pc": 1468,
+   "op": 37,
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 1470,
+   "op": 2,
+   "text": "MSG \"Help yourself!\""
+  },
+  {
+   "pc": 1472,
+   "op": 18,
+   "text": "FX_OBJ obj#293 bit=0 val=99"
+  },
+  {
+   "pc": 1477,
+   "op": 65,
+   "text": "SET_GVAR gvar83 = 1"
+  },
+  {
+   "pc": 1480,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1481,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1483,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1484,
+   "op": 36,
+   "text": "IF_VAR gvar84 == 1"
+  },
+  {
+   "pc": 1488,
+   "op": 37,
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 1490,
+   "op": 2,
+   "text": "MSG \"Help yourself!\""
+  },
+  {
+   "pc": 1492,
+   "op": 18,
+   "text": "FX_OBJ obj#294 bit=0 val=99"
+  },
+  {
+   "pc": 1497,
+   "op": 65,
+   "text": "SET_GVAR gvar84 = 1"
+  },
+  {
+   "pc": 1500,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1501,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1503,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1504,
+   "op": 36,
+   "text": "IF_VAR gvar85 == 1"
+  },
+  {
+   "pc": 1508,
+   "op": 37,
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 1510,
+   "op": 2,
+   "text": "MSG \"Help yourself!\""
+  },
+  {
+   "pc": 1512,
+   "op": 18,
+   "text": "FX_OBJ obj#295 bit=0 val=99"
+  },
+  {
+   "pc": 1517,
+   "op": 65,
+   "text": "SET_GVAR gvar85 = 1"
+  },
+  {
+   "pc": 1520,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1521,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1523,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1524,
+   "op": 36,
+   "text": "IF_VAR self.var == 1"
+  },
+  {
+   "pc": 1528,
+   "op": 37,
+   "text": "SKIP 3"
+  },
+  {
+   "pc": 1530,
+   "op": 12,
+   "text": "CALL 31"
+  },
+  {
+   "pc": 1532,
+   "op": 35,
+   "text": "SET_VAR self 1"
+  },
+  {
+   "pc": 1536,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1537,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1539,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1540,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 0"
+  },
+  {
+   "pc": 1544,
+   "op": 12,
+   "text": "CALL 38"
+  },
+  {
+   "pc": 1546,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 1"
+  },
+  {
+   "pc": 1550,
+   "op": 12,
+   "text": "CALL 39"
+  },
+  {
+   "pc": 1552,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 2"
+  },
+  {
+   "pc": 1556,
+   "op": 12,
+   "text": "CALL 40"
+  },
+  {
+   "pc": 1558,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1559,
+   "op": 36,
+   "text": "IF_VAR gvar87 == 1"
+  },
+  {
+   "pc": 1563,
+   "op": 37,
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 1565,
+   "op": 2,
+   "text": "MSG \"Help yourself!\""
+  },
+  {
+   "pc": 1567,
+   "op": 18,
+   "text": "FX_OBJ obj#296 bit=0 val=99"
+  },
+  {
+   "pc": 1572,
+   "op": 65,
+   "text": "SET_GVAR gvar87 = 1"
+  },
+  {
+   "pc": 1575,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1576,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1578,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1579,
+   "op": 36,
+   "text": "IF_VAR gvar88 == 1"
+  },
+  {
+   "pc": 1583,
+   "op": 37,
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 1585,
+   "op": 2,
+   "text": "MSG \"Help yourself!\""
+  },
+  {
+   "pc": 1587,
+   "op": 18,
+   "text": "FX_OBJ obj#297 bit=0 val=99"
+  },
+  {
+   "pc": 1592,
+   "op": 65,
+   "text": "SET_GVAR gvar88 = 1"
+  },
+  {
+   "pc": 1595,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1596,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1598,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1599,
+   "op": 36,
+   "text": "IF_VAR gvar89 == 1"
+  },
+  {
+   "pc": 1603,
+   "op": 37,
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 1605,
+   "op": 2,
+   "text": "MSG \"Help yourself!\""
+  },
+  {
+   "pc": 1607,
+   "op": 18,
+   "text": "FX_OBJ obj#298 bit=0 val=99"
+  },
+  {
+   "pc": 1612,
+   "op": 65,
+   "text": "SET_GVAR gvar89 = 1"
+  },
+  {
+   "pc": 1615,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1616,
+   "op": 2,
+   "text": "MSG \"Distributor empty!\""
+  },
+  {
+   "pc": 1618,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1619,
+   "op": 36,
+   "text": "IF_VAR obj#247.var == 1"
+  },
+  {
+   "pc": 1623,
+   "op": 37,
+   "text": "SKIP 8"
+  },
+  {
+   "pc": 1625,
+   "op": 30,
+   "text": "ACTOR_GOTO obj#247 1"
+  },
+  {
+   "pc": 1629,
+   "op": 5,
+   "text": "ZONE_ON 107"
+  },
+  {
+   "pc": 1631,
+   "op": 4,
+   "text": "ZONE_OFF 111"
+  },
+  {
+   "pc": 1633,
+   "op": 30,
+   "text": "ACTOR_GOTO obj#248 1"
+  },
+  {
+   "pc": 1637,
+   "op": 72,
+   "text": "ACTOR_ATTACH id247 1"
+  },
+  {
+   "pc": 1642,
+   "op": 35,
+   "text": "SET_VAR id605 1"
+  },
+  {
+   "pc": 1646,
+   "op": 60,
+   "text": "VIEW_MODE 2"
+  },
+  {
+   "pc": 1648,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1649,
+   "op": 35,
+   "text": "SET_VAR id605 0"
+  },
+  {
+   "pc": 1653,
+   "op": 4,
+   "text": "ZONE_OFF 107"
+  },
+  {
+   "pc": 1655,
+   "op": 5,
+   "text": "ZONE_ON 111"
+  },
+  {
+   "pc": 1657,
+   "op": 12,
+   "text": "CALL 4"
+  },
+  {
+   "pc": 1659,
+   "op": 65,
+   "text": "SET_GVAR gvar30 = 0"
+  },
+  {
+   "pc": 1662,
+   "op": 60,
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 1664,
+   "op": 30,
+   "text": "ACTOR_GOTO obj#247 2"
+  },
+  {
+   "pc": 1668,
+   "op": 30,
+   "text": "ACTOR_GOTO obj#248 2"
+  },
+  {
+   "pc": 1672,
+   "op": 72,
+   "text": "ACTOR_ATTACH id247 1"
+  },
+  {
+   "pc": 1677,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1678,
+   "op": 36,
+   "text": "IF_VAR obj#248.var == 1"
+  },
+  {
+   "pc": 1682,
+   "op": 37,
+   "text": "SKIP 8"
+  },
+  {
+   "pc": 1684,
+   "op": 60,
+   "text": "VIEW_MODE 2"
+  },
+  {
+   "pc": 1686,
+   "op": 30,
+   "text": "ACTOR_GOTO obj#248 1"
+  },
+  {
+   "pc": 1690,
+   "op": 4,
+   "text": "ZONE_OFF 111"
+  },
+  {
+   "pc": 1692,
+   "op": 5,
+   "text": "ZONE_ON 107"
+  },
+  {
+   "pc": 1694,
+   "op": 30,
+   "text": "ACTOR_GOTO obj#247 1"
+  },
+  {
+   "pc": 1698,
+   "op": 72,
+   "text": "ACTOR_ATTACH id248 1"
+  },
+  {
+   "pc": 1703,
+   "op": 35,
+   "text": "SET_VAR id605 1"
+  },
+  {
+   "pc": 1707,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1708,
+   "op": 35,
+   "text": "SET_VAR id605 0"
+  },
+  {
+   "pc": 1712,
+   "op": 5,
+   "text": "ZONE_ON 111"
+  },
+  {
+   "pc": 1714,
+   "op": 4,
+   "text": "ZONE_OFF 107"
+  },
+  {
+   "pc": 1716,
+   "op": 12,
+   "text": "CALL 3"
+  },
+  {
+   "pc": 1718,
+   "op": 65,
+   "text": "SET_GVAR gvar30 = 1"
+  },
+  {
+   "pc": 1721,
+   "op": 60,
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 1723,
+   "op": 30,
+   "text": "ACTOR_GOTO obj#248 2"
+  },
+  {
+   "pc": 1727,
+   "op": 30,
+   "text": "ACTOR_GOTO obj#247 2"
+  },
+  {
+   "pc": 1731,
+   "op": 72,
+   "text": "ACTOR_ATTACH id248 1"
+  },
+  {
+   "pc": 1736,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1737,
+   "op": 10,
+   "text": "STAT_SUB 3 200"
+  },
+  {
+   "pc": 1740,
+   "op": 30,
+   "text": "ACTOR_GOTO obj#1 5"
+  },
+  {
+   "pc": 1744,
+   "op": 5,
+   "text": "ZONE_ON 111"
+  },
+  {
+   "pc": 1746,
+   "op": 4,
+   "text": "ZONE_OFF 107"
+  },
+  {
+   "pc": 1748,
+   "op": 30,
+   "text": "ACTOR_GOTO obj#247 2"
+  },
+  {
+   "pc": 1752,
+   "op": 30,
+   "text": "ACTOR_GOTO obj#248 2"
+  },
+  {
+   "pc": 1756,
+   "op": 35,
+   "text": "SET_VAR id605 0"
+  },
+  {
+   "pc": 1760,
+   "op": 60,
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 1762,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1763,
+   "op": 10,
+   "text": "STAT_SUB 3 20"
+  },
+  {
+   "pc": 1766,
+   "op": 18,
+   "text": "FX_OBJ obj#1 bit=8 val=6"
+  },
+  {
+   "pc": 1771,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1772,
+   "op": 10,
+   "text": "STAT_SUB 3 20"
+  },
+  {
+   "pc": 1775,
+   "op": 18,
+   "text": "FX_OBJ obj#1 bit=8 val=6"
+  },
+  {
+   "pc": 1780,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1781,
+   "op": 10,
+   "text": "STAT_SUB 3 40"
+  },
+  {
+   "pc": 1784,
+   "op": 18,
+   "text": "FX_OBJ obj#1 bit=8 val=6"
+  },
+  {
+   "pc": 1789,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1790,
+   "op": 10,
+   "text": "STAT_SUB 3 20"
+  },
+  {
+   "pc": 1793,
+   "op": 18,
+   "text": "FX_OBJ obj#1 bit=8 val=6"
+  },
+  {
+   "pc": 1798,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1799,
+   "op": 36,
+   "text": "IF_VAR gvar43 == 1"
+  },
+  {
+   "pc": 1803,
+   "op": 37,
+   "text": "SKIP 11"
+  },
+  {
+   "pc": 1805,
+   "op": 63,
+   "text": "SAY dlg400 radius=200"
+  },
+  {
+   "pc": 1810,
+   "op": 20,
+   "text": "EXTERN 8 2 1   ; npc[a].mode(+22)=b after dialogue"
+  },
+  {
+   "pc": 1817,
+   "op": 22,
+   "text": "ITEM_PUT item33"
+  },
+  {
+   "pc": 1819,
+   "op": 23,
+   "text": "ITEM_TAKE item7"
+  },
+  {
+   "pc": 1821,
+   "op": 23,
+   "text": "ITEM_TAKE item37"
+  },
+  {
+   "pc": 1823,
+   "op": 23,
+   "text": "ITEM_TAKE item65"
+  },
+  {
+   "pc": 1825,
+   "op": 25,
+   "text": "MOVE id813 (0,-500,0)"
+  },
+  {
+   "pc": 1840,
+   "op": 22,
+   "text": "ITEM_PUT item83"
+  },
+  {
+   "pc": 1842,
+   "op": 18,
+   "text": "FX_OBJ obj#299 bit=0 val=99"
+  },
+  {
+   "pc": 1847,
+   "op": 65,
+   "text": "SET_GVAR gvar43 = 1"
+  },
+  {
+   "pc": 1850,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1851,
+   "op": 63,
+   "text": "SAY dlg30 radius=200"
+  },
+  {
+   "pc": 1856,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1857,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1858,
+   "op": 36,
+   "text": "IF_VAR gvar25 == 2"
+  },
+  {
+   "pc": 1862,
+   "op": 37,
+   "text": "SKIP 5"
+  },
+  {
+   "pc": 1864,
+   "op": 63,
+   "text": "SAY dlg401 radius=200"
+  },
+  {
+   "pc": 1869,
+   "op": 20,
+   "text": "EXTERN 8 0 1   ; npc[a].mode(+22)=b after dialogue"
+  },
+  {
+   "pc": 1876,
+   "op": 65,
+   "text": "SET_GVAR gvar23 = 1"
+  },
+  {
+   "pc": 1879,
+   "op": 70,
+   "text": "AFTER 30 50"
+  },
+  {
+   "pc": 1882,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1883,
+   "op": 63,
+   "text": "SAY dlg402 radius=200"
+  },
+  {
+   "pc": 1888,
+   "op": 20,
+   "text": "EXTERN 8 0 1   ; npc[a].mode(+22)=b after dialogue"
+  },
+  {
+   "pc": 1895,
+   "op": 22,
+   "text": "ITEM_PUT item5"
+  },
+  {
+   "pc": 1897,
+   "op": 65,
+   "text": "SET_GVAR gvar21 = 2"
+  },
+  {
+   "pc": 1900,
+   "op": 65,
+   "text": "SET_GVAR gvar28 = 2"
+  },
+  {
+   "pc": 1903,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1904,
+   "op": 20,
+   "text": "EXTERN 5 5 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 1911,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1912,
+   "op": 36,
+   "text": "IF_VAR self.var == 1"
+  },
+  {
+   "pc": 1916,
+   "op": 37,
+   "text": "SKIP 11"
+  },
+  {
+   "pc": 1918,
+   "op": 63,
+   "text": "SAY dlg403 radius=200"
+  },
+  {
+   "pc": 1923,
+   "op": 20,
+   "text": "EXTERN 8 4 1   ; npc[a].mode(+22)=b after dialogue"
+  },
+  {
+   "pc": 1930,
+   "op": 23,
+   "text": "ITEM_TAKE item7"
+  },
+  {
+   "pc": 1932,
+   "op": 23,
+   "text": "ITEM_TAKE item37"
+  },
+  {
+   "pc": 1934,
+   "op": 23,
+   "text": "ITEM_TAKE item65"
+  },
+  {
+   "pc": 1936,
+   "op": 23,
+   "text": "ITEM_TAKE item83"
+  },
+  {
+   "pc": 1938,
+   "op": 25,
+   "text": "MOVE id813 (0,-500,0)"
+  },
+  {
+   "pc": 1953,
+   "op": 22,
+   "text": "ITEM_PUT item84"
+  },
+  {
+   "pc": 1955,
+   "op": 18,
+   "text": "FX_OBJ obj#300 bit=0 val=99"
+  },
+  {
+   "pc": 1960,
+   "op": 35,
+   "text": "SET_VAR self 1"
+  },
+  {
+   "pc": 1964,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1965,
+   "op": 63,
+   "text": "SAY dlg1 radius=200"
+  },
+  {
+   "pc": 1970,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1971,
+   "op": 20,
+   "text": "EXTERN 5 4 1   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 1978,
+   "op": 2,
+   "text": "MSG \"Welcome to the Teknotour!\""
+  },
+  {
+   "pc": 1980,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 1981,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 1"
+  },
+  {
+   "pc": 1985,
+   "op": 12,
+   "text": "CALL 1"
+  },
+  {
+   "pc": 1987,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 2"
+  },
+  {
+   "pc": 1991,
+   "op": 12,
+   "text": "CALL 2"
+  },
+  {
+   "pc": 1993,
+   "op": 36,
+   "text": "IF_VAR gvar27 == 0"
+  },
+  {
+   "pc": 1997,
+   "op": 12,
+   "text": "CALL 0"
+  },
+  {
+   "pc": 1999,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2000,
+   "op": 36,
+   "text": "IF_VAR gvar28 == 2"
+  },
+  {
+   "pc": 2004,
+   "op": 37,
+   "text": "SKIP 8"
+  },
+  {
+   "pc": 2006,
+   "op": 36,
+   "text": "IF_VAR gvar28 == 1"
+  },
+  {
+   "pc": 2010,
+   "op": 37,
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 2012,
+   "op": 36,
+   "text": "IF_VAR gvar28 == 0"
+  },
+  {
+   "pc": 2016,
+   "op": 37,
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 2018,
+   "op": 65,
+   "text": "SET_GVAR gvar27 = 1"
+  },
+  {
+   "pc": 2021,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2022,
+   "op": 65,
+   "text": "SET_GVAR gvar27 = 0"
+  },
+  {
+   "pc": 2025,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2026,
+   "op": 65,
+   "text": "SET_GVAR gvar27 = 2"
+  },
+  {
+   "pc": 2029,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2030,
+   "op": 46,
+   "text": "PALETTE 20 0 0 0 0"
+  },
+  {
+   "pc": 2036,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2037,
+   "op": 29,
+   "text": "ACTOR_STOP self"
+  },
+  {
+   "pc": 2040,
+   "op": 17,
+   "text": "FX bit=6 val=99"
+  },
+  {
+   "pc": 2043,
+   "op": 35,
+   "text": "SET_VAR self 0"
+  },
+  {
+   "pc": 2047,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2048,
+   "op": 36,
+   "text": "IF_VAR gvar11 == 0"
+  },
+  {
+   "pc": 2052,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2053,
+   "op": 65,
+   "text": "SET_GVAR gvar11 = 0"
+  },
+  {
+   "pc": 2056,
+   "op": 2,
+   "text": "MSG \"ANTI-GAS SCREEN DISCONNECTED!\""
+  },
+  {
+   "pc": 2058,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2059,
+   "op": 36,
+   "text": "IF_VAR gvar11 == 1"
+  },
+  {
+   "pc": 2063,
+   "op": 37,
+   "text": "SKIP 3"
+  },
+  {
+   "pc": 2065,
+   "op": 65,
+   "text": "SET_GVAR gvar11 = 1"
+  },
+  {
+   "pc": 2068,
+   "op": 2,
+   "text": "MSG \"ANTI-GAS SCREEN CONNECTED!\""
+  },
+  {
+   "pc": 2070,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2071,
+   "op": 65,
+   "text": "SET_GVAR gvar11 = 0"
+  },
+  {
+   "pc": 2074,
+   "op": 2,
+   "text": "MSG \"ANTI-GAS SCREEN DISCONNECTED!\""
+  },
+  {
+   "pc": 2076,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2077,
+   "op": 36,
+   "text": "IF_VAR self.var == 1"
+  },
+  {
+   "pc": 2081,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2082,
+   "op": 46,
+   "text": "PALETTE 4 0 24 0 1"
+  },
+  {
+   "pc": 2088,
+   "op": 46,
+   "text": "PALETTE 5 0 28 0 1"
+  },
+  {
+   "pc": 2094,
+   "op": 46,
+   "text": "PALETTE 6 0 32 0 1"
+  },
+  {
+   "pc": 2100,
+   "op": 46,
+   "text": "PALETTE 7 0 36 0 1"
+  },
+  {
+   "pc": 2106,
+   "op": 46,
+   "text": "PALETTE 8 0 40 0 1"
+  },
+  {
+   "pc": 2112,
+   "op": 46,
+   "text": "PALETTE 9 0 44 0 1"
+  },
+  {
+   "pc": 2118,
+   "op": 46,
+   "text": "PALETTE 10 0 47 0 1"
+  },
+  {
+   "pc": 2124,
+   "op": 46,
+   "text": "PALETTE 11 0 51 0 1"
+  },
+  {
+   "pc": 2130,
+   "op": 46,
+   "text": "PALETTE 12 0 55 0 1"
+  },
+  {
+   "pc": 2136,
+   "op": 46,
+   "text": "PALETTE 13 0 59 0 1"
+  },
+  {
+   "pc": 2142,
+   "op": 46,
+   "text": "PALETTE 14 0 63 0 1"
+  },
+  {
+   "pc": 2148,
+   "op": 46,
+   "text": "PALETTE 21 0 59 0 1"
+  },
+  {
+   "pc": 2154,
+   "op": 46,
+   "text": "PALETTE 22 0 28 0 1"
+  },
+  {
+   "pc": 2160,
+   "op": 35,
+   "text": "SET_VAR self 1"
+  },
+  {
+   "pc": 2164,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2165,
+   "op": 46,
+   "text": "PALETTE 20 1 1 1 1"
+  },
+  {
+   "pc": 2171,
+   "op": 35,
+   "text": "SET_VAR self 0"
+  },
+  {
+   "pc": 2175,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2176,
+   "op": 11,
+   "text": "STAT_SET 0 1"
+  },
+  {
+   "pc": 2179,
+   "op": 11,
+   "text": "STAT_SET 1 10"
+  },
+  {
+   "pc": 2182,
+   "op": 11,
+   "text": "STAT_SET 2 44"
+  },
+  {
+   "pc": 2185,
+   "op": 11,
+   "text": "STAT_SET 3 216"
+  },
+  {
+   "pc": 2188,
+   "op": 11,
+   "text": "STAT_SET 4 1"
+  },
+  {
+   "pc": 2191,
+   "op": 11,
+   "text": "STAT_SET 5 80"
+  },
+  {
+   "pc": 2194,
+   "op": 7,
+   "text": "ACTION id841 85 (switched off)"
+  },
+  {
+   "pc": 2198,
+   "op": 2,
+   "text": "MSG \"SERVICE CARRIED OUT!\""
+  },
+  {
+   "pc": 2200,
+   "op": 23,
+   "text": "ITEM_TAKE item24"
+  },
+  {
+   "pc": 2202,
+   "op": 25,
+   "text": "MOVE id841 (0,-500,0)"
+  },
+  {
+   "pc": 2217,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2218,
+   "op": 45,
+   "text": "MOVE_TO_OBJ obj#19 0"
+  },
+  {
+   "pc": 2223,
+   "op": 45,
+   "text": "MOVE_TO_OBJ obj#21 0"
+  },
+  {
+   "pc": 2228,
+   "op": 60,
+   "text": "VIEW_MODE 2"
+  },
+  {
+   "pc": 2230,
+   "op": 30,
+   "text": "ACTOR_GOTO id603 1"
+  },
+  {
+   "pc": 2234,
+   "op": 3,
+   "text": "SOUND 101(0EXPLO.SND) count=1 rate=0"
+  },
+  {
+   "pc": 2239,
+   "op": 46,
+   "text": "PALETTE 4 34 0 0 1"
+  },
+  {
+   "pc": 2245,
+   "op": 46,
+   "text": "PALETTE 5 42 4 0 1"
+  },
+  {
+   "pc": 2251,
+   "op": 46,
+   "text": "PALETTE 6 47 9 0 1"
+  },
+  {
+   "pc": 2257,
+   "op": 46,
+   "text": "PALETTE 7 48 14 0 1"
+  },
+  {
+   "pc": 2263,
+   "op": 46,
+   "text": "PALETTE 8 50 19 0 1"
+  },
+  {
+   "pc": 2269,
+   "op": 46,
+   "text": "PALETTE 9 53 26 0 1"
+  },
+  {
+   "pc": 2275,
+   "op": 46,
+   "text": "PALETTE 10 55 32 0 1"
+  },
+  {
+   "pc": 2281,
+   "op": 46,
+   "text": "PALETTE 11 57 38 0 1"
+  },
+  {
+   "pc": 2287,
+   "op": 46,
+   "text": "PALETTE 12 59 45 0 1"
+  },
+  {
+   "pc": 2293,
+   "op": 46,
+   "text": "PALETTE 13 61 53 0 1"
+  },
+  {
+   "pc": 2299,
+   "op": 46,
+   "text": "PALETTE 14 63 61 0 1"
+  },
+  {
+   "pc": 2305,
+   "op": 46,
+   "text": "PALETTE 21 61 53 0 1"
+  },
+  {
+   "pc": 2311,
+   "op": 46,
+   "text": "PALETTE 22 42 4 0 1"
+  },
+  {
+   "pc": 2317,
+   "op": 74,
+   "text": "AFTER2 10 17"
+  },
+  {
+   "pc": 2320,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2321,
+   "op": 46,
+   "text": "PALETTE 20 0 0 0 0"
+  },
+  {
+   "pc": 2327,
+   "op": 60,
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 2329,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2330,
+   "op": 12,
+   "text": "CALL 85"
+  },
+  {
+   "pc": 2332,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2333,
+   "op": 12,
+   "text": "CALL 16"
+  },
+  {
+   "pc": 2335,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2336,
+   "op": 17,
+   "text": "FX bit=0 val=0"
+  },
+  {
+   "pc": 2339,
+   "op": 12,
+   "text": "CALL 16"
+  },
+  {
+   "pc": 2341,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2342,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2345,
+   "op": 10,
+   "text": "STAT_SUB 1 1"
+  },
+  {
+   "pc": 2348,
+   "op": 17,
+   "text": "FX bit=6 val=12"
+  },
+  {
+   "pc": 2351,
+   "op": 17,
+   "text": "FX bit=1 val=12"
+  },
+  {
+   "pc": 2354,
+   "op": 46,
+   "text": "PALETTE -5 -9 -9 9 1"
+  },
+  {
+   "pc": 2360,
+   "op": 46,
+   "text": "PALETTE -6 -9 -9 9 1"
+  },
+  {
+   "pc": 2366,
+   "op": 46,
+   "text": "PALETTE -7 -9 -9 9 1"
+  },
+  {
+   "pc": 2372,
+   "op": 46,
+   "text": "PALETTE -8 -9 -9 9 1"
+  },
+  {
+   "pc": 2378,
+   "op": 46,
+   "text": "PALETTE -9 -9 -9 9 1"
+  },
+  {
+   "pc": 2384,
+   "op": 46,
+   "text": "PALETTE -1 -9 -9 9 1"
+  },
+  {
+   "pc": 2390,
+   "op": 46,
+   "text": "PALETTE -11 -9 -9 9 1"
+  },
+  {
+   "pc": 2396,
+   "op": 46,
+   "text": "PALETTE -12 -9 -9 9 1"
+  },
+  {
+   "pc": 2402,
+   "op": 46,
+   "text": "PALETTE -13 -9 -9 9 1"
+  },
+  {
+   "pc": 2408,
+   "op": 46,
+   "text": "PALETTE -14 -9 -9 9 1"
+  },
+  {
+   "pc": 2414,
+   "op": 46,
+   "text": "PALETTE -15 -9 -9 9 1"
+  },
+  {
+   "pc": 2420,
+   "op": 46,
+   "text": "PALETTE -16 -9 -9 9 1"
+  },
+  {
+   "pc": 2426,
+   "op": 46,
+   "text": "PALETTE 21 20 20 40 1"
+  },
+  {
+   "pc": 2432,
+   "op": 46,
+   "text": "PALETTE 22 10 10 30 1"
+  },
+  {
+   "pc": 2438,
+   "op": 74,
+   "text": "AFTER2 10 17"
+  },
+  {
+   "pc": 2441,
+   "op": 3,
+   "text": "SOUND 104(5CHOC.SND) count=1 rate=0"
+  },
+  {
+   "pc": 2446,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2447,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2450,
+   "op": 17,
+   "text": "FX bit=1 val=10"
+  },
+  {
+   "pc": 2453,
+   "op": 17,
+   "text": "FX bit=6 val=10"
+  },
+  {
+   "pc": 2456,
+   "op": 17,
+   "text": "FX bit=3 val=10"
+  },
+  {
+   "pc": 2459,
+   "op": 3,
+   "text": "SOUND 104(5CHOC.SND) count=1 rate=0"
+  },
+  {
+   "pc": 2464,
+   "op": 36,
+   "text": "IF_VAR gvar11 == 1"
+  },
+  {
+   "pc": 2468,
+   "op": 37,
+   "text": "SKIP 14"
+  },
+  {
+   "pc": 2470,
+   "op": 10,
+   "text": "STAT_SUB 2 10"
+  },
+  {
+   "pc": 2473,
+   "op": 46,
+   "text": "PALETTE -5 -9 9 -9 1"
+  },
+  {
+   "pc": 2479,
+   "op": 46,
+   "text": "PALETTE -6 -9 9 -9 1"
+  },
+  {
+   "pc": 2485,
+   "op": 46,
+   "text": "PALETTE -7 -9 9 -9 1"
+  },
+  {
+   "pc": 2491,
+   "op": 46,
+   "text": "PALETTE -8 -9 9 -9 1"
+  },
+  {
+   "pc": 2497,
+   "op": 46,
+   "text": "PALETTE -9 -9 9 -9 1"
+  },
+  {
+   "pc": 2503,
+   "op": 46,
+   "text": "PALETTE -10 -9 9 -9 1"
+  },
+  {
+   "pc": 2509,
+   "op": 46,
+   "text": "PALETTE -11 -9 9 -9 1"
+  },
+  {
+   "pc": 2515,
+   "op": 46,
+   "text": "PALETTE -12 -9 9 -9 1"
+  },
+  {
+   "pc": 2521,
+   "op": 46,
+   "text": "PALETTE -13 -9 9 -9 1"
+  },
+  {
+   "pc": 2527,
+   "op": 46,
+   "text": "PALETTE -14 -9 9 -9 1"
+  },
+  {
+   "pc": 2533,
+   "op": 46,
+   "text": "PALETTE -15 -9 9 -9 1"
+  },
+  {
+   "pc": 2539,
+   "op": 46,
+   "text": "PALETTE -16 -9 9 -9 1"
+  },
+  {
+   "pc": 2545,
+   "op": 46,
+   "text": "PALETTE 21 20 40 20 1"
+  },
+  {
+   "pc": 2551,
+   "op": 46,
+   "text": "PALETTE 22 10 30 10 1"
+  },
+  {
+   "pc": 2557,
+   "op": 74,
+   "text": "AFTER2 10 17"
+  },
+  {
+   "pc": 2560,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2561,
+   "op": 2,
+   "text": "MSG #65"
+  },
+  {
+   "pc": 2563,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2564,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2567,
+   "op": 9,
+   "text": "STAT_ADD 1 1"
+  },
+  {
+   "pc": 2570,
+   "op": 17,
+   "text": "FX bit=1 val=10"
+  },
+  {
+   "pc": 2573,
+   "op": 17,
+   "text": "FX bit=7 val=10"
+  },
+  {
+   "pc": 2576,
+   "op": 17,
+   "text": "FX bit=8 val=4"
+  },
+  {
+   "pc": 2579,
+   "op": 46,
+   "text": "PALETTE -5 9 -9 -2 1"
+  },
+  {
+   "pc": 2585,
+   "op": 46,
+   "text": "PALETTE -6 9 -9 -2 1"
+  },
+  {
+   "pc": 2591,
+   "op": 46,
+   "text": "PALETTE -7 9 -9 -2 1"
+  },
+  {
+   "pc": 2597,
+   "op": 46,
+   "text": "PALETTE -8 9 -9 -2 1"
+  },
+  {
+   "pc": 2603,
+   "op": 46,
+   "text": "PALETTE -9 9 -9 -2 1"
+  },
+  {
+   "pc": 2609,
+   "op": 46,
+   "text": "PALETTE -10 9 -9 -2 1"
+  },
+  {
+   "pc": 2615,
+   "op": 46,
+   "text": "PALETTE -11 9 -9 -2 1"
+  },
+  {
+   "pc": 2621,
+   "op": 46,
+   "text": "PALETTE -12 9 -9 -2 1"
+  },
+  {
+   "pc": 2627,
+   "op": 46,
+   "text": "PALETTE -13 9 -9 -2 1"
+  },
+  {
+   "pc": 2633,
+   "op": 46,
+   "text": "PALETTE -14 9 -9 -2 1"
+  },
+  {
+   "pc": 2639,
+   "op": 46,
+   "text": "PALETTE -15 9 -9 -2 1"
+  },
+  {
+   "pc": 2645,
+   "op": 46,
+   "text": "PALETTE -16 5 -5 -5 1"
+  },
+  {
+   "pc": 2651,
+   "op": 46,
+   "text": "PALETTE 21 40 20 20 1"
+  },
+  {
+   "pc": 2657,
+   "op": 46,
+   "text": "PALETTE 22 30 10 10 1"
+  },
+  {
+   "pc": 2663,
+   "op": 74,
+   "text": "AFTER2 10 17"
+  },
+  {
+   "pc": 2666,
+   "op": 3,
+   "text": "SOUND 104(5CHOC.SND) count=1 rate=0"
+  },
+  {
+   "pc": 2671,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2672,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2675,
+   "op": 17,
+   "text": "FX bit=8 val=4"
+  },
+  {
+   "pc": 2678,
+   "op": 12,
+   "text": "CALL 88"
+  },
+  {
+   "pc": 2680,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2681,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2684,
+   "op": 17,
+   "text": "FX bit=6 val=3"
+  },
+  {
+   "pc": 2687,
+   "op": 17,
+   "text": "FX bit=4 val=3"
+  },
+  {
+   "pc": 2690,
+   "op": 70,
+   "text": "AFTER 5 15"
+  },
+  {
+   "pc": 2693,
+   "op": 3,
+   "text": "SOUND 104(5CHOC.SND) count=1 rate=0"
+  },
+  {
+   "pc": 2698,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2699,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2702,
+   "op": 17,
+   "text": "FX bit=9 val=3"
+  },
+  {
+   "pc": 2705,
+   "op": 17,
+   "text": "FX bit=1 val=3"
+  },
+  {
+   "pc": 2708,
+   "op": 3,
+   "text": "SOUND 104(5CHOC.SND) count=1 rate=0"
+  },
+  {
+   "pc": 2713,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2714,
+   "op": 17,
+   "text": "FX bit=10 val=99"
+  },
+  {
+   "pc": 2717,
+   "op": 12,
+   "text": "CALL 16"
+  },
+  {
+   "pc": 2719,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2720,
+   "op": 3,
+   "text": "SOUND 104(5CHOC.SND) count=1 rate=0"
+  },
+  {
+   "pc": 2725,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2726,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2729,
+   "op": 12,
+   "text": "CALL 81"
+  },
+  {
+   "pc": 2731,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2732,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2735,
+   "op": 12,
+   "text": "CALL 83"
+  },
+  {
+   "pc": 2737,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2738,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2741,
+   "op": 12,
+   "text": "CALL 85"
+  },
+  {
+   "pc": 2743,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2744,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2747,
+   "op": 12,
+   "text": "CALL 87"
+  },
+  {
+   "pc": 2749,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2750,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2753,
+   "op": 12,
+   "text": "CALL 88"
+  },
+  {
+   "pc": 2755,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2756,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2759,
+   "op": 12,
+   "text": "CALL 89"
+  },
+  {
+   "pc": 2761,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2762,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2765,
+   "op": 12,
+   "text": "CALL 92"
+  },
+  {
+   "pc": 2767,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2768,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2771,
+   "op": 17,
+   "text": "FX bit=10 val=99"
+  },
+  {
+   "pc": 2774,
+   "op": 12,
+   "text": "CALL 16"
+  },
+  {
+   "pc": 2776,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2777,
+   "op": 29,
+   "text": "ACTOR_STOP self"
+  },
+  {
+   "pc": 2780,
+   "op": 35,
+   "text": "SET_VAR self 10"
+  },
+  {
+   "pc": 2784,
+   "op": 2,
+   "text": "MSG \"Mine activated\""
+  },
+  {
+   "pc": 2786,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2787,
+   "op": 35,
+   "text": "SET_VAR self 0"
+  },
+  {
+   "pc": 2791,
+   "op": 17,
+   "text": "FX bit=10 val=99"
+  },
+  {
+   "pc": 2794,
+   "op": 17,
+   "text": "FX bit=9 val=99"
+  },
+  {
+   "pc": 2797,
+   "op": 12,
+   "text": "CALL 16"
+  },
+  {
+   "pc": 2799,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2800,
+   "op": 35,
+   "text": "SET_VAR self 0"
+  },
+  {
+   "pc": 2804,
+   "op": 29,
+   "text": "ACTOR_STOP self"
+  },
+  {
+   "pc": 2807,
+   "op": 2,
+   "text": "MSG \"╚ Target hit: oxygen stored!Ã\""
+  },
+  {
+   "pc": 2809,
+   "op": 12,
+   "text": "CALL 81"
+  },
+  {
+   "pc": 2811,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2812,
+   "op": 17,
+   "text": "FX bit=10 val=99"
+  },
+  {
+   "pc": 2815,
+   "op": 35,
+   "text": "SET_VAR self 0"
+  },
+  {
+   "pc": 2819,
+   "op": 12,
+   "text": "CALL 16"
+  },
+  {
+   "pc": 2821,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2822,
+   "op": 17,
+   "text": "FX bit=10 val=99"
+  },
+  {
+   "pc": 2825,
+   "op": 12,
+   "text": "CALL 88"
+  },
+  {
+   "pc": 2827,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2828,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2831,
+   "op": 17,
+   "text": "FX bit=1 val=99"
+  },
+  {
+   "pc": 2834,
+   "op": 17,
+   "text": "FX bit=6 val=99"
+  },
+  {
+   "pc": 2837,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2838,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2841,
+   "op": 17,
+   "text": "FX bit=1 val=4"
+  },
+  {
+   "pc": 2844,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2845,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2848,
+   "op": 17,
+   "text": "FX bit=1 val=4"
+  },
+  {
+   "pc": 2851,
+   "op": 17,
+   "text": "FX bit=6 val=4"
+  },
+  {
+   "pc": 2854,
+   "op": 17,
+   "text": "FX bit=12 val=4"
+  },
+  {
+   "pc": 2857,
+   "op": 17,
+   "text": "FX bit=3 val=4"
+  },
+  {
+   "pc": 2860,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2861,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2864,
+   "op": 17,
+   "text": "FX bit=1 val=4"
+  },
+  {
+   "pc": 2867,
+   "op": 17,
+   "text": "FX bit=7 val=99"
+  },
+  {
+   "pc": 2870,
+   "op": 17,
+   "text": "FX bit=8 val=4"
+  },
+  {
+   "pc": 2873,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2874,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2877,
+   "op": 17,
+   "text": "FX bit=1 val=2"
+  },
+  {
+   "pc": 2880,
+   "op": 17,
+   "text": "FX bit=12 val=2"
+  },
+  {
+   "pc": 2883,
+   "op": 12,
+   "text": "CALL 16"
+  },
+  {
+   "pc": 2885,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2886,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2889,
+   "op": 17,
+   "text": "FX bit=6 val=3"
+  },
+  {
+   "pc": 2892,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2893,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2896,
+   "op": 17,
+   "text": "FX bit=9 val=3"
+  },
+  {
+   "pc": 2899,
+   "op": 17,
+   "text": "FX bit=1 val=3"
+  },
+  {
+   "pc": 2902,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2903,
+   "op": 17,
+   "text": "FX bit=99 val=99"
+  },
+  {
+   "pc": 2906,
+   "op": 17,
+   "text": "FX bit=9 val=3"
+  },
+  {
+   "pc": 2909,
+   "op": 17,
+   "text": "FX bit=1 val=3"
+  },
+  {
+   "pc": 2912,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2913,
+   "op": 17,
+   "text": "FX bit=6 val=12"
+  },
+  {
+   "pc": 2916,
+   "op": 3,
+   "text": "SOUND 103(3CHOCMOU.SND) count=1 rate=0"
+  },
+  {
+   "pc": 2921,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2922,
+   "op": 17,
+   "text": "FX bit=1 val=10"
+  },
+  {
+   "pc": 2925,
+   "op": 17,
+   "text": "FX bit=6 val=10"
+  },
+  {
+   "pc": 2928,
+   "op": 17,
+   "text": "FX bit=3 val=10"
+  },
+  {
+   "pc": 2931,
+   "op": 3,
+   "text": "SOUND 103(3CHOCMOU.SND) count=1 rate=0"
+  },
+  {
+   "pc": 2936,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2937,
+   "op": 17,
+   "text": "FX bit=1 val=10"
+  },
+  {
+   "pc": 2940,
+   "op": 17,
+   "text": "FX bit=7 val=10"
+  },
+  {
+   "pc": 2943,
+   "op": 17,
+   "text": "FX bit=8 val=10"
+  },
+  {
+   "pc": 2946,
+   "op": 3,
+   "text": "SOUND 103(3CHOCMOU.SND) count=1 rate=0"
+  },
+  {
+   "pc": 2951,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2952,
+   "op": 17,
+   "text": "FX bit=9 val=4"
+  },
+  {
+   "pc": 2955,
+   "op": 12,
+   "text": "CALL 16"
+  },
+  {
+   "pc": 2957,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2958,
+   "op": 17,
+   "text": "FX bit=9 val=4"
+  },
+  {
+   "pc": 2961,
+   "op": 12,
+   "text": "CALL 16"
+  },
+  {
+   "pc": 2963,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2964,
+   "op": 17,
+   "text": "FX bit=1 val=9"
+  },
+  {
+   "pc": 2967,
+   "op": 17,
+   "text": "FX bit=6 val=9"
+  },
+  {
+   "pc": 2970,
+   "op": 3,
+   "text": "SOUND 103(3CHOCMOU.SND) count=1 rate=0"
+  },
+  {
+   "pc": 2975,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 2976,
+   "op": 17,
+   "text": "FX bit=9 val=3"
+  },
+  {
+   "pc": 2979,
+   "op": 17,
+   "text": "FX bit=1 val=3"
+  },
+  {
+   "pc": 2982,
+   "op": 3,
+   "text": "SOUND 103(3CHOCMOU.SND) count=1 rate=0"
+  },
+  {
+   "pc": 2987,
+   "op": 0,
+   "text": "END"
+  }
+ ]
+}

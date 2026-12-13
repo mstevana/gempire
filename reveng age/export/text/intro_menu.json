@@ -1,0 +1,30 @@
+{
+ "note": "INTRO.ST<L>: the 3 lines of the cockpit menu (guided tour, start of game, \"your turn\")",
+ "lines": {
+  "A": [
+   "Guided tour",
+   "Start of game",
+   "You play"
+  ],
+  "B": [
+   "Visite guidée",
+   "Début de partie",
+   "A vous de jouer"
+  ],
+  "C": [
+   "Visita guidáta",
+   "Inizio delia partita",
+   "Giouate"
+  ],
+  "D": [
+   "Visita guiada",
+   "Comienzo de la partida",
+   "Tienes que jugar"
+  ],
+  "E": [
+   "Führung",
+   "Einstieg ins Spiel",
+   "Jetzt sind Sie dran"
+  ]
+ }
+}

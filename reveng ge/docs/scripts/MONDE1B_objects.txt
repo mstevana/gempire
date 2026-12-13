@@ -1,0 +1,43 @@
+idx class model name snd subtype(+8) count(+A) owned(+B) +C
+0 4 34 Radar 255 2 0 0 1
+1 0 33 Oxygène 255 2 40 0 0
+2 1 30 Grenade 11 7 1 0 0
+3 0 32 Recharge 255 4 64 0 6
+4 10 27 Carte d'accès 255 11 0 0 0
+5 13 28 Ecran antichoc 255 1 50 0 0
+6 1 36 Etourdisseur 11 9 2 1 0
+7 10 26 Badge 255 9 0 0 9
+8 1 322 Laser léger 11 12 3 0 0
+9 3 29 Ecran antilaser 255 6 50 0 0
+10 14 356 Détecteur d'animaux 255 2 0 0 2
+11 0 150 Oxygène 255 2 40 0 5
+12 0 285 Oxygène 255 2 40 0 5
+13 0 286 Oxygène 255 2 40 0 5
+14 0 287 Oxygène 255 2 40 0 5
+15 0 0 KENAVO 9 21 0 0 10
+16 0 312 Recharge 255 4 64 0 6
+17 0 313 Recharge 255 4 64 0 6
+18 1 31 Lance-gaz 11 3 3 0 0
+19 1 320 Arachnopistol 11 4 1 0 0
+20 1 321 Lance-flamme 11 6 3 0 0
+21 0 0 KENAVO 9 21 0 0 10
+22 0 0 KENAVO 9 21 0 0 10
+23 0 0 KENAVO 9 21 0 0 10
+24 0 0 KENAVO 9 21 0 0 10
+25 1 327 Etourdisseur 11 9 2 0 0
+26 1 318 Grenade 11 7 1 0 0
+27 1 319 Grenade 11 7 1 0 0
+28 1 314 Grenade 11 7 1 0 0
+29 1 315 Grenade 11 7 1 0 0
+30 1 316 Grenade 11 7 1 0 0
+31 1 317 Grenade 11 7 1 0 0
+32 1 53 Grenade 11 7 1 0 0
+33 0 331 Recharge 255 4 64 0 6
+34 10 330 Recharge 255 4 64 0 6
+35 10 328 Recharge 255 4 64 0 6
+36 10 329 Recharge 255 4 64 0 6
+37 10 332 Recharge 255 4 64 0 6
+38 10 354 Badge de sortie 255 10 0 0 0
+39 0 355 Carte d'accès 255 12 0 0 0
+40 10 347 Carte d'accès 255 13 0 0 0
+41 0 357 Carte d'accès 255 14 0 0 0

@@ -1,0 +1,422 @@
+[1] (M1_00 r=200, M1_00 r=200, M1_00 r=200, M1_00 r=200, M1_00 r=200, M1_00 r=200, M2_00 r=200, M2_00 r=200, M2_00 r=200, M4_00 r=200)
+  npc            Buongiorno a voi!
+  npc            FINE DELLA COMUNICAZIONE!
+[2] (M1_00 r=200)
+  npc            Buongiorno Cittadino!
+  npc            Bisogna che passiate dal governatore!
+  npc            Gradisce incontrare i nuovi arrivati!...
+  npc            Vi darò un badge...
+  npc            Attivatelo sulla stazione express!
+  npc            FINE DELLA COMUNICAZIONE!
+[3] (M1_00 r=200)
+  npc            Buongiorno caro Signore!
+  npc            Permettetemi di mostrarvi questo stand!
+  npc            Vi propone una maschera a gas!
+  npc            E'l'ultimo modello galattico.
+  npc            Per 1000 crediti è vostra...
+  npc            Prendetela è un affare!
+  npc            FINE DELLA COMUNICAZIONE!
+[4] (M1_00 r=200)
+  npc            Buongiorno caro Signore!
+  npc            Tale apparecchio protegge dal gas animale...
+  npc            Sono sicuro che vi piacerà molto!
+  npc            Il vostro credito è stato addebitato, grazie!
+  npc            FINE DELLA COMUNICAZIONE!
+[5] (M1_00 r=200)
+  npc            Salve straniero!
+  npc            Stai attento quando attraverserai il lago!
+  npc            Non ti fermare attorno agli squali-leoni...
+  npc            Ti trasferisco uno sgonfiatore...
+  npc            Fanne buon uso!
+  npc            FINE DELLA COMUNICAZIONE!
+[6] (M2_00 r=200)
+  npc            Mille onori, nobile signore imperiale!
+  npc            Che Rachnù e tutti gli dei siano con te!
+  npc            Che la saggezza t'accompagni!
+  npc            FINE DELLA COMUNICAZIONE!
+[7] (M1_00 r=200)
+  npc            Mille onori, nobile signore imperiale!
+  npc            Aumenterò la potenza del tuo laser!
+  npc            Ti sarà di grande aiuto...
+  npc            Addebito il tuo conto, non occupartene!
+  npc            FINE DELLA COMUNICAZIONE!
+[8] (M1_00 r=200, M1_00 r=200, M1_00 r=200)
+  npc            Ti aspettiamo al Bar dei Centauri!
+  npc            FINE DELLA COMUNICAZIONE!
+[9] (M1_00 r=200)
+  npc            Benvenuta al Garage Matos!
+  npc            Siamo specialisti della marmitta!
+  npc            Qui si fa lo scambio standard dei formec...
+  npc            FINE DELLA COMUNICAZIONE!
+[10] (M1_00 r=200)
+  npc            Sarete contento del nuovo formec.
+  npc            Buongiorno a voi!
+  npc            FINE DELLA COMUNICAZIONE!
+[11] (M1_00 r=150)
+  npc            Benvenuto al Deposito: servizio Guardia!
+  npc            Siamo a vostra disposizione...
+  npc            Custodiremo preziosamente le vostre armi!
+  npc            Il servizio è gratuito!
+  npc            Per deporre, fate clic su di me!
+  npc            FINE DELLA COMUNICAZIONE!
+[12] (M1_00 r=150)
+  npc            Ecco! Le armi sono al sicuro!
+  npc            Troverete nell'inventario la ricevuta:
+  npc            Per riprendere le armi, di fronte!...
+  npc            FINE DELLA COMUNICAZIONE!
+[13] (M1_00 r=150)
+  npc            Benvenuta al Deposito: servizio Ritorno!
+  npc            Cercate le vostre armi?
+  npc            Nessun problema! Riprendo la ricevuta.
+  npc            Le vostre armi sono state trasferite
+  npc            nell'inventario!
+  npc            FINE DELLA COMUNICAZIONE!
+[14] (M1_00 r=150)
+  npc            Spiacente Cittadino, ma non avete la
+  npc            ricevuta!
+  npc            Non posso consegnarvi le armi!
+  npc            FINE DELLA COMUNICAZIONE!
+[15] (M1_00 r=200)
+  npc            Salve Cittadino!
+  npc            Per passare questo cancello...
+  npc            Bisogna avere un Pass Rachnù!...
+  npc            FINE DELLA COMUNICAZIONE!
+[16] (M1_00 r=200)
+  npc            Salve Cittadino!
+  npc            Conoscete i servizi dell'express?
+  npc            Con un TK ottenuto dall'amministrazione,
+  npc            Attraverserete la città velocemente!
+  npc            In ogni caso i luoghi autorizzati!...
+  npc            FINE DELLA COMUNICAZIONE!
+[17] (M1_00 r=200)
+  npc            Salve Cittadino!
+  npc            Non potete andare oltre!...
+  npc            Questa è la prigione centrale...
+  npc            Vogliate ritirarvi, prego!
+  npc            FINE DELLA COMUNICAZIONE!
+[18] (M1_00 r=200)
+  npc            Arrivederci Cittadino!
+  npc            Spero che il soggiorno sia stato
+  npc            piacevole!
+  npc            FINE DELLA COMUNICAZIONE!
+[19] (M1_00 r=200)
+  npc            Salve straniero!
+  npc            Il visionotte ti darà la luce!
+  npc            Buona Fortuna!
+  npc            FINE DELLA COMUNICAZIONE!
+[20] (unreferenced)
+  npc            Conoscete il Bar dei Centauri?
+  npc            Si trovano sempre amici e informazioni!
+  npc            FINE DELLA COMUNICAZIONE!
+[21] (M1_00 r=200)
+  npc            Salve bello straniero!
+  npc            Cosa fai dalle parti della Tekno?
+  npc            Per aprire il portone, tira sul piccione!
+  npc            Buon coraggio!
+  npc            FINE DELLA COMUNICAZIONE!
+[22] (M1_00 r=200)
+  npc            Bravo bello straniero! la Tekno è vicina.
+  npc            Ma stai attento ai Krabs.
+  npc            FINE DELLA COMUNICAZIONE!
+[23] (M1_00 r=200)
+  npc            Salve straniero!
+  npc            Attiverò il tuo TK!
+  npc            Così tornerai qui più velocemente!
+  npc            FINE DELLA COMUNICAZIONE!
+[24] (M1_00 r=200)
+  npc            Salve straniero!
+  npc            Non possiedi dei TK?
+  npc            Vai all'amministrazione centrale!
+  npc            Poi ritorna qui da me!
+  npc            FINE DELLA COMUNICAZIONE!
+[25] (M1_00 r=200)
+  npc            Bella giornata, fratello imperiale!
+  npc            Mother Lio mi ha chiesto d'attenderti...
+  npc            Stai attento alla mina.
+  npc            Konrad Lonasi l'ha fatta mettere qui...
+  npc            per scoraggiare i fedeli!
+  npc            Resta sotto la custodia di Rachnù!
+  npc            FINE DELLA COMMUNICATION!
+[26] (M1_00 r=200)
+  npc            Salve, fratello imperiale!
+  npc            La strada è lunga fino al palazzo...
+  npc            Aumenterò la potenza del tuo laser!
+  npc            Non togliere la vita invano!
+  npc            Sii vigilante e Rachnù ti proteggerà!
+  npc            FINE DELLA COMUNICAZIONE!
+[27] (M1_00 r=150)
+  npc            Benvenuta al Deposito: servizio Ritorno!
+  npc            Per depositare le armi, di fronte!
+  npc            FINE DELLA COMUNICAZIONE!
+[28] (M1_00 r=150)
+  npc            Benvenuta al Deposito: servizio Custodia!
+  npc            Avete già deposto le armi, Signore!
+  npc            Per recuperarle, andate di fronte!
+  npc            FINE DELLA COMUNICAZIONE!
+[29] (M1_00 r=200)
+  npc            Mille onori, nobile signore imperiale!
+  npc            Accetta in dono questo storditore!
+  npc            Ti sarà di grande aiuto...
+  npc            Addebito il tuo conto, non occupartene!
+  npc            FINE DELLA COMUNICAZIONE!
+[30] (M1_00 r=200, M1_00 r=200, M4_00 r=200)
+  npc            Salve, fratello imperiale!
+  npc            Vuoi dare del denaro?
+  npc            E' per Rachnù!...
+[100] (M1_01 r=500)
+  npc            Sei prigioniero qui, Cittadino!
+  npc            Entra nella tua cella al segnale!
+  npc            FINE DELLA COMUNICAZIONE!
+[101] (M1_01 r=200)
+  npc            Bella giornata, figliolo!
+  npc            Sei un cittadino imperiale, lo vedo...
+  npc            Sono il Saar Soufi!
+  npc            mi tengono qui mio malgrado...
+  npc            Possa Rachnù tenerti in vita...
+  npc            E soprattutto non dimenticare:
+  npc            Prendi sempre un cucchiaio d'olio a cena!
+  npc            FINE DELLA COMUNICAZIONE!
+[102] (M1_01 r=200)
+  npc            Abbi fiducia, nobile figlio imperiale...
+  npc            Rachnù ci assiste!
+  npc            Solo se intervenisse Konrad Lonasi
+  npc            riusciremmo a uscire di qui.
+  npc            Trovalo se puoi...
+  npc            E intercedi in mio favore...
+  npc            Possa Rachnù tenerti in vita...
+  npc            E soprattutto non dimenticare:
+  npc            Prendi sempre un cucchiaio d'olio a cena!
+  npc            FINE DELLA COMUNICAZIONE!
+[103] (M1_01 r=200)
+  npc            Salve!
+  npc            Hai una bella armatura, caspita!...
+  npc            Anch'io ne avevo una così!
+  npc            Ero capitano nell'esercito di Massadeh...
+  npc            Ho tentato di uccidere Konrad Lonasi...Ma...
+  npc            Finiremo col farcela!
+  npc            Mi darai la tua armatura se esci?...
+  npc            FINE DELLA COMUNICAZIONE!
+[104] (M1_01 r=200)
+  npc            Allora mi darai la tua armatura?...
+  npc            FINE DELLA COMUNICAZIONE!
+[105] (M1_01 r=200)
+  npc            Carissimo figlio!
+  npc            Ce l'hai fatta a liberarmi!
+  npc            Andiamo subito nella mia chiesa!...
+  npc            E soprattutto non dimenticare:
+  npc            Prendi sempre un cucchiaio d'olio a cena!
+  npc            FINE DELLA COMUNICAZIONE!
+[106] (M1_01 r=500)
+  npc            Benvenuto Cittadino!
+  npc            Puoi condurre il Saar Soufi!
+  npc            FINE DELLA COMUNICAZIONE!
+[200] (M2_00 r=200)
+  npc            Alt, Cittadino!
+  npc            Per entrare dal generale Massadeh,
+  npc            C'è bisogno di un lasciapassare!
+  npc            Se non ce l'hai...
+  npc            Ti consiglio di andartene...
+  npc            FINE DELLA COMUNICAZIONE!
+[201] (M2_00 r=200)
+  npc            Ti ringrazio per il regalo...
+  npc            Avrai bisogno di un altro lasciapassare
+  npc            per continuare. Te lo do!
+  npc            Salve amico!
+  npc            FINE DELLA COMUNICAZIONE!
+[202] (M2_00 r=200)
+  npc            Salute a te, o Essere,
+  npc            Diffida del mio collega, è un violento!
+  npc            Apprendo che un distributore è vicino.
+  npc            Ma bisogna azionarlo...
+  npc            Risolvere l'enigma. Attenzione...
+  npc            Ogni brutta risposta ti costerà la vita!
+  npc            Attenzione al ladro di armi!
+  npc            FINE DELLA COMUNICAZIONE!
+[203] (M2_00 r=200)
+  npc            Non posso dire niente di più.
+  npc            Risolvere l'enigma, è il tuo destino...
+  npc            FINE DELLA COMUNICAZIONE!
+[204] (M2_00 r=200)
+  npc            Salve straniero!
+  npc            Sono un agente di Karin Gestalt!
+  npc            Ecco un badge per continuare la strada...
+  npc            FINE DELLA COMUNICAZIONE!
+[205] (M2_00 r=200)
+  npc            Buongiorno cittadino!...
+  npc            Sono io il padrone qui!
+  npc            Anche se hai un lasciapassare...
+  npc            Dovrai pagarmi per passare!
+  npc            Dammi il medikit ricevuto, altrimenti...
+  npc            FINE DELLA COMUNICAZIONE!
+[206] (M2_00 r=500)
+  npc            Salve, mio imperiale figlio!
+  npc            Ti invio una proiezione astrale!
+  npc            Vengo ad avvertirti di stare attento!
+  npc            Dovrai attraversare un campo di mine...
+  npc            Individua il percorso prima d'avventurarti!
+  npc            C'è anche un oggetto da trovare!...
+  npc            Possa Rachnù tenerti in vita...
+  npc            E soprattutto non dimenticare:
+  npc            Prendi sempre un cucchiaio d'olio a cena!
+  npc            FINE DELLA COMUNICAZIONE!
+[207] (M2_00 r=200)
+  npc            Salute a te, o Essere,
+  npc            Ho l'incarico di avvertirti:
+  npc            è vietato nutrire gli animali!
+  npc            Se perderai la vita attraversando...
+  npc            Getterò il tuo corpo nello stritolatore!...
+  npc            FINE DELLA COMUNICAZIONE!
+[208] (M2_00 r=200)
+  npc            Buongiorno nobile e caro amico!
+  npc            Farai bene a stare attento.
+  npc            Ritorna sul cammino principale o
+  npc            la tua vita sarà in pericolo...
+  npc            Buon viaggio!
+  npc            FINE DELLA COMUNICAZIONE!
+[209] (unreferenced)
+  npc            Buona fortuna, amico mio!
+  npc            FINE DELLA COMUNICAZIONE!
+[210] (M2_00 r=200)
+  npc            Aspetta amico!
+  npc            Non hai visto l'affascinante creatura...
+  npc            che ti prepari ad abbandonare!
+  npc            Potrebbe essere la tua fidanzata...
+  npc            Liberala dalla sua funesta sorte!
+  npc            FINE DELLA COMUNICAZIONE!
+[211] (M2_00 r=200)
+  npc            E' il tuo destino!...
+  npc            FINE DELLA COMUNICAZIONE!
+[212] (M2_00 r=200)
+  npc            Scusami!
+  npc            Tutti possono sbagliarsi! No?
+  npc            FINE DELLA COMUNICAZIONE!
+[213] (unreferenced)
+  computer       Attenzione!
+  computer       Vi evacueremo dal formec!
+  computer       La bomba esploderà!
+  computer       Non fate più niente tutto è sotto C{robot}ntr{robot}l!
+[400] (M4_00 r=200)
+  npc            Bella giornata, fratello imperiale!
+  npc            L'uomo che cerchi è un santo eremita.
+  npc            Vive lontano dagli Esseri nel deserto!
+  npc            Per trovarlo, fai rotta verso capo 0°!...
+  npc            Ti do un tracciante bloccato in lui.
+  npc            Apparirà in rosso sul tuo radar!
+  npc            Vive al centro dell'isola delle piovre...
+  npc            Aumenterò la potenza del tuo laser!
+  npc            Che Rachnù ti protegga!
+  npc            FINE DELLA COMUNICAZIONE!
+[401] (M4_00 r=200)
+  npc            Dopo un lungo errare mi hai trovato...
+  npc            Sarò felice di aderire alla tua richiesta,
+  npc            darti un D.A.R.C!... Ma...
+  npc            Sai che la nostra grande anima,
+  npc            le Saar Soufi, è scomparso!...
+  npc            Sospetto Konrad Lonasi, il governatore!
+  npc            Ritrova le Saar Soufi!
+  npc            Conducilo alla nostra Chiesa.
+  npc            Allora, nel nome di Rachnù,
+  npc            avrai il D.A.R.C!
+  npc            Per la tua fidanzata, non posso aiutarti...
+  npc            Diffida di Konrad Lonasi!...
+  npc            Va e che Rachnù ti accompagni!
+  npc            La tua astronave sta arrivando!
+  npc            FINE DELLA COMUNICAZIONE!
+[402] (M4_00 r=200)
+  npc            La tua missione è riuscita...
+  npc            Rachnù ti protegge!
+  npc            Ora sei degno di ricevere il D.A.R.C!
+  npc            Va e compi il tuo dovere!...
+  npc            Un ultimo consiglio:
+  npc            Diffida di Konrad Lonasi!...
+  npc            Ora devi raggiungere la Teknotour!
+  npc            Cammina a lungo verso est, cap 90°!
+  npc            Che Rachnù t'accompagni!
+  npc            FINE DELLA COMUNICAZIONE!
+[403] (M4_00 r=200)
+  npc            Salve straniero!
+  npc            Aumenterò la potenza del tuo laser!
+  npc            Non posso parlarti a lungo...
+  npc            a causa dei robots!
+  npc            Se vuoi accedere alla grande Tekno,
+  npc            va alla Torre centrale!
+  npc            FINE DELLA COMUNICAZIONE!
+[500] (M3_00 r=10000)
+  computer       Qui C{robot}ntr{robot}l, il vostro computer preferito!
+  computer       Attualmente sorvoliamo la città d'Ombra!
+  computer       E'la capitale del pianeta Kaiser...
+  computer       Molti nemici vi aspettano... / Ma anche alleati!
+  computer       La nostra astronava vi porterà / a destinazione!
+  computer       Dovrete trovare la vostra via / nel labirinto di Ombra...
+  computer       Il vascello vi depositerà / a terra vicino all'astronacella...
+[499] (M3_00 r=10000)
+  computer       Resterò in contatto con voi / per l'inizio della missione...
+  computer       Dovrete ascoltare con attenzione / i consigli che vi do!
+  computer       Poi lascerò che ve la sbrighiate!
+[501] (M1_00 r=300)
+  computer       Raccogliete l'oggetto che vedete!
+  computer       E' un laser lasciato dai nostri agenti!...
+[502] (M1_00 r=200)
+  computer       Ponetelo nello schermo di controllo!
+[503] (M1_00 r=200)
+  computer_alert Avreste dovuto prenderlo: può servire!
+[504] (M1_00 r=300)
+  computer_alert Attenzione! Attivate il laser!
+  computer_alert E' una maledetta bestiola! Difendetevi!
+[505] (M1_00 r=300)
+  computer       Guardate! C'è un medibloc al capo 180°!
+[506] (M1_00 r=300)
+  computer       Fatevi clic con il cursore "elettrone"!
+[507] (M1_00 r=200)
+  computer       Ora, i vostri livelli sono al massimo!
+[508] (M1_00 r=300)
+  computer       La stazione express di fronte
+  computer       funziona con un TK!...
+  computer       Ne troverete al Centro!...
+[509] (M1_00 r=600)
+  computer       A proposito! C'è dell'ossigeno in altitudine!
+  computer       Laser attivato + pulsante "Missile"!
+  computer       Cercate di colpire le sfere!
+[510] (M1_00 r=300)
+  computer       Attenzione! lo stand contiene un oggetto!
+  computer       Prendetelo e parlate col mercante!
+[511] (M1_00 r=300)
+  computer_alert Tornate allo stand, e prendete quello che dà!
+[512] (M1_00 r=300)
+  computer_alert Parlate al mercante!
+  computer       Non trascurate nessuna informazione!
+[513] (M1_00 r=300)
+  computer_alert Non avreste dovuto ucciderlo!
+  computer_alert E' uno spreco di munizioni!...
+[514] (M1_00 r=300)
+  computer_alert Sorvegliate il radar! Altre bestie!...
+[515] (M1_00 r=300)
+  computer       Guarda, guarda! Sarebbe il famoso bar!
+[516] (M1_00 r=300)
+  computer_alert Attenzione, un laser automatico!
+  computer       Mettete la vostra armatura al massimo!
+  computer       Non avete armi per neutralizzarlo!
+[517] (M1_00 r=500)
+  computer       Perfetto! Ve la siete cavata bene!
+  computer       Trovate Dale al bar dei Centauri!
+  computer       Ora potete sbrigarvela da solo!
+[518] (M1_00 r=200)
+  computer       Spero che il viaggio sia stato piacevole!
+  computer       Per tornare al centro, utilizzate il TK!
+[519] (M1_00 r=300)
+  computer       Eccoci in vista della fabbrica Tekno!...
+[520] (M1_00 r=300)
+  computer       Qualcosa che assomiglia a un luogo di culto!
+[521] (M1_00 r=300)
+  computer       Eccoci finalmente! Il palazzo di Lonasi!
+[522] (M4_00 r=200, M4_00 r=200, M4_00 r=200, M4_00 r=200)
+  computer       Ci siamo quasi!... Coraggio!!!
+[900] (M2_01 r=10000)
+  computer       La vostra missione è riuscita!
+  computer       L'Impero si è sbarazzato d'un importuno...
+  computer       Le relazioni con Lonasi sono eccellenti!
+  computer       Dale è sull'astronave da molto tempo!
+  computer       Ma bisognava lasciarvi finire!
+  computer       Avrete una promozione!
+  computer       Congratulazioni, maggiore!
+  -              

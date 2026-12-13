@@ -1,0 +1,5 @@
+GENERATEUR ANTIGRAV
+Répulseur de champ
+gravitique de moyenne
+puissance.
+Altitude fixe =  120cm

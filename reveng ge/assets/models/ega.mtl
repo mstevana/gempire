@@ -1,0 +1,32 @@
+newmtl c0
+Kd 0 0 0
+newmtl c1
+Kd 0 0 0.667
+newmtl c2
+Kd 0 0.667 0
+newmtl c3
+Kd 0 0.667 0.667
+newmtl c4
+Kd 0.667 0 0
+newmtl c5
+Kd 0.667 0 0.667
+newmtl c6
+Kd 0.667 0.333 0
+newmtl c7
+Kd 0.667 0.667 0.667
+newmtl c8
+Kd 0.333 0.333 0.333
+newmtl c9
+Kd 0.333 0.333 1
+newmtl c10
+Kd 0.333 1 0.333
+newmtl c11
+Kd 0.333 1 1
+newmtl c12
+Kd 1 0.333 0.333
+newmtl c13
+Kd 1 0.333 1
+newmtl c14
+Kd 1 1 0.333
+newmtl c15
+Kd 1 1 1

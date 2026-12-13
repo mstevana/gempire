@@ -1,0 +1,38 @@
+# DISROU1  header [-1, 5, 14, 12, 2, 80, 0, 600, 0, -32704]
+mtllib vga.mtl
+v -20 0 -20
+v 20 0 -20
+v 20 0 20
+v -20 0 20
+v -30 15 0
+v 30 15 0
+v 15 5 -15
+v -15 5 -15
+v -15 5 15
+v 15 5 15
+v -15 20 0
+v 15 20 0
+v 21 11 0
+v -21 11 0
+usemtl p11
+f 6 3 2
+usemtl p12
+f 6 2 7
+usemtl p14
+f 6 10 3
+usemtl p1
+f 10 7 6
+l 12 6
+usemtl p11
+f 7 2 3 10
+f 8 9 4 1
+usemtl p1
+f 8 5 9
+usemtl p12
+f 8 1 5
+usemtl p11
+f 5 1 4
+usemtl p14
+f 9 5 4
+usemtl p1
+l 5 11

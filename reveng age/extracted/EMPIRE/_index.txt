@@ -1,0 +1,5 @@
+2OM.IMS       off=     112 stored=   9670 packed=0 out=9670
+2OM.RXY       off=    9782 stored=    325 packed=1 out=498
+EMPIRE8.LET   off=   10107 stored=   1035 packed=1 out=1556
+2PLANET.CLT   off=   11142 stored=    768 packed=0 out=768
+2OMODO.CLT    off=   11910 stored=    610 packed=1 out=768

@@ -1,0 +1,564 @@
+{
+ "file": "M5_00.DAT",
+ "size": 886,
+ "planet": 5,
+ "sublevel": 0,
+ "level_code": 500,
+ "strings_lang": "A",
+ "header": {
+  "byte0": 140,
+  "byte1": 140,
+  "mode": "2D view, window height 140 px"
+ },
+ "creature_species": [
+  {
+   "id": 2,
+   "name_str": 38,
+   "name": null,
+   "f02": 0,
+   "f03": 4,
+   "hp": 26,
+   "f06": 50,
+   "f07": 13,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 16,
+   "f0B": 15,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "26 00 00 04 1a 00 32 0d 03 00 10 0f 0f 00"
+  },
+  {
+   "id": 3,
+   "name_str": 23,
+   "name": null,
+   "f02": 4,
+   "f03": 0,
+   "hp": 40,
+   "f06": 15,
+   "f07": 20,
+   "f08": 3,
+   "f09": 15,
+   "f0A": 47,
+   "f0B": 49,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "17 00 04 00 28 00 0f 14 03 0f 2f 31 0f 00"
+  },
+  {
+   "id": 4,
+   "name_str": 27,
+   "name": null,
+   "f02": 4,
+   "f03": 246,
+   "hp": 30,
+   "f06": 20,
+   "f07": 15,
+   "f08": 3,
+   "f09": 8,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "1b 00 04 f6 1e 00 14 0f 03 08 36 38 0f 00"
+  },
+  {
+   "id": 5,
+   "name_str": 19,
+   "name": null,
+   "f02": 2,
+   "f03": 0,
+   "hp": 70,
+   "f06": 20,
+   "f07": 35,
+   "f08": 3,
+   "f09": 15,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 5,
+   "f0D": 0,
+   "raw": "13 00 02 00 46 00 14 23 03 0f 36 38 05 00"
+  },
+  {
+   "id": 6,
+   "name_str": 26,
+   "name": null,
+   "f02": 5,
+   "f03": 0,
+   "hp": 80,
+   "f06": 25,
+   "f07": 40,
+   "f08": 3,
+   "f09": 8,
+   "f0A": 47,
+   "f0B": 49,
+   "f0C": 20,
+   "f0D": 0,
+   "raw": "1a 00 05 00 50 00 19 28 03 08 2f 31 14 00"
+  },
+  {
+   "id": 7,
+   "name_str": 34,
+   "name": null,
+   "f02": 5,
+   "f03": 251,
+   "hp": 60,
+   "f06": 15,
+   "f07": 30,
+   "f08": 3,
+   "f09": 10,
+   "f0A": 4,
+   "f0B": 12,
+   "f0C": 1,
+   "f0D": 0,
+   "raw": "22 00 05 fb 3c 00 0f 1e 03 0a 04 0c 01 00"
+  },
+  {
+   "id": 8,
+   "name_str": 36,
+   "name": null,
+   "f02": 5,
+   "f03": 246,
+   "hp": 24,
+   "f06": 10,
+   "f07": 12,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 4,
+   "f0B": 12,
+   "f0C": 10,
+   "f0D": 0,
+   "raw": "24 00 05 f6 18 00 0a 0c 03 00 04 0c 0a 00"
+  },
+  {
+   "id": 9,
+   "name_str": 20,
+   "name": null,
+   "f02": 4,
+   "f03": 0,
+   "hp": 60,
+   "f06": 25,
+   "f07": 30,
+   "f08": 3,
+   "f09": 15,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "14 00 04 00 3c 00 19 1e 03 0f 36 38 0f 00"
+  },
+  {
+   "id": 10,
+   "name_str": 21,
+   "name": null,
+   "f02": 5,
+   "f03": 0,
+   "hp": 90,
+   "f06": 25,
+   "f07": 45,
+   "f08": 3,
+   "f09": 18,
+   "f0A": 47,
+   "f0B": 49,
+   "f0C": 5,
+   "f0D": 0,
+   "raw": "15 00 05 00 5a 00 19 2d 03 12 2f 31 05 00"
+  },
+  {
+   "id": 11,
+   "name_str": 22,
+   "name": null,
+   "f02": 4,
+   "f03": 0,
+   "hp": 100,
+   "f06": 25,
+   "f07": 50,
+   "f08": 3,
+   "f09": 18,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 25,
+   "f0D": 0,
+   "raw": "16 00 04 00 64 00 19 32 03 12 36 38 19 00"
+  },
+  {
+   "id": 12,
+   "name_str": 38,
+   "name": null,
+   "f02": 4,
+   "f03": 0,
+   "hp": 22,
+   "f06": 50,
+   "f07": 11,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 11,
+   "f0B": 13,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "26 00 04 00 16 00 32 0b 03 00 0b 0d 0f 00"
+  }
+ ],
+ "segment_repeaters": [],
+ "list_27ce": [],
+ "list_27f0": [],
+ "word_27d0": 1525,
+ "params": [
+  900,
+  25,
+  20,
+  10,
+  575,
+  75,
+  580,
+  30,
+  200,
+  100,
+  10,
+  100,
+  700,
+  10,
+  10,
+  5,
+  120,
+  60,
+  45,
+  90,
+  48,
+  224,
+  1,
+  0,
+  256,
+  70,
+  25,
+  100,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "npcs": [],
+ "sounds": [],
+ "strings": [
+  "Text Error",
+  "╚ CAREFUL!Ã\\╚ YOU'LL BE LEFT IN THE DESERT!Ã",
+  "╚ WE'RE TAKING YOU BACK TO SHADE!Ã",
+  "╚ WE'RE DROPPING YOUÃ\\╚ NEAR THE FORTRESS OF MASSADEH!Ã"
+ ],
+ "code_size": 114,
+ "triggers": [
+  {
+   "index": 0,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 99,
+   "offset": 0
+  },
+  {
+   "index": 1,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 98,
+   "offset": 0
+  },
+  {
+   "index": 2,
+   "key": 1,
+   "key_ref": 1,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 43
+  },
+  {
+   "index": 3,
+   "key": 2,
+   "key_ref": 2,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 50
+  },
+  {
+   "index": 4,
+   "key": 3,
+   "key_ref": 3,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 57
+  },
+  {
+   "index": 5,
+   "key": 2,
+   "key_ref": 2,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 47,
+   "event_name": "seq_event_ES",
+   "param": 255,
+   "offset": 64
+  },
+  {
+   "index": 6,
+   "key": 1,
+   "key_ref": 1,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 47,
+   "event_name": "seq_event_ES",
+   "param": 255,
+   "offset": 74
+  },
+  {
+   "index": 7,
+   "key": 3,
+   "key_ref": 3,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 47,
+   "event_name": "seq_event_ES",
+   "param": 255,
+   "offset": 101
+  }
+ ],
+ "script": [
+  {
+   "pc": 0,
+   "op": 36,
+   "text": "IF_VAR gvar45 == 1"
+  },
+  {
+   "pc": 4,
+   "op": 37,
+   "text": "SKIP 11"
+  },
+  {
+   "pc": 6,
+   "op": 36,
+   "text": "IF_VAR gvar21 == 3"
+  },
+  {
+   "pc": 10,
+   "op": 37,
+   "text": "SKIP 11"
+  },
+  {
+   "pc": 12,
+   "op": 36,
+   "text": "IF_VAR gvar21 == 2"
+  },
+  {
+   "pc": 16,
+   "op": 37,
+   "text": "SKIP 7"
+  },
+  {
+   "pc": 18,
+   "op": 36,
+   "text": "IF_VAR gvar23 == 3"
+  },
+  {
+   "pc": 22,
+   "op": 37,
+   "text": "SKIP 3"
+  },
+  {
+   "pc": 24,
+   "op": 36,
+   "text": "IF_VAR gvar23 == 1"
+  },
+  {
+   "pc": 28,
+   "op": 37,
+   "text": "SKIP 3"
+  },
+  {
+   "pc": 30,
+   "op": 36,
+   "text": "IF_VAR gvar23 == 0"
+  },
+  {
+   "pc": 34,
+   "op": 12,
+   "text": "CALL 1"
+  },
+  {
+   "pc": 36,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 37,
+   "op": 12,
+   "text": "CALL 2"
+  },
+  {
+   "pc": 39,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 40,
+   "op": 12,
+   "text": "CALL 3"
+  },
+  {
+   "pc": 42,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 43,
+   "op": 30,
+   "text": "ACTOR_GOTO obj#2 1"
+  },
+  {
+   "pc": 47,
+   "op": 2,
+   "text": "MSG \"╚ CAREFUL!Ã\\╚ YOU'LL BE LEFT IN THE DESERT!Ã\""
+  },
+  {
+   "pc": 49,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 50,
+   "op": 30,
+   "text": "ACTOR_GOTO obj#2 2"
+  },
+  {
+   "pc": 54,
+   "op": 2,
+   "text": "MSG \"╚ WE'RE TAKING YOU BACK TO SHADE!Ã\""
+  },
+  {
+   "pc": 56,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 57,
+   "op": 30,
+   "text": "ACTOR_GOTO obj#2 3"
+  },
+  {
+   "pc": 61,
+   "op": 2,
+   "text": "MSG \"╚ WE'RE DROPPING YOUÃ\\╚ NEAR THE FORTRESS OF MASSADEH!Ã\""
+  },
+  {
+   "pc": 63,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 64,
+   "op": 2,
+   "text": "MSG \"╚ CAREFUL!Ã\\╚ YOU'LL BE LEFT IN THE DESERT!Ã\""
+  },
+  {
+   "pc": 66,
+   "op": 20,
+   "text": "EXTERN 5 4 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 73,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 74,
+   "op": 2,
+   "text": "MSG \"╚ WE'RE TAKING YOU BACK TO SHADE!Ã\""
+  },
+  {
+   "pc": 76,
+   "op": 36,
+   "text": "IF_VAR gvar45 == 1"
+  },
+  {
+   "pc": 80,
+   "op": 37,
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 82,
+   "op": 20,
+   "text": "EXTERN 5 6 4   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 89,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 90,
+   "op": 65,
+   "text": "SET_GVAR gvar45 = 0"
+  },
+  {
+   "pc": 93,
+   "op": 20,
+   "text": "EXTERN 5 6 1   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 100,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 101,
+   "op": 2,
+   "text": "MSG \"╚ WE'RE DROPPING YOUÃ\\╚ NEAR THE FORTRESS OF MASSADEH!Ã\""
+  },
+  {
+   "pc": 103,
+   "op": 65,
+   "text": "SET_GVAR gvar100 = 1"
+  },
+  {
+   "pc": 106,
+   "op": 20,
+   "text": "EXTERN 5 2 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 113,
+   "op": 0,
+   "text": "END"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+; M5_00.DAT  (886 bytes, planet 5 sub-level 0, 2D view, window height 140 px)  strings: English
+; 0 NPCs, 11 creature species, 8 triggers, 114 bytes of bytecode
+;   species id2  hp=26  name=None
+;   species id3  hp=40  name=None
+;   species id4  hp=30  name=None
+;   species id5  hp=70  name=None
+;   species id6  hp=80  name=None
+;   species id7  hp=60  name=None
+;   species id8  hp=24  name=None
+;   species id9  hp=60  name=None
+;   species id10 hp=90  name=None
+;   species id11 hp=100 name=None
+;   species id12 hp=22  name=None
+
+T0   on action key=WORLD param=99(use/new-game(hi))
+
+T1   on action key=WORLD param=98(new-game(lo))
+  0000  IF_VAR gvar45 == 1
+  0004  SKIP 11
+  0006  IF_VAR gvar21 == 3
+  0010  SKIP 11
+  0012  IF_VAR gvar21 == 2
+  0016  SKIP 7
+  0018  IF_VAR gvar23 == 3
+  0022  SKIP 3
+  0024  IF_VAR gvar23 == 1
+  0028  SKIP 3
+  0030  IF_VAR gvar23 == 0
+  0034  CALL 1
+  0036  END
+  0037  CALL 2
+  0039  END
+  0040  CALL 3
+  0042  END
+
+T2   on label key=1 param=255
+  0043  ACTOR_GOTO obj#2 1
+  0047  MSG "╚ CAREFUL!Ã\╚ YOU'LL BE LEFT IN THE DESERT!Ã"
+  0049  END
+
+T3   on label key=2 param=255
+  0050  ACTOR_GOTO obj#2 2
+  0054  MSG "╚ WE'RE TAKING YOU BACK TO SHADE!Ã"
+  0056  END
+
+T4   on label key=3 param=255
+  0057  ACTOR_GOTO obj#2 3
+  0061  MSG "╚ WE'RE DROPPING YOUÃ\╚ NEAR THE FORTRESS OF MASSADEH!Ã"
+  0063  END
+
+T5   on seq_event_ES key=2 param=255
+  0064  MSG "╚ CAREFUL!Ã\╚ YOU'LL BE LEFT IN THE DESERT!Ã"
+  0066  EXTERN 5 4 0   ; goto_level(p=a,n=b)
+  0073  END
+
+T6   on seq_event_ES key=1 param=255
+  0074  MSG "╚ WE'RE TAKING YOU BACK TO SHADE!Ã"
+  0076  IF_VAR gvar45 == 1
+  0080  SKIP 2
+  0082  EXTERN 5 6 4   ; goto_level(p=a,n=b)
+  0089  END
+  0090  SET_GVAR gvar45 = 0
+  0093  EXTERN 5 6 1   ; goto_level(p=a,n=b)
+  0100  END
+
+T7   on seq_event_ES key=3 param=255
+  0101  MSG "╚ WE'RE DROPPING YOUÃ\╚ NEAR THE FORTRESS OF MASSADEH!Ã"
+  0103  SET_GVAR gvar100 = 1
+  0106  EXTERN 5 2 0   ; goto_level(p=a,n=b)
+  0113  END

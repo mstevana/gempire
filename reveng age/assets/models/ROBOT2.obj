@@ -1,0 +1,40 @@
+# ROBOT2  header [-1, 5, 15, 13, 3, 15, 0, 300, 0, -32704]
+mtllib vga.mtl
+v 0 19 -5
+v 0 19 5
+v 6 8 10
+v -6 8 10
+v -6 8 -10
+v 6 8 -10
+v 0 6 0
+v 13 5 -12
+v 13 5 12
+v -13 5 12
+v -13 5 -12
+v 0 0 0
+v 0 -2 0
+v 0 19 -15
+v 0 19 -10
+usemtl p9
+f 6 1 2 3
+f 1 5 4 2
+usemtl p212
+f 6 5 1
+usemtl p10
+f 3 2 4
+usemtl p9
+f 9 3 4 10
+usemtl p8
+f 9 10 12
+usemtl p9
+f 8 9 12
+usemtl p8
+f 8 12 11
+usemtl p9
+f 11 12 10
+f 11 5 6 8
+usemtl p10
+f 6 3 9 8
+f 5 11 10 4
+usemtl p3
+l 14 1

@@ -1,0 +1,34 @@
+# PASSVERT  header [-1, 5, 12, 14, 1, 100, 0, 600, 0, -32704]
+mtllib vga.mtl
+v 0 0 0
+v -10 0 30
+v -10 0 -30
+v 10 0 -30
+v 10 0 30
+v -10 0 0
+v 10 0 0
+v -40 0 30
+v 40 0 30
+v 40 0 -30
+v -40 0 -30
+v 0 7 0
+usemtl p6
+f 5 4 7
+f 4 1 5
+f 1 3 2
+usemtl p7
+f 1 4 3
+f 1 2 5
+usemtl p6
+f 2 6 3
+usemtl p7
+f 7 10 4
+f 3 11 6
+f 2 6 8
+f 5 9 7
+usemtl p6
+f 10 11 3 4
+f 2 8 9 5
+usemtl p4
+f 6 11 8
+f 7 9 10

@@ -1,0 +1,68 @@
+[LASER]
+LASER
+Arma a raggi laser
+Consumo energia: 10%
+Uso: distruzione
+Nota: pu• innescare
+alcune trappole
+.
+
+[ETOUR]
+STORDITORE
+Arma a flusso sonico
+Consumo energia: 10%
+Uso: immobilizzazione
+Nota: effetto
+momentaneo
+.
+
+[GAZ]
+LANCIA-GAS
+Proiettore gas fluo
+Consumo energia: 20%
+Uso: soffocamento
+Nota:distrugge ossi-
+     geno circostante
+.
+
+[FUSION]
+FUCILE A FUSIONE
+Lanciatore di plasma
+Consumo energia: 30%
+Uso: distruzione
+Nota: aumenta la
+temperatura interna
+.
+
+[SPHEROGEL]
+SFEROGEL
+Proiettore gas crio
+Consumo energia: 10%
+Uso: immobilizzazione
+Nota: pu• gelare i
+meccanismi fragili
+.
+
+[GRENADE]
+GRANATA
+Bomba A lanciabile
+Consumo energia: 0%
+Uso: distruzione
+Nota: inefficace
+contro schermo Beta
+.
+
+[MINE]
+MINA
+Bomba neutrogenica
+Consumo energia: 0%
+Uso: distruzione
+Nota: scoppio in
+prossimit…
+.
+
+[TEST]
+Azione
+Funzione
+.
+

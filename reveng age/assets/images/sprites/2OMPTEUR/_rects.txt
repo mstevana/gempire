@@ -1,0 +1,3 @@
+# from 1OMPTEUR.RXY: idx left right top bottom
+0 0 319 0 30
+1 0 319 32 111

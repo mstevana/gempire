@@ -1,0 +1,307 @@
+{
+ "file": "M3_00.DAT",
+ "size": 780,
+ "planet": 3,
+ "sublevel": 0,
+ "level_code": 300,
+ "strings_lang": "A",
+ "header": {
+  "byte0": 150,
+  "byte1": 150,
+  "mode": "2D view, window height 150 px"
+ },
+ "creature_species": [
+  {
+   "id": 2,
+   "name_str": 38,
+   "name": null,
+   "f02": 0,
+   "f03": 4,
+   "hp": 26,
+   "f06": 50,
+   "f07": 13,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 16,
+   "f0B": 15,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "26 00 00 04 1a 00 32 0d 03 00 10 0f 0f 00"
+  },
+  {
+   "id": 3,
+   "name_str": 35,
+   "name": null,
+   "f02": 4,
+   "f03": 251,
+   "hp": 40,
+   "f06": 15,
+   "f07": 20,
+   "f08": 3,
+   "f09": 10,
+   "f0A": 4,
+   "f0B": 12,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "23 00 04 fb 28 00 0f 14 03 0a 04 0c 0f 00"
+  },
+  {
+   "id": 4,
+   "name_str": 37,
+   "name": null,
+   "f02": 4,
+   "f03": 0,
+   "hp": 30,
+   "f06": 30,
+   "f07": 15,
+   "f08": 3,
+   "f09": 8,
+   "f0A": 16,
+   "f0B": 15,
+   "f0C": 10,
+   "f0D": 0,
+   "raw": "25 00 04 00 1e 00 1e 0f 03 08 10 0f 0a 00"
+  },
+  {
+   "id": 6,
+   "name_str": 39,
+   "name": null,
+   "f02": 4,
+   "f03": 252,
+   "hp": 80,
+   "f06": 30,
+   "f07": 40,
+   "f08": 3,
+   "f09": 8,
+   "f0A": 11,
+   "f0B": 13,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "27 00 04 fc 50 00 1e 28 03 08 0b 0d 0f 00"
+  },
+  {
+   "id": 7,
+   "name_str": 34,
+   "name": null,
+   "f02": 5,
+   "f03": 251,
+   "hp": 60,
+   "f06": 15,
+   "f07": 30,
+   "f08": 3,
+   "f09": 10,
+   "f0A": 4,
+   "f0B": 12,
+   "f0C": 1,
+   "f0D": 0,
+   "raw": "22 00 05 fb 3c 00 0f 1e 03 0a 04 0c 01 00"
+  },
+  {
+   "id": 8,
+   "name_str": 36,
+   "name": null,
+   "f02": 5,
+   "f03": 246,
+   "hp": 24,
+   "f06": 10,
+   "f07": 12,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 4,
+   "f0B": 12,
+   "f0C": 10,
+   "f0D": 0,
+   "raw": "24 00 05 f6 18 00 0a 0c 03 00 04 0c 0a 00"
+  },
+  {
+   "id": 12,
+   "name_str": 38,
+   "name": null,
+   "f02": 4,
+   "f03": 0,
+   "hp": 22,
+   "f06": 50,
+   "f07": 11,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 11,
+   "f0B": 13,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "26 00 04 00 16 00 32 0b 03 00 0b 0d 0f 00"
+  }
+ ],
+ "segment_repeaters": [],
+ "list_27ce": [],
+ "list_27f0": [],
+ "word_27d0": 1525,
+ "params": [
+  900,
+  25,
+  20,
+  10,
+  575,
+  75,
+  580,
+  30,
+  400,
+  100,
+  1000,
+  100,
+  700,
+  10,
+  10,
+  5,
+  120,
+  60,
+  45,
+  90,
+  48,
+  224,
+  1,
+  1,
+  256,
+  16,
+  70,
+  25,
+  100,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "npcs": [],
+ "sounds": [
+  "",
+  "1REAC2.SND"
+ ],
+ "strings": [
+  ""
+ ],
+ "code_size": 36,
+ "triggers": [
+  {
+   "index": 0,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 99,
+   "offset": 0
+  },
+  {
+   "index": 1,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 98,
+   "offset": 0
+  },
+  {
+   "index": 2,
+   "key": 0,
+   "key_ref": 0,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 8
+  },
+  {
+   "index": 3,
+   "key": 6,
+   "key_ref": 6,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 47,
+   "event_name": "seq_event_ES",
+   "param": 255,
+   "offset": 19
+  }
+ ],
+ "script": [
+  {
+   "pc": 0,
+   "op": 60,
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 2,
+   "op": 57,
+   "text": "SOUND_LOAD 1"
+  },
+  {
+   "pc": 4,
+   "op": 70,
+   "text": "AFTER 3 0"
+  },
+  {
+   "pc": 7,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 8,
+   "op": 63,
+   "text": "SAY dlg500 radius=10000"
+  },
+  {
+   "pc": 13,
+   "op": 63,
+   "text": "SAY dlg499 radius=10000"
+  },
+  {
+   "pc": 18,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 19,
+   "op": 3,
+   "text": "SOUND 0(stop) count=0 rate=0"
+  },
+  {
+   "pc": 24,
+   "op": 58,
+   "text": "SOUND_FREE 1"
+  },
+  {
+   "pc": 26,
+   "op": 60,
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 28,
+   "op": 20,
+   "text": "EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 35,
+   "op": 0,
+   "text": "END"
+  }
+ ]
+}

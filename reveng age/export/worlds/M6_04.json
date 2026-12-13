@@ -1,0 +1,170 @@
+{
+ "version": 15,
+ "game": "age",
+ "format": "age-3dw-15",
+ "scripts": [],
+ "header": {
+  "view_range": 10000,
+  "w2A": 20000,
+  "w2C": 10,
+  "w2E": 7,
+  "w30": 3,
+  "w32": 14,
+  "w34": 29,
+  "colour_38": 10,
+  "colour_36": 11,
+  "w3A": 0,
+  "w3C": 200
+ },
+ "header_meaning": {
+  "view_range": "world+0x28; AGE 400..20000 (GE 190..300); /3 at load in 3D levels with low detail (116C:1F9C)",
+  "w3A": "view pitch (world+0x3A): Up/Down keys +-16, clamped -100..400, recentres by 5/tick to [0x25F6] (07B9:08C3, 0B3D, 0D52)",
+  "w3C": "focal length (2C81:0247 arg)",
+  "colour_36/colour_38": "GE EGA fade colours; AGE values 0..11, reader not traced"
+ },
+ "models": [
+  "NULOS.3D",
+  "VEHIC01.3D"
+ ],
+ "objects": [
+  {
+   "index": 0,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 0,
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 1,
+   "model_index": 1,
+   "model": "VEHIC01.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 1,
+   "pos": [
+    4096,
+    0,
+    0
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "boxes": [],
+ "editor_path": "",
+ "editor_path_raw_hex": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+ "zones": [],
+ "section7": [],
+ "polylines": [],
+ "segments": [],
+ "sequences": [],
+ "keyframes": [],
+ "trailing_bytes": [
+  1,
+  1,
+  0,
+  1
+ ],
+ "_raw": {
+  "model_name_slots_hex": [
+   "4e554c4f532e33440020c4ca06",
+   "564548494330312e3344002082"
+  ],
+  "name_terminator_hex": "0000",
+  "script_list_flag": 0,
+  "script_end_byte": 0
+ },
+ "_consumed": 219,
+ "_size": 223,
+ "_name": "M6_04",
+ "_source": "WORLD/M6_04.3DW",
+ "_missing_models": [],
+ "_sprite_models": [],
+ "sprite_sheets": [],
+ "palette": null,
+ "player_start": {
+  "obj_index": 1,
+  "model": "VEHIC01.3D",
+  "pos": [
+   4096,
+   0,
+   0
+  ],
+  "matrix": [
+   [
+    16384,
+    0,
+    0
+   ],
+   [
+    0,
+    16384,
+    0
+   ],
+   [
+    0,
+    0,
+    16384
+   ]
+  ],
+  "angles": [
+   0,
+   0,
+   0
+  ],
+  "eye_height_units": 0,
+  "source": "first .3DW object with id 1 (\"Moi introuvable.\" if none): hidden (flags &= 0x7FFF), camera placed at its position (116C:1E2C..1F5C, 07B9:0DD6); GE used id 99"
+ }
+}

@@ -1,0 +1,24 @@
+00:Fenêtre de communication
+01:Ecran de contrôle
+02:Voyant de charge
+03:Ecran Radars divers
+04:Inventaire armure
+05:Activation armure
+06:Niveau d'armure
+07:Rangement dans inventaires
+08:Ejection objets
+09:Inventaire armes
+10:Inventaire objets
+11:Radar plus précis
+12:Radar moins précis
+13:Changement radars
+14:Boussole
+15:Menu HELP
+16:Repos
+17:Dialogue
+18:Compteur de chaleur
+19:Compteur d'oxygène
+20:Compteur d'énergie
+21:Fenêtre 3D
+
+

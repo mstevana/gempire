@@ -1,0 +1,235 @@
+; M6_04.DAT (2d, 1436 bytes): 0 entities, 11 species, 36 triggers, 384 bytes of bytecode; strings: English (A)
+;   species id2  hp=26  name=None
+;   species id3  hp=40  name=None
+;   species id4  hp=30  name=None
+;   species id5  hp=70  name=«Go, my son, and don't forget...»\«A spoonful of oil before dinner!»
+;   species id6  hp=80  name=None
+;   species id7  hp=60  name=None
+;   species id8  hp=24  name=None
+;   species id9  hp=60  name=None
+;   species id10 hp=90  name=None
+;   species id11 hp=100 name=None
+;   species id12 hp=22  name=None
+
+T0   on action key=-999 (world) param=99 (fresh entry (high detail) / use)
+
+T1   on action key=-999 (world) param=98 (fresh entry (low detail))
+  0000  SET_GVAR gvar24 = 0
+  0003  VIEW_MODE 1
+  0005  SET_VAR obj#1 0
+  0009  SET_CLICK_ACTION gvar23+50
+  0012  ANIM_START 11 0 0
+  0016  ANIM_START 0 1 0
+  0020  VIEW_MODE 0
+  0022  IF_VAR gvar23 == 0
+  0026  SKIP 1
+  0028  SKIP 2
+  0030  ANIM_START 11 8 99
+  0034  END
+  0035  IF_VAR gvar23 == 1
+  0039  SKIP 1
+  0041  SKIP 2
+  0043  VIEW_MODE 1
+  0045  END
+  0046  IF_VAR gvar23 == 2
+  0050  SKIP 1
+  0052  SKIP 2
+  0054  ANIM_START 11 8 99
+  0058  END
+  0059  IF_VAR gvar23 == 3
+  0063  SKIP 1
+  0065  SKIP 2
+  0067  ANIM_START 11 8 98
+  0071  END
+  0072  END
+
+T2   on label key=99 (label 99) param=255 () w2=10 w4=10 ()
+  0073  VIEW_MODE 0
+  0075  ANIM_START 9 2 1
+  0079  ANIM_SET 1 8 90
+  0083  END
+
+T3   on label key=90 (label 90) param=255 () w2=12 w4=12 ()
+  0084  ANIM_START 8 1 0
+  0088  VIEW_MODE 1
+  0090  END
+
+T4   on label key=98 (label 98) param=255 ()
+  0091  ANIM_START 9 2 3
+  0095  ANIM_SET 3 8 91
+  0099  END
+
+T5   on label key=91 (label 91) param=255 ()
+  0100  ANIM_START 7 1 0
+  0104  VIEW_MODE 1
+  0106  END
+
+T6   on label key=80 (label 80) param=255 ()
+  0107  ANIM_RESUME 8
+  0109  VIEW_MODE 1
+  0111  END
+
+T7   on label key=100 (label 100) param=255 ()
+  0112  MSG "«Nice day, imperial brother!»"
+  0114  END
+
+T8   on label key=101 (label 101) param=255 ()
+  0115  MSG "«Mother Lio sent me »\«a telepathic message...»"
+  0117  END
+
+T9   on label key=102 (label 102) param=255 ()
+  0118  MSG "«You want a DARC from the Teknos...»\«Excellent idea!»"
+  0120  END
+
+T10  on label key=103 (label 103) param=255 ()
+  0121  MSG "«Unfortunately, our great priest,»\«Saar Soufi has disappeared...»"
+  0123  ANIM_STOP 8
+  0125  ANIM_STOP 6
+  0127  VIEW_MODE 0
+  0129  ANIM_START 3 2 4
+  0133  ANIM_SET 4 8 80
+  0137  END
+
+T11  on label key=104 (label 104) param=255 ()
+  0138  MSG "«In his absence, only Monh»\«the hermit, controls the DARC!»"
+  0140  END
+
+T12  on label key=105 (label 105) param=255 () w2=10 w4=10 ()
+  0141  MSG "«He's on an island in the desert»\«with his pet octopuses!»"
+  0143  END
+
+T13  on label key=106 (label 106) param=255 ()
+  0144  MSG "«Your vessel will take you!»\«If Rachnou guides you, you'll find it!»"
+  0146  SET_VAR obj#1 5
+  0150  AFTER 3 0
+  0153  END
+
+T14  on action key=-1000 (2D hotspot 0) param=50 (action 50)
+  0154  ANIM_STOP 8
+  0156  ANIM_START 6 2 8
+  0160  CALL_VAR label(obj#1.var + 100)
+  0164  INC_VAR obj#1
+  0167  END
+
+T15  on label key=110 (label 110) param=255 ()
+  0168  MSG "«Nice day, imperial brother!»"
+  0170  END
+
+T16  on label key=111 (label 111) param=255 ()
+  0171  MSG "«Mohn told us you'd returned!»"
+  0173  END
+
+T17  on label key=112 (label 112) param=255 ()
+  0174  MSG "«To find Saar Soufi you must...»\«face the palace guards!»"
+  0176  END
+
+T18  on label key=113 (label 113) param=255 ()
+  0177  MSG "«Konrad Lonasi has Saar in prison.»"
+  0179  ANIM_START 9 2 3
+  0183  ANIM_SET 3 2 4
+  0187  ANIM_SET 4 0 0
+  0191  END
+
+T19  on label key=114 (label 114) param=255 ()
+  0192  MSG "«If you defeat his guards,»\«he'll make you a proposition...»"
+  0194  END
+
+T20  on label key=115 (label 115) param=255 () w2=4 w4=4 ()
+  0195  MSG "«Good luck,»\«and may Rachnou keep you happy!»"
+  0197  SET_VAR obj#1 4
+  0201  SET_GVAR gvar23 = 2
+  0204  SET_GVAR gvar25 = 1
+  0207  SET_GVAR gvar22 = 4
+  0210  SET_GVAR gvar20 = 4
+  0213  SET_GVAR gvar14 = 1
+  0216  AFTER 3 0
+  0219  END
+
+T21  on action key=-1002 (2D hotspot 2) param=51 (action 51) w2=30 w4=30 ()
+  0220  ANIM_START 10 0 0
+  0224  CALL_VAR label(obj#1.var + 110)
+  0228  INC_VAR obj#1
+  0231  END
+
+T22  on label key=82 (label 82) param=255 ()
+  0232  VIEW_MODE 1
+  0234  ANIM_RESUME 6
+  0236  END
+
+T23  on label key=120 (label 120) param=255 ()
+  0237  MSG "«Nice day, imperial brother!»"
+  0239  END
+
+T24  on label key=121 (label 121) param=255 ()
+  0240  MSG "«You must go to the West»\«and defeat the palace guards!»"
+  0242  END
+
+T25  on label key=122 (label 122) param=255 ()
+  0243  MSG "«No other way to free Saar Soufi!»"
+  0245  ANIM_STOP 6
+  0247  VIEW_MODE 0
+  0249  ANIM_START 3 2 4
+  0253  ANIM_SET 4 8 82
+  0257  END
+
+T26  on label key=123 (label 123) param=255 ()
+  0258  MSG "«If you defeat his guards,»\«he'll make you a proposition...»"
+  0260  END
+
+T27  on label key=124 (label 124) param=255 ()
+  0261  MSG "«Good luck,»\«and may Rachnou keep you happy!»"
+  0263  SET_VAR id23 2
+  0267  SET_VAR obj#1 3
+  0271  AFTER 3 0
+  0274  END
+
+T28  on action key=-1000 (2D hotspot 0) param=52 (action 52)
+  0275  ANIM_STOP 8
+  0277  ANIM_START 6 2 8
+  0281  CALL_VAR label(obj#1.var + 120)
+  0285  INC_VAR obj#1
+  0288  END
+
+T29  on label key=130 (label 130) param=255 ()
+  0289  MSG "«We salute you, great hero!»"
+  0291  END
+
+T30  on label key=131 (label 131) param=255 ()
+  0292  MSG "«You've freed our spiritual chief.»"
+  0294  END
+
+T31  on label key=132 (label 132) param=255 ()
+  0295  MSG "«Now Rachnou loves you!»"
+  0297  END
+
+T32  on label key=133 (label 133) param=255 ()
+  0298  MSG "«Find Monh in the desert»\«and the DARC is yours!»"
+  0300  SET_VAR obj#1 2
+  0304  SET_GVAR gvar25 = 2
+  0307  AFTER 3 0
+  0310  END
+
+T33  on action key=-1002 (2D hotspot 2) param=53 (action 53) w2=4 w4=4 ()
+  0311  ANIM_START 10 0 0
+  0315  CALL_VAR label(obj#1.var + 130)
+  0319  INC_VAR obj#1
+  0322  END
+
+T34  on action key=-1000 (2D hotspot 0) param=53 (action 53)
+  0323  ANIM_STOP 7
+  0325  ANIM_START 4 0 0
+  0329  MSG "«Go, my son, and don't forget...»\«A spoonful of oil before dinner!»"
+  0331  SET_VAR obj#1 2
+  0335  SET_GVAR gvar25 = 2
+  0338  END
+
+T35  on label key=0 (label 0) param=255 ()
+  0339  IF_VAR gvar23 == 0
+  0343  EXTERN 5 5 0   ; goto_level(p=a,n=b)
+  0350  IF_VAR gvar23 == 1
+  0354  EXTERN 5 5 0   ; goto_level(p=a,n=b)
+  0361  IF_VAR gvar23 == 2
+  0365  EXTERN 5 1 0   ; goto_level(p=a,n=b)
+  0372  IF_VAR gvar23 == 3
+  0376  EXTERN 5 5 0   ; goto_level(p=a,n=b)
+  0383  END

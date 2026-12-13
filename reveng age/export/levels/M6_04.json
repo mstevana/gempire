@@ -1,0 +1,2727 @@
+{
+ "game": "age",
+ "format": "age-level-1",
+ "file": "M6_04.DAT",
+ "level": "M6_04",
+ "size": 1436,
+ "planet": 6,
+ "sublevel": 4,
+ "level_code": 604,
+ "header_bytes": [
+  141,
+  141
+ ],
+ "kind": "2d",
+ "view_height_2d": 141,
+ "world_json": "M6_04.json",
+ "species_raw_hex": "00000000000000000000000000000000000000000000000000000000260000041a00320d0300100f0f001700040028000f14030f2f310f001b0004f61e00140f030836380f001300020046001423030f363805001a0005005000192803082f311400220005fb3c000f1e030a040c0100240005f618000a0c0300040c0a00140004003c00191e030f36380f00150005005a00192d03122f3105001600040064001932031236381900260004001600320b03000b0d0f000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+ "creature_species": [
+  {
+   "id": 2,
+   "name_str": 38,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 0,
+   "b03": 4,
+   "hp": 26,
+   "b06_attack_period": 50,
+   "b07_attack_power": 13,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 16,
+   "b0B_anim": 15,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "260000041a00320d0300100f0f00"
+  },
+  {
+   "id": 3,
+   "name_str": 23,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 40,
+   "b06_attack_period": 15,
+   "b07_attack_power": 20,
+   "b08_attack_type": 3,
+   "b09_protection": 15,
+   "b0A_aggressive": 47,
+   "b0B_anim": 49,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "1700040028000f14030f2f310f00"
+  },
+  {
+   "id": 4,
+   "name_str": 27,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 246,
+   "hp": 30,
+   "b06_attack_period": 20,
+   "b07_attack_power": 15,
+   "b08_attack_type": 3,
+   "b09_protection": 8,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "1b0004f61e00140f030836380f00"
+  },
+  {
+   "id": 5,
+   "name_str": 19,
+   "names": {
+    "A": "«Go, my son, and don't forget...»\\«A spoonful of oil before dinner!»",
+    "B": "«Va, mon fils, et surtout...»\\«Prends une cuillère d'huile avant de dîner!»",
+    "C": "«Va', figlio, e soprattutto...»\\«Prendi un cucchiaio di olio prima di cenare!»",
+    "D": "«Ve, hijo mío, y sobre todo...»\\«¡Toma una cucharada de aceite, antes de la cena!»",
+    "E": "«Geh hin, mein Sohn...»\\«und vergiß nicht: 1 Löffel öl zum Essen!»"
+   },
+   "b02_speed": 2,
+   "b03": 0,
+   "hp": 70,
+   "b06_attack_period": 20,
+   "b07_attack_power": 35,
+   "b08_attack_type": 3,
+   "b09_protection": 15,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 5,
+   "b0D": 0,
+   "raw": "1300020046001423030f36380500"
+  },
+  {
+   "id": 6,
+   "name_str": 26,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 0,
+   "hp": 80,
+   "b06_attack_period": 25,
+   "b07_attack_power": 40,
+   "b08_attack_type": 3,
+   "b09_protection": 8,
+   "b0A_aggressive": 47,
+   "b0B_anim": 49,
+   "b0C_anim": 20,
+   "b0D": 0,
+   "raw": "1a0005005000192803082f311400"
+  },
+  {
+   "id": 7,
+   "name_str": 34,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 251,
+   "hp": 60,
+   "b06_attack_period": 15,
+   "b07_attack_power": 30,
+   "b08_attack_type": 3,
+   "b09_protection": 10,
+   "b0A_aggressive": 4,
+   "b0B_anim": 12,
+   "b0C_anim": 1,
+   "b0D": 0,
+   "raw": "220005fb3c000f1e030a040c0100"
+  },
+  {
+   "id": 8,
+   "name_str": 36,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 246,
+   "hp": 24,
+   "b06_attack_period": 10,
+   "b07_attack_power": 12,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 4,
+   "b0B_anim": 12,
+   "b0C_anim": 10,
+   "b0D": 0,
+   "raw": "240005f618000a0c0300040c0a00"
+  },
+  {
+   "id": 9,
+   "name_str": 20,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 60,
+   "b06_attack_period": 25,
+   "b07_attack_power": 30,
+   "b08_attack_type": 3,
+   "b09_protection": 15,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "140004003c00191e030f36380f00"
+  },
+  {
+   "id": 10,
+   "name_str": 21,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 5,
+   "b03": 0,
+   "hp": 90,
+   "b06_attack_period": 25,
+   "b07_attack_power": 45,
+   "b08_attack_type": 3,
+   "b09_protection": 18,
+   "b0A_aggressive": 47,
+   "b0B_anim": 49,
+   "b0C_anim": 5,
+   "b0D": 0,
+   "raw": "150005005a00192d03122f310500"
+  },
+  {
+   "id": 11,
+   "name_str": 22,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 100,
+   "b06_attack_period": 25,
+   "b07_attack_power": 50,
+   "b08_attack_type": 3,
+   "b09_protection": 18,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 25,
+   "b0D": 0,
+   "raw": "1600040064001932031236381900"
+  },
+  {
+   "id": 12,
+   "name_str": 38,
+   "names": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 22,
+   "b06_attack_period": 50,
+   "b07_attack_power": 11,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 11,
+   "b0B_anim": 13,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "260004001600320b03000b0d0f00"
+  }
+ ],
+ "segment_repeaters_raw": [
+  [
+   -1,
+   250,
+   50,
+   100
+  ],
+  [
+   -1,
+   250,
+   100,
+   150
+  ],
+  [
+   -1,
+   250,
+   50,
+   100
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ]
+ ],
+ "segment_repeaters": [],
+ "list_a": [],
+ "list_b": [],
+ "horizon_word": 1525,
+ "params": [
+  900,
+  25,
+  20,
+  10,
+  575,
+  75,
+  580,
+  30,
+  200,
+  100,
+  10,
+  100,
+  700,
+  10,
+  10,
+  5,
+  120,
+  60,
+  45,
+  90,
+  48,
+  224,
+  1,
+  0,
+  256,
+  70,
+  25,
+  100,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "params_named": {
+  "reach_range": 75,
+  "npc_stop_distance": 580,
+  "npc_fire_range": 30,
+  "oxygen_drain_period": 200,
+  "bump_margin": 10,
+  "screen_drain_factor": 100,
+  "npc_wake_range": 700,
+  "inventory_capacity": 10,
+  "stun_time_spherogel": 120,
+  "stun_time_kind2": 60,
+  "stun_time_kind4": 45,
+  "stun_time_stunner": 90,
+  "stun_time_kind10": 48,
+  "combat_dose_bonus_on_load": 224,
+  "p2C": 1,
+  "p2E": 0,
+  "repeater_cadence": 70,
+  "p34_player": 25,
+  "p36_player": 100
+ },
+ "entities": [],
+ "sounds": [],
+ "triggers": [
+  {
+   "index": 0,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 99,
+   "script_offset": 0,
+   "param_meaning": "fresh entry (high detail) / use",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  SET_GVAR gvar24 = 0",
+    "0003  VIEW_MODE 1",
+    "0005  SET_VAR obj#1 0",
+    "0009  SET_CLICK_ACTION gvar23+50",
+    "0012  ANIM_START 11 0 0",
+    "0016  ANIM_START 0 1 0",
+    "0020  VIEW_MODE 0",
+    "0022  IF_VAR gvar23 == 0",
+    "0026  SKIP 1",
+    "0028  SKIP 2",
+    "0030  ANIM_START 11 8 99",
+    "0034  END",
+    "0035  IF_VAR gvar23 == 1",
+    "0039  SKIP 1",
+    "0041  SKIP 2",
+    "0043  VIEW_MODE 1",
+    "0045  END",
+    "0046  IF_VAR gvar23 == 2",
+    "0050  SKIP 1",
+    "0052  SKIP 2",
+    "0054  ANIM_START 11 8 99",
+    "0058  END",
+    "0059  IF_VAR gvar23 == 3",
+    "0063  SKIP 1",
+    "0065  SKIP 2",
+    "0067  ANIM_START 11 8 98",
+    "0071  END",
+    "0072  END"
+   ]
+  },
+  {
+   "index": 1,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 98,
+   "script_offset": 0,
+   "param_meaning": "fresh entry (low detail)",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  SET_GVAR gvar24 = 0",
+    "0003  VIEW_MODE 1",
+    "0005  SET_VAR obj#1 0",
+    "0009  SET_CLICK_ACTION gvar23+50",
+    "0012  ANIM_START 11 0 0",
+    "0016  ANIM_START 0 1 0",
+    "0020  VIEW_MODE 0",
+    "0022  IF_VAR gvar23 == 0",
+    "0026  SKIP 1",
+    "0028  SKIP 2",
+    "0030  ANIM_START 11 8 99",
+    "0034  END",
+    "0035  IF_VAR gvar23 == 1",
+    "0039  SKIP 1",
+    "0041  SKIP 2",
+    "0043  VIEW_MODE 1",
+    "0045  END",
+    "0046  IF_VAR gvar23 == 2",
+    "0050  SKIP 1",
+    "0052  SKIP 2",
+    "0054  ANIM_START 11 8 99",
+    "0058  END",
+    "0059  IF_VAR gvar23 == 3",
+    "0063  SKIP 1",
+    "0065  SKIP 2",
+    "0067  ANIM_START 11 8 98",
+    "0071  END",
+    "0072  END"
+   ]
+  },
+  {
+   "index": 2,
+   "key": 99,
+   "w2": 10,
+   "w4": 10,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 73,
+   "param_meaning": "",
+   "key_meaning": "label 99",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0073  VIEW_MODE 0",
+    "0075  ANIM_START 9 2 1",
+    "0079  ANIM_SET 1 8 90",
+    "0083  END"
+   ]
+  },
+  {
+   "index": 3,
+   "key": 90,
+   "w2": 12,
+   "w4": 12,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 84,
+   "param_meaning": "",
+   "key_meaning": "label 90",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0084  ANIM_START 8 1 0",
+    "0088  VIEW_MODE 1",
+    "0090  END"
+   ]
+  },
+  {
+   "index": 4,
+   "key": 98,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 91,
+   "param_meaning": "",
+   "key_meaning": "label 98",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0091  ANIM_START 9 2 3",
+    "0095  ANIM_SET 3 8 91",
+    "0099  END"
+   ]
+  },
+  {
+   "index": 5,
+   "key": 91,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 100,
+   "param_meaning": "",
+   "key_meaning": "label 91",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0100  ANIM_START 7 1 0",
+    "0104  VIEW_MODE 1",
+    "0106  END"
+   ]
+  },
+  {
+   "index": 6,
+   "key": 80,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 107,
+   "param_meaning": "",
+   "key_meaning": "label 80",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0107  ANIM_RESUME 8",
+    "0109  VIEW_MODE 1",
+    "0111  END"
+   ]
+  },
+  {
+   "index": 7,
+   "key": 100,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 112,
+   "param_meaning": "",
+   "key_meaning": "label 100",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0112  MSG \"«Nice day, imperial brother!»\"",
+    "0114  END"
+   ]
+  },
+  {
+   "index": 8,
+   "key": 101,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 115,
+   "param_meaning": "",
+   "key_meaning": "label 101",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0115  MSG \"«Mother Lio sent me »\\«a telepathic message...»\"",
+    "0117  END"
+   ]
+  },
+  {
+   "index": 9,
+   "key": 102,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 118,
+   "param_meaning": "",
+   "key_meaning": "label 102",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0118  MSG \"«You want a DARC from the Teknos...»\\«Excellent idea!»\"",
+    "0120  END"
+   ]
+  },
+  {
+   "index": 10,
+   "key": 103,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 121,
+   "param_meaning": "",
+   "key_meaning": "label 103",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0121  MSG \"«Unfortunately, our great priest,»\\«Saar Soufi has disappeared...»\"",
+    "0123  ANIM_STOP 8",
+    "0125  ANIM_STOP 6",
+    "0127  VIEW_MODE 0",
+    "0129  ANIM_START 3 2 4",
+    "0133  ANIM_SET 4 8 80",
+    "0137  END"
+   ]
+  },
+  {
+   "index": 11,
+   "key": 104,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 138,
+   "param_meaning": "",
+   "key_meaning": "label 104",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0138  MSG \"«In his absence, only Monh»\\«the hermit, controls the DARC!»\"",
+    "0140  END"
+   ]
+  },
+  {
+   "index": 12,
+   "key": 105,
+   "w2": 10,
+   "w4": 10,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 141,
+   "param_meaning": "",
+   "key_meaning": "label 105",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0141  MSG \"«He's on an island in the desert»\\«with his pet octopuses!»\"",
+    "0143  END"
+   ]
+  },
+  {
+   "index": 13,
+   "key": 106,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 144,
+   "param_meaning": "",
+   "key_meaning": "label 106",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0144  MSG \"«Your vessel will take you!»\\«If Rachnou guides you, you'll find it!»\"",
+    "0146  SET_VAR obj#1 5",
+    "0150  AFTER 3 0",
+    "0153  END"
+   ]
+  },
+  {
+   "index": 14,
+   "key": -1000,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 50,
+   "script_offset": 154,
+   "param_meaning": "action 50",
+   "key_meaning": "2D hotspot 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0154  ANIM_STOP 8",
+    "0156  ANIM_START 6 2 8",
+    "0160  CALL_VAR label(obj#1.var + 100)",
+    "0164  INC_VAR obj#1",
+    "0167  END"
+   ]
+  },
+  {
+   "index": 15,
+   "key": 110,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 168,
+   "param_meaning": "",
+   "key_meaning": "label 110",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0168  MSG \"«Nice day, imperial brother!»\"",
+    "0170  END"
+   ]
+  },
+  {
+   "index": 16,
+   "key": 111,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 171,
+   "param_meaning": "",
+   "key_meaning": "label 111",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0171  MSG \"«Mohn told us you'd returned!»\"",
+    "0173  END"
+   ]
+  },
+  {
+   "index": 17,
+   "key": 112,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 174,
+   "param_meaning": "",
+   "key_meaning": "label 112",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0174  MSG \"«To find Saar Soufi you must...»\\«face the palace guards!»\"",
+    "0176  END"
+   ]
+  },
+  {
+   "index": 18,
+   "key": 113,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 177,
+   "param_meaning": "",
+   "key_meaning": "label 113",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0177  MSG \"«Konrad Lonasi has Saar in prison.»\"",
+    "0179  ANIM_START 9 2 3",
+    "0183  ANIM_SET 3 2 4",
+    "0187  ANIM_SET 4 0 0",
+    "0191  END"
+   ]
+  },
+  {
+   "index": 19,
+   "key": 114,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 192,
+   "param_meaning": "",
+   "key_meaning": "label 114",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0192  MSG \"«If you defeat his guards,»\\«he'll make you a proposition...»\"",
+    "0194  END"
+   ]
+  },
+  {
+   "index": 20,
+   "key": 115,
+   "w2": 4,
+   "w4": 4,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 195,
+   "param_meaning": "",
+   "key_meaning": "label 115",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0195  MSG \"«Good luck,»\\«and may Rachnou keep you happy!»\"",
+    "0197  SET_VAR obj#1 4",
+    "0201  SET_GVAR gvar23 = 2",
+    "0204  SET_GVAR gvar25 = 1",
+    "0207  SET_GVAR gvar22 = 4",
+    "0210  SET_GVAR gvar20 = 4",
+    "0213  SET_GVAR gvar14 = 1",
+    "0216  AFTER 3 0",
+    "0219  END"
+   ]
+  },
+  {
+   "index": 21,
+   "key": -1002,
+   "w2": 30,
+   "w4": 30,
+   "event": "action",
+   "event_code": 16,
+   "param": 51,
+   "script_offset": 220,
+   "param_meaning": "action 51",
+   "key_meaning": "2D hotspot 2",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0220  ANIM_START 10 0 0",
+    "0224  CALL_VAR label(obj#1.var + 110)",
+    "0228  INC_VAR obj#1",
+    "0231  END"
+   ]
+  },
+  {
+   "index": 22,
+   "key": 82,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 232,
+   "param_meaning": "",
+   "key_meaning": "label 82",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0232  VIEW_MODE 1",
+    "0234  ANIM_RESUME 6",
+    "0236  END"
+   ]
+  },
+  {
+   "index": 23,
+   "key": 120,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 237,
+   "param_meaning": "",
+   "key_meaning": "label 120",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0237  MSG \"«Nice day, imperial brother!»\"",
+    "0239  END"
+   ]
+  },
+  {
+   "index": 24,
+   "key": 121,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 240,
+   "param_meaning": "",
+   "key_meaning": "label 121",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0240  MSG \"«You must go to the West»\\«and defeat the palace guards!»\"",
+    "0242  END"
+   ]
+  },
+  {
+   "index": 25,
+   "key": 122,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 243,
+   "param_meaning": "",
+   "key_meaning": "label 122",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0243  MSG \"«No other way to free Saar Soufi!»\"",
+    "0245  ANIM_STOP 6",
+    "0247  VIEW_MODE 0",
+    "0249  ANIM_START 3 2 4",
+    "0253  ANIM_SET 4 8 82",
+    "0257  END"
+   ]
+  },
+  {
+   "index": 26,
+   "key": 123,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 258,
+   "param_meaning": "",
+   "key_meaning": "label 123",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0258  MSG \"«If you defeat his guards,»\\«he'll make you a proposition...»\"",
+    "0260  END"
+   ]
+  },
+  {
+   "index": 27,
+   "key": 124,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 261,
+   "param_meaning": "",
+   "key_meaning": "label 124",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0261  MSG \"«Good luck,»\\«and may Rachnou keep you happy!»\"",
+    "0263  SET_VAR id23 2",
+    "0267  SET_VAR obj#1 3",
+    "0271  AFTER 3 0",
+    "0274  END"
+   ]
+  },
+  {
+   "index": 28,
+   "key": -1000,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 52,
+   "script_offset": 275,
+   "param_meaning": "action 52",
+   "key_meaning": "2D hotspot 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0275  ANIM_STOP 8",
+    "0277  ANIM_START 6 2 8",
+    "0281  CALL_VAR label(obj#1.var + 120)",
+    "0285  INC_VAR obj#1",
+    "0288  END"
+   ]
+  },
+  {
+   "index": 29,
+   "key": 130,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 289,
+   "param_meaning": "",
+   "key_meaning": "label 130",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0289  MSG \"«We salute you, great hero!»\"",
+    "0291  END"
+   ]
+  },
+  {
+   "index": 30,
+   "key": 131,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 292,
+   "param_meaning": "",
+   "key_meaning": "label 131",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0292  MSG \"«You've freed our spiritual chief.»\"",
+    "0294  END"
+   ]
+  },
+  {
+   "index": 31,
+   "key": 132,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 295,
+   "param_meaning": "",
+   "key_meaning": "label 132",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0295  MSG \"«Now Rachnou loves you!»\"",
+    "0297  END"
+   ]
+  },
+  {
+   "index": 32,
+   "key": 133,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 298,
+   "param_meaning": "",
+   "key_meaning": "label 133",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0298  MSG \"«Find Monh in the desert»\\«and the DARC is yours!»\"",
+    "0300  SET_VAR obj#1 2",
+    "0304  SET_GVAR gvar25 = 2",
+    "0307  AFTER 3 0",
+    "0310  END"
+   ]
+  },
+  {
+   "index": 33,
+   "key": -1002,
+   "w2": 4,
+   "w4": 4,
+   "event": "action",
+   "event_code": 16,
+   "param": 53,
+   "script_offset": 311,
+   "param_meaning": "action 53",
+   "key_meaning": "2D hotspot 2",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0311  ANIM_START 10 0 0",
+    "0315  CALL_VAR label(obj#1.var + 130)",
+    "0319  INC_VAR obj#1",
+    "0322  END"
+   ]
+  },
+  {
+   "index": 34,
+   "key": -1000,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 53,
+   "script_offset": 323,
+   "param_meaning": "action 53",
+   "key_meaning": "2D hotspot 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0323  ANIM_STOP 7",
+    "0325  ANIM_START 4 0 0",
+    "0329  MSG \"«Go, my son, and don't forget...»\\«A spoonful of oil before dinner!»\"",
+    "0331  SET_VAR obj#1 2",
+    "0335  SET_GVAR gvar25 = 2",
+    "0338  END"
+   ]
+  },
+  {
+   "index": 35,
+   "key": 0,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 339,
+   "param_meaning": "",
+   "key_meaning": "label 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0339  IF_VAR gvar23 == 0",
+    "0343  EXTERN 5 5 0   ; goto_level(p=a,n=b)",
+    "0350  IF_VAR gvar23 == 1",
+    "0354  EXTERN 5 5 0   ; goto_level(p=a,n=b)",
+    "0361  IF_VAR gvar23 == 2",
+    "0365  EXTERN 5 1 0   ; goto_level(p=a,n=b)",
+    "0372  IF_VAR gvar23 == 3",
+    "0376  EXTERN 5 5 0   ; goto_level(p=a,n=b)",
+    "0383  END"
+   ]
+  }
+ ],
+ "script_bytes": 384,
+ "script_code_hex": "4118003c0123ffff00441700330b0000330001003c002417000025012502330b08630024170001250125023c01002417000225012502330b0863002417000325012502330b086200003c00330902013401085a00330801003c0100330902033403085b00330701003c010036083c01000201000202000203000204350835063c00330302043404085000020500020600020723ffff054603000035083306020842ffff6443ffff00020100020800020900020a33090203340302043404000000020b00020c23ffff04411702411901411604411404410e0146030000330a000042ffff6e43ffff003c01360600020100020d00020e35063c00330302043404085200020b00020c2317000223ffff034603000035083306020842ffff7843ffff00020f00021000021100021223ffff0241190246030000330a000042ffff8243ffff00350733040000021323ffff0241190200241700001405000500000024170001140500050000002417000214050001000000241700031405000500000000",
+ "disassembly": [
+  {
+   "pc": 0,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    24,
+    0
+   ],
+   "text": "SET_GVAR gvar24 = 0"
+  },
+  {
+   "pc": 3,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    1
+   ],
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 5,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -1,
+    0
+   ],
+   "text": "SET_VAR obj#1 0"
+  },
+  {
+   "pc": 9,
+   "op": 68,
+   "mnemonic": "SET_CLICK_ACTION",
+   "args": [
+    23
+   ],
+   "text": "SET_CLICK_ACTION gvar23+50"
+  },
+  {
+   "pc": 12,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    11,
+    0,
+    0
+   ],
+   "text": "ANIM_START 11 0 0"
+  },
+  {
+   "pc": 16,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    0,
+    1,
+    0
+   ],
+   "text": "ANIM_START 0 1 0"
+  },
+  {
+   "pc": 20,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    0
+   ],
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 22,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    23,
+    0
+   ],
+   "text": "IF_VAR gvar23 == 0"
+  },
+  {
+   "pc": 26,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    1
+   ],
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 28,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    2
+   ],
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 30,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    11,
+    8,
+    99
+   ],
+   "text": "ANIM_START 11 8 99"
+  },
+  {
+   "pc": 34,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 35,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    23,
+    1
+   ],
+   "text": "IF_VAR gvar23 == 1"
+  },
+  {
+   "pc": 39,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    1
+   ],
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 41,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    2
+   ],
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 43,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    1
+   ],
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 45,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 46,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    23,
+    2
+   ],
+   "text": "IF_VAR gvar23 == 2"
+  },
+  {
+   "pc": 50,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    1
+   ],
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 52,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    2
+   ],
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 54,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    11,
+    8,
+    99
+   ],
+   "text": "ANIM_START 11 8 99"
+  },
+  {
+   "pc": 58,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 59,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    23,
+    3
+   ],
+   "text": "IF_VAR gvar23 == 3"
+  },
+  {
+   "pc": 63,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    1
+   ],
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 65,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    2
+   ],
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 67,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    11,
+    8,
+    98
+   ],
+   "text": "ANIM_START 11 8 98"
+  },
+  {
+   "pc": 71,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 72,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 73,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    0
+   ],
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 75,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    9,
+    2,
+    1
+   ],
+   "text": "ANIM_START 9 2 1"
+  },
+  {
+   "pc": 79,
+   "op": 52,
+   "mnemonic": "ANIM_SET",
+   "args": [
+    1,
+    8,
+    90
+   ],
+   "text": "ANIM_SET 1 8 90"
+  },
+  {
+   "pc": 83,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 84,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    8,
+    1,
+    0
+   ],
+   "text": "ANIM_START 8 1 0"
+  },
+  {
+   "pc": 88,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    1
+   ],
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 90,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 91,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    9,
+    2,
+    3
+   ],
+   "text": "ANIM_START 9 2 3"
+  },
+  {
+   "pc": 95,
+   "op": 52,
+   "mnemonic": "ANIM_SET",
+   "args": [
+    3,
+    8,
+    91
+   ],
+   "text": "ANIM_SET 3 8 91"
+  },
+  {
+   "pc": 99,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 100,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    7,
+    1,
+    0
+   ],
+   "text": "ANIM_START 7 1 0"
+  },
+  {
+   "pc": 104,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    1
+   ],
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 106,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 107,
+   "op": 54,
+   "mnemonic": "ANIM_RESUME",
+   "args": [
+    8
+   ],
+   "text": "ANIM_RESUME 8"
+  },
+  {
+   "pc": 109,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    1
+   ],
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 111,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 112,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    1
+   ],
+   "text": "MSG \"«Nice day, imperial brother!»\""
+  },
+  {
+   "pc": 114,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 115,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    2
+   ],
+   "text": "MSG \"«Mother Lio sent me »\\«a telepathic message...»\""
+  },
+  {
+   "pc": 117,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 118,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    3
+   ],
+   "text": "MSG \"«You want a DARC from the Teknos...»\\«Excellent idea!»\""
+  },
+  {
+   "pc": 120,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 121,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    4
+   ],
+   "text": "MSG \"«Unfortunately, our great priest,»\\«Saar Soufi has disappeared...»\""
+  },
+  {
+   "pc": 123,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    8
+   ],
+   "text": "ANIM_STOP 8"
+  },
+  {
+   "pc": 125,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    6
+   ],
+   "text": "ANIM_STOP 6"
+  },
+  {
+   "pc": 127,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    0
+   ],
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 129,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    3,
+    2,
+    4
+   ],
+   "text": "ANIM_START 3 2 4"
+  },
+  {
+   "pc": 133,
+   "op": 52,
+   "mnemonic": "ANIM_SET",
+   "args": [
+    4,
+    8,
+    80
+   ],
+   "text": "ANIM_SET 4 8 80"
+  },
+  {
+   "pc": 137,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 138,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    5
+   ],
+   "text": "MSG \"«In his absence, only Monh»\\«the hermit, controls the DARC!»\""
+  },
+  {
+   "pc": 140,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 141,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    6
+   ],
+   "text": "MSG \"«He's on an island in the desert»\\«with his pet octopuses!»\""
+  },
+  {
+   "pc": 143,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 144,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    7
+   ],
+   "text": "MSG \"«Your vessel will take you!»\\«If Rachnou guides you, you'll find it!»\""
+  },
+  {
+   "pc": 146,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -1,
+    5
+   ],
+   "text": "SET_VAR obj#1 5"
+  },
+  {
+   "pc": 150,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    3,
+    0
+   ],
+   "text": "AFTER 3 0"
+  },
+  {
+   "pc": 153,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 154,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    8
+   ],
+   "text": "ANIM_STOP 8"
+  },
+  {
+   "pc": 156,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    2,
+    8
+   ],
+   "text": "ANIM_START 6 2 8"
+  },
+  {
+   "pc": 160,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -1,
+    100
+   ],
+   "text": "CALL_VAR label(obj#1.var + 100)"
+  },
+  {
+   "pc": 164,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -1
+   ],
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 167,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 168,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    1
+   ],
+   "text": "MSG \"«Nice day, imperial brother!»\""
+  },
+  {
+   "pc": 170,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 171,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    8
+   ],
+   "text": "MSG \"«Mohn told us you'd returned!»\""
+  },
+  {
+   "pc": 173,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 174,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    9
+   ],
+   "text": "MSG \"«To find Saar Soufi you must...»\\«face the palace guards!»\""
+  },
+  {
+   "pc": 176,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 177,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    10
+   ],
+   "text": "MSG \"«Konrad Lonasi has Saar in prison.»\""
+  },
+  {
+   "pc": 179,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    9,
+    2,
+    3
+   ],
+   "text": "ANIM_START 9 2 3"
+  },
+  {
+   "pc": 183,
+   "op": 52,
+   "mnemonic": "ANIM_SET",
+   "args": [
+    3,
+    2,
+    4
+   ],
+   "text": "ANIM_SET 3 2 4"
+  },
+  {
+   "pc": 187,
+   "op": 52,
+   "mnemonic": "ANIM_SET",
+   "args": [
+    4,
+    0,
+    0
+   ],
+   "text": "ANIM_SET 4 0 0"
+  },
+  {
+   "pc": 191,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 192,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    11
+   ],
+   "text": "MSG \"«If you defeat his guards,»\\«he'll make you a proposition...»\""
+  },
+  {
+   "pc": 194,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 195,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    12
+   ],
+   "text": "MSG \"«Good luck,»\\«and may Rachnou keep you happy!»\""
+  },
+  {
+   "pc": 197,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -1,
+    4
+   ],
+   "text": "SET_VAR obj#1 4"
+  },
+  {
+   "pc": 201,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    23,
+    2
+   ],
+   "text": "SET_GVAR gvar23 = 2"
+  },
+  {
+   "pc": 204,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    25,
+    1
+   ],
+   "text": "SET_GVAR gvar25 = 1"
+  },
+  {
+   "pc": 207,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    22,
+    4
+   ],
+   "text": "SET_GVAR gvar22 = 4"
+  },
+  {
+   "pc": 210,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    20,
+    4
+   ],
+   "text": "SET_GVAR gvar20 = 4"
+  },
+  {
+   "pc": 213,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    14,
+    1
+   ],
+   "text": "SET_GVAR gvar14 = 1"
+  },
+  {
+   "pc": 216,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    3,
+    0
+   ],
+   "text": "AFTER 3 0"
+  },
+  {
+   "pc": 219,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 220,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    10,
+    0,
+    0
+   ],
+   "text": "ANIM_START 10 0 0"
+  },
+  {
+   "pc": 224,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -1,
+    110
+   ],
+   "text": "CALL_VAR label(obj#1.var + 110)"
+  },
+  {
+   "pc": 228,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -1
+   ],
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 231,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 232,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    1
+   ],
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 234,
+   "op": 54,
+   "mnemonic": "ANIM_RESUME",
+   "args": [
+    6
+   ],
+   "text": "ANIM_RESUME 6"
+  },
+  {
+   "pc": 236,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 237,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    1
+   ],
+   "text": "MSG \"«Nice day, imperial brother!»\""
+  },
+  {
+   "pc": 239,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 240,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    13
+   ],
+   "text": "MSG \"«You must go to the West»\\«and defeat the palace guards!»\""
+  },
+  {
+   "pc": 242,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 243,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    14
+   ],
+   "text": "MSG \"«No other way to free Saar Soufi!»\""
+  },
+  {
+   "pc": 245,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    6
+   ],
+   "text": "ANIM_STOP 6"
+  },
+  {
+   "pc": 247,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    0
+   ],
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 249,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    3,
+    2,
+    4
+   ],
+   "text": "ANIM_START 3 2 4"
+  },
+  {
+   "pc": 253,
+   "op": 52,
+   "mnemonic": "ANIM_SET",
+   "args": [
+    4,
+    8,
+    82
+   ],
+   "text": "ANIM_SET 4 8 82"
+  },
+  {
+   "pc": 257,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 258,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    11
+   ],
+   "text": "MSG \"«If you defeat his guards,»\\«he'll make you a proposition...»\""
+  },
+  {
+   "pc": 260,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 261,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    12
+   ],
+   "text": "MSG \"«Good luck,»\\«and may Rachnou keep you happy!»\""
+  },
+  {
+   "pc": 263,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    23,
+    2
+   ],
+   "text": "SET_VAR id23 2"
+  },
+  {
+   "pc": 267,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -1,
+    3
+   ],
+   "text": "SET_VAR obj#1 3"
+  },
+  {
+   "pc": 271,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    3,
+    0
+   ],
+   "text": "AFTER 3 0"
+  },
+  {
+   "pc": 274,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 275,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    8
+   ],
+   "text": "ANIM_STOP 8"
+  },
+  {
+   "pc": 277,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    2,
+    8
+   ],
+   "text": "ANIM_START 6 2 8"
+  },
+  {
+   "pc": 281,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -1,
+    120
+   ],
+   "text": "CALL_VAR label(obj#1.var + 120)"
+  },
+  {
+   "pc": 285,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -1
+   ],
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 288,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 289,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    15
+   ],
+   "text": "MSG \"«We salute you, great hero!»\""
+  },
+  {
+   "pc": 291,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 292,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    16
+   ],
+   "text": "MSG \"«You've freed our spiritual chief.»\""
+  },
+  {
+   "pc": 294,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 295,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    17
+   ],
+   "text": "MSG \"«Now Rachnou loves you!»\""
+  },
+  {
+   "pc": 297,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 298,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    18
+   ],
+   "text": "MSG \"«Find Monh in the desert»\\«and the DARC is yours!»\""
+  },
+  {
+   "pc": 300,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -1,
+    2
+   ],
+   "text": "SET_VAR obj#1 2"
+  },
+  {
+   "pc": 304,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    25,
+    2
+   ],
+   "text": "SET_GVAR gvar25 = 2"
+  },
+  {
+   "pc": 307,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    3,
+    0
+   ],
+   "text": "AFTER 3 0"
+  },
+  {
+   "pc": 310,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 311,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    10,
+    0,
+    0
+   ],
+   "text": "ANIM_START 10 0 0"
+  },
+  {
+   "pc": 315,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -1,
+    130
+   ],
+   "text": "CALL_VAR label(obj#1.var + 130)"
+  },
+  {
+   "pc": 319,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -1
+   ],
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 322,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 323,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    7
+   ],
+   "text": "ANIM_STOP 7"
+  },
+  {
+   "pc": 325,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    4,
+    0,
+    0
+   ],
+   "text": "ANIM_START 4 0 0"
+  },
+  {
+   "pc": 329,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    19
+   ],
+   "text": "MSG \"«Go, my son, and don't forget...»\\«A spoonful of oil before dinner!»\""
+  },
+  {
+   "pc": 331,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -1,
+    2
+   ],
+   "text": "SET_VAR obj#1 2"
+  },
+  {
+   "pc": 335,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    25,
+    2
+   ],
+   "text": "SET_GVAR gvar25 = 2"
+  },
+  {
+   "pc": 338,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 339,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    23,
+    0
+   ],
+   "text": "IF_VAR gvar23 == 0"
+  },
+  {
+   "pc": 343,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    5,
+    5,
+    0
+   ],
+   "text": "EXTERN 5 5 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 350,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    23,
+    1
+   ],
+   "text": "IF_VAR gvar23 == 1"
+  },
+  {
+   "pc": 354,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    5,
+    5,
+    0
+   ],
+   "text": "EXTERN 5 5 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 361,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    23,
+    2
+   ],
+   "text": "IF_VAR gvar23 == 2"
+  },
+  {
+   "pc": 365,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    5,
+    1,
+    0
+   ],
+   "text": "EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 372,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    23,
+    3
+   ],
+   "text": "IF_VAR gvar23 == 3"
+  },
+  {
+   "pc": 376,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    5,
+    5,
+    0
+   ],
+   "text": "EXTERN 5 5 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 383,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  }
+ ],
+ "messages": {
+  "A": [
+   "Text Error",
+   "«Nice day, imperial brother!»",
+   "«Mother Lio sent me »\\«a telepathic message...»",
+   "«You want a DARC from the Teknos...»\\«Excellent idea!»",
+   "«Unfortunately, our great priest,»\\«Saar Soufi has disappeared...»",
+   "«In his absence, only Monh»\\«the hermit, controls the DARC!»",
+   "«He's on an island in the desert»\\«with his pet octopuses!»",
+   "«Your vessel will take you!»\\«If Rachnou guides you, you'll find it!»",
+   "«Mohn told us you'd returned!»",
+   "«To find Saar Soufi you must...»\\«face the palace guards!»",
+   "«Konrad Lonasi has Saar in prison.»",
+   "«If you defeat his guards,»\\«he'll make you a proposition...»",
+   "«Good luck,»\\«and may Rachnou keep you happy!»",
+   "«You must go to the West»\\«and defeat the palace guards!»",
+   "«No other way to free Saar Soufi!»",
+   "«We salute you, great hero!»",
+   "«You've freed our spiritual chief.»",
+   "«Now Rachnou loves you!»",
+   "«Find Monh in the desert»\\«and the DARC is yours!»",
+   "«Go, my son, and don't forget...»\\«A spoonful of oil before dinner!»"
+  ],
+  "B": [
+   "Text Error",
+   "«Belle journée, mon frêre impérial!»",
+   "«Mother Lio m'a communiqué un message télépathique...»",
+   "«Vous désirez procurer un D.A.R.C aux Technos...»\\«Louable idée!»",
+   "«Malheureusement, notre grand prêtre,»\\«le Saar Soufi a disparu...»",
+   "«En son absence, seul Monh,»\\«l'ermite, a le contrôle du DARC!»",
+   "«Il se trouve dans une île au milieu du désert»\\«avec ses pieuvres familières!»",
+   "«Votre vaisseau va vous prendre!»\\«Si Rachnou vous guide, vous le trouverez!»",
+   "«Frère Mohn nous a prévénu de ton retour!»",
+   "«Pour retrouver le Saar Soufi...»\\«Tu vas devoir affronter les gardes du palais!»",
+   "«Konrad Lonasi garde le Saar emprisonné...»",
+   "«Si tu vaincs ses gardes,»\\«il te fera une proposition...»",
+   "«Bonne chance,»\\«et que Rachnou t'accompagne dans la félicité!»",
+   "«Tu dois te rendre à l'est»\\«et vaincre les gardes du palais!»",
+   "«C'est la seule façon de délivrer le Saar Soufi!»",
+   "«Nous te saluons, remarquable héros!»",
+   "«Tu as délivré notre chef spirituel...»",
+   "«Tu est le bien aimé de Rachnou!»",
+   "«Va trouver Monh au milieu du désert»\\«et tu auras le D.A.R.C!...»",
+   "«Va, mon fils, et surtout...»\\«Prends une cuillère d'huile avant de dîner!»"
+  ],
+  "C": [
+   "Text Error",
+   "«Bella giornata, fratello imperiale!»",
+   "«Mother Lio m'ha comunicato»\\«un messaggio telepatico...»",
+   "«Vorreste procurare un D.A.R.C ai Teckno...»\\«Lodevole idea!»",
+   "«Sfortunatamente, il nostro grande sacerdote,»\\«il Saar Soufi è scomparso...»",
+   "«In sua assenza, solo Monh,»\\«l'eremita, ha il controllo del DARC!»",
+   "«Si trova in un'isola in mezzo al deserto»\\«con le sue piovre amate!»",
+   "«Il vostro vascello vi prenderà!»\\«Se Rachnù vi guida, lo troverete!»",
+   "«Fratello Mohn ci ha avvertito del tuo ritorno!»",
+   "«Per ritrovare il Saar Soufi...»\\«Dovrai affrontare le guardie del palazzo!»",
+   "«Konrad Lonasi ha imprigionato il Saar ...»",
+   "«Se vinci le sue guardie,»\\«ti farà una proposta...»",
+   "«Buona fortuna,»\\«e che Rachnù t'accompagni nella tua felicità!»",
+   "«Devi andare ad ovest»\\«e vincere le guardie del palazzo!»",
+   "«E' il solo modo di liberare il Saar Soufi!»",
+   "«Salute a te, eccellente eroe!»",
+   "«Hai liberato il nostro capo spirituale...»",
+   "«Sei il beneamato di Rachnù!»",
+   "«Andate a trovare Monh in mezzo al deserto»\\«e avrete il D.A.R.C.»",
+   "«Va', figlio, e soprattutto...»\\«Prendi un cucchiaio di olio prima di cenare!»"
+  ],
+  "D": [
+   "Text Error",
+   "«Feliz día, ¡hermano mío imperial!»",
+   "«Mother Lio me ha comunicado»\\«un mensaje telepático...»",
+   "«Deseas tener un D.A.R.C de los Technos...»\\«¡Loable idea!»",
+   "«Por desgracia, el gran sacerdote,»\\«el Saar Soufi ha desaparecido...»",
+   "«En su ausencia,sólo Monh,»\\«¡el ermitaño, tiene el control del DARC!»",
+   "«Se encuentra en medio del desierto»\\«¡con sus pulpos familiares!»",
+   "«Tu nave te recogerá»\\«Si Rachnou te guia, ¡la encontrarás!»",
+   "«Hermano Mohn hemos previsto tu regreso»",
+   "«Para encontrar el Saar Soufi..»\\«¡Cuídate de los guardias de palacio!»",
+   "«¡Konrad Lonasi tiene al Saar prisionero...»",
+   "«Si vences su guardia,»\\«te hará una proposición...»",
+   "«Buena suerte,»\\«y que ¡Rachnou te acompañe en la felicidad!»",
+   "«Deberías volver al Oeste»\\«y ¡vencer a los guardias de palacio!»",
+   "«¡Es la única forma de liberar al Saar Soufi!»",
+   "«¡Te saludamos,¡notable héroe!»",
+   "«Has liberado a nuestro jefe espiritual...»",
+   "«¡Eres el predilecto de Rachnou!»",
+   "«Ve a buscar a Monh en medio del desierto»\\«y tendrás el D.A.R.C!...»",
+   "«Ve, hijo mío, y sobre todo...»\\«¡Toma una cucharada de aceite, antes de la cena!»"
+  ],
+  "E": [
+   "Text Error",
+   "«Prächtiger Tag, mein imperialer Herr!»",
+   "«Mother Lio hat mir eine telepathische»\\« Nachricht zukommen lassen...»",
+   "«Sie wollen den Technos einen KYRO...»\\«beschaffen?! Eine lobenswerte Idee!»",
+   "«Leider ist unser Oberpope,»\\«der Saa Sufi, verschwunden...»",
+   "«So lange er weg ist, hat nur Monh,»\\«der Einsiedler, Zugang zum KYRO!»",
+   "«Er befindet sich auf einer Insel mitten»\\«in der Wüste mit seinen lieben Kraken!»",
+   "«Unser Raumschiff nimmt Sie mit!»\\«Mit Rachnous Hilfe werden Sie ihn finden!»",
+   "«Bruder Mohn hat seine Rückkehr angekündigt!»",
+   "«Um Saa Sufi zu finden...»\\«mußt Du's mit den Palastwachen aufnehmen!»",
+   "«Konrad Lonasi hält den Saa gefangen»",
+   "«Wenn Du seine Wächter besiegst,»\\«wird er Dir ein Angebot machen...»",
+   "«Viel Glück auf Deinem Weg,»\\«und Rachnous Segen begleite Deine Pfade!»",
+   "«Du mußt nach Westen weiter»\\«und die Palastwache besiegen!»",
+   "«Nur so kannst Du den Saa Sufi befreien!»",
+   "«Wir grüßen Dich, edler Held!»",
+   "«Du hast unser geistliches Oberhaupt befreit...»",
+   "«Rachnou liebt Dich!»",
+   "«Geh zu Monh in der Wüste,»\\«er gibt Dir den KYRO!...»",
+   "«Geh hin, mein Sohn...»\\«und vergiß nicht: 1 Löffel öl zum Essen!»"
+  ]
+ },
+ "_consumed": 1436,
+ "messages_trailing_bytes": {
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "D": 0,
+  "E": 0
+ },
+ "extern_calls": [
+  {
+   "pc": 343,
+   "sub": 5,
+   "a": 5,
+   "b": 0,
+   "meaning": "goto_level"
+  },
+  {
+   "pc": 354,
+   "sub": 5,
+   "a": 5,
+   "b": 0,
+   "meaning": "goto_level"
+  },
+  {
+   "pc": 365,
+   "sub": 5,
+   "a": 1,
+   "b": 0,
+   "meaning": "goto_level"
+  },
+  {
+   "pc": 376,
+   "sub": 5,
+   "a": 5,
+   "b": 0,
+   "meaning": "goto_level"
+  }
+ ]
+}

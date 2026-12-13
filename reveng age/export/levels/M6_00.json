@@ -1,0 +1,5045 @@
+{
+ "game": "age",
+ "format": "age-level-1",
+ "file": "M6_00.DAT",
+ "level": "M6_00",
+ "size": 2190,
+ "planet": 6,
+ "sublevel": 0,
+ "level_code": 600,
+ "header_bytes": [
+  140,
+  140
+ ],
+ "kind": "2d",
+ "view_height_2d": 140,
+ "world_json": "M6_00.json",
+ "species_raw_hex": "00000000000000000000000000000000000000000000000000000000260000041a00320d0300100f0f001700040028000f14030f2f310f001b0004f61e00140f030836380f001300020046001423030f363805001a0005005000192803082f311400220005fb3c000f1e030a040c0100240005f618000a0c0300040c0a00140004003c00191e030f36380f00150005005a00192d03122f3105001600040064001932031236381900260004001600320b03000b0d0f000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+ "creature_species": [
+  {
+   "id": 2,
+   "name_str": 38,
+   "names": {
+    "A": "«Good luck, my friend!»",
+    "B": "«Bonne chance et courage ami!»",
+    "C": "«Buona fortuna e coraggio amico!»",
+    "D": "«¡Buena suerte y coraje amigo!»",
+    "E": "«Nur Mut und Toi, Toi, Toi, mein Freund!»"
+   },
+   "b02_speed": 0,
+   "b03": 4,
+   "hp": 26,
+   "b06_attack_period": 50,
+   "b07_attack_power": 13,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 16,
+   "b0B_anim": 15,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "260000041a00320d0300100f0f00"
+  },
+  {
+   "id": 3,
+   "name_str": 23,
+   "names": {
+    "A": "«You've got to go to the factory!»",
+    "B": "«Vous avez compris, il faut aller à l'usine!»",
+    "C": "«Avete capito, dobbiamo andare in fabbrica!»",
+    "D": "«Has entendido, ¡es necesario ir a la fábrica!»",
+    "E": "«Sie haben verstanden: auf zur Fabrik!»"
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 40,
+   "b06_attack_period": 15,
+   "b07_attack_power": 20,
+   "b08_attack_type": 3,
+   "b09_protection": 15,
+   "b0A_aggressive": 47,
+   "b0B_anim": 49,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "1700040028000f14030f2f310f00"
+  },
+  {
+   "id": 4,
+   "name_str": 27,
+   "names": {
+    "A": "«The Gravitik bomb is there!»",
+    "B": "«C'est là que vous trouverez la bombe Gravitik!»",
+    "C": "«E'là che troverete la bomba Gravitik!»",
+    "D": "«¡Es allí donde encontrarás la bomba Gravitik!»",
+    "E": "«Dort finden Sie eine Gravitik-Bombe!»"
+   },
+   "b02_speed": 4,
+   "b03": 246,
+   "hp": 30,
+   "b06_attack_period": 20,
+   "b07_attack_power": 15,
+   "b08_attack_type": 3,
+   "b09_protection": 8,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "1b0004f61e00140f030836380f00"
+  },
+  {
+   "id": 5,
+   "name_str": 19,
+   "names": {
+    "A": "«I'll say no more...»",
+    "B": "«Je ne dirai rien de plus...»",
+    "C": "«Non dirò più niente...»",
+    "D": "«No diré nada más...»",
+    "E": "«Weiter sag ich dazu nichts mehr...»"
+   },
+   "b02_speed": 2,
+   "b03": 0,
+   "hp": 70,
+   "b06_attack_period": 20,
+   "b07_attack_power": 35,
+   "b08_attack_type": 3,
+   "b09_protection": 15,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 5,
+   "b0D": 0,
+   "raw": "1300020046001423030f36380500"
+  },
+  {
+   "id": 6,
+   "name_str": 26,
+   "names": {
+    "A": "«Did you go to the Tekno factory?»",
+    "B": "«Etes-vous passé à l'usine Techno?»",
+    "C": "«Siete passati alla Teckno?»",
+    "D": "«¿ Has entrado en la fábrica Techno ?»",
+    "E": "«Waren Sie zur Techno-Fabrik?»"
+   },
+   "b02_speed": 5,
+   "b03": 0,
+   "hp": 80,
+   "b06_attack_period": 25,
+   "b07_attack_power": 40,
+   "b08_attack_type": 3,
+   "b09_protection": 8,
+   "b0A_aggressive": 47,
+   "b0B_anim": 49,
+   "b0C_anim": 20,
+   "b0D": 0,
+   "raw": "1a0005005000192803082f311400"
+  },
+  {
+   "id": 7,
+   "name_str": 34,
+   "names": {
+    "A": "«Greetings, wise imperial envoy.»",
+    "B": "«Salut, sage envoyé de l'Empire.»",
+    "C": "«Salve, saggio inviato dell'Impero.»",
+    "D": "«Hola, sabio enviado del Imperio.»",
+    "E": "«Sei gegrüßt, kluger Imperiumsbotschafter!»"
+   },
+   "b02_speed": 5,
+   "b03": 251,
+   "hp": 60,
+   "b06_attack_period": 15,
+   "b07_attack_power": 30,
+   "b08_attack_type": 3,
+   "b09_protection": 10,
+   "b0A_aggressive": 4,
+   "b0B_anim": 12,
+   "b0C_anim": 1,
+   "b0D": 0,
+   "raw": "220005fb3c000f1e030a040c0100"
+  },
+  {
+   "id": 8,
+   "name_str": 36,
+   "names": {
+    "A": "«Can't you find the church?»",
+    "B": "«Vous avez un problème pour trouver l'Eglise?»",
+    "C": "«Avete un problema per trovare la Chiesa?»",
+    "D": "«¿Has tenido problemas»\\«para encontrar la Iglesia?»",
+    "E": "«Sie haben Schwierigkeiten,»\\«die Kirche zu finden?»"
+   },
+   "b02_speed": 5,
+   "b03": 246,
+   "hp": 24,
+   "b06_attack_period": 10,
+   "b07_attack_power": 12,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 4,
+   "b0B_anim": 12,
+   "b0C_anim": 10,
+   "b0D": 0,
+   "raw": "240005f618000a0c0300040c0a00"
+  },
+  {
+   "id": 9,
+   "name_str": 20,
+   "names": {
+    "A": "«Your health!»",
+    "B": "«A la vôtre!»",
+    "C": "«Alla vostra!»",
+    "D": "«¡Salud!»",
+    "E": "«Auf Ihr Wohl!»"
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 60,
+   "b06_attack_period": 25,
+   "b07_attack_power": 30,
+   "b08_attack_type": 3,
+   "b09_protection": 15,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "140004003c00191e030f36380f00"
+  },
+  {
+   "id": 10,
+   "name_str": 21,
+   "names": {
+    "A": "«Want to leave the bar? Yes/No!»",
+    "B": "«Vous désirez sortir du Bar? Oui/Non!»",
+    "C": "«Desiderate uscire dal Bar? Sì/No!»",
+    "D": "«¿Deseas salir del Bar? ¡Si/No!»",
+    "E": "«Möchten Sie die Bar verlassen? Ja/Nein!»"
+   },
+   "b02_speed": 5,
+   "b03": 0,
+   "hp": 90,
+   "b06_attack_period": 25,
+   "b07_attack_power": 45,
+   "b08_attack_type": 3,
+   "b09_protection": 18,
+   "b0A_aggressive": 47,
+   "b0B_anim": 49,
+   "b0C_anim": 5,
+   "b0D": 0,
+   "raw": "150005005a00192d03122f310500"
+  },
+  {
+   "id": 11,
+   "name_str": 22,
+   "names": {
+    "A": "«See you around!»",
+    "B": "«A la prochaine!»",
+    "C": "«A presto!»",
+    "D": "«¡Hasta la próxima!»",
+    "E": "«Bis zum nächsten Mal!»"
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 100,
+   "b06_attack_period": 25,
+   "b07_attack_power": 50,
+   "b08_attack_type": 3,
+   "b09_protection": 18,
+   "b0A_aggressive": 54,
+   "b0B_anim": 56,
+   "b0C_anim": 25,
+   "b0D": 0,
+   "raw": "1600040064001932031236381900"
+  },
+  {
+   "id": 12,
+   "name_str": 38,
+   "names": {
+    "A": "«Good luck, my friend!»",
+    "B": "«Bonne chance et courage ami!»",
+    "C": "«Buona fortuna e coraggio amico!»",
+    "D": "«¡Buena suerte y coraje amigo!»",
+    "E": "«Nur Mut und Toi, Toi, Toi, mein Freund!»"
+   },
+   "b02_speed": 4,
+   "b03": 0,
+   "hp": 22,
+   "b06_attack_period": 50,
+   "b07_attack_power": 11,
+   "b08_attack_type": 3,
+   "b09_protection": 0,
+   "b0A_aggressive": 11,
+   "b0B_anim": 13,
+   "b0C_anim": 15,
+   "b0D": 0,
+   "raw": "260004001600320b03000b0d0f00"
+  }
+ ],
+ "segment_repeaters_raw": [
+  [
+   -1,
+   250,
+   50,
+   100
+  ],
+  [
+   -1,
+   250,
+   100,
+   150
+  ],
+  [
+   -1,
+   250,
+   50,
+   100
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   0,
+   0,
+   0
+  ]
+ ],
+ "segment_repeaters": [],
+ "list_a": [],
+ "list_b": [],
+ "horizon_word": 1525,
+ "params": [
+  900,
+  25,
+  20,
+  10,
+  575,
+  75,
+  580,
+  30,
+  200,
+  100,
+  10,
+  100,
+  700,
+  10,
+  10,
+  5,
+  120,
+  60,
+  45,
+  90,
+  48,
+  224,
+  1,
+  0,
+  256,
+  70,
+  25,
+  100,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "params_named": {
+  "reach_range": 75,
+  "npc_stop_distance": 580,
+  "npc_fire_range": 30,
+  "oxygen_drain_period": 200,
+  "bump_margin": 10,
+  "screen_drain_factor": 100,
+  "npc_wake_range": 700,
+  "inventory_capacity": 10,
+  "stun_time_spherogel": 120,
+  "stun_time_kind2": 60,
+  "stun_time_kind4": 45,
+  "stun_time_stunner": 90,
+  "stun_time_kind10": 48,
+  "combat_dose_bonus_on_load": 224,
+  "p2C": 1,
+  "p2E": 0,
+  "repeater_cadence": 70,
+  "p34_player": 25,
+  "p36_player": 100
+ },
+ "entities": [],
+ "sounds": [],
+ "triggers": [
+  {
+   "index": 0,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 98,
+   "script_offset": 0,
+   "param_meaning": "fresh entry (low detail)",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  SET_CLICK_ACTION gvar20+50",
+    "0003  VIEW_MODE 1",
+    "0005  HOTSPOT 10 0",
+    "0008  IF_VAR gvar20 == 0",
+    "0012  SKIP 1",
+    "0014  SKIP 8",
+    "0016  ANIM_START 14 1 0",
+    "0020  ANIM_START 5 1 0",
+    "0024  ANIM_START 16 1 0",
+    "0028  ANIM_STOP 16",
+    "0030  ANIM_START 0 4 0",
+    "0034  ANIM_START 9 4 0",
+    "0038  MSG \"«A new guy in the Centaurians bar!»\"",
+    "0040  END",
+    "0041  IF_VAR gvar20 == 1",
+    "0045  SKIP 1",
+    "0047  SKIP 6",
+    "0049  ANIM_START 6 1 0",
+    "0053  ANIM_START 7 1 0",
+    "0057  ANIM_START 14 1 0",
+    "0061  ANIM_START 5 1 0",
+    "0065  ANIM_START 0 1 0",
+    "0069  END",
+    "0070  IF_VAR gvar20 == 2",
+    "0074  SKIP 1",
+    "0076  SKIP 12",
+    "0078  HOTSPOT 10 1",
+    "0081  HOTSPOT 8 0",
+    "0084  HOTSPOT 2 0",
+    "0087  HOTSPOT 7 0",
+    "0090  ANIM_START 6 1 0",
+    "0094  ANIM_START 7 1 0",
+    "0098  ANIM_START 14 1 0",
+    "0102  ANIM_START 16 1 0",
+    "0106  ANIM_START 5 1 0",
+    "0110  ANIM_START 11 1 0",
+    "0114  ANIM_START 10 4 0",
+    "0118  END",
+    "0119  IF_VAR gvar20 == 3",
+    "0123  SKIP 1",
+    "0125  SKIP 6",
+    "0127  ANIM_START 6 1 0",
+    "0131  ANIM_START 7 1 0",
+    "0135  ANIM_START 14 1 0",
+    "0139  ANIM_START 5 1 0",
+    "0143  ANIM_START 0 1 0",
+    "0147  END",
+    "0148  IF_VAR gvar20 == 4",
+    "0152  SKIP 1",
+    "0154  SKIP 8",
+    "0156  ANIM_START 14 0 0",
+    "0160  ANIM_START 5 1 0",
+    "0164  ANIM_START 16 1 0",
+    "0168  ANIM_STOP 16",
+    "0170  ANIM_START 0 4 0",
+    "0174  ANIM_START 9 4 0",
+    "0178  MSG \"«Look at our sad loverboy!»\\«Nyark, Nyark!»\"",
+    "0180  END",
+    "0181  END"
+   ]
+  },
+  {
+   "index": 1,
+   "key": -999,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 99,
+   "script_offset": 0,
+   "param_meaning": "fresh entry (high detail) / use",
+   "key_meaning": "world",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0000  SET_CLICK_ACTION gvar20+50",
+    "0003  VIEW_MODE 1",
+    "0005  HOTSPOT 10 0",
+    "0008  IF_VAR gvar20 == 0",
+    "0012  SKIP 1",
+    "0014  SKIP 8",
+    "0016  ANIM_START 14 1 0",
+    "0020  ANIM_START 5 1 0",
+    "0024  ANIM_START 16 1 0",
+    "0028  ANIM_STOP 16",
+    "0030  ANIM_START 0 4 0",
+    "0034  ANIM_START 9 4 0",
+    "0038  MSG \"«A new guy in the Centaurians bar!»\"",
+    "0040  END",
+    "0041  IF_VAR gvar20 == 1",
+    "0045  SKIP 1",
+    "0047  SKIP 6",
+    "0049  ANIM_START 6 1 0",
+    "0053  ANIM_START 7 1 0",
+    "0057  ANIM_START 14 1 0",
+    "0061  ANIM_START 5 1 0",
+    "0065  ANIM_START 0 1 0",
+    "0069  END",
+    "0070  IF_VAR gvar20 == 2",
+    "0074  SKIP 1",
+    "0076  SKIP 12",
+    "0078  HOTSPOT 10 1",
+    "0081  HOTSPOT 8 0",
+    "0084  HOTSPOT 2 0",
+    "0087  HOTSPOT 7 0",
+    "0090  ANIM_START 6 1 0",
+    "0094  ANIM_START 7 1 0",
+    "0098  ANIM_START 14 1 0",
+    "0102  ANIM_START 16 1 0",
+    "0106  ANIM_START 5 1 0",
+    "0110  ANIM_START 11 1 0",
+    "0114  ANIM_START 10 4 0",
+    "0118  END",
+    "0119  IF_VAR gvar20 == 3",
+    "0123  SKIP 1",
+    "0125  SKIP 6",
+    "0127  ANIM_START 6 1 0",
+    "0131  ANIM_START 7 1 0",
+    "0135  ANIM_START 14 1 0",
+    "0139  ANIM_START 5 1 0",
+    "0143  ANIM_START 0 1 0",
+    "0147  END",
+    "0148  IF_VAR gvar20 == 4",
+    "0152  SKIP 1",
+    "0154  SKIP 8",
+    "0156  ANIM_START 14 0 0",
+    "0160  ANIM_START 5 1 0",
+    "0164  ANIM_START 16 1 0",
+    "0168  ANIM_STOP 16",
+    "0170  ANIM_START 0 4 0",
+    "0174  ANIM_START 9 4 0",
+    "0178  MSG \"«Look at our sad loverboy!»\\«Nyark, Nyark!»\"",
+    "0180  END",
+    "0181  END"
+   ]
+  },
+  {
+   "index": 2,
+   "key": 1,
+   "w2": 10,
+   "w4": 10,
+   "event": "near_repeat",
+   "event_code": 41,
+   "param": 0,
+   "script_offset": 182,
+   "param_meaning": "",
+   "key_meaning": "obj#1 VEHIC01.3D id=1",
+   "w2_meaning": "frames to count (EV) / reload (AT)",
+   "w4_meaning": "counter",
+   "script": [
+    "0182  CALL 1",
+    "0184  END"
+   ]
+  },
+  {
+   "index": 3,
+   "key": 1,
+   "w2": 12,
+   "w4": 12,
+   "event": "near_repeat",
+   "event_code": 41,
+   "param": 0,
+   "script_offset": 185,
+   "param_meaning": "",
+   "key_meaning": "obj#1 VEHIC01.3D id=1",
+   "w2_meaning": "frames to count (EV) / reload (AT)",
+   "w4_meaning": "counter",
+   "script": [
+    "0185  CALL 2",
+    "0187  END"
+   ]
+  },
+  {
+   "index": 4,
+   "key": 30,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 188,
+   "param_meaning": "",
+   "key_meaning": "label 30",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0188  MSG \"«Can I help you?...»\"",
+    "0190  END"
+   ]
+  },
+  {
+   "index": 5,
+   "key": 31,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 191,
+   "param_meaning": "",
+   "key_meaning": "label 31",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0191  MSG \"«Leave me alone!»\"",
+    "0193  END"
+   ]
+  },
+  {
+   "index": 6,
+   "key": 32,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 194,
+   "param_meaning": "",
+   "key_meaning": "label 32",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0194  MSG \"«OK, that's enough!»\\«I've nothing to say!»\"",
+    "0196  SET_VAR obj#3 1",
+    "0200  END"
+   ]
+  },
+  {
+   "index": 7,
+   "key": -1000,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 0,
+   "script_offset": 201,
+   "param_meaning": "any",
+   "key_meaning": "2D hotspot 0",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0201  ANIM_START 4 0 0",
+    "0205  CALL_VAR label(obj#3.var + 30)",
+    "0209  INC_VAR obj#3",
+    "0212  END"
+   ]
+  },
+  {
+   "index": 8,
+   "key": -1012,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 0,
+   "script_offset": 213,
+   "param_meaning": "any",
+   "key_meaning": "2D hotspot 12",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0213  ANIM_START 13 0 0",
+    "0217  END"
+   ]
+  },
+  {
+   "index": 9,
+   "key": -1011,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 0,
+   "script_offset": 218,
+   "param_meaning": "any",
+   "key_meaning": "2D hotspot 11",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0218  IF_VAR obj#20.var == 1",
+    "0222  SKIP 4",
+    "0224  ANIM_STOP 5",
+    "0226  MSG \"«Clik!!!»\"",
+    "0228  SET_VAR obj#20 1",
+    "0232  END",
+    "0233  ANIM_RESUME 5",
+    "0235  MSG \"«Clak!!!»\"",
+    "0237  SET_VAR obj#20 0",
+    "0241  END"
+   ]
+  },
+  {
+   "index": 10,
+   "key": -1001,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 0,
+   "script_offset": 242,
+   "param_meaning": "any",
+   "key_meaning": "2D hotspot 1",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0242  IF_VAR obj#4.var == 1",
+    "0246  SKIP 4",
+    "0248  ANIM_START 15 0 0",
+    "0252  MSG \"«My name is Manuelle...»\"",
+    "0254  SET_VAR obj#4 1",
+    "0258  END",
+    "0259  ANIM_START 15 8 1",
+    "0263  MSG \"«Mmmh!... See you in another game.»\"",
+    "0265  SET_VAR obj#4 0",
+    "0269  END"
+   ]
+  },
+  {
+   "index": 11,
+   "key": -1002,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 0,
+   "script_offset": 270,
+   "param_meaning": "any",
+   "key_meaning": "2D hotspot 2",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0270  IF_VAR obj#5.var == 1",
+    "0274  SKIP 3",
+    "0276  ANIM_START 6 1 0",
+    "0280  SET_VAR obj#5 1",
+    "0284  END",
+    "0285  ANIM_STOP 6",
+    "0287  SET_VAR obj#5 0",
+    "0291  END"
+   ]
+  },
+  {
+   "index": 12,
+   "key": -1007,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 0,
+   "script_offset": 292,
+   "param_meaning": "any",
+   "key_meaning": "2D hotspot 7",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0292  IF_VAR obj#6.var == 1",
+    "0296  SKIP 3",
+    "0298  ANIM_START 7 1 0",
+    "0302  SET_VAR obj#6 1",
+    "0306  END",
+    "0307  ANIM_STOP 7",
+    "0309  SET_VAR obj#6 0",
+    "0313  END"
+   ]
+  },
+  {
+   "index": 13,
+   "key": 40,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 314,
+   "param_meaning": "",
+   "key_meaning": "label 40",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0314  MSG \"«Hello! I'm your contact on Kaiser!»\"",
+    "0316  END"
+   ]
+  },
+  {
+   "index": 14,
+   "key": 41,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 317,
+   "param_meaning": "",
+   "key_meaning": "label 41",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0317  MSG \"«Bad news, Dale has disappeared.»\"",
+    "0319  END"
+   ]
+  },
+  {
+   "index": 15,
+   "key": 42,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 320,
+   "param_meaning": "",
+   "key_meaning": "label 42",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0320  MSG \"«Ask that weird beside me!»\"",
+    "0322  END"
+   ]
+  },
+  {
+   "index": 16,
+   "key": 43,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 323,
+   "param_meaning": "",
+   "key_meaning": "label 43",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0323  MSG \"«He knows the whole story...»\"",
+    "0325  SET_VAR obj#9 1",
+    "0329  END"
+   ]
+  },
+  {
+   "index": 17,
+   "key": 44,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 330,
+   "param_meaning": "",
+   "key_meaning": "label 44",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0330  MSG \"«That's all I know!»\\«I can only repeat myself...»\"",
+    "0332  END"
+   ]
+  },
+  {
+   "index": 18,
+   "key": 45,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 333,
+   "param_meaning": "",
+   "key_meaning": "label 45",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0333  MSG \"«Bad news, Dale has disappeared.»\"",
+    "0335  END"
+   ]
+  },
+  {
+   "index": 19,
+   "key": 46,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 336,
+   "param_meaning": "",
+   "key_meaning": "label 46",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0336  MSG \"«Ask that weird beside me!»\"",
+    "0338  END"
+   ]
+  },
+  {
+   "index": 20,
+   "key": 47,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 339,
+   "param_meaning": "",
+   "key_meaning": "label 47",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0339  MSG \"«He knows the whole story...»\"",
+    "0341  END"
+   ]
+  },
+  {
+   "index": 21,
+   "key": 48,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 342,
+   "param_meaning": "",
+   "key_meaning": "label 48",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0342  MSG \"«What's wrong with you!?!»\"",
+    "0344  SET_VAR obj#8 4",
+    "0348  END"
+   ]
+  },
+  {
+   "index": 22,
+   "key": 49,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 349,
+   "param_meaning": "",
+   "key_meaning": "label 49",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0349  MSG \"«You've got to go to the factory!»\"",
+    "0351  END"
+   ]
+  },
+  {
+   "index": 23,
+   "key": 50,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 352,
+   "param_meaning": "",
+   "key_meaning": "label 50",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0352  MSG \"«You'll find this pass useful...»\"",
+    "0354  ITEM_PUT item29",
+    "0356  AFTER 3 87",
+    "0359  END"
+   ]
+  },
+  {
+   "index": 24,
+   "key": 51,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 360,
+   "param_meaning": "",
+   "key_meaning": "label 51",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0360  MSG \"«You'll find this pass useful...»\"",
+    "0362  SET_VAR obj#8 10",
+    "0366  END"
+   ]
+  },
+  {
+   "index": 25,
+   "key": -1003,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 50,
+   "script_offset": 367,
+   "param_meaning": "action 50",
+   "key_meaning": "2D hotspot 3",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0367  ANIM_START 1 2 0",
+    "0371  CALL_VAR label(obj#8.var + 40)",
+    "0375  INC_VAR obj#8",
+    "0378  END"
+   ]
+  },
+  {
+   "index": 26,
+   "key": 60,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 379,
+   "param_meaning": "",
+   "key_meaning": "label 60",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0379  MSG \"«Nyark... Nyark...»\"",
+    "0381  END"
+   ]
+  },
+  {
+   "index": 27,
+   "key": 61,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 382,
+   "param_meaning": "",
+   "key_meaning": "label 61",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0382  MSG \"«I know who took Dale...»\"",
+    "0384  INC_VAR obj#9",
+    "0387  END"
+   ]
+  },
+  {
+   "index": 28,
+   "key": 62,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 388,
+   "param_meaning": "",
+   "key_meaning": "label 62",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0388  MSG \"«You must trade a Gravitik bomb»\\«to get her back...»\"",
+    "0390  INC_VAR obj#9",
+    "0393  SET_VAR obj#8 9",
+    "0397  END"
+   ]
+  },
+  {
+   "index": 29,
+   "key": 63,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 398,
+   "param_meaning": "",
+   "key_meaning": "label 63",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0398  MSG \"«Go and find one, then!...»\\«Otherwise!...»\"",
+    "0400  INC_VAR obj#9",
+    "0403  END"
+   ]
+  },
+  {
+   "index": 30,
+   "key": 64,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 404,
+   "param_meaning": "",
+   "key_meaning": "label 64",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0404  MSG \"«I'll say no more...»\"",
+    "0406  SET_VAR obj#9 0",
+    "0410  END"
+   ]
+  },
+  {
+   "index": 31,
+   "key": -1008,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 50,
+   "script_offset": 411,
+   "param_meaning": "action 50",
+   "key_meaning": "2D hotspot 8",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0411  ANIM_START 9 4 0",
+    "0415  CALL_VAR label(obj#9.var + 60)",
+    "0419  END"
+   ]
+  },
+  {
+   "index": 32,
+   "key": -1005,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 0,
+   "script_offset": 420,
+   "param_meaning": "any",
+   "key_meaning": "2D hotspot 5",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0420  MSG \"«Your health!»\"",
+    "0422  CALL 1",
+    "0424  END"
+   ]
+  },
+  {
+   "index": 33,
+   "key": -1006,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 0,
+   "script_offset": 420,
+   "param_meaning": "any",
+   "key_meaning": "2D hotspot 6",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0420  MSG \"«Your health!»\"",
+    "0422  CALL 1",
+    "0424  END"
+   ]
+  },
+  {
+   "index": 34,
+   "key": -1014,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 50,
+   "script_offset": 420,
+   "param_meaning": "action 50",
+   "key_meaning": "2D hotspot 14",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0420  MSG \"«Your health!»\"",
+    "0422  CALL 1",
+    "0424  END"
+   ]
+  },
+  {
+   "index": 35,
+   "key": 87,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 425,
+   "param_meaning": "",
+   "key_meaning": "label 87",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0425  MSG \"«See you around!»\"",
+    "0427  CALL 3",
+    "0429  SET_GVAR gvar90 = 1",
+    "0432  SET_GVAR gvar24 = 0",
+    "0435  EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+   ]
+  },
+  {
+   "index": 36,
+   "key": 1,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 443,
+   "param_meaning": "",
+   "key_meaning": "label 1",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0443  ANIM_START 2 0 0",
+    "0447  ANIM_START 8 2 3",
+    "0451  END"
+   ]
+  },
+  {
+   "index": 37,
+   "key": 2,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 452,
+   "param_meaning": "",
+   "key_meaning": "label 2",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0452  ANIM_START 13 0 0",
+    "0456  END"
+   ]
+  },
+  {
+   "index": 38,
+   "key": 3,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 457,
+   "param_meaning": "",
+   "key_meaning": "label 3",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0457  IF_VAR gvar20 == 0",
+    "0461  SKIP 1",
+    "0463  SKIP 2",
+    "0465  SET_GVAR gvar20 = 1",
+    "0468  SET_GVAR gvar22 = 1",
+    "0471  END"
+   ]
+  },
+  {
+   "index": 39,
+   "key": 100,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 472,
+   "param_meaning": "",
+   "key_meaning": "label 100",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0472  MSG \"«You again?!?»\"",
+    "0474  END"
+   ]
+  },
+  {
+   "index": 40,
+   "key": 101,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 475,
+   "param_meaning": "",
+   "key_meaning": "label 101",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0475  MSG \"«Did you go to the Tekno factory?»\"",
+    "0477  END"
+   ]
+  },
+  {
+   "index": 41,
+   "key": 102,
+   "w2": 0,
+   "w4": -1,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 478,
+   "param_meaning": "",
+   "key_meaning": "label 102",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0478  MSG \"«The Gravitik bomb is there!»\"",
+    "0480  END"
+   ]
+  },
+  {
+   "index": 42,
+   "key": 103,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 481,
+   "param_meaning": "",
+   "key_meaning": "label 103",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0481  MSG \"«He works for General Massadeh»\"",
+    "0483  END"
+   ]
+  },
+  {
+   "index": 43,
+   "key": 104,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 484,
+   "param_meaning": "",
+   "key_meaning": "label 104",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0484  MSG \"«They're plotting against Lonasi!...»\"",
+    "0486  END"
+   ]
+  },
+  {
+   "index": 44,
+   "key": 105,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 487,
+   "param_meaning": "",
+   "key_meaning": "label 105",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0487  MSG \"«Go to the factory with the pass!»\"",
+    "0489  END"
+   ]
+  },
+  {
+   "index": 45,
+   "key": 106,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 490,
+   "param_meaning": "",
+   "key_meaning": "label 106",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0490  MSG \"«Good luck!»\"",
+    "0492  AFTER 10 87",
+    "0495  END"
+   ]
+  },
+  {
+   "index": 46,
+   "key": -1003,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 51,
+   "script_offset": 496,
+   "param_meaning": "action 51",
+   "key_meaning": "2D hotspot 3",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0496  IF_VAR obj#8.var == 7",
+    "0500  SKIP 4",
+    "0502  ANIM_STOP 0",
+    "0504  ANIM_START 1 2 0",
+    "0508  CALL_VAR label(obj#8.var + 100)",
+    "0512  INC_VAR obj#8",
+    "0515  END"
+   ]
+  },
+  {
+   "index": 47,
+   "key": 110,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 516,
+   "param_meaning": "",
+   "key_meaning": "label 110",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0516  MSG \"«Good day, noble imperial brother!»\"",
+    "0518  END"
+   ]
+  },
+  {
+   "index": 48,
+   "key": 111,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 519,
+   "param_meaning": "",
+   "key_meaning": "label 111",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0519  MSG \"«My name is Mother Lio!»\"",
+    "0521  END"
+   ]
+  },
+  {
+   "index": 49,
+   "key": 112,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 522,
+   "param_meaning": "",
+   "key_meaning": "label 112",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0522  MSG \"«Yes, our church has a DARC»\\«Thanks be to Rachnou.»\"",
+    "0524  END"
+   ]
+  },
+  {
+   "index": 50,
+   "key": 113,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 525,
+   "param_meaning": "",
+   "key_meaning": "label 113",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0525  MSG \"«I can give you a pass...»\\«Use it to return to our church!»\"",
+    "0527  END"
+   ]
+  },
+  {
+   "index": 51,
+   "key": 114,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 528,
+   "param_meaning": "",
+   "key_meaning": "label 114",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0528  MSG \"«May Rachnou peace be with you!»\"",
+    "0530  END"
+   ]
+  },
+  {
+   "index": 52,
+   "key": 115,
+   "w2": 0,
+   "w4": -1,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 531,
+   "param_meaning": "",
+   "key_meaning": "label 115",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0531  MSG \"«I can tell you no more, brother!»\\«Go to the church!»\"",
+    "0533  SET_GVAR gvar20 = 3",
+    "0536  ITEM_PUT item28",
+    "0538  AFTER 10 87",
+    "0541  END"
+   ]
+  },
+  {
+   "index": 53,
+   "key": -1009,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 52,
+   "script_offset": 542,
+   "param_meaning": "action 52",
+   "key_meaning": "2D hotspot 9",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0542  ANIM_START 10 4 0",
+    "0546  CALL_VAR label(obj#10.var + 110)",
+    "0550  INC_VAR obj#10",
+    "0553  IF_VAR obj#10.var == 6",
+    "0557  SET_VAR obj#10 5",
+    "0561  END"
+   ]
+  },
+  {
+   "index": 54,
+   "key": 120,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 562,
+   "param_meaning": "",
+   "key_meaning": "label 120",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0562  MSG \"«Greetings, wise imperial envoy.»\"",
+    "0564  END"
+   ]
+  },
+  {
+   "index": 55,
+   "key": 121,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 565,
+   "param_meaning": "",
+   "key_meaning": "label 121",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0565  MSG \"«Our Teknopopesse, Karin Gestalt,»\\«told me of your mission...»\"",
+    "0567  END"
+   ]
+  },
+  {
+   "index": 56,
+   "key": 122,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 568,
+   "param_meaning": "",
+   "key_meaning": "label 122",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0568  MSG \"«Only the DARC can save us!»\"",
+    "0570  END"
+   ]
+  },
+  {
+   "index": 57,
+   "key": 123,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 571,
+   "param_meaning": "",
+   "key_meaning": "label 123",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0571  MSG \"«Save us from the robots!»\\«Goodbye...»\"",
+    "0573  END"
+   ]
+  },
+  {
+   "index": 58,
+   "key": 124,
+   "w2": 0,
+   "w4": -1,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 574,
+   "param_meaning": "",
+   "key_meaning": "label 124",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0574  MSG \"«Courage, and don't trust anyone!»\\«The streets of Shade aren't safe!»\"",
+    "0576  END"
+   ]
+  },
+  {
+   "index": 59,
+   "key": -1010,
+   "w2": 0,
+   "w4": -1,
+   "event": "action",
+   "event_code": 16,
+   "param": 52,
+   "script_offset": 577,
+   "param_meaning": "action 52",
+   "key_meaning": "2D hotspot 10",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0577  ANIM_STOP 11",
+    "0579  ANIM_START 12 2 11",
+    "0583  CALL_VAR label(obj#11.var + 120)",
+    "0587  INC_VAR obj#11",
+    "0590  IF_VAR obj#11.var == 5",
+    "0594  SET_VAR obj#11 4",
+    "0598  END"
+   ]
+  },
+  {
+   "index": 60,
+   "key": 130,
+   "w2": 0,
+   "w4": -1,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 599,
+   "param_meaning": "",
+   "key_meaning": "label 130",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0599  MSG \"«Hi, old comrade!»\"",
+    "0601  END"
+   ]
+  },
+  {
+   "index": 61,
+   "key": 131,
+   "w2": 0,
+   "w4": -1,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 602,
+   "param_meaning": "",
+   "key_meaning": "label 131",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0602  MSG \"«Can't you find the church?»\"",
+    "0604  END"
+   ]
+  },
+  {
+   "index": 62,
+   "key": 132,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 605,
+   "param_meaning": "",
+   "key_meaning": "label 132",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0605  MSG \"«She's south-west of the town!»\\«After the forest...»\"",
+    "0607  END"
+   ]
+  },
+  {
+   "index": 63,
+   "key": 133,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 608,
+   "param_meaning": "",
+   "key_meaning": "label 133",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0608  MSG \"«Careful, there are octopuses!»\\«The priests adore this creature...»\"",
+    "0610  END"
+   ]
+  },
+  {
+   "index": 64,
+   "key": 134,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 611,
+   "param_meaning": "",
+   "key_meaning": "label 134",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0611  MSG \"«Good luck, my friend!»\"",
+    "0613  SET_VAR obj#8 3",
+    "0617  AFTER 10 87",
+    "0620  END"
+   ]
+  },
+  {
+   "index": 65,
+   "key": -1003,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 53,
+   "script_offset": 621,
+   "param_meaning": "action 53",
+   "key_meaning": "2D hotspot 3",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0621  ANIM_STOP 0",
+    "0623  ANIM_START 1 2 0",
+    "0627  CALL_VAR label(obj#8.var + 130)",
+    "0631  INC_VAR obj#8",
+    "0634  END"
+   ]
+  },
+  {
+   "index": 66,
+   "key": 140,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 635,
+   "param_meaning": "",
+   "key_meaning": "label 140",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0635  MSG \"«You must go fast now!...»\\«Lonasi refuses any audiences»\"",
+    "0637  END"
+   ]
+  },
+  {
+   "index": 67,
+   "key": 141,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 638,
+   "param_meaning": "",
+   "key_meaning": "label 141",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0638  MSG \"«Hurry to Lonasi's palace!»\"",
+    "0640  END"
+   ]
+  },
+  {
+   "index": 68,
+   "key": 142,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 641,
+   "param_meaning": "",
+   "key_meaning": "label 142",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0641  MSG \"«The only possible way...»\\«past the church, then to the west.»\"",
+    "0643  END"
+   ]
+  },
+  {
+   "index": 69,
+   "key": 143,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 644,
+   "param_meaning": "",
+   "key_meaning": "label 143",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0644  MSG \"«There are many guards and traps!»\"",
+    "0646  END"
+   ]
+  },
+  {
+   "index": 70,
+   "key": 144,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 647,
+   "param_meaning": "",
+   "key_meaning": "label 144",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0647  MSG \"«Good luck!»\\«You'll find Dale!»\"",
+    "0649  SET_VAR obj#8 3",
+    "0653  AFTER 10 87",
+    "0656  END"
+   ]
+  },
+  {
+   "index": 71,
+   "key": -1003,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 54,
+   "script_offset": 657,
+   "param_meaning": "action 54",
+   "key_meaning": "2D hotspot 3",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0657  ANIM_STOP 0",
+    "0659  ANIM_START 1 2 0",
+    "0663  CALL_VAR label(obj#8.var + 140)",
+    "0667  INC_VAR obj#8",
+    "0670  END"
+   ]
+  },
+  {
+   "index": 72,
+   "key": 150,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 671,
+   "param_meaning": "",
+   "key_meaning": "label 150",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0671  MSG \"«You've got the bomb?!?»\"",
+    "0673  END"
+   ]
+  },
+  {
+   "index": 73,
+   "key": 151,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 674,
+   "param_meaning": "",
+   "key_meaning": "label 151",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0674  MSG \"«Hurry if you want to see her...»\\«Nyark Nyark!»\"",
+    "0676  END"
+   ]
+  },
+  {
+   "index": 74,
+   "key": 152,
+   "w2": 0,
+   "w4": -1,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 677,
+   "param_meaning": "",
+   "key_meaning": "label 152",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0677  MSG \"«If you see the Governor...»\\ «Not a word about us, or else!»\"",
+    "0679  END"
+   ]
+  },
+  {
+   "index": 75,
+   "key": 153,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 680,
+   "param_meaning": "",
+   "key_meaning": "label 153",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0680  MSG \"«Anyway...»\\«He won't last long!»\"",
+    "0682  END"
+   ]
+  },
+  {
+   "index": 76,
+   "key": 154,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 683,
+   "param_meaning": "",
+   "key_meaning": "label 154",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0683  MSG \"«General Massadeh will mangle him!»\\«Big fat idiot!»\"",
+    "0685  END"
+   ]
+  },
+  {
+   "index": 77,
+   "key": 155,
+   "w2": 0,
+   "w4": 0,
+   "event": "label",
+   "event_code": 13,
+   "param": 255,
+   "script_offset": 686,
+   "param_meaning": "",
+   "key_meaning": "label 155",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0686  MSG \"«Hurry if you want to see her...»\\«Nyark Nyark!»\"",
+    "0688  SET_VAR obj#9 4",
+    "0692  AFTER 10 87",
+    "0695  END"
+   ]
+  },
+  {
+   "index": 78,
+   "key": -1008,
+   "w2": 0,
+   "w4": 0,
+   "event": "action",
+   "event_code": 16,
+   "param": 54,
+   "script_offset": 696,
+   "param_meaning": "action 54",
+   "key_meaning": "2D hotspot 8",
+   "w2_meaning": "",
+   "w4_meaning": "",
+   "script": [
+    "0696  ANIM_START 9 4 0",
+    "0700  CALL_VAR label(obj#9.var + 150)",
+    "0704  INC_VAR obj#9",
+    "0707  END"
+   ]
+  }
+ ],
+ "script_bytes": 708,
+ "script_code_hex": "4414003c01370a002414000025012508330e010033050100331001003510330004003309040002080024140001250125063306010033070100330e0100330501003300010000241400022501250c370a013708003702003707003306010033070100330e01003310010033050100330b0100330a04000024140003250125063306010033070100330e01003305010033000100002414000425012508330e0000330501003310010035103300040033090400022700000c01000c0200020100020200020323fdff01003304000042fdff1e43fdff00330d00000024ecff0125043505020423ecff01003605020523ecff000024fcff012504330f0000020623fcff0100330f0801020723fcff000024fbff0125033306010023fbff0100350623fbff000024faff0125033307010023faff0100350723faff0000020900020a00020b00020c23f7ff0100020d00020a00020b00020c00020e23f8ff04000217000218161d46035700021823f8ff0a003301020042f8ff2843f8ff00020f00021043f7ff00021143f7ff23f8ff0900021243f7ff00021323f7ff00003309040042f7ff3c0002140c010002160c03415a014118001405000100000000330200003308020300330d000000241400002501250241140141160100021900021a00021b00021c00021d00021e00021f460a570024f8ff07250435003301020042f8ff6443f8ff000220000232000233000234000235000221411403161c460a5700330a040042f6ff6e43f6ff24f6ff0623f6ff0500022200023600023700023800022300350b330c020b42f5ff7843f5ff24f5ff0523f5ff0400022500022400023900023a00022623f8ff03460a570035003301020042f8ff8243f8ff00022800022900022e00022f00022a23f8ff03460a570035003301020042f8ff8c43f8ff00022b00022c00022d00023b00023c00022c23f7ff04460a57003309040042f7ff9643f7ff00",
+ "disassembly": [
+  {
+   "pc": 0,
+   "op": 68,
+   "mnemonic": "SET_CLICK_ACTION",
+   "args": [
+    20
+   ],
+   "text": "SET_CLICK_ACTION gvar20+50"
+  },
+  {
+   "pc": 3,
+   "op": 60,
+   "mnemonic": "VIEW_MODE",
+   "args": [
+    1
+   ],
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 5,
+   "op": 55,
+   "mnemonic": "HOTSPOT",
+   "args": [
+    10,
+    0
+   ],
+   "text": "HOTSPOT 10 0"
+  },
+  {
+   "pc": 8,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    20,
+    0
+   ],
+   "text": "IF_VAR gvar20 == 0"
+  },
+  {
+   "pc": 12,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    1
+   ],
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 14,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    8
+   ],
+   "text": "SKIP 8"
+  },
+  {
+   "pc": 16,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    14,
+    1,
+    0
+   ],
+   "text": "ANIM_START 14 1 0"
+  },
+  {
+   "pc": 20,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    5,
+    1,
+    0
+   ],
+   "text": "ANIM_START 5 1 0"
+  },
+  {
+   "pc": 24,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    16,
+    1,
+    0
+   ],
+   "text": "ANIM_START 16 1 0"
+  },
+  {
+   "pc": 28,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    16
+   ],
+   "text": "ANIM_STOP 16"
+  },
+  {
+   "pc": 30,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    0,
+    4,
+    0
+   ],
+   "text": "ANIM_START 0 4 0"
+  },
+  {
+   "pc": 34,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    9,
+    4,
+    0
+   ],
+   "text": "ANIM_START 9 4 0"
+  },
+  {
+   "pc": 38,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    8
+   ],
+   "text": "MSG \"«A new guy in the Centaurians bar!»\""
+  },
+  {
+   "pc": 40,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 41,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    20,
+    1
+   ],
+   "text": "IF_VAR gvar20 == 1"
+  },
+  {
+   "pc": 45,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    1
+   ],
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 47,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    6
+   ],
+   "text": "SKIP 6"
+  },
+  {
+   "pc": 49,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    1,
+    0
+   ],
+   "text": "ANIM_START 6 1 0"
+  },
+  {
+   "pc": 53,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    7,
+    1,
+    0
+   ],
+   "text": "ANIM_START 7 1 0"
+  },
+  {
+   "pc": 57,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    14,
+    1,
+    0
+   ],
+   "text": "ANIM_START 14 1 0"
+  },
+  {
+   "pc": 61,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    5,
+    1,
+    0
+   ],
+   "text": "ANIM_START 5 1 0"
+  },
+  {
+   "pc": 65,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    0,
+    1,
+    0
+   ],
+   "text": "ANIM_START 0 1 0"
+  },
+  {
+   "pc": 69,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 70,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    20,
+    2
+   ],
+   "text": "IF_VAR gvar20 == 2"
+  },
+  {
+   "pc": 74,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    1
+   ],
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 76,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    12
+   ],
+   "text": "SKIP 12"
+  },
+  {
+   "pc": 78,
+   "op": 55,
+   "mnemonic": "HOTSPOT",
+   "args": [
+    10,
+    1
+   ],
+   "text": "HOTSPOT 10 1"
+  },
+  {
+   "pc": 81,
+   "op": 55,
+   "mnemonic": "HOTSPOT",
+   "args": [
+    8,
+    0
+   ],
+   "text": "HOTSPOT 8 0"
+  },
+  {
+   "pc": 84,
+   "op": 55,
+   "mnemonic": "HOTSPOT",
+   "args": [
+    2,
+    0
+   ],
+   "text": "HOTSPOT 2 0"
+  },
+  {
+   "pc": 87,
+   "op": 55,
+   "mnemonic": "HOTSPOT",
+   "args": [
+    7,
+    0
+   ],
+   "text": "HOTSPOT 7 0"
+  },
+  {
+   "pc": 90,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    1,
+    0
+   ],
+   "text": "ANIM_START 6 1 0"
+  },
+  {
+   "pc": 94,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    7,
+    1,
+    0
+   ],
+   "text": "ANIM_START 7 1 0"
+  },
+  {
+   "pc": 98,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    14,
+    1,
+    0
+   ],
+   "text": "ANIM_START 14 1 0"
+  },
+  {
+   "pc": 102,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    16,
+    1,
+    0
+   ],
+   "text": "ANIM_START 16 1 0"
+  },
+  {
+   "pc": 106,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    5,
+    1,
+    0
+   ],
+   "text": "ANIM_START 5 1 0"
+  },
+  {
+   "pc": 110,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    11,
+    1,
+    0
+   ],
+   "text": "ANIM_START 11 1 0"
+  },
+  {
+   "pc": 114,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    10,
+    4,
+    0
+   ],
+   "text": "ANIM_START 10 4 0"
+  },
+  {
+   "pc": 118,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 119,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    20,
+    3
+   ],
+   "text": "IF_VAR gvar20 == 3"
+  },
+  {
+   "pc": 123,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    1
+   ],
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 125,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    6
+   ],
+   "text": "SKIP 6"
+  },
+  {
+   "pc": 127,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    1,
+    0
+   ],
+   "text": "ANIM_START 6 1 0"
+  },
+  {
+   "pc": 131,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    7,
+    1,
+    0
+   ],
+   "text": "ANIM_START 7 1 0"
+  },
+  {
+   "pc": 135,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    14,
+    1,
+    0
+   ],
+   "text": "ANIM_START 14 1 0"
+  },
+  {
+   "pc": 139,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    5,
+    1,
+    0
+   ],
+   "text": "ANIM_START 5 1 0"
+  },
+  {
+   "pc": 143,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    0,
+    1,
+    0
+   ],
+   "text": "ANIM_START 0 1 0"
+  },
+  {
+   "pc": 147,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 148,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    20,
+    4
+   ],
+   "text": "IF_VAR gvar20 == 4"
+  },
+  {
+   "pc": 152,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    1
+   ],
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 154,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    8
+   ],
+   "text": "SKIP 8"
+  },
+  {
+   "pc": 156,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    14,
+    0,
+    0
+   ],
+   "text": "ANIM_START 14 0 0"
+  },
+  {
+   "pc": 160,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    5,
+    1,
+    0
+   ],
+   "text": "ANIM_START 5 1 0"
+  },
+  {
+   "pc": 164,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    16,
+    1,
+    0
+   ],
+   "text": "ANIM_START 16 1 0"
+  },
+  {
+   "pc": 168,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    16
+   ],
+   "text": "ANIM_STOP 16"
+  },
+  {
+   "pc": 170,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    0,
+    4,
+    0
+   ],
+   "text": "ANIM_START 0 4 0"
+  },
+  {
+   "pc": 174,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    9,
+    4,
+    0
+   ],
+   "text": "ANIM_START 9 4 0"
+  },
+  {
+   "pc": 178,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    39
+   ],
+   "text": "MSG \"«Look at our sad loverboy!»\\«Nyark, Nyark!»\""
+  },
+  {
+   "pc": 180,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 181,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 182,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    1
+   ],
+   "text": "CALL 1"
+  },
+  {
+   "pc": 184,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 185,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    2
+   ],
+   "text": "CALL 2"
+  },
+  {
+   "pc": 187,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 188,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    1
+   ],
+   "text": "MSG \"«Can I help you?...»\""
+  },
+  {
+   "pc": 190,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 191,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    2
+   ],
+   "text": "MSG \"«Leave me alone!»\""
+  },
+  {
+   "pc": 193,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 194,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    3
+   ],
+   "text": "MSG \"«OK, that's enough!»\\«I've nothing to say!»\""
+  },
+  {
+   "pc": 196,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -3,
+    1
+   ],
+   "text": "SET_VAR obj#3 1"
+  },
+  {
+   "pc": 200,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 201,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    4,
+    0,
+    0
+   ],
+   "text": "ANIM_START 4 0 0"
+  },
+  {
+   "pc": 205,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -3,
+    30
+   ],
+   "text": "CALL_VAR label(obj#3.var + 30)"
+  },
+  {
+   "pc": 209,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -3
+   ],
+   "text": "INC_VAR obj#3"
+  },
+  {
+   "pc": 212,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 213,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    13,
+    0,
+    0
+   ],
+   "text": "ANIM_START 13 0 0"
+  },
+  {
+   "pc": 217,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 218,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    -20,
+    1
+   ],
+   "text": "IF_VAR obj#20.var == 1"
+  },
+  {
+   "pc": 222,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    4
+   ],
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 224,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    5
+   ],
+   "text": "ANIM_STOP 5"
+  },
+  {
+   "pc": 226,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    4
+   ],
+   "text": "MSG \"«Clik!!!»\""
+  },
+  {
+   "pc": 228,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -20,
+    1
+   ],
+   "text": "SET_VAR obj#20 1"
+  },
+  {
+   "pc": 232,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 233,
+   "op": 54,
+   "mnemonic": "ANIM_RESUME",
+   "args": [
+    5
+   ],
+   "text": "ANIM_RESUME 5"
+  },
+  {
+   "pc": 235,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    5
+   ],
+   "text": "MSG \"«Clak!!!»\""
+  },
+  {
+   "pc": 237,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -20,
+    0
+   ],
+   "text": "SET_VAR obj#20 0"
+  },
+  {
+   "pc": 241,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 242,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    -4,
+    1
+   ],
+   "text": "IF_VAR obj#4.var == 1"
+  },
+  {
+   "pc": 246,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    4
+   ],
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 248,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    15,
+    0,
+    0
+   ],
+   "text": "ANIM_START 15 0 0"
+  },
+  {
+   "pc": 252,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    6
+   ],
+   "text": "MSG \"«My name is Manuelle...»\""
+  },
+  {
+   "pc": 254,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -4,
+    1
+   ],
+   "text": "SET_VAR obj#4 1"
+  },
+  {
+   "pc": 258,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 259,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    15,
+    8,
+    1
+   ],
+   "text": "ANIM_START 15 8 1"
+  },
+  {
+   "pc": 263,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    7
+   ],
+   "text": "MSG \"«Mmmh!... See you in another game.»\""
+  },
+  {
+   "pc": 265,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -4,
+    0
+   ],
+   "text": "SET_VAR obj#4 0"
+  },
+  {
+   "pc": 269,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 270,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    -5,
+    1
+   ],
+   "text": "IF_VAR obj#5.var == 1"
+  },
+  {
+   "pc": 274,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    3
+   ],
+   "text": "SKIP 3"
+  },
+  {
+   "pc": 276,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    6,
+    1,
+    0
+   ],
+   "text": "ANIM_START 6 1 0"
+  },
+  {
+   "pc": 280,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -5,
+    1
+   ],
+   "text": "SET_VAR obj#5 1"
+  },
+  {
+   "pc": 284,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 285,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    6
+   ],
+   "text": "ANIM_STOP 6"
+  },
+  {
+   "pc": 287,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -5,
+    0
+   ],
+   "text": "SET_VAR obj#5 0"
+  },
+  {
+   "pc": 291,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 292,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    -6,
+    1
+   ],
+   "text": "IF_VAR obj#6.var == 1"
+  },
+  {
+   "pc": 296,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    3
+   ],
+   "text": "SKIP 3"
+  },
+  {
+   "pc": 298,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    7,
+    1,
+    0
+   ],
+   "text": "ANIM_START 7 1 0"
+  },
+  {
+   "pc": 302,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -6,
+    1
+   ],
+   "text": "SET_VAR obj#6 1"
+  },
+  {
+   "pc": 306,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 307,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    7
+   ],
+   "text": "ANIM_STOP 7"
+  },
+  {
+   "pc": 309,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -6,
+    0
+   ],
+   "text": "SET_VAR obj#6 0"
+  },
+  {
+   "pc": 313,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 314,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    9
+   ],
+   "text": "MSG \"«Hello! I'm your contact on Kaiser!»\""
+  },
+  {
+   "pc": 316,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 317,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    10
+   ],
+   "text": "MSG \"«Bad news, Dale has disappeared.»\""
+  },
+  {
+   "pc": 319,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 320,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    11
+   ],
+   "text": "MSG \"«Ask that weird beside me!»\""
+  },
+  {
+   "pc": 322,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 323,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    12
+   ],
+   "text": "MSG \"«He knows the whole story...»\""
+  },
+  {
+   "pc": 325,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -9,
+    1
+   ],
+   "text": "SET_VAR obj#9 1"
+  },
+  {
+   "pc": 329,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 330,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    13
+   ],
+   "text": "MSG \"«That's all I know!»\\«I can only repeat myself...»\""
+  },
+  {
+   "pc": 332,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 333,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    10
+   ],
+   "text": "MSG \"«Bad news, Dale has disappeared.»\""
+  },
+  {
+   "pc": 335,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 336,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    11
+   ],
+   "text": "MSG \"«Ask that weird beside me!»\""
+  },
+  {
+   "pc": 338,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 339,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    12
+   ],
+   "text": "MSG \"«He knows the whole story...»\""
+  },
+  {
+   "pc": 341,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 342,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    14
+   ],
+   "text": "MSG \"«What's wrong with you!?!»\""
+  },
+  {
+   "pc": 344,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -8,
+    4
+   ],
+   "text": "SET_VAR obj#8 4"
+  },
+  {
+   "pc": 348,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 349,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    23
+   ],
+   "text": "MSG \"«You've got to go to the factory!»\""
+  },
+  {
+   "pc": 351,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 352,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    24
+   ],
+   "text": "MSG \"«You'll find this pass useful...»\""
+  },
+  {
+   "pc": 354,
+   "op": 22,
+   "mnemonic": "ITEM_PUT",
+   "args": [
+    29
+   ],
+   "text": "ITEM_PUT item29"
+  },
+  {
+   "pc": 356,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    3,
+    87
+   ],
+   "text": "AFTER 3 87"
+  },
+  {
+   "pc": 359,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 360,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    24
+   ],
+   "text": "MSG \"«You'll find this pass useful...»\""
+  },
+  {
+   "pc": 362,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -8,
+    10
+   ],
+   "text": "SET_VAR obj#8 10"
+  },
+  {
+   "pc": 366,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 367,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    1,
+    2,
+    0
+   ],
+   "text": "ANIM_START 1 2 0"
+  },
+  {
+   "pc": 371,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -8,
+    40
+   ],
+   "text": "CALL_VAR label(obj#8.var + 40)"
+  },
+  {
+   "pc": 375,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -8
+   ],
+   "text": "INC_VAR obj#8"
+  },
+  {
+   "pc": 378,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 379,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    15
+   ],
+   "text": "MSG \"«Nyark... Nyark...»\""
+  },
+  {
+   "pc": 381,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 382,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    16
+   ],
+   "text": "MSG \"«I know who took Dale...»\""
+  },
+  {
+   "pc": 384,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -9
+   ],
+   "text": "INC_VAR obj#9"
+  },
+  {
+   "pc": 387,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 388,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    17
+   ],
+   "text": "MSG \"«You must trade a Gravitik bomb»\\«to get her back...»\""
+  },
+  {
+   "pc": 390,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -9
+   ],
+   "text": "INC_VAR obj#9"
+  },
+  {
+   "pc": 393,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -8,
+    9
+   ],
+   "text": "SET_VAR obj#8 9"
+  },
+  {
+   "pc": 397,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 398,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    18
+   ],
+   "text": "MSG \"«Go and find one, then!...»\\«Otherwise!...»\""
+  },
+  {
+   "pc": 400,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -9
+   ],
+   "text": "INC_VAR obj#9"
+  },
+  {
+   "pc": 403,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 404,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    19
+   ],
+   "text": "MSG \"«I'll say no more...»\""
+  },
+  {
+   "pc": 406,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -9,
+    0
+   ],
+   "text": "SET_VAR obj#9 0"
+  },
+  {
+   "pc": 410,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 411,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    9,
+    4,
+    0
+   ],
+   "text": "ANIM_START 9 4 0"
+  },
+  {
+   "pc": 415,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -9,
+    60
+   ],
+   "text": "CALL_VAR label(obj#9.var + 60)"
+  },
+  {
+   "pc": 419,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 420,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    20
+   ],
+   "text": "MSG \"«Your health!»\""
+  },
+  {
+   "pc": 422,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    1
+   ],
+   "text": "CALL 1"
+  },
+  {
+   "pc": 424,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 425,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    22
+   ],
+   "text": "MSG \"«See you around!»\""
+  },
+  {
+   "pc": 427,
+   "op": 12,
+   "mnemonic": "CALL",
+   "args": [
+    3
+   ],
+   "text": "CALL 3"
+  },
+  {
+   "pc": 429,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    90,
+    1
+   ],
+   "text": "SET_GVAR gvar90 = 1"
+  },
+  {
+   "pc": 432,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    24,
+    0
+   ],
+   "text": "SET_GVAR gvar24 = 0"
+  },
+  {
+   "pc": 435,
+   "op": 20,
+   "mnemonic": "EXTERN",
+   "args": [
+    5,
+    1,
+    0
+   ],
+   "text": "EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 442,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 443,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    2,
+    0,
+    0
+   ],
+   "text": "ANIM_START 2 0 0"
+  },
+  {
+   "pc": 447,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    8,
+    2,
+    3
+   ],
+   "text": "ANIM_START 8 2 3"
+  },
+  {
+   "pc": 451,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 452,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    13,
+    0,
+    0
+   ],
+   "text": "ANIM_START 13 0 0"
+  },
+  {
+   "pc": 456,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 457,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    20,
+    0
+   ],
+   "text": "IF_VAR gvar20 == 0"
+  },
+  {
+   "pc": 461,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    1
+   ],
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 463,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    2
+   ],
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 465,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    20,
+    1
+   ],
+   "text": "SET_GVAR gvar20 = 1"
+  },
+  {
+   "pc": 468,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    22,
+    1
+   ],
+   "text": "SET_GVAR gvar22 = 1"
+  },
+  {
+   "pc": 471,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 472,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    25
+   ],
+   "text": "MSG \"«You again?!?»\""
+  },
+  {
+   "pc": 474,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 475,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    26
+   ],
+   "text": "MSG \"«Did you go to the Tekno factory?»\""
+  },
+  {
+   "pc": 477,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 478,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    27
+   ],
+   "text": "MSG \"«The Gravitik bomb is there!»\""
+  },
+  {
+   "pc": 480,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 481,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    28
+   ],
+   "text": "MSG \"«He works for General Massadeh»\""
+  },
+  {
+   "pc": 483,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 484,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    29
+   ],
+   "text": "MSG \"«They're plotting against Lonasi!...»\""
+  },
+  {
+   "pc": 486,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 487,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    30
+   ],
+   "text": "MSG \"«Go to the factory with the pass!»\""
+  },
+  {
+   "pc": 489,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 490,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    31
+   ],
+   "text": "MSG \"«Good luck!»\""
+  },
+  {
+   "pc": 492,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    10,
+    87
+   ],
+   "text": "AFTER 10 87"
+  },
+  {
+   "pc": 495,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 496,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    -8,
+    7
+   ],
+   "text": "IF_VAR obj#8.var == 7"
+  },
+  {
+   "pc": 500,
+   "op": 37,
+   "mnemonic": "SKIP",
+   "args": [
+    4
+   ],
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 502,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    0
+   ],
+   "text": "ANIM_STOP 0"
+  },
+  {
+   "pc": 504,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    1,
+    2,
+    0
+   ],
+   "text": "ANIM_START 1 2 0"
+  },
+  {
+   "pc": 508,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -8,
+    100
+   ],
+   "text": "CALL_VAR label(obj#8.var + 100)"
+  },
+  {
+   "pc": 512,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -8
+   ],
+   "text": "INC_VAR obj#8"
+  },
+  {
+   "pc": 515,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 516,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    32
+   ],
+   "text": "MSG \"«Good day, noble imperial brother!»\""
+  },
+  {
+   "pc": 518,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 519,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    50
+   ],
+   "text": "MSG \"«My name is Mother Lio!»\""
+  },
+  {
+   "pc": 521,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 522,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    51
+   ],
+   "text": "MSG \"«Yes, our church has a DARC»\\«Thanks be to Rachnou.»\""
+  },
+  {
+   "pc": 524,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 525,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    52
+   ],
+   "text": "MSG \"«I can give you a pass...»\\«Use it to return to our church!»\""
+  },
+  {
+   "pc": 527,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 528,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    53
+   ],
+   "text": "MSG \"«May Rachnou peace be with you!»\""
+  },
+  {
+   "pc": 530,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 531,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    33
+   ],
+   "text": "MSG \"«I can tell you no more, brother!»\\«Go to the church!»\""
+  },
+  {
+   "pc": 533,
+   "op": 65,
+   "mnemonic": "SET_GVAR",
+   "args": [
+    20,
+    3
+   ],
+   "text": "SET_GVAR gvar20 = 3"
+  },
+  {
+   "pc": 536,
+   "op": 22,
+   "mnemonic": "ITEM_PUT",
+   "args": [
+    28
+   ],
+   "text": "ITEM_PUT item28"
+  },
+  {
+   "pc": 538,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    10,
+    87
+   ],
+   "text": "AFTER 10 87"
+  },
+  {
+   "pc": 541,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 542,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    10,
+    4,
+    0
+   ],
+   "text": "ANIM_START 10 4 0"
+  },
+  {
+   "pc": 546,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -10,
+    110
+   ],
+   "text": "CALL_VAR label(obj#10.var + 110)"
+  },
+  {
+   "pc": 550,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -10
+   ],
+   "text": "INC_VAR obj#10"
+  },
+  {
+   "pc": 553,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    -10,
+    6
+   ],
+   "text": "IF_VAR obj#10.var == 6"
+  },
+  {
+   "pc": 557,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -10,
+    5
+   ],
+   "text": "SET_VAR obj#10 5"
+  },
+  {
+   "pc": 561,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 562,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    34
+   ],
+   "text": "MSG \"«Greetings, wise imperial envoy.»\""
+  },
+  {
+   "pc": 564,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 565,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    54
+   ],
+   "text": "MSG \"«Our Teknopopesse, Karin Gestalt,»\\«told me of your mission...»\""
+  },
+  {
+   "pc": 567,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 568,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    55
+   ],
+   "text": "MSG \"«Only the DARC can save us!»\""
+  },
+  {
+   "pc": 570,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 571,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    56
+   ],
+   "text": "MSG \"«Save us from the robots!»\\«Goodbye...»\""
+  },
+  {
+   "pc": 573,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 574,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    35
+   ],
+   "text": "MSG \"«Courage, and don't trust anyone!»\\«The streets of Shade aren't safe!»\""
+  },
+  {
+   "pc": 576,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 577,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    11
+   ],
+   "text": "ANIM_STOP 11"
+  },
+  {
+   "pc": 579,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    12,
+    2,
+    11
+   ],
+   "text": "ANIM_START 12 2 11"
+  },
+  {
+   "pc": 583,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -11,
+    120
+   ],
+   "text": "CALL_VAR label(obj#11.var + 120)"
+  },
+  {
+   "pc": 587,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -11
+   ],
+   "text": "INC_VAR obj#11"
+  },
+  {
+   "pc": 590,
+   "op": 36,
+   "mnemonic": "IF_VAR",
+   "args": [
+    -11,
+    5
+   ],
+   "text": "IF_VAR obj#11.var == 5"
+  },
+  {
+   "pc": 594,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -11,
+    4
+   ],
+   "text": "SET_VAR obj#11 4"
+  },
+  {
+   "pc": 598,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 599,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    37
+   ],
+   "text": "MSG \"«Hi, old comrade!»\""
+  },
+  {
+   "pc": 601,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 602,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    36
+   ],
+   "text": "MSG \"«Can't you find the church?»\""
+  },
+  {
+   "pc": 604,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 605,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    57
+   ],
+   "text": "MSG \"«She's south-west of the town!»\\«After the forest...»\""
+  },
+  {
+   "pc": 607,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 608,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    58
+   ],
+   "text": "MSG \"«Careful, there are octopuses!»\\«The priests adore this creature...»\""
+  },
+  {
+   "pc": 610,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 611,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    38
+   ],
+   "text": "MSG \"«Good luck, my friend!»\""
+  },
+  {
+   "pc": 613,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -8,
+    3
+   ],
+   "text": "SET_VAR obj#8 3"
+  },
+  {
+   "pc": 617,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    10,
+    87
+   ],
+   "text": "AFTER 10 87"
+  },
+  {
+   "pc": 620,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 621,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    0
+   ],
+   "text": "ANIM_STOP 0"
+  },
+  {
+   "pc": 623,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    1,
+    2,
+    0
+   ],
+   "text": "ANIM_START 1 2 0"
+  },
+  {
+   "pc": 627,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -8,
+    130
+   ],
+   "text": "CALL_VAR label(obj#8.var + 130)"
+  },
+  {
+   "pc": 631,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -8
+   ],
+   "text": "INC_VAR obj#8"
+  },
+  {
+   "pc": 634,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 635,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    40
+   ],
+   "text": "MSG \"«You must go fast now!...»\\«Lonasi refuses any audiences»\""
+  },
+  {
+   "pc": 637,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 638,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    41
+   ],
+   "text": "MSG \"«Hurry to Lonasi's palace!»\""
+  },
+  {
+   "pc": 640,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 641,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    46
+   ],
+   "text": "MSG \"«The only possible way...»\\«past the church, then to the west.»\""
+  },
+  {
+   "pc": 643,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 644,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    47
+   ],
+   "text": "MSG \"«There are many guards and traps!»\""
+  },
+  {
+   "pc": 646,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 647,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    42
+   ],
+   "text": "MSG \"«Good luck!»\\«You'll find Dale!»\""
+  },
+  {
+   "pc": 649,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -8,
+    3
+   ],
+   "text": "SET_VAR obj#8 3"
+  },
+  {
+   "pc": 653,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    10,
+    87
+   ],
+   "text": "AFTER 10 87"
+  },
+  {
+   "pc": 656,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 657,
+   "op": 53,
+   "mnemonic": "ANIM_STOP",
+   "args": [
+    0
+   ],
+   "text": "ANIM_STOP 0"
+  },
+  {
+   "pc": 659,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    1,
+    2,
+    0
+   ],
+   "text": "ANIM_START 1 2 0"
+  },
+  {
+   "pc": 663,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -8,
+    140
+   ],
+   "text": "CALL_VAR label(obj#8.var + 140)"
+  },
+  {
+   "pc": 667,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -8
+   ],
+   "text": "INC_VAR obj#8"
+  },
+  {
+   "pc": 670,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 671,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    43
+   ],
+   "text": "MSG \"«You've got the bomb?!?»\""
+  },
+  {
+   "pc": 673,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 674,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    44
+   ],
+   "text": "MSG \"«Hurry if you want to see her...»\\«Nyark Nyark!»\""
+  },
+  {
+   "pc": 676,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 677,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    45
+   ],
+   "text": "MSG \"«If you see the Governor...»\\ «Not a word about us, or else!»\""
+  },
+  {
+   "pc": 679,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 680,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    59
+   ],
+   "text": "MSG \"«Anyway...»\\«He won't last long!»\""
+  },
+  {
+   "pc": 682,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 683,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    60
+   ],
+   "text": "MSG \"«General Massadeh will mangle him!»\\«Big fat idiot!»\""
+  },
+  {
+   "pc": 685,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 686,
+   "op": 2,
+   "mnemonic": "MSG",
+   "args": [
+    44
+   ],
+   "text": "MSG \"«Hurry if you want to see her...»\\«Nyark Nyark!»\""
+  },
+  {
+   "pc": 688,
+   "op": 35,
+   "mnemonic": "SET_VAR",
+   "args": [
+    -9,
+    4
+   ],
+   "text": "SET_VAR obj#9 4"
+  },
+  {
+   "pc": 692,
+   "op": 70,
+   "mnemonic": "AFTER",
+   "args": [
+    10,
+    87
+   ],
+   "text": "AFTER 10 87"
+  },
+  {
+   "pc": 695,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  },
+  {
+   "pc": 696,
+   "op": 51,
+   "mnemonic": "ANIM_START",
+   "args": [
+    9,
+    4,
+    0
+   ],
+   "text": "ANIM_START 9 4 0"
+  },
+  {
+   "pc": 700,
+   "op": 66,
+   "mnemonic": "CALL_VAR",
+   "args": [
+    -9,
+    150
+   ],
+   "text": "CALL_VAR label(obj#9.var + 150)"
+  },
+  {
+   "pc": 704,
+   "op": 67,
+   "mnemonic": "INC_VAR",
+   "args": [
+    -9
+   ],
+   "text": "INC_VAR obj#9"
+  },
+  {
+   "pc": 707,
+   "op": 0,
+   "mnemonic": "END",
+   "args": [],
+   "text": "END"
+  }
+ ],
+ "messages": {
+  "A": [
+   "Text Error",
+   "«Can I help you?...»",
+   "«Leave me alone!»",
+   "«OK, that's enough!»\\«I've nothing to say!»",
+   "«Clik!!!»",
+   "«Clak!!!»",
+   "«My name is Manuelle...»",
+   "«Mmmh!... See you in another game.»",
+   "«A new guy in the Centaurians bar!»",
+   "«Hello! I'm your contact on Kaiser!»",
+   "«Bad news, Dale has disappeared.»",
+   "«Ask that weird beside me!»",
+   "«He knows the whole story...»",
+   "«That's all I know!»\\«I can only repeat myself...»",
+   "«What's wrong with you!?!»",
+   "«Nyark... Nyark...»",
+   "«I know who took Dale...»",
+   "«You must trade a Gravitik bomb»\\«to get her back...»",
+   "«Go and find one, then!...»\\«Otherwise!...»",
+   "«I'll say no more...»",
+   "«Your health!»",
+   "«Want to leave the bar? Yes/No!»",
+   "«See you around!»",
+   "«You've got to go to the factory!»",
+   "«You'll find this pass useful...»",
+   "«You again?!?»",
+   "«Did you go to the Tekno factory?»",
+   "«The Gravitik bomb is there!»",
+   "«He works for General Massadeh»",
+   "«They're plotting against Lonasi!...»",
+   "«Go to the factory with the pass!»",
+   "«Good luck!»",
+   "«Good day, noble imperial brother!»",
+   "«I can tell you no more, brother!»\\«Go to the church!»",
+   "«Greetings, wise imperial envoy.»",
+   "«Courage, and don't trust anyone!»\\«The streets of Shade aren't safe!»",
+   "«Can't you find the church?»",
+   "«Hi, old comrade!»",
+   "«Good luck, my friend!»",
+   "«Look at our sad loverboy!»\\«Nyark, Nyark!»",
+   "«You must go fast now!...»\\«Lonasi refuses any audiences»",
+   "«Hurry to Lonasi's palace!»",
+   "«Good luck!»\\«You'll find Dale!»",
+   "«You've got the bomb?!?»",
+   "«Hurry if you want to see her...»\\«Nyark Nyark!»",
+   "«If you see the Governor...»\\ «Not a word about us, or else!»",
+   "«The only possible way...»\\«past the church, then to the west.»",
+   "«There are many guards and traps!»",
+   "",
+   "",
+   "«My name is Mother Lio!»",
+   "«Yes, our church has a DARC»\\«Thanks be to Rachnou.»",
+   "«I can give you a pass...»\\«Use it to return to our church!»",
+   "«May Rachnou peace be with you!»",
+   "«Our Teknopopesse, Karin Gestalt,»\\«told me of your mission...»",
+   "«Only the DARC can save us!»",
+   "«Save us from the robots!»\\«Goodbye...»",
+   "«She's south-west of the town!»\\«After the forest...»",
+   "«Careful, there are octopuses!»\\«The priests adore this creature...»",
+   "«Anyway...»\\«He won't last long!»",
+   "«General Massadeh will mangle him!»\\«Big fat idiot!»"
+  ],
+  "B": [
+   "Text Error",
+   "«Vous désirez?...»",
+   "«Laissez-moi tranquille!»",
+   "«Ça suffit comme ça!»\\«Je n'ai rien à vous dire!»",
+   "«Clik!!!»",
+   "«Clak!!!»",
+   "«Mon nom est M_Annuelle...»",
+   "«Mmmmmh!... Rendez-vous dans un autre jeu...»",
+   "«Tiens, un nouveau venu au bar des Centauriens!»",
+   "«Bonjour! Je suis votre contact sur Kaiser!»",
+   "«Mauvaise nouvelle, Dale a disparu...»",
+   "«Questionnez l'affreux à côté de moi!»",
+   "«Il sait tout sur l'affaire...»",
+   "«Je ne sais rien de plus!»\\«Je ne pourrais que me répéter...»",
+   "«Vous êtes bouché ou quoi!?!»",
+   "«Nyark... Nyark...»",
+   "«Je sais qui a enlevé votre amie, Dale...»",
+   "«Elle ne vous sera rendue q'un échange»\\«d'une bombe Gravitik...»",
+   "«Débrouillez-vous pour en trouver une!...»\\«Sinon!...»",
+   "«Je ne dirai rien de plus...»",
+   "«A la vôtre!»",
+   "«Vous désirez sortir du Bar? Oui/Non!»",
+   "«A la prochaine!»",
+   "«Vous avez compris, il faut aller à l'usine!»",
+   "«Voici un laisser-passer qui vous servira...»",
+   "«Vous revoilà?!?»",
+   "«Etes-vous passé à l'usine Techno?»",
+   "«C'est là que vous trouverez la bombe Gravitik!»",
+   "«L'affreux travaille pour le général Massadi»",
+   "«Ils complotent contre le gouverneur Konrad Lonasi!...»",
+   "«Allez à l'usine en utilisant le laisser-passer!»",
+   "«Bonne chance!»",
+   "«Belle journée, noble frére de l'Empire!»",
+   "«Je ne peux rien te dire de plus noble frère!»\\«Va à l'Eglise!»",
+   "«Salut, sage envoyé de l'Empire.»",
+   "«Courage, et méfie-toi de tous!»\\«La rue n'est pas sûre dans la ville d'Ombre!»",
+   "«Vous avez un problème pour trouver l'Eglise?»",
+   "«Salut vieux camarade!»",
+   "«Bonne chance et courage ami!»",
+   "«Tiens revoilà notre fiancé éploré!»\\«Nyark, Nyark!»",
+   "«Il faut faire vite maintenant!...»\\«Konrad Lonasi refuse toute audience»",
+   "«Dépêche-toi de rejoindre le palais de Lonasi!»",
+   "«Bonne chance!»\\«Tu retrouvera Dale!»",
+   "«Alors tu as la bombe???»",
+   "«Dépêche-toi si tu veux revoir ta poulette intacte...»\\«Nyark Nyark!»",
+   "«Si tu vois le gouverneur...»\\«Ne lui parle pas de nous, sinon!»",
+   "«La seule voie possible...»\\«c'est de passer par l'Eglise... puis vers l'ouest.»",
+   "«Les gardes et les pièges sont nombreux!»",
+   "",
+   "",
+   "«Mon nom est Mother Lio!»",
+   "«Il est vrai que notre église possède un D.A.R.C.»\\«Grâce soit rendue à Rachnou.»",
+   "«Je peux te donner un laisser-passer...»\\«Il te permettra de rejoindre notre Eglise!»",
+   "«Que la paix de Rachnou s'étende sur toi!...»",
+   "«Notre Technopapesse, Karin Gestalt,»\\«m'a averti de ta mission...»",
+   "«Seul le D.A.R.C pourra nous sauver!»",
+   "«Puisse-tu réussir à nous délivrer des robots!»\\«Adieu...»",
+   "«Elle est au sud-ouest de la ville!»\\«Après la forêt...»",
+   "«Attention, les pieuvres y pullulent!»\\«Les prêtres adorent ce petit animal...»",
+   "«De toute façons...»\\«Il ne fera pas de vieux os!»",
+   "«Le général Massadeh va le réduire en bouillie!»\\«Ce gros ballon de clown!»"
+  ],
+  "C": [
+   "Text Error",
+   "«Desiderate?...»",
+   "«Lasciatemi in pace!»",
+   "«Basta così!»\\«Non ho niente da dirvi!»",
+   "«Clik!!!»",
+   "«Clak!!!»",
+   "«Il mio nome è Sig.Annuale...»",
+   "«Mmmmmh!... Appuntamento ad un altro gioco...»",
+   "«Guarda, un nuovo venuto al bar dei Centauri!»",
+   "«Buongiorno! Sono il vostro contatto su Kaiser!»",
+   "«Cattive notizie, Dale è scomparso...»",
+   "«Interrogate la bestia al mio fianco!»",
+   "«Sa tutto di questa storia...»",
+   "«Non so niente di più!»\\«Non farei che ripetermi...»",
+   "«Siete tarato o cosa?!»",
+   "«Nyark... Nyark...»",
+   "«So chi ha rapito la vostra amica, Dale...»",
+   "«Sarà liberata solo in cambio»\\«d'una bomba Gravitik...»",
+   "«Datevi da fare per trovarne un!...»\\«Altrimenti!...»",
+   "«Non dirò più niente...»",
+   "«Alla vostra!»",
+   "«Desiderate uscire dal Bar? Sì/No!»",
+   "«A presto!»",
+   "«Avete capito, dobbiamo andare in fabbrica!»",
+   "«Ecco un lasciapassare che vi servirà...»",
+   "«Eccovi di nuovo?!?»",
+   "«Siete passati alla Teckno?»",
+   "«E'là che troverete la bomba Gravitik!»",
+   "«La bestia lavora per il generale Massadi»",
+   "«Complottano contro»\\«il governatore Konrad Lonasi!...»",
+   "«Andate alla fabbrica»\\«utilizzando il lascia-passare!»",
+   "«Buona fortuna!»",
+   "«Bella giornata, nobile fratello dell'Impero!»",
+   "«Non posso dirti più niente nobile fratello!»\\«Va alla Chiesa!»",
+   "«Salve, saggio inviato dell'Impero.»",
+   "«Coraggio, e diffida di tutti!»\\«La strada non è sicura a Ombra!»",
+   "«Avete un problema per trovare la Chiesa?»",
+   "«Salve vecchio compagno!»",
+   "«Buona fortuna e coraggio amico!»",
+   "«Ecco di nuovo il fidanzato sconsolato!»\\«Nyark, Nyark!»",
+   "«Ora bisogna far presto!...»\\«Konrad Lonasi rifiuta l'udienza»",
+   "«Sbrigati a raggiungere il palazzo di Lonasi!»",
+   "«Buona fortuna!»\\«Ritroverai Dale!»",
+   "«Allora hai la bomba???»",
+   "«Sbrigati se vuoi trovare viva la tua bella...»\\«Nyark Nyark!»",
+   "«Se vedi il governatore...»\\«Non parlargli di noi, altrimenti!»",
+   "«La sola via possibile...»\\«è passare per la Chiesa....poi verso ovest.»",
+   "«Le guardie e le trappole sono numerose!»",
+   "",
+   "",
+   "«Il mio nome è Mother Lio!»",
+   "«E' vero che la nostra chiesa possiede»\\«un D.A.R.C. Sia reso grazie a Rachnù.»",
+   "«Posso darti un lascia-passare...»\\«Ti permetterà di arrivare! alla nostra Chiesa!»",
+   "«Che la pace di Rachnù scenda su di te!...»",
+   "«La nostra Tecknopapessa, Karin Gestalt,»\\«mi ha avvertito della tua missione...»",
+   "«Solo il D.A.R.C. potrà salvarci!»",
+   "«Possa tu liberarci dai robots!»\\«Addio...»",
+   "«E'a sud-ovest della città!»\\«Dopo la foresta...»",
+   "«Attenzione, le piovre vi pullulano!»\\«I sacerdoti adorano questo piccolo animale...»",
+   "«Ad ogni modo...»\\«Non avrà vita lunga!»",
+   "«Il generale Massadeh lo ridurrà in poltiglia!»\\«Quel pallone gonfiato di clown»"
+  ],
+  "D": [
+   "Text Error",
+   "«¿Deseas?...»",
+   "«¡Déjame tranquila!»",
+   "«¡Ya está bien!»\\«¡No tengo nada que decirte!»",
+   "«Clik!!!»",
+   "«Clak!!!»",
+   "«Mi nombre es M_Annuelle...»",
+   "«¡Mmmmmh!... Cita en otro juego...»",
+   "«¡Vaya, un nuevo venido al bar de los Centauros!»",
+   "«¡Buenos días! ¡Soy tu contacto con el Kaiser!»",
+   "«Mala noticia, Dale ha desaparecido...»",
+   "«¡Pregunta al horroroso que está a mi lado!»",
+   "«El sabe todo sobre el negocio...»",
+   "«¡No sé nada más!»\\«¡Sólo podría repetirme!...»",
+   "«¡Eres tonto o ¿qué?!»",
+   "«Nyark... Nyark...»",
+   "«Yo sé quien ha secuestrado a tu amiga, Dale...»",
+   "«Tan sólo te la devolverán a cambio»\\«de una bomba Gravitik...»",
+   "«¡Date prisa en encontrar una!...»\\«¡Sino!...»",
+   "«No diré nada más...»",
+   "«¡Salud!»",
+   "«¿Deseas salir del Bar? ¡Si/No!»",
+   "«¡Hasta la próxima!»",
+   "«Has entendido, ¡es necesario ir a la fábrica!»",
+   "«Este salvoconducto te servirá...»",
+   "«¿¡¿Ahí de nuevo?!?»",
+   "«¿ Has entrado en la fábrica Techno ?»",
+   "«¡Es allí donde encontrarás la bomba Gravitik!»",
+   "«¡El horroroso trabaja para el general Massadeh!»",
+   "«¡Están conspiran»\\«contra el gobernador Konrad Lonasi!...»",
+   "«¡Ve a la fábrica utilizando el salvoconducto!»",
+   "«¡Buena suerte!»",
+   "«¡Buen día, noble hermano del Imperio!»",
+   "«¡No puedo decirte nada más noble hermano!»\\«¡Ve a la Iglesia!»",
+   "«Hola, sabio enviado del Imperio.»",
+   "«¡Animo,y desconfía de todos!»\\«¡La calle no es segura en Sombra!»",
+   "«¿Has tenido problemas»\\«para encontrar la Iglesia?»",
+   "«¡Hola viejo camarada!»",
+   "«¡Buena suerte y coraje amigo!»",
+   "«¡Vaya de nuevo nuestra  afligida novia!»\\«¡Nyark, Nyark!»",
+   "«¡Hay que actuar rápido!...»\\«Konrad Lonasi rehusa toda audiencia»",
+   "«¡Date prisa en alcanzar el palacio de Lonasi!»",
+   "«¡Buena suerte!»\\«¡Encontrarás a Dale!»",
+   "«¿¿¿Entonces tienes la bomba???»",
+   "«¡Date prisa si quieres ver a tu»\\«pichona intacta!...¡Nyark Nyark!»",
+   "«Si ves al gobernador...»\\«No le hables de nosotros ¡si no!»",
+   "«La única vía posible,...»\\«pasar por la Iglesia....después al Oeste»",
+   "«¡Los guardias y las trampas son numerosas!»",
+   "",
+   "",
+   "«¡Mi nombre es Mother Lio!»",
+   "«Es verdad,nuestra Iglesia posee un D.A.R.C.»\\«Gracias a Rachnou.»",
+   "«Puedo darte un pase...»\\«¡Te permitirá reunirte en la Iglesia!»",
+   "«¡Que la paz de Rachnou se extienda sobre tí!...»",
+   "«Nuestra Technopapisa, Karin Gestalt,»\\«me comunicó tu misión...»",
+   "«¡Sólo el D.A.R.C podrá salvarnos!»",
+   "«¡Ojalá puedas liberarnos de los robots!»\\«Adios...»",
+   "«¡Ella está al oeste de la ciudad!»\\«Después del bosque...»",
+   "«¡Atención, los pulpos pululan!»\\«Los sacerdotes adoran a este animal..»",
+   "«De todas formas...»\\«¡No durará mucho!»",
+   "«¡El general Massadeh va a reducirlo a papilla!»\\«¡Este balón de payaso...,!»"
+  ],
+  "E": [
+   "Text Error",
+   "«Was ist Ihr Begehr?...»",
+   "«Lassen's mich in Ruhe!»",
+   "«Mir langt es!»\\«Ihnen hab ich nichts zu sagen!»",
+   "«Klick!!!»",
+   "«Klack!!!»",
+   "«Mein Name ist M_Annuelle...»",
+   "«Mmmmmh!... Bis bald, in einem andern Spiel...»",
+   "«Sieh mal an, ein neues Gesicht»\\«in der Zentaurier-Bar!»",
+   "«Tag! Ich bin Ihr Kontakt auf Kaiser!»",
+   "«Miese Nachrichten: Dale ist verschwunden.»",
+   "«Fragen Sie doch das Ekel neben mir!»",
+   "«Er kennt die ganze Geschichte...»",
+   "«Sonst weiß ich nichts!»\\«Würde mich bloß wiederholen...»",
+   "«Haben wohl Gehirnverschmutzung, oder!?!»",
+   "«Nyark... Nyark...»",
+   "«Ich weiß, wer Ihre Freundin »\\«Dale entführt hat...»",
+   "«Die sehen Sie nur wieder, wenn Sie »\\«eine Gravitik-Bombe rausrücken...»",
+   "«Ihr Problem, eine aufzutreiben!...»\\«Sonst...!»",
+   "«Weiter sag ich dazu nichts mehr...»",
+   "«Auf Ihr Wohl!»",
+   "«Möchten Sie die Bar verlassen? Ja/Nein!»",
+   "«Bis zum nächsten Mal!»",
+   "«Sie haben verstanden: auf zur Fabrik!»",
+   "«Hier ein Paß, können Sie brauchen...»",
+   "«Sie schon wieder?!?»",
+   "«Waren Sie zur Techno-Fabrik?»",
+   "«Dort finden Sie eine Gravitik-Bombe!»",
+   "«Das Ekel arbeitet für General Massadeh»",
+   "«Die bereiten einen Putsch»\\«gegen Gouverneur Konrad Lonasi vor!»",
+   "«Gehen Sie mit dem Paß zur Fabrik!»",
+   "«Hals- und Beinbruch!»",
+   "«Herrlicher Tag, edler imperialer Freund!»",
+   "«Kann nicht mehr sagen, mein edler Herr!»\\«Geh zur Kirche!»",
+   "«Sei gegrüßt, kluger Imperiumsbotschafter!»",
+   "«Kopf hoch, und vertraue Niemandem!»\\«Die Strassen von Schatten sind unsicher!»",
+   "«Sie haben Schwierigkeiten,»\\«die Kirche zu finden?»",
+   "«Salut, mein guter alter Kumpel!»",
+   "«Nur Mut und Toi, Toi, Toi, mein Freund!»",
+   "«Da ist ja unser trauernder Verlobter!»\\«Nyark, Nyark!»",
+   "«Jetzt heißt's rasch handeln!»\\«Konrad Lonasi lehnt jede Audienz ab»",
+   "«Los, schnell zum Palast von Lonasi!»",
+   "«Viel Glück!»\\«Du wirst Dale schon finden!»",
+   "«Na, hast Du jetzt die Bombe???»",
+   "«Mach schnell, wenn Du Deine hübsche...»\\« noch unangetastet willst! Nyark Nyark!»",
+   "«Wenn Du den Gouverneur siehst...»\\«kein Wort über uns, sonst...!»",
+   "«Der einzig mögliche Weg ist...»\\«zur Kirche... und dann nach Westen.»",
+   "«Wachmänner und Fallen gibt's jede Menge!»",
+   "",
+   "",
+   "«Mein Name ist Mother Lio!»",
+   "«Es stimmt, daß unsere Kirche einen KYRO»\\«besitzt! Rachnou sei Dank!»",
+   "«Ich kann Dir einen Paß geben...»\\«Damit kommst Du zu unserer Kirche!»",
+   "«Der Friede Rachnous umfange Dich!»",
+   "«Unsere Technopäpstin, Karin Gestalt,»\\«hat mir von Deinem Auftrag berichtet...»",
+   "«Nur der KYRO kann uns retten!»",
+   "«Wir beten, daß Du uns von den Robotern»\\«befreien mögest!  Adieu...»",
+   "«Sie ist im Südosten der Stadt!»\\«Da wo der Wald endet...»",
+   "«Vorsicht, die Kraken sind übermächtig!»\\«Die Popen lieben diese Tierchen...»",
+   "«Auf jeden Fall...»\\«wird er nicht alt werden!»",
+   "«General Massadeh macht ihn zu Klump!»\\«Dieser aufgeblasene Scherzbold!»"
+  ]
+ },
+ "_consumed": 2190,
+ "messages_trailing_bytes": {
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "D": 0,
+  "E": 0
+ },
+ "extern_calls": [
+  {
+   "pc": 435,
+   "sub": 5,
+   "a": 1,
+   "b": 0,
+   "meaning": "goto_level"
+  }
+ ]
+}

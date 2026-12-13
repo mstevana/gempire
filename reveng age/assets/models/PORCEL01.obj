@@ -1,0 +1,9 @@
+# PORCEL01  header [-1, 5, 5, 1, 1, 100, 0, 500, 0, -32704]
+mtllib vga.mtl
+v 21 0 0
+v -21 0 0
+v -21 35 0
+v 21 35 0
+v 0 17 0
+usemtl p9
+f 4 3 2 1

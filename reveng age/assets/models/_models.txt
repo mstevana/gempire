@@ -1,0 +1,220 @@
+4X4          v= 13 f= 12 g= 1 hdr[5..9]=[100, 0, 500, 0, -32704] colours=[3, 8, 9, 10, 11, 12, 13, 14] faceflags=[0, 1] groupcut=[]
+ACCELER      v= 15 f=  4 g= 1 hdr[5..9]=[20, 0, 300, 0, -32768] colours=[1, 3] faceflags=[2] groupcut=[]
+ADMINI       v= 18 f= 12 g= 2 hdr[5..9]=[200, 0, 1500, 0, -32703] colours=[8, 10, 11, 12, 13, 14, 220] faceflags=[0, 1, 19] groupcut=[]
+ALIEN        sprite sheet=1MOND   radius=50 lod=500 w26=1  dist->frame 85:17 115:16 135:15 150:14 175:13 200:22 300:21 450:20
+ANCRE        v= 14 f=  9 g= 4 hdr[5..9]=[40, 0, 500, 0, -32704] colours=[3, 12, 13, 14] faceflags=[1] groupcut=[]
+ANTENN       v= 12 f= 11 g= 3 hdr[5..9]=[50, 0, 1000, 0, -32704] colours=[3, 9, 10, 11, 13, 14, 210] faceflags=[1, 17] groupcut=[]
+BADGAMIN     v= 13 f=  4 g= 1 hdr[5..9]=[10, 0, 200, 0, -32703] colours=[0, 2, 3, 15] faceflags=[2] groupcut=[]
+BADGE        v=  7 f=  5 g= 1 hdr[5..9]=[8, 100, 300, -1, -32768] colours=[1, 3] faceflags=[2] groupcut=[]
+BADGKUKR     v= 12 f= 10 g= 1 hdr[5..9]=[10, 0, 200, 0, -32768] colours=[0, 1] faceflags=[2] groupcut=[]
+BADGMEDI     v= 13 f=  6 g= 1 hdr[5..9]=[20, 0, 300, 0, -32704] colours=[1, 15] faceflags=[1, 2] groupcut=[]
+BADGPARR     v= 13 f=  7 g= 2 hdr[5..9]=[10, 0, 300, 0, -32704] colours=[0, 1] faceflags=[2] groupcut=[]
+BADGPONT     v=  9 f=  3 g= 1 hdr[5..9]=[20, 0, 300, 0, -32704] colours=[1, 9] faceflags=[2] groupcut=[]
+BADGRACH     v=  8 f=  4 g= 1 hdr[5..9]=[10, 0, 300, 0, -32704] colours=[1, 3] faceflags=[2] groupcut=[]
+BADGTECH     v= 13 f=  4 g= 1 hdr[5..9]=[10, 0, 300, 0, -32704] colours=[2, 3] faceflags=[2] groupcut=[]
+BADGTOUR     v=  9 f=  6 g= 1 hdr[5..9]=[10, 0, 200, 0, -32768] colours=[0, 2, 3] faceflags=[1, 2] groupcut=[]
+BALANCE      v=  6 f=  5 g= 1 hdr[5..9]=[50, 0, 500, 0, -32704] colours=[1, 10, 12, 13] faceflags=[1] groupcut=[]
+BALISE       sprite sheet=1MOND2  radius=100 lod=450 w26=1  dist->frame 75:25 100:26 125:27 150:28 175:29 200:30 250:31 350:32
+BAR          v= 22 f= 20 g= 2 hdr[5..9]=[100, 800, 1500, 1, -32704] colours=[0, 4, 5, 6, 8, 9, 10, 208] faceflags=[1, 2, 33] groupcut=[]
+BARRAGE      v= 17 f= 12 g= 1 hdr[5..9]=[100, 0, 800, 1, -32704] colours=[8, 9, 10, 11, 13, 14, 15] faceflags=[0, 1] groupcut=[]
+BETON00      v= 17 f= 13 g= 1 hdr[5..9]=[100, 0, 1000, 0, -32704] colours=[8, 9, 10, 11, 13, 15] faceflags=[0, 1] groupcut=[]
+BETON01      v=  7 f=  4 g= 1 hdr[5..9]=[100, 0, 600, 0, -32704] colours=[11, 12, 13, 14] faceflags=[0] groupcut=[]
+BLINDAG      v= 17 f= 11 g= 1 hdr[5..9]=[100, 0, 900, 1, -32704] colours=[8, 9, 10, 11, 13] faceflags=[0, 1] groupcut=[]
+BOMBE        v= 24 f= 10 g= 1 hdr[5..9]=[20, 0, 600, 0, -32704] colours=[1, 3, 9] faceflags=[2] groupcut=[]
+BONZE        sprite sheet=1MOND   radius=50 lod=500 w26=1  dist->frame 85:17 115:16 135:15 150:14 175:13 200:22 300:21 450:20
+BONZE2       sprite sheet=1MOND1  radius=100 lod=450 w26=1  dist->frame 85:16 115:17 135:18 170:27 220:29 250:32 300:31 450:30
+BORNE        v= 12 f=  5 g= 1 hdr[5..9]=[100, 0, 500, 0, -32704] colours=[1, 9, 10] faceflags=[2] groupcut=[]
+BOSSU        sprite sheet=1MOND   radius=50 lod=500 w26=1  dist->frame 85:17 115:16 135:15 150:14 175:13 200:22 300:21 450:20
+BOSSU2       sprite sheet=1MOND2  radius=100 lod=450 w26=1  dist->frame 85:54 115:53 135:52 160:51 200:50 250:59 300:58 450:57
+BOUYON       sprite sheet=1MOND   radius=50 lod=300 w26=1  dist->frame 85:4 115:3 135:2 150:1 175:0 200:22 300:21 450:20
+BOUYON2      sprite sheet=1MOND2  radius=100 lod=450 w26=1  dist->frame 85:47 115:44 135:43 160:42 200:41 250:59 300:58 450:57
+BUNKER       v= 25 f= 17 g= 1 hdr[5..9]=[100, 0, 1500, 0, -32704] colours=[4, 9, 10, 11, 12, 13, 14] faceflags=[1, 2] groupcut=[1000]
+CACTUS       sprite sheet=1MOND1  radius=100 lod=500 w26=1  dist->frame 75:81 100:80 125:79 150:78 175:77 225:76 300:75 400:56
+CASE01       v= 16 f= 12 g= 1 hdr[5..9]=[100, 0, 1000, 0, -32704] colours=[8, 10, 11, 12] faceflags=[0, 1] groupcut=[]
+CASE02       v= 19 f= 13 g= 1 hdr[5..9]=[100, 0, 1500, 0, -32704] colours=[9, 10, 11, 12, 13] faceflags=[1] groupcut=[]
+CASINO       v= 17 f= 14 g= 1 hdr[5..9]=[100, 0, 1500, 0, -32704] colours=[4, 5, 6, 7, 9, 10] faceflags=[0, 1] groupcut=[]
+CEL01        v=  4 f=  2 g= 1 hdr[5..9]=[100, 0, 200, 0, -32768] colours=[3] faceflags=[2] groupcut=[]
+CEL02        v=  7 f=  5 g= 1 hdr[5..9]=[100, 0, 200, 0, -32704] colours=[3] faceflags=[2] groupcut=[]
+CEL03        v=  7 f=  4 g= 1 hdr[5..9]=[100, 0, 200, 0, -32704] colours=[3] faceflags=[2] groupcut=[]
+CEL04        v=  6 f=  3 g= 1 hdr[5..9]=[100, 0, 200, 0, -32704] colours=[3] faceflags=[2] groupcut=[]
+CEL05        v=  7 f=  5 g= 1 hdr[5..9]=[100, 0, 200, 0, -32768] colours=[3] faceflags=[2] groupcut=[]
+CEL06        v=  7 f=  6 g= 1 hdr[5..9]=[100, 0, 200, 0, -32768] colours=[3] faceflags=[1, 2] groupcut=[]
+CELULE       v= 19 f=  9 g= 1 hdr[5..9]=[100, 0, 500, 0, -32704] colours=[9, 10, 11, 12, 13, 14] faceflags=[2] groupcut=[]
+CENTRE       v= 10 f=  4 g= 1 hdr[5..9]=[30, 0, 800, 0, -32704] colours=[5, 7] faceflags=[0, 2] groupcut=[]
+CENTRIF      v= 17 f=  7 g= 1 hdr[5..9]=[30, 0, 800, 0, -32704] colours=[6, 8, 11, 12] faceflags=[0, 2] groupcut=[]
+CERBER       v= 22 f= 21 g= 2 hdr[5..9]=[25, 0, -1, 0, -32704] colours=[4, 8, 9, 10, 11, 12, 13, 209] faceflags=[1, 17] groupcut=[]
+CHARDON      sprite sheet=1MOND1  radius=100 lod=500 w26=1  dist->frame 75:55 100:54 125:53 150:52 175:51 225:50 400:49 12800:-1
+CHEFSOLD     sprite sheet=1MOND   radius=50 lod=500 w26=1  dist->frame 85:17 115:16 135:15 150:14 175:13 200:22 300:21 450:20
+CLIKFLIC     v= 13 f=  7 g= 2 hdr[5..9]=[10, 0, 300, 0, -32768] colours=[0, 1] faceflags=[2] groupcut=[]
+CLIPONT      v=  5 f=  1 g= 1 hdr[5..9]=[30, 0, 400, 0, -32704] colours=[5] faceflags=[2] groupcut=[]
+CLIPRIS      v= 12 f=  3 g= 1 hdr[5..9]=[100, 0, 200, 0, -32768] colours=[12, 14, 211] faceflags=[1] groupcut=[]
+CLOPORT      sprite sheet=1MOND2  radius=100 lod=450 w26=1  dist->frame 85:47 115:44 135:43 160:42 200:41 250:59 300:58 450:57
+COIN         v=  9 f=  1 g= 1 hdr[5..9]=[100, 0, 900, 0, -32704] colours=[1] faceflags=[2] groupcut=[]
+COLONE       v= 15 f=  6 g= 1 hdr[5..9]=[100, 0, 900, 0, -32704] colours=[9, 10, 11, 12, 13, 14] faceflags=[1, 2] groupcut=[]
+COMREB       sprite sheet=1MOND   radius=100 lod=400 w26=1  dist->frame 300:68 200:-1 400:-1 800:-1 0:-1 0:-1 0:-1 26589:-1
+CONSI        v= 17 f=  9 g= 1 hdr[5..9]=[120, 0, 1500, 0, -32704] colours=[9, 11, 12, 14, 216] faceflags=[0, 1] groupcut=[]
+CONSIGNE     v= 11 f=  5 g= 1 hdr[5..9]=[10, 0, 300, 0, -32704] colours=[1, 2] faceflags=[0, 2] groupcut=[]
+CRABE        sprite sheet=1MOND1  radius=100 lod=450 w26=1  dist->frame 85:11 115:10 135:9 160:8 200:7 250:32 300:31 450:30
+CRABE2       sprite sheet=1MOND2  radius=100 lod=450 w26=1  dist->frame 85:47 115:44 135:43 160:42 200:41 250:59 300:58 450:57
+CRAPAUD      sprite sheet=1MOND2  radius=100 lod=450 w26=1  dist->frame 85:54 115:53 135:52 160:51 200:50 250:59 300:58 450:57
+CRISTAU      sprite sheet=1MOND   radius=100 lod=400 w26=1  dist->frame 55:38 75:37 100:36 150:35 200:34 250:33 0:-1 26589:-1
+CUBE         v= 13 f=  3 g= 1 hdr[5..9]=[100, 0, 600, 0, -32704] colours=[9, 11, 12] faceflags=[2] groupcut=[]
+DCA1         sprite sheet=1MOND   radius=100 lod=400 w26=1  dist->frame 400:5 75:-1 100:-1 150:-1 200:-1 250:-1 0:-1 26589:-1
+DECO         v=  4 f=  1 g= 1 hdr[5..9]=[40, 0, 500, 0, -32704] colours=[10] faceflags=[2] groupcut=[]
+DECOBASE     v=  6 f=  4 g= 1 hdr[5..9]=[80, 0, 400, 0, -32704] colours=[3, 11] faceflags=[1] groupcut=[]
+DELTA        v=  9 f=  9 g= 2 hdr[5..9]=[100, 0, 500, 0, -32704] colours=[2, 3, 8, 9, 10, 11] faceflags=[1] groupcut=[]
+DEPOBIS      v=  5 f=  2 g= 1 hdr[5..9]=[25, 0, 500, 0, -32704] colours=[2] faceflags=[2] groupcut=[]
+DEPOT        v= 11 f= 10 g= 2 hdr[5..9]=[100, 700, 1100, 1, -32704] colours=[9, 10, 12, 13, 14, 15] faceflags=[1] groupcut=[]
+DEPOTDIS     v=  5 f=  2 g= 1 hdr[5..9]=[25, 0, 500, 0, -32704] colours=[3] faceflags=[2] groupcut=[]
+DERRIK       v= 13 f= 13 g= 2 hdr[5..9]=[50, 0, 900, 0, -32704] colours=[3, 8, 9, 10, 11, 12, 13, 14] faceflags=[0, 1] groupcut=[]
+DERRIK2      v= 13 f= 13 g= 2 hdr[5..9]=[50, 0, 900, 0, -32704] colours=[3, 8, 9, 10, 11, 12, 13, 14] faceflags=[0, 1] groupcut=[]
+DISBLU1      v= 14 f= 12 g= 2 hdr[5..9]=[80, 0, 600, 0, -32704] colours=[3, 11, 12, 14] faceflags=[0, 1] groupcut=[]
+DISROU1      v= 14 f= 12 g= 2 hdr[5..9]=[80, 0, 600, 0, -32704] colours=[1, 11, 12, 14] faceflags=[0, 1] groupcut=[]
+DISVER1      v= 14 f= 12 g= 2 hdr[5..9]=[80, 0, 600, 0, -32704] colours=[2, 11, 12, 14] faceflags=[0, 1] groupcut=[]
+DOUANE2      sprite sheet=1MOND1  radius=100 lod=450 w26=1  dist->frame 85:11 115:10 135:9 160:8 200:7 250:32 300:31 450:30
+DOUANIER     sprite sheet=1MOND   radius=50 lod=300 w26=1  dist->frame 85:4 115:3 135:2 150:1 175:0 200:22 300:21 450:20
+EGLISE       v= 21 f= 18 g= 2 hdr[5..9]=[150, 0, 1500, 0, -32703] colours=[4, 5, 6, 7, 14, 15, 209] faceflags=[1, 17] groupcut=[]
+ESCARGO      sprite sheet=1MOND2  radius=100 lod=450 w26=1  dist->frame 85:54 115:53 135:52 160:51 200:50 250:59 300:58 450:57
+ETOURDIS     v= 19 f= 15 g= 3 hdr[5..9]=[20, 100, 1000, -1, -32704] colours=[1, 3, 4, 5, 7] faceflags=[1] groupcut=[]
+EXPLOS01     v= 25 f=  8 g= 1 hdr[5..9]=[100, 0, 400, 0, -32768] colours=[1, 4, 5] faceflags=[2] groupcut=[]
+EXPLOS02     v= 25 f=  8 g= 1 hdr[5..9]=[100, 0, 400, 0, -32704] colours=[1] faceflags=[2] groupcut=[]
+EXPRESS      v= 19 f= 13 g= 2 hdr[5..9]=[150, 0, 700, 0, -32704] colours=[0, 9, 10, 11, 12, 14, 211, 216, 221] faceflags=[0, 1, 17] groupcut=[]
+FISH         sprite sheet=1MOND   radius=50 lod=300 w26=1  dist->frame 85:4 115:3 135:2 150:1 175:0 200:22 300:21 450:20
+FISH2        sprite sheet=1MOND1  radius=100 lod=450 w26=1  dist->frame 85:11 115:10 135:9 160:8 200:7 250:32 300:31 450:30
+FLYMEC01     v= 35 f= 20 g= 3 hdr[5..9]=[15, 0, -1, 0, -32704] colours=[0, 3, 4, 5, 6, 7] faceflags=[0, 1, 2] groupcut=[]
+FLYMEC02     v= 25 f= 18 g= 1 hdr[5..9]=[15, 0, -1, 0, -32704] colours=[0, 3, 4, 5, 6, 7] faceflags=[0, 1, 2] groupcut=[]
+FOND01       v=  1 f=  1 g= 0 hdr[5..9]=[0, 100, -1, -1, -32704] colours=[1] faceflags=[1] groupcut=[]
+FOURBE       sprite sheet=1MOND   radius=50 lod=300 w26=1  dist->frame 85:4 115:3 135:2 150:1 175:0 200:22 300:21 450:20
+FOURBE2      sprite sheet=1MOND1  radius=100 lod=450 w26=1  dist->frame 85:11 115:10 135:9 160:8 200:7 250:32 300:31 450:30
+FUSION       v= 20 f= 14 g= 3 hdr[5..9]=[17, 0, -1, 0, -32704] colours=[1, 8, 12] faceflags=[1, 2] groupcut=[]
+GARNIS       v= 21 f= 12 g= 1 hdr[5..9]=[100, 0, 1500, 0, -32704] colours=[3, 9, 10, 12, 13, 14] faceflags=[0, 1] groupcut=[]
+GARRAGE      v= 21 f= 13 g= 5 hdr[5..9]=[100, 0, 1500, 1, -32704] colours=[9, 10, 13, 15, 217] faceflags=[0, 1, 16] groupcut=[]
+GOD01        v= 11 f=  7 g= 1 hdr[5..9]=[100, 0, 900, 0, -32704] colours=[5, 6, 7] faceflags=[0, 1, 2] groupcut=[]
+GORE         sprite sheet=1MOND1  radius=100 lod=450 w26=1  dist->frame 85:11 115:10 135:9 160:8 200:7 250:32 300:31 450:30
+GREMLIN      sprite sheet=1MOND1  radius=100 lod=450 w26=1  dist->frame 85:16 115:17 135:18 170:27 220:29 250:32 300:31 450:30
+GRENADE      v= 14 f= 13 g= 1 hdr[5..9]=[10, 0, -1, 0, -32704] colours=[1, 10, 11, 12] faceflags=[0, 1] groupcut=[]
+GRILLE01     v= 13 f=  6 g= 1 hdr[5..9]=[100, 0, 600, 0, -32704] colours=[14] faceflags=[0] groupcut=[]
+GRILLE02     v= 13 f=  6 g= 1 hdr[5..9]=[100, 0, 600, 0, -32704] colours=[15] faceflags=[1] groupcut=[]
+GROPOT41     sprite sheet=1MOND2  radius=100 lod=-1 w26=1  dist->frame 50:75 75:74 100:73 150:72 200:71 250:70 350:69 12800:68
+GROPOT4C     sprite sheet=1MOND2  radius=100 lod=-1 w26=1  dist->frame 50:67 75:66 100:65 150:64 200:63 250:62 350:61 12800:60
+GROPOT4D     sprite sheet=1MOND2  radius=100 lod=-1 w26=1  dist->frame 50:75 75:74 100:73 150:72 200:71 250:70 350:69 12800:68
+GROPOT4E     sprite sheet=1MOND2  radius=100 lod=-1 w26=1  dist->frame 50:67 75:66 100:65 150:64 200:63 250:62 350:61 12800:60
+GROPOT4F     sprite sheet=1MOND2  radius=100 lod=-1 w26=1  dist->frame 50:75 75:74 100:73 150:72 200:71 250:70 350:69 12800:68
+GROPOTO      sprite sheet=1MOND1  radius=100 lod=-1 w26=1  dist->frame 50:40 75:39 100:38 125:37 150:36 200:35 250:34 12800:33
+GROPOTO2     sprite sheet=1MOND   radius=100 lod=-1 w26=1  dist->frame 50:43 70:42 100:41 125:40 150:39 200:25 300:24 450:23
+GROPOTO4     sprite sheet=1MOND2  radius=100 lod=-1 w26=1  dist->frame 50:67 75:66 100:65 150:64 200:63 250:62 350:61 12800:60
+GUIDE        v=  6 f=  6 g= 1 hdr[5..9]=[30, 0, 400, 0, -32704] colours=[10, 11, 12, 13, 14] faceflags=[2] groupcut=[]
+LAZFIX       v= 11 f= 10 g= 2 hdr[5..9]=[30, 0, 500, 0, -32704] colours=[8, 10, 11, 12, 13, 14, 211] faceflags=[2, 18] groupcut=[]
+LAZLEGER     v= 15 f= 14 g= 1 hdr[5..9]=[20, 0, -1, 0, -32704] colours=[1, 8, 9, 11, 12, 13] faceflags=[1] groupcut=[]
+LOSANGE      v=  7 f=  8 g= 1 hdr[5..9]=[40, 0, -1, 0, -32704] colours=[11, 13, 209] faceflags=[1, 17] groupcut=[]
+LUNET        v= 13 f=  9 g= 1 hdr[5..9]=[30, 0, 300, 0, -32704] colours=[3, 9, 10, 11] faceflags=[1] groupcut=[]
+MAGNET       v= 20 f=  8 g= 3 hdr[5..9]=[100, 0, 800, 0, -32704] colours=[5, 6, 7, 212, 213] faceflags=[2, 18] groupcut=[30, 30]
+MAIPAR       v= 22 f= 14 g= 6 hdr[5..9]=[100, 900, 1500, 5, -32704] colours=[1, 12, 13, 14] faceflags=[1] groupcut=[1500, 1000, 1000, 22, 22]
+MARCHAND     sprite sheet=1MOND1  radius=100 lod=450 w26=1  dist->frame 85:16 115:17 135:18 170:27 220:29 250:32 300:31 450:30
+MASGAZ       v= 11 f= 10 g= 2 hdr[5..9]=[20, 0, 400, 0, -32704] colours=[2, 9] faceflags=[1] groupcut=[]
+MEDIBL00     v= 10 f= 11 g= 1 hdr[5..9]=[100, 0, 700, 0, -32704] colours=[8, 9, 10, 11, 12, 13, 14, 209] faceflags=[0, 1] groupcut=[]
+MEDUSE       sprite sheet=1MOND1  radius=100 lod=450 w26=1  dist->frame 85:16 115:17 135:18 170:27 220:29 250:32 300:31 450:30
+MEDUSE2      sprite sheet=1MOND1  radius=100 lod=450 w26=1  dist->frame 85:11 115:10 135:9 160:8 200:7 250:32 300:31 450:30
+MERDOS       v=  1 f=  1 g= 0 hdr[5..9]=[0, 100, -1, -1, -32768] colours=[1] faceflags=[1] groupcut=[]
+MINE         v= 13 f= 11 g= 2 hdr[5..9]=[34, 0, 500, 0, -32704] colours=[11, 12, 15, 209] faceflags=[1, 16] groupcut=[500]
+MIRADOR      v= 10 f=  9 g= 2 hdr[5..9]=[100, 0, 800, 0, -32704] colours=[4, 5, 6, 7, 14] faceflags=[0] groupcut=[]
+MISSIL       v= 10 f=  3 g= 2 hdr[5..9]=[5, 100, -1, -1, -32704] colours=[6, 8] faceflags=[2] groupcut=[]
+MONTAGNE     v= 10 f= 10 g= 1 hdr[5..9]=[100, 0, 1500, 0, -32704] colours=[5] faceflags=[1] groupcut=[]
+MOTO         sprite sheet=1MOND   radius=50 lod=500 w26=1  dist->frame 85:17 115:16 135:15 150:14 175:13 200:22 300:21 450:20
+MOTO2        sprite sheet=1MOND1  radius=100 lod=450 w26=1  dist->frame 85:16 115:17 135:18 170:27 220:29 250:32 300:31 450:30
+MUTANTE      sprite sheet=1MOND   radius=50 lod=500 w26=1  dist->frame 85:4 115:3 135:2 150:1 175:0 200:22 300:21 450:20
+NBC          sprite sheet=1MOND   radius=100 lod=400 w26=1  dist->frame 400:5 200:-1 400:-1 800:-1 0:-1 0:-1 0:-1 26589:-1
+NBC2         sprite sheet=1MOND1  radius=100 lod=400 w26=1  dist->frame 400:0 200:-1 400:-1 800:-1 1600:-1 3200:-1 6400:-1 12800:-1
+NBC3         sprite sheet=1MOND2  radius=100 lod=400 w26=1  dist->frame 400:33 200:-1 400:-1 800:-1 0:-1 0:-1 1:-1 1:-1
+NULOS        v=  1 f=  1 g= 0 hdr[5..9]=[0, 100, -1, -1, -32768] colours=[1] faceflags=[1] groupcut=[]
+OXYFLY       v= 19 f= 12 g= 1 hdr[5..9]=[9, 0, -1, -1, -32703] colours=[3, 15] faceflags=[2] groupcut=[]
+OXYGENE      v= 25 f= 14 g= 1 hdr[5..9]=[9, 100, 300, -1, -32703] colours=[3, 15] faceflags=[2] groupcut=[]
+PANADMI      v= 13 f=  4 g= 1 hdr[5..9]=[20, 0, 200, 0, -32704] colours=[2, 3, 15, 208] faceflags=[1, 17] groupcut=[]
+PASSVE01     v= 12 f= 14 g= 1 hdr[5..9]=[100, 0, 600, 0, -32704] colours=[4, 5, 6, 7, 9] faceflags=[0, 1] groupcut=[]
+PASSVERT     v= 12 f= 14 g= 1 hdr[5..9]=[100, 0, 600, 0, -32704] colours=[4, 6, 7] faceflags=[0, 1] groupcut=[]
+PIEUVRE      sprite sheet=1MOND1  radius=100 lod=450 w26=1  dist->frame 85:16 115:17 135:18 170:27 220:29 250:32 300:31 450:30
+PIEUVRE2     sprite sheet=1MOND2  radius=100 lod=450 w26=1  dist->frame 85:54 115:53 135:52 160:51 200:50 250:59 300:58 450:57
+PIGEON       v=  7 f=  5 g= 1 hdr[5..9]=[20, 0, 100, 0, -32704] colours=[2, 209] faceflags=[2] groupcut=[]
+PISTOFRO     v= 17 f= 12 g= 3 hdr[5..9]=[10, 100, -1, -1, -32704] colours=[1, 3, 8, 9, 10] faceflags=[1, 2] groupcut=[]
+PLAF         v=  5 f=  1 g= 1 hdr[5..9]=[100, 0, 600, 0, -32704] colours=[213] faceflags=[17] groupcut=[]
+PLATINT      v=  5 f=  1 g= 1 hdr[5..9]=[100, 0, 200, 0, -32768] colours=[10] faceflags=[2] groupcut=[]
+POIREAU      sprite sheet=1MOND2  radius=100 lod=-1 w26=1  dist->frame 75:8 100:9 125:10 150:11 175:12 220:13 270:14 12800:15
+PONT00       v= 12 f= 11 g= 2 hdr[5..9]=[100, 500, 900, 1, -32704] colours=[4, 5, 6, 7] faceflags=[1] groupcut=[]
+PONT01       v=  9 f=  5 g= 3 hdr[5..9]=[100, 0, 500, 0, -32704] colours=[7] faceflags=[0, 2] groupcut=[]
+PORCEL01     v=  5 f=  1 g= 1 hdr[5..9]=[100, 0, 500, 0, -32704] colours=[9] faceflags=[2] groupcut=[]
+PORCEL02     v=  5 f=  1 g= 1 hdr[5..9]=[100, 0, 500, 0, -32704] colours=[8] faceflags=[2] groupcut=[]
+PORTAIL1     v= 15 f= 12 g= 1 hdr[5..9]=[100, 0, 800, 0, -32704] colours=[11, 12, 13, 14] faceflags=[0, 1] groupcut=[]
+PORTAIL2     v= 15 f= 12 g= 1 hdr[5..9]=[100, 0, 800, 0, -32704] colours=[11, 12, 13, 14] faceflags=[0, 1] groupcut=[]
+PORTIC       v= 15 f=  5 g= 3 hdr[5..9]=[100, 0, 800, 0, -32704] colours=[5, 7] faceflags=[1, 2] groupcut=[]
+POTO2        sprite sheet=1MOND   radius=100 lod=-1 w26=1  dist->frame 50:32 70:30 100:31 125:29 150:28 200:27 12800:26 26589:-1
+POTO3        sprite sheet=1MOND1  radius=100 lod=-1 w26=1  dist->frame 50:26 75:25 100:24 125:22 150:20 200:19 250:84 12800:85
+PRETRE       sprite sheet=1MOND1  radius=100 lod=450 w26=1  dist->frame 85:11 115:10 135:9 160:8 200:7 250:32 300:31 450:30
+PRETRE2      sprite sheet=1MOND2  radius=100 lod=450 w26=1  dist->frame 85:47 115:44 135:43 160:42 200:41 250:59 300:58 450:57
+PRISON       v= 20 f= 17 g= 2 hdr[5..9]=[150, 800, 1200, 1, -32703] colours=[6, 8, 9, 10, 11, 12, 13, 14] faceflags=[0, 1] groupcut=[]
+PROJECT      v=  3 f=  1 g= 1 hdr[5..9]=[10, 100, 500, -1, -32704] colours=[1] faceflags=[1] groupcut=[]
+PYRAM01      v=  7 f=  4 g= 1 hdr[5..9]=[100, 0, 1000, 0, -32704] colours=[9, 11, 12] faceflags=[1] groupcut=[]
+PYRAM02      v=  6 f=  3 g= 1 hdr[5..9]=[100, 0, 1000, 0, -32704] colours=[1, 10, 11] faceflags=[2] groupcut=[]
+QUARTZ       sprite sheet=1MOND2  radius=100 lod=450 w26=1  dist->frame 75:16 100:17 125:18 150:19 200:20 300:21 300:-1 350:-1
+RADIO        v= 16 f= 13 g= 2 hdr[5..9]=[20, 0, 300, 0, -32704] colours=[1, 3, 4, 6, 7] faceflags=[1, 2] groupcut=[300, 10]
+RECHENER     v= 15 f= 12 g= 1 hdr[5..9]=[20, 0, -1, 0, -32704] colours=[1, 4, 5, 6, 7] faceflags=[1] groupcut=[]
+RECHVIE      v= 15 f= 12 g= 1 hdr[5..9]=[20, 0, -1, 0, -32704] colours=[2, 4, 5, 6, 7] faceflags=[1] groupcut=[]
+REPERE       v=  5 f=  6 g= 1 hdr[5..9]=[20, 0, 200, 0, -32768] colours=[209] faceflags=[1] groupcut=[]
+RESERVE      v= 25 f= 17 g= 5 hdr[5..9]=[100, 0, 1500, 0, -32704] colours=[4, 5, 6, 7, 9, 14] faceflags=[1] groupcut=[]
+ROBERT       sprite sheet=1MOND1  radius=100 lod=450 w26=1  dist->frame 85:16 115:17 135:18 170:27 220:29 250:32 300:31 450:30
+ROBOT1       v= 20 f= 14 g= 6 hdr[5..9]=[15, 0, 500, 0, -32704] colours=[2, 3, 8, 9, 11, 14, 209] faceflags=[1, 17] groupcut=[300, 300, 15, 15, 10, 10]
+ROBOT2       v= 15 f= 13 g= 3 hdr[5..9]=[15, 0, 300, 0, -32704] colours=[3, 8, 9, 10, 222] faceflags=[1, 17] groupcut=[300, 300, 12]
+ROBOTBM      sprite sheet=1MOND   radius=50 lod=300 w26=1  dist->frame 85:4 115:3 135:2 150:1 175:0 200:22 300:21 450:20
+ROBOTBM2     sprite sheet=1MOND2  radius=100 lod=450 w26=1  dist->frame 85:47 115:44 135:43 160:42 200:41 250:59 300:58 450:57
+ROBY         sprite sheet=1MOND2  radius=100 lod=450 w26=1  dist->frame 85:54 115:53 135:52 160:51 200:50 250:59 300:58 450:57
+ROCHE        sprite sheet=1MOND2  radius=100 lod=-1 w26=1  dist->frame 75:0 100:1 125:2 150:3 175:4 250:5 300:6 12800:7
+SAPIN        v= 15 f= 16 g= 1 hdr[5..9]=[100, 0, 1000, 0, -32703] colours=[4, 5, 6, 8, 9, 10] faceflags=[1] groupcut=[]
+SPHERO       v= 17 f= 16 g= 3 hdr[5..9]=[20, 0, 400, 0, -32704] colours=[3, 4, 5, 6, 7, 9] faceflags=[1] groupcut=[50]
+STAND02      v=  9 f=  8 g= 1 hdr[5..9]=[70, 0, 1000, 0, -32704] colours=[4, 5, 6, 7] faceflags=[0, 1] groupcut=[]
+TECHNO       sprite sheet=1MOND   radius=50 lod=500 w26=1  dist->frame 85:17 115:16 135:15 150:14 175:13 200:22 300:21 450:20
+TECHNO2      sprite sheet=1MOND1  radius=100 lod=450 w26=1  dist->frame 85:16 115:17 135:18 170:27 220:29 250:32 300:31 450:30
+TECHNO3      sprite sheet=1MOND2  radius=100 lod=450 w26=1  dist->frame 85:54 115:53 135:52 160:51 200:50 250:59 300:58 450:57
+TECHTOUR     v= 22 f= 18 g= 1 hdr[5..9]=[150, 0, 1500, 0, -32704] colours=[6, 9, 10, 11, 12, 13, 14] faceflags=[0, 1] groupcut=[]
+TEKNOTE      sprite sheet=1MOND1  radius=100 lod=450 w26=1  dist->frame 85:16 115:17 135:18 170:27 220:29 250:32 300:31 450:30
+TELEPOR      v= 19 f= 10 g= 1 hdr[5..9]=[10, 0, 300, 0, -32704] colours=[2, 3] faceflags=[2] groupcut=[]
+TENTE        v= 23 f= 13 g= 5 hdr[5..9]=[100, 0, 1000, 0, -32704] colours=[7, 9, 10, 11, 12, 13] faceflags=[0, 1] groupcut=[]
+TERMITE      v= 13 f=  8 g= 1 hdr[5..9]=[100, 0, 600, 0, -32704] colours=[5, 6] faceflags=[1] groupcut=[600]
+TNT          v=  9 f=  6 g= 3 hdr[5..9]=[100, 0, 500, 0, -32704] colours=[3] faceflags=[2] groupcut=[]
+TNT2         v=  9 f=  6 g= 3 hdr[5..9]=[100, 0, 500, 0, -32704] colours=[3] faceflags=[2] groupcut=[]
+TNT3         v=  9 f=  6 g= 3 hdr[5..9]=[100, 0, 500, 0, -32704] colours=[7] faceflags=[2] groupcut=[]
+TORTUE       sprite sheet=1MOND2  radius=100 lod=450 w26=1  dist->frame 85:54 115:53 135:52 160:51 200:50 250:59 300:58 450:57
+TOUR         v= 14 f= 17 g= 1 hdr[5..9]=[100, 500, 1500, 2, -32703] colours=[3, 8, 9, 10, 11, 12, 14, 15] faceflags=[0, 1] groupcut=[]
+TOUREL02     v= 15 f= 10 g= 3 hdr[5..9]=[15, 0, 500, 0, -32704] colours=[1, 3, 8, 9, 10, 14] faceflags=[0, 1] groupcut=[]
+TOURN01      v=  4 f=  2 g= 1 hdr[5..9]=[100, 0, 500, 0, -32704] colours=[4] faceflags=[1] groupcut=[]
+TRACEUR      v= 24 f= 13 g= 2 hdr[5..9]=[20, 100, 400, -1, -32704] colours=[1, 3, 10, 11, 12, 13] faceflags=[0, 1] groupcut=[]
+TRIBLAN      v=  4 f=  1 g= 1 hdr[5..9]=[20, 0, 120, 0, -32768] colours=[15] faceflags=[1] groupcut=[]
+TRIBLU       v=  4 f=  1 g= 1 hdr[5..9]=[20, 0, 80, 0, -32768] colours=[3] faceflags=[1] groupcut=[]
+TRIVER       v=  4 f=  1 g= 1 hdr[5..9]=[20, 0, 80, 0, -32768] colours=[2] faceflags=[1] groupcut=[]
+TUNNEL       v= 25 f= 14 g= 1 hdr[5..9]=[100, 0, 1000, 0, -32704] colours=[9, 11, 12, 14] faceflags=[0, 1] groupcut=[]
+TUNNEL1      v= 25 f= 14 g= 1 hdr[5..9]=[100, 0, 1000, 0, -32704] colours=[9, 11, 12, 14] faceflags=[0, 1] groupcut=[]
+TUNNEL2      v= 17 f=  5 g= 1 hdr[5..9]=[100, 0, 500, 0, -32704] colours=[9, 12] faceflags=[0, 1] groupcut=[]
+USINE        v= 29 f= 15 g= 2 hdr[5..9]=[120, 0, 1500, 0, -32704] colours=[3, 4, 5, 6, 7] faceflags=[0, 1] groupcut=[]
+VAISSEAU     v= 35 f= 33 g= 4 hdr[5..9]=[170, 0, -1, 0, -32703] colours=[0, 3, 4, 5, 6, 7, 209] faceflags=[1, 17] groupcut=[]
+VEHIC01      v= 14 f= 10 g= 2 hdr[5..9]=[20, 0, -1, -1, -32704] colours=[3, 4, 5, 6, 7, 208] faceflags=[1] groupcut=[]
+VERS         sprite sheet=1MOND   radius=50 lod=300 w26=1  dist->frame 85:4 115:3 135:2 150:1 175:0 200:22 300:21 450:20
+VIADUC       v= 14 f=  6 g= 2 hdr[5..9]=[100, 0, 900, 0, -32704] colours=[11, 13, 14, 223] faceflags=[1, 2, 18] groupcut=[]
+VOLANT       v= 16 f= 13 g= 4 hdr[5..9]=[100, 0, -1, 0, -32704] colours=[1, 3, 4, 5, 6, 7, 209] faceflags=[1, 2, 17] groupcut=[]
+YODA         sprite sheet=1MOND2  radius=100 lod=450 w26=1  dist->frame 85:47 115:44 135:43 160:42 200:41 250:59 300:58 450:57
+VOLANT2      v= 16 f= 13 g= 4 hdr[5..9]=[100, 0, -1, 0, -32704] colours=[1, 3, 4, 5, 6, 7, 209] faceflags=[1, 2, 17] groupcut=[]
+BALISE_3DB   v=  8 f=  3 g= 1 hdr[5..9]=[100, 0, -1, 0, -32704] colours=[1, 9, 12] faceflags=[2] groupcut=[]
+CACTUS_3DB   v=  7 f=  3 g= 1 hdr[5..9]=[100, 0, -1, 0, -32704] colours=[2, 10] faceflags=[1, 2] groupcut=[]
+CHARDON_3DB  v=  8 f=  5 g= 1 hdr[5..9]=[100, 0, -1, 0, -32704] colours=[2, 10, 11, 13, 14] faceflags=[2] groupcut=[]
+COMREB_3DB   v=  1 f=  1 g= 0 hdr[5..9]=[0, 100, -1, -1, -32704] colours=[1] faceflags=[1] groupcut=[]
+CRISTAU_3DB  v=  7 f=  8 g= 1 hdr[5..9]=[100, 0, -1, 0, -32704] colours=[9, 10, 11, 12, 13] faceflags=[1] groupcut=[]
+GROPOT41_3DB v=  7 f=  6 g= 1 hdr[5..9]=[100, 0, -1, 0, -32704] colours=[2, 10, 11] faceflags=[2] groupcut=[]
+GROPOT4C_3DB v= 12 f=  3 g= 1 hdr[5..9]=[100, 0, -1, 0, -32704] colours=[2, 9] faceflags=[2] groupcut=[]
+GROPOT4D_3DB v=  8 f=  5 g= 1 hdr[5..9]=[100, 0, -1, 0, -32704] colours=[1, 9, 13] faceflags=[2] groupcut=[]
+GROPOT4E_3DB v= 13 f=  5 g= 1 hdr[5..9]=[100, 0, -1, 0, -32704] colours=[3, 10, 11] faceflags=[2] groupcut=[]
+GROPOT4F_3DB v=  8 f=  5 g= 1 hdr[5..9]=[100, 0, -1, 0, -32704] colours=[3, 4, 5, 6, 7] faceflags=[2] groupcut=[]
+GROPOTO_3DB  v= 13 f=  4 g= 1 hdr[5..9]=[100, 0, -1, 0, -32704] colours=[3, 10, 11, 12] faceflags=[0, 2] groupcut=[]
+GROPOTO2_3DB v=  6 f=  4 g= 1 hdr[5..9]=[100, 0, -1, 0, -32704] colours=[3, 10, 11] faceflags=[1, 2] groupcut=[]
+GROPOTO4_3DB v= 10 f=  4 g= 1 hdr[5..9]=[100, 0, -1, 0, -32704] colours=[1, 4, 7] faceflags=[2] groupcut=[]
+POIREAU_3DB  v=  9 f=  3 g= 1 hdr[5..9]=[100, 0, -1, 0, -32704] colours=[2, 4, 6] faceflags=[1] groupcut=[]
+POTO2_3DB    v=  8 f=  4 g= 1 hdr[5..9]=[100, 0, -1, 0, -32704] colours=[3, 15] faceflags=[1, 2] groupcut=[]
+POTO3_3DB    v=  8 f=  4 g= 1 hdr[5..9]=[100, 0, -1, 0, -32704] colours=[3, 15] faceflags=[1, 2] groupcut=[]
+QUARTZ_3DB   v=  7 f=  8 g= 1 hdr[5..9]=[100, 0, -1, 0, -32704] colours=[9, 10, 11, 12, 13] faceflags=[1] groupcut=[]
+ROCHE_3DB    v=  5 f=  3 g= 1 hdr[5..9]=[100, 0, -1, 0, -32704] colours=[8] faceflags=[1] groupcut=[]

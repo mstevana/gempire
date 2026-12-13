@@ -1,0 +1,16 @@
+# BALISE_3DB  header [-1, 5, 8, 3, 1, 100, 0, -1, 0, -32704]
+mtllib vga.mtl
+v 0 0 4
+v -4 0 0
+v 4 0 0
+v 0 0 -4
+v -4 8 4
+v 0 12 -4
+v 4 8 4
+v 0 3 0
+usemtl p9
+f 1 2 4 3
+usemtl p12
+f 5 7 4
+usemtl p1
+l 4 6

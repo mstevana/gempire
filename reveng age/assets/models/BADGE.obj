@@ -1,0 +1,16 @@
+# BADGE  header [-1, 5, 7, 5, 1, 8, 100, 300, -1, -32768]
+mtllib vga.mtl
+v 0 10 0
+v 0 0 0
+v -5 4 0
+v 0 8 0
+v 5 4 0
+v 0 2 0
+v 0 4 0
+usemtl p1
+f 5 4 3 6
+usemtl p3
+l 5 1
+l 1 3
+l 5 2
+l 2 3

@@ -1,0 +1,47 @@
+# TOUR  header [-1, 5, 14, 17, 1, 100, 500, 1500, 2, -32703]
+mtllib vga.mtl
+v -10 70 -20
+v -10 70 20
+v -50 70 20
+v -50 70 -20
+v -6 120 0
+v -18 80 -17
+v -18 80 17
+v 50 80 11
+v 50 80 -11
+v -50 70 -15
+v -50 70 15
+v -17 83 -14
+v -17 83 14
+v -15 82 0
+usemtl p11
+f 8 7 6 9
+usemtl p14
+f 5 6 4
+usemtl p10
+f 3 7 5
+usemtl p15
+f 6 1 4
+usemtl p8
+f 7 3 2
+f 7 2 8
+usemtl p9
+f 8 2 1 9
+usemtl p15
+f 1 6 9
+usemtl p3
+f 13 7 5
+usemtl p12
+f 6 12 5
+f 5 4 10
+f 5 11 3
+usemtl p11
+f 11 13 5
+usemtl p8
+f 12 10 5
+usemtl p9
+f 13 12 10 11
+usemtl p10
+f 12 6 7 13
+usemtl p9
+f 2 3 4 1

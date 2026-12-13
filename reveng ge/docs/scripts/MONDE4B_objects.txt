@@ -1,0 +1,36 @@
+idx class model name snd subtype(+8) count(+A) owned(+B) +C
+0 4 140 Détecteur de formecs 2 1 0 0 3
+1 0 135 Oxygène 255 2 50 0 0
+2 1 131 Grenade 11 7 1 0 0
+3 0 143 Recharge 255 4 64 0 6
+4 0 144 Carte d'accès 255 1 0 0 0
+5 3 125 Ecran antichoc 5 1 50 0 0
+6 1 130 Etourdisseur 11 9 3 0 0
+7 0 123 Badge 255 9 0 0 9
+8 1 133 Laser léger 11 12 3 0 0
+9 3 126 Ecran antilaser 255 6 50 0 0
+10 10 141 Badge de sortie 255 10 0 0 0
+11 1 132 Lance-flamme 255 6 3 0 0
+12 1 134 Mine 13 8 1 0 5
+13 0 122 Régulateur thermique 255 5 0 0 5
+14 0 136 Passe 255 20 0 0 0
+15 1 137 Sphèrogel 11 1 2 0 0
+16 13 127 Ecran antifeu 255 5 50 0 0
+17 3 128 Ecran antison 255 3 50 0 0
+18 3 129 Ecran antigaz 255 2 50 0 0
+19 1 146 Lance-gaz 11 3 3 0 0
+20 1 145 Arachnopistol 11 4 1 0 0
+21 1 147 Lance-aiguilles 11 2 1 0 0
+22 1 148 Fusil Gauss 11 14 6 0 0
+23 11 149 Fusil à fusion 11 5 5 0 0
+24 11 150 Laser lourd 6 13 5 0 0
+25 0 151 Psycho 255 3 0 0 0
+26 0 152 Traceur 255 1 0 0 0
+27 1 165 Mine 13 8 1 0 5
+28 4 138 Radar 2 1 0 0 1
+29 4 139 Détecteur d'animaux 2 1 0 0 2
+30 4 174 Scanner d'armes 2 1 0 0 4
+31 4 175 Scanner de matériel 2 1 0 0 6
+32 4 176 Détecteur de mines 2 1 0 0 5
+33 4 177 Radar projectiles 2 1 0 0 7
+34 0 239 Clé 255 21 0 0 0

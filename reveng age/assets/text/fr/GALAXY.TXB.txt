@@ -1,0 +1,47 @@
+[PLANET0]
+Dari
+Planétoïde
+sans intérêt
+
+.
+
+[PLANET1]
+Kharma
+Géante gazeuse
+réserve d'énergie
+pour le système Méthique
+.
+
+[PLANET2]
+Kaiser
+Planète principale
+but de votre mission
+Gouvernée par S.E.
+Konrad Lonasi
+.
+
+[PLANET3]
+Stix
+Planète minière
+sous exploitée
+.
+
+[PLANET4]
+Sabra
+Réserve écologique
+.
+
+[PLANET5]
+Falien
+Monde prison
+.
+
+[PLANET6]
+RAA IV
+Etoile verte
+.
+
+[TEST]
+Texte
+Video
+.

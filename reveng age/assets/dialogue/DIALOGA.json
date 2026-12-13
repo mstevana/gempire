@@ -1,0 +1,4075 @@
+{
+ "file": "DIALOGA.DAG",
+ "language": "English",
+ "count": 80,
+ "format": {
+  "header": "u16 count, then count x {u16 id, u16 len, u32 offset}",
+  "block": "lines separated by 0x0D, terminated by 0x00 (len includes NUL); '#' separator after each block",
+  "speaker_markers": {
+   "0xAE..0xAF": "npc",
+   "0xC8..0xC7": "computer",
+   "0xCB..0xCC": "computer_alert"
+  },
+  "line_break": "'\\\\' splits a line in two (2D-scene message box only)"
+ },
+ "engine": {
+  "queue_opcode": "PGM opcode 0x3F: SAY u16 id, u16 radius (1631:23DC)",
+  "queue_size": 10,
+  "line_time_ms": "3000 (+2000 if strlen > 48, +3000 in 2D scenes, -2000 on planet 3)",
+  "cancel": "message dropped when |dx|+|dz| from the enqueue position exceeds radius (0FA4:1021)",
+  "skip": "Communication key/button (F6) shows the next line at once (07B9:0096)"
+ },
+ "records": [
+  {
+   "index": 0,
+   "id": 1,
+   "offset": 642,
+   "length": 35,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Hi there, folks!",
+     "display_lines": [
+      "Hi there, folks!"
+     ],
+     "raw": "«Hi there, folks!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8752,
+     "radius": 200
+    },
+    {
+     "level": "M1_00",
+     "file_offset": 8829,
+     "radius": 200
+    },
+    {
+     "level": "M1_00",
+     "file_offset": 9079,
+     "radius": 200
+    },
+    {
+     "level": "M1_00",
+     "file_offset": 9101,
+     "radius": 200
+    },
+    {
+     "level": "M1_00",
+     "file_offset": 9158,
+     "radius": 200
+    },
+    {
+     "level": "M1_00",
+     "file_offset": 9282,
+     "radius": 200
+    },
+    {
+     "level": "M2_00",
+     "file_offset": 7186,
+     "radius": 200
+    },
+    {
+     "level": "M2_00",
+     "file_offset": 7244,
+     "radius": 200
+    },
+    {
+     "level": "M2_00",
+     "file_offset": 7275,
+     "radius": 200
+    },
+    {
+     "level": "M4_00",
+     "file_offset": 4077,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "id": 2,
+   "offset": 678,
+   "length": 177,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Greetings, Citizen!",
+     "display_lines": [
+      "Greetings, Citizen!"
+     ],
+     "raw": "«Greetings, Citizen!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "You must go to see the governor!",
+     "display_lines": [
+      "You must go to see the governor!"
+     ],
+     "raw": "«You must go to see the governor!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "He likes to see the new arrivals!...",
+     "display_lines": [
+      "He likes to see the new arrivals!..."
+     ],
+     "raw": "«He likes to see the new arrivals!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I'll give you a badge...",
+     "display_lines": [
+      "I'll give you a badge..."
+     ],
+     "raw": "«I'll give you a badge...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Activate it on the express station!",
+     "display_lines": [
+      "Activate it on the express station!"
+     ],
+     "raw": "«Activate it on the express station!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8740,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "id": 3,
+   "offset": 856,
+   "length": 200,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Greetings, Sir!",
+     "display_lines": [
+      "Greetings, Sir!"
+     ],
+     "raw": "«Greetings, Sir!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Allow me to show you this stand!",
+     "display_lines": [
+      "Allow me to show you this stand!"
+     ],
+     "raw": "«Allow me to show you this stand!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "He proposes you use a gas mask!",
+     "display_lines": [
+      "He proposes you use a gas mask!"
+     ],
+     "raw": "«He proposes you use a gas mask!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "It's the latest galactic model.",
+     "display_lines": [
+      "It's the latest galactic model."
+     ],
+     "raw": "«It's the latest galactic model.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "It's yours for 1000 credits...",
+     "display_lines": [
+      "It's yours for 1000 credits..."
+     ],
+     "raw": "«It's yours for 1000 credits...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Take it! It's really cheap!",
+     "display_lines": [
+      "Take it! It's really cheap!"
+     ],
+     "raw": "«Take it! It's really cheap!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8777,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "id": 4,
+   "offset": 1057,
+   "length": 148,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Greetings, Sir!",
+     "display_lines": [
+      "Greetings, Sir!"
+     ],
+     "raw": "«Greetings, Sir!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "This device neutralizes animal gas...",
+     "display_lines": [
+      "This device neutralizes animal gas..."
+     ],
+     "raw": "«This device neutralizes animal gas...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I'm sure you'll really like it!",
+     "display_lines": [
+      "I'm sure you'll really like it!"
+     ],
+     "raw": "«I'm sure you'll really like it!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Your credit has already been debited!",
+     "display_lines": [
+      "Your credit has already been debited!"
+     ],
+     "raw": "«Your credit has already been debited!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8787,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "id": 5,
+   "offset": 1206,
+   "length": 173,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Hello, stranger!",
+     "display_lines": [
+      "Hello, stranger!"
+     ],
+     "raw": "«Hello, stranger!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Take care when crossing the lake!",
+     "display_lines": [
+      "Take care when crossing the lake!"
+     ],
+     "raw": "«Take care when crossing the lake!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Keep far away from the shark-lions...",
+     "display_lines": [
+      "Keep far away from the shark-lions..."
+     ],
+     "raw": "«Keep far away from the shark-lions...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Let me pass you this decompressor...",
+     "display_lines": [
+      "Let me pass you this decompressor..."
+     ],
+     "raw": "«Let me pass you this decompressor...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Make good use of it!",
+     "display_lines": [
+      "Make good use of it!"
+     ],
+     "raw": "«Make good use of it!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8819,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "id": 6,
+   "offset": 1380,
+   "length": 111,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Hail, noble imperial lord!",
+     "display_lines": [
+      "Hail, noble imperial lord!"
+     ],
+     "raw": "«Hail, noble imperial lord!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "May Rachnou and the gods be with you!",
+     "display_lines": [
+      "May Rachnou and the gods be with you!"
+     ],
+     "raw": "«May Rachnou and the gods be with you!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "May wisdom go with you!",
+     "display_lines": [
+      "May wisdom go with you!"
+     ],
+     "raw": "«May wisdom go with you!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7356,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "id": 7,
+   "offset": 1492,
+   "length": 160,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Hail, noble imperial lord!",
+     "display_lines": [
+      "Hail, noble imperial lord!"
+     ],
+     "raw": "«Hail, noble imperial lord!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I'll increase the power of your laser!",
+     "display_lines": [
+      "I'll increase the power of your laser!"
+     ],
+     "raw": "«I'll increase the power of your laser!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "You'll find that really useful...",
+     "display_lines": [
+      "You'll find that really useful..."
+     ],
+     "raw": "«You'll find that really useful...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "It comes straight off your account!",
+     "display_lines": [
+      "It comes straight off your account!"
+     ],
+     "raw": "«It comes straight off your account!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9357,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "id": 8,
+   "offset": 1653,
+   "length": 50,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "See you at the Centaurians Bar!",
+     "display_lines": [
+      "See you at the Centaurians Bar!"
+     ],
+     "raw": "«See you at the Centaurians Bar!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8860,
+     "radius": 200
+    },
+    {
+     "level": "M1_00",
+     "file_offset": 9367,
+     "radius": 200
+    },
+    {
+     "level": "M1_00",
+     "file_offset": 9420,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "id": 9,
+   "offset": 1704,
+   "length": 117,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Welcome to Garage Matos!",
+     "display_lines": [
+      "Welcome to Garage Matos!"
+     ],
+     "raw": "«Welcome to Garage Matos!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "We're the exhaust pipe experts!",
+     "display_lines": [
+      "We're the exhaust pipe experts!"
+     ],
+     "raw": "«We're the exhaust pipe experts!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "We're the authorized formec garage...",
+     "display_lines": [
+      "We're the authorized formec garage..."
+     ],
+     "raw": "«We're the authorized formec garage...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8879,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "id": 10,
+   "offset": 1822,
+   "length": 65,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "You'll like the new formec.",
+     "display_lines": [
+      "You'll like the new formec."
+     ],
+     "raw": "«You'll like the new formec.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Hi there, folks!",
+     "display_lines": [
+      "Hi there, folks!"
+     ],
+     "raw": "«Hi there, folks!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8889,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "id": 11,
+   "offset": 1888,
+   "length": 180,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Welcome to the Safe Deposit service!",
+     "display_lines": [
+      "Welcome to the Safe Deposit service!"
+     ],
+     "raw": "«Welcome to the Safe Deposit service!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "We're here to serve you..",
+     "display_lines": [
+      "We're here to serve you.."
+     ],
+     "raw": "«We're here to serve you..»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Your weapons are really safe with us!",
+     "display_lines": [
+      "Your weapons are really safe with us!"
+     ],
+     "raw": "«Your weapons are really safe with us!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "It's a free service!",
+     "display_lines": [
+      "It's a free service!"
+     ],
+     "raw": "«It's a free service!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "To make a deposit, click on me!",
+     "display_lines": [
+      "To make a deposit, click on me!"
+     ],
+     "raw": "«To make a deposit, click on me!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8901,
+     "radius": 150
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "id": 12,
+   "offset": 2069,
+   "length": 130,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "There! Your weapons are now safe!",
+     "display_lines": [
+      "There! Your weapons are now safe!"
+     ],
+     "raw": "«There! Your weapons are now safe!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "The receipt is in your inventory:",
+     "display_lines": [
+      "The receipt is in your inventory:"
+     ],
+     "raw": "«The receipt is in your inventory:» "
+    },
+    {
+     "speaker": "npc",
+     "text": "You get your weapons back, over there!",
+     "display_lines": [
+      "You get your weapons back, over there!"
+     ],
+     "raw": "«You get your weapons back, over there!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8935,
+     "radius": 150
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "id": 13,
+   "offset": 2200,
+   "length": 171,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Welcome! Safe Deposit, Return service!",
+     "display_lines": [
+      "Welcome! Safe Deposit, Return service!"
+     ],
+     "raw": "«Welcome! Safe Deposit, Return service!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "You've come back for your weapons?",
+     "display_lines": [
+      "You've come back for your weapons?"
+     ],
+     "raw": "«You've come back for your weapons?»"
+    },
+    {
+     "speaker": "npc",
+     "text": "No problem! Your receipt, please.",
+     "display_lines": [
+      "No problem! Your receipt, please."
+     ],
+     "raw": "«No problem! Your receipt, please.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "The weapons are back in the inventory!",
+     "display_lines": [
+      "The weapons are back in the inventory!"
+     ],
+     "raw": "«The weapons are back in the inventory!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9024,
+     "radius": 150
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "id": 14,
+   "offset": 2372,
+   "length": 96,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Sorry, Citizen, but you've no receipt!",
+     "display_lines": [
+      "Sorry, Citizen, but you've no receipt!"
+     ],
+     "raw": "«Sorry, Citizen, but you've no receipt!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Impossible to get your weapons back!",
+     "display_lines": [
+      "Impossible to get your weapons back!"
+     ],
+     "raw": "«Impossible to get your weapons back!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9018,
+     "radius": 150
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "id": 15,
+   "offset": 2469,
+   "length": 107,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Greetings, Citizen!",
+     "display_lines": [
+      "Greetings, Citizen!"
+     ],
+     "raw": "«Greetings, Citizen!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "To get through this gate...",
+     "display_lines": [
+      "To get through this gate..."
+     ],
+     "raw": "«To get through this gate...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "You must have a Rachnou Passcard!...",
+     "display_lines": [
+      "You must have a Rachnou Passcard!..."
+     ],
+     "raw": "«You must have a Rachnou Passcard!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9069,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "id": 16,
+   "offset": 2577,
+   "length": 192,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Greetings, Citizen!",
+     "display_lines": [
+      "Greetings, Citizen!"
+     ],
+     "raw": "«Greetings, Citizen!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Do you know about the express service?",
+     "display_lines": [
+      "Do you know about the express service?"
+     ],
+     "raw": "«Do you know about the express service?»"
+    },
+    {
+     "speaker": "npc",
+     "text": "With a TK from the administration,",
+     "display_lines": [
+      "With a TK from the administration,"
+     ],
+     "raw": "«With a TK from the administration,»"
+    },
+    {
+     "speaker": "npc",
+     "text": "you can get around the town fast!",
+     "display_lines": [
+      "you can get around the town fast!"
+     ],
+     "raw": "«you can get around the town fast!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I mean, for the authorized places!...",
+     "display_lines": [
+      "I mean, for the authorized places!..."
+     ],
+     "raw": "«I mean, for the authorized places!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9091,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "id": 17,
+   "offset": 2770,
+   "length": 130,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Greetings, Citizen!",
+     "display_lines": [
+      "Greetings, Citizen!"
+     ],
+     "raw": "«Greetings, Citizen!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "You can't go any further!...",
+     "display_lines": [
+      "You can't go any further!..."
+     ],
+     "raw": "«You can't go any further!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "This is the central prison...",
+     "display_lines": [
+      "This is the central prison..."
+     ],
+     "raw": "«This is the central prison...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Go away from here, please!",
+     "display_lines": [
+      "Go away from here, please!"
+     ],
+     "raw": "«Go away from here, please!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9113,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "id": 18,
+   "offset": 2901,
+   "length": 66,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Goodbye, Citizen!",
+     "display_lines": [
+      "Goodbye, Citizen!"
+     ],
+     "raw": "«Goodbye, Citizen!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Hope you enjoyed your stay!",
+     "display_lines": [
+      "Hope you enjoyed your stay!"
+     ],
+     "raw": "«Hope you enjoyed your stay!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9123,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "id": 19,
+   "offset": 2968,
+   "length": 93,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Greetings, stranger!",
+     "display_lines": [
+      "Greetings, stranger!"
+     ],
+     "raw": "«Greetings, stranger!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "The visionight will restore the light!",
+     "display_lines": [
+      "The visionight will restore the light!"
+     ],
+     "raw": "«The visionight will restore the light!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Good luck!",
+     "display_lines": [
+      "Good luck!"
+     ],
+     "raw": "«Good luck!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9148,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "id": 20,
+   "offset": 3062,
+   "length": 88,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Do you know the Centaurians Bar?",
+     "display_lines": [
+      "Do you know the Centaurians Bar?"
+     ],
+     "raw": "«Do you know the Centaurians Bar?»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Always friends and contacts there!",
+     "display_lines": [
+      "Always friends and contacts there!"
+     ],
+     "raw": "«Always friends and contacts there!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": []
+  },
+  {
+   "index": 20,
+   "id": 21,
+   "offset": 3151,
+   "length": 130,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Hi, handsome stranger!",
+     "display_lines": [
+      "Hi, handsome stranger!"
+     ],
+     "raw": "«Hi, handsome stranger!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Why are you near the Tekno factory?",
+     "display_lines": [
+      "Why are you near the Tekno factory?"
+     ],
+     "raw": "«Why are you near the Tekno factory?»"
+    },
+    {
+     "speaker": "npc",
+     "text": "To open the gate, shoot the pigeon!",
+     "display_lines": [
+      "To open the gate, shoot the pigeon!"
+     ],
+     "raw": "«To open the gate, shoot the pigeon!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Good luck!",
+     "display_lines": [
+      "Good luck!"
+     ],
+     "raw": "«Good luck!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9255,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "id": 22,
+   "offset": 3282,
+   "length": 87,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Well done! The Tekno factory is near.",
+     "display_lines": [
+      "Well done! The Tekno factory is near."
+     ],
+     "raw": "«Well done! The Tekno factory is near.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "But be careful of the Krabs.",
+     "display_lines": [
+      "But be careful of the Krabs."
+     ],
+     "raw": "«But be careful of the Krabs.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9272,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "id": 23,
+   "offset": 3370,
+   "length": 101,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Greetings, stranger!",
+     "display_lines": [
+      "Greetings, stranger!"
+     ],
+     "raw": "«Greetings, stranger!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I'll activate your TK!",
+     "display_lines": [
+      "I'll activate your TK!"
+     ],
+     "raw": "«I'll activate your TK!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "So you can come back more quickly!",
+     "display_lines": [
+      "So you can come back more quickly!"
+     ],
+     "raw": "«So you can come back more quickly!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9411,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "id": 24,
+   "offset": 3472,
+   "length": 123,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Greetings, stranger!",
+     "display_lines": [
+      "Greetings, stranger!"
+     ],
+     "raw": "«Greetings, stranger!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "You've got no TK?",
+     "display_lines": [
+      "You've got no TK?"
+     ],
+     "raw": "«You've got no TK?»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Go to the central administration!",
+     "display_lines": [
+      "Go to the central administration!"
+     ],
+     "raw": "«Go to the central administration!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Then come back to see me!",
+     "display_lines": [
+      "Then come back to see me!"
+     ],
+     "raw": "«Then come back to see me!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9388,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "id": 25,
+   "offset": 3596,
+   "length": 210,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Lovely day, imperial brother!",
+     "display_lines": [
+      "Lovely day, imperial brother!"
+     ],
+     "raw": "«Lovely day, imperial brother!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Mother Lio asked me to wait for you...",
+     "display_lines": [
+      "Mother Lio asked me to wait for you..."
+     ],
+     "raw": "«Mother Lio asked me to wait for you...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Watch out for the mine.",
+     "display_lines": [
+      "Watch out for the mine."
+     ],
+     "raw": "«Watch out for the mine.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Konrad Lonasi had it put there...",
+     "display_lines": [
+      "Konrad Lonasi had it put there..."
+     ],
+     "raw": "«Konrad Lonasi had it put there...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "to discourage the faithful!",
+     "display_lines": [
+      "to discourage the faithful!"
+     ],
+     "raw": "«to discourage the faithful!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "May Rachnou keep you safe!",
+     "display_lines": [
+      "May Rachnou keep you safe!"
+     ],
+     "raw": "«May Rachnou keep you safe!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9439,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "id": 26,
+   "offset": 3807,
+   "length": 198,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Hi there, imperial brother!",
+     "display_lines": [
+      "Hi there, imperial brother!"
+     ],
+     "raw": "«Hi there, imperial brother!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "It's a long way to the palace...",
+     "display_lines": [
+      "It's a long way to the palace..."
+     ],
+     "raw": "«It's a long way to the palace...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I'll increase your laser's power!",
+     "display_lines": [
+      "I'll increase your laser's power!"
+     ],
+     "raw": "«I'll increase your laser's power!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Don't take a life for no good reason!",
+     "display_lines": [
+      "Don't take a life for no good reason!"
+     ],
+     "raw": "«Don't take a life for no good reason!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Be careful and Rachnou'll protect you!",
+     "display_lines": [
+      "Be careful and Rachnou'll protect you!"
+     ],
+     "raw": "«Be careful and Rachnou'll protect you!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9502,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "id": 27,
+   "offset": 4006,
+   "length": 94,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Welcome! Safe Deposit, Return service!",
+     "display_lines": [
+      "Welcome! Safe Deposit, Return service!"
+     ],
+     "raw": "«Welcome! Safe Deposit, Return service!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Just opposite, to deposit weapons!",
+     "display_lines": [
+      "Just opposite, to deposit weapons!"
+     ],
+     "raw": "«Just opposite, to deposit weapons!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8994,
+     "radius": 150
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "id": 28,
+   "offset": 4101,
+   "length": 133,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Welcome to the Safe Deposit service!",
+     "display_lines": [
+      "Welcome to the Safe Deposit service!"
+     ],
+     "raw": "«Welcome to the Safe Deposit service!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "You've already deposited your weapons!",
+     "display_lines": [
+      "You've already deposited your weapons!"
+     ],
+     "raw": "«You've already deposited your weapons!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Just over there, to take them out!",
+     "display_lines": [
+      "Just over there, to take them out!"
+     ],
+     "raw": "«Just over there, to take them out!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8929,
+     "radius": 150
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "id": 29,
+   "offset": 4235,
+   "length": 144,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Hail, noble imperial lord!",
+     "display_lines": [
+      "Hail, noble imperial lord!"
+     ],
+     "raw": "«Hail, noble imperial lord!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Please accept this stunner!",
+     "display_lines": [
+      "Please accept this stunner!"
+     ],
+     "raw": "«Please accept this stunner!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "You'll find it really useful...",
+     "display_lines": [
+      "You'll find it really useful..."
+     ],
+     "raw": "«You'll find it really useful...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I'll debit it from your account!",
+     "display_lines": [
+      "I'll debit it from your account!"
+     ],
+     "raw": "«I'll debit it from your account!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8850,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "id": 30,
+   "offset": 4380,
+   "length": 83,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Hi there, imperial brother!",
+     "display_lines": [
+      "Hi there, imperial brother!"
+     ],
+     "raw": "«Hi there, imperial brother!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Could you spare some money?",
+     "display_lines": [
+      "Could you spare some money?"
+     ],
+     "raw": "«Could you spare some money?»"
+    },
+    {
+     "speaker": "npc",
+     "text": "It's for Rachnou!...",
+     "display_lines": [
+      "It's for Rachnou!..."
+     ],
+     "raw": "«It's for Rachnou!...»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 9449,
+     "radius": 200
+    },
+    {
+     "level": "M1_00",
+     "file_offset": 9512,
+     "radius": 200
+    },
+    {
+     "level": "M4_00",
+     "file_offset": 3963,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "id": 100,
+   "offset": 4464,
+   "length": 87,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "You're a prisoner here, Citizen!",
+     "display_lines": [
+      "You're a prisoner here, Citizen!"
+     ],
+     "raw": "«You're a prisoner here, Citizen!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "At the signal, go into your cell!",
+     "display_lines": [
+      "At the signal, go into your cell!"
+     ],
+     "raw": "«At the signal, go into your cell!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_01",
+     "file_offset": 1014,
+     "radius": 500
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "id": 101,
+   "offset": 4552,
+   "length": 231,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Lovely day, son!",
+     "display_lines": [
+      "Lovely day, son!"
+     ],
+     "raw": "«Lovely day, son!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I see you're an imperial citizen...",
+     "display_lines": [
+      "I see you're an imperial citizen..."
+     ],
+     "raw": "«I see you're an imperial citizen...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I am the Saar Soufi!",
+     "display_lines": [
+      "I am the Saar Soufi!"
+     ],
+     "raw": "«I am the Saar Soufi!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "They're holding me here by force...",
+     "display_lines": [
+      "They're holding me here by force..."
+     ],
+     "raw": "«They're holding me here by force...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "May Rachnou keep you safe...",
+     "display_lines": [
+      "May Rachnou keep you safe..."
+     ],
+     "raw": "«May Rachnou keep you safe...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Above all, don't forget:",
+     "display_lines": [
+      "Above all, don't forget:"
+     ],
+     "raw": "«Above all, don't forget:»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Swallow a spoonful of oil at dinner!",
+     "display_lines": [
+      "Swallow a spoonful of oil at dinner!"
+     ],
+     "raw": "«Swallow a spoonful of oil at dinner!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_01",
+     "file_offset": 1076,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "id": 102,
+   "offset": 4784,
+   "length": 312,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Take heart, noble imperial son...",
+     "display_lines": [
+      "Take heart, noble imperial son..."
+     ],
+     "raw": "«Take heart, noble imperial son...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Rachnou is looking after us!",
+     "display_lines": [
+      "Rachnou is looking after us!"
+     ],
+     "raw": "«Rachnou is looking after us!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Only an intervention of Konrad Lonasi",
+     "display_lines": [
+      "Only an intervention of Konrad Lonasi"
+     ],
+     "raw": "«Only an intervention of Konrad Lonasi»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Could get me out of here.",
+     "display_lines": [
+      "Could get me out of here."
+     ],
+     "raw": "«Could get me out of here.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Go and find him, if you can...",
+     "display_lines": [
+      "Go and find him, if you can..."
+     ],
+     "raw": "«Go and find him, if you can...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "And intercede in my favour...",
+     "display_lines": [
+      "And intercede in my favour..."
+     ],
+     "raw": "«And intercede in my favour...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "May Rachnou keep you safe...",
+     "display_lines": [
+      "May Rachnou keep you safe..."
+     ],
+     "raw": "«May Rachnou keep you safe...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Above all, don't forget:",
+     "display_lines": [
+      "Above all, don't forget:"
+     ],
+     "raw": "«Above all, don't forget:"
+    },
+    {
+     "speaker": "npc",
+     "text": "Swallow a spoonful of oil at dinner!",
+     "display_lines": [
+      "Swallow a spoonful of oil at dinner!"
+     ],
+     "raw": "«Swallow a spoonful of oil at dinner!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_01",
+     "file_offset": 1093,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "id": 103,
+   "offset": 5097,
+   "length": 247,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Hi, there!",
+     "display_lines": [
+      "Hi, there!"
+     ],
+     "raw": "«Hi, there!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Wow, that's really great armor!...",
+     "display_lines": [
+      "Wow, that's really great armor!..."
+     ],
+     "raw": "«Wow, that's really great armor!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I used to have some like that!",
+     "display_lines": [
+      "I used to have some like that!"
+     ],
+     "raw": "«I used to have some like that!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I was a captain in Massadeh's army...",
+     "display_lines": [
+      "I was a captain in Massadeh's army..."
+     ],
+     "raw": "«I was a captain in Massadeh's army...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I tried to kill Konrad Lonasi...But...",
+     "display_lines": [
+      "I tried to kill Konrad Lonasi...But..."
+     ],
+     "raw": "«I tried to kill Konrad Lonasi...But...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "We'll get him eventually!",
+     "display_lines": [
+      "We'll get him eventually!"
+     ],
+     "raw": "«We'll get him eventually!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Can I use your armor if you go out?.",
+     "display_lines": [
+      "Can I use your armor if you go out?."
+     ],
+     "raw": "«Can I use your armor if you go out?.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_01",
+     "file_offset": 1038,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "id": 104,
+   "offset": 5345,
+   "length": 55,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "So you'll give me your armor, eh?...",
+     "display_lines": [
+      "So you'll give me your armor, eh?..."
+     ],
+     "raw": "«So you'll give me your armor, eh?...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_01",
+     "file_offset": 1055,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "id": 105,
+   "offset": 5401,
+   "length": 163,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "My dear, dear son!",
+     "display_lines": [
+      "My dear, dear son!"
+     ],
+     "raw": "«My dear, dear son!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "You were able to get me out!",
+     "display_lines": [
+      "You were able to get me out!"
+     ],
+     "raw": "«You were able to get me out!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Let's go straight to my church...",
+     "display_lines": [
+      "Let's go straight to my church..."
+     ],
+     "raw": "«Let's go straight to my church...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "And NEVER forget:",
+     "display_lines": [
+      "And NEVER forget:"
+     ],
+     "raw": "«And NEVER forget:»"
+    },
+    {
+     "speaker": "npc",
+     "text": "A spoonful of oil at dinner, always!",
+     "display_lines": [
+      "A spoonful of oil at dinner, always!"
+     ],
+     "raw": "«A spoonful of oil at dinner, always!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_01",
+     "file_offset": 1099,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "id": 106,
+   "offset": 5565,
+   "length": 60,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Welcome, Citizen!",
+     "display_lines": [
+      "Welcome, Citizen!"
+     ],
+     "raw": "«Welcome, Citizen!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Bring the Saar Soufi!",
+     "display_lines": [
+      "Bring the Saar Soufi!"
+     ],
+     "raw": "«Bring the Saar Soufi!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_01",
+     "file_offset": 1020,
+     "radius": 500
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "id": 200,
+   "offset": 5626,
+   "length": 148,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Halt, Citizen!",
+     "display_lines": [
+      "Halt, Citizen!"
+     ],
+     "raw": "«Halt, Citizen!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "To go in and see General Massadeh,",
+     "display_lines": [
+      "To go in and see General Massadeh,"
+     ],
+     "raw": "«To go in and see General Massadeh,»"
+    },
+    {
+     "speaker": "npc",
+     "text": "you need a pass!",
+     "display_lines": [
+      "you need a pass!"
+     ],
+     "raw": "«you need a pass!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "If you haven't got one...",
+     "display_lines": [
+      "If you haven't got one..."
+     ],
+     "raw": "«If you haven't got one...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I advise you to turn back...",
+     "display_lines": [
+      "I advise you to turn back..."
+     ],
+     "raw": "«I advise you to turn back...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7108,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "id": 201,
+   "offset": 5775,
+   "length": 132,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Thanks for the present...",
+     "display_lines": [
+      "Thanks for the present..."
+     ],
+     "raw": "«Thanks for the present...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "You're going to need another pass",
+     "display_lines": [
+      "You're going to need another pass"
+     ],
+     "raw": "«You're going to need another pass»"
+    },
+    {
+     "speaker": "npc",
+     "text": "To continue on. Here's one!",
+     "display_lines": [
+      "To continue on. Here's one!"
+     ],
+     "raw": "«To continue on. Here's one!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Good luck, comrade!",
+     "display_lines": [
+      "Good luck, comrade!"
+     ],
+     "raw": "«Good luck, comrade!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7158,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "id": 202,
+   "offset": 5908,
+   "length": 260,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Greetings, O Being,",
+     "display_lines": [
+      "Greetings, O Being,"
+     ],
+     "raw": "«Greetings, O Being,»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Careful with this guy, he's violent!",
+     "display_lines": [
+      "Careful with this guy, he's violent!"
+     ],
+     "raw": "«Careful with this guy, he's violent!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Notice there's a distributor near.",
+     "display_lines": [
+      "Notice there's a distributor near."
+     ],
+     "raw": "«Notice there's a distributor near.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "But to activate it, you have to...",
+     "display_lines": [
+      "But to activate it, you have to..."
+     ],
+     "raw": "«But to activate it, you have to...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Give the right answer. Careful!...",
+     "display_lines": [
+      "Give the right answer. Careful!..."
+     ],
+     "raw": "«Give the right answer. Careful!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Wrong answers'll shorten your life!",
+     "display_lines": [
+      "Wrong answers'll shorten your life!"
+     ],
+     "raw": "«Wrong answers'll shorten your life!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Watch out for the weapon thief!",
+     "display_lines": [
+      "Watch out for the weapon thief!"
+     ],
+     "raw": "«Watch out for the weapon thief!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7198,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 40,
+   "id": 203,
+   "offset": 6169,
+   "length": 86,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "I can't tell you any more.",
+     "display_lines": [
+      "I can't tell you any more."
+     ],
+     "raw": "«I can't tell you any more.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Solve the enigma, it's your destiny...",
+     "display_lines": [
+      "Solve the enigma, it's your destiny..."
+     ],
+     "raw": "«Solve the enigma, it's your destiny...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7215,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 41,
+   "id": 204,
+   "offset": 6256,
+   "length": 108,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Hello, stranger!",
+     "display_lines": [
+      "Hello, stranger!"
+     ],
+     "raw": "«Hello, stranger!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I'm an agent of Karin Gestalt!",
+     "display_lines": [
+      "I'm an agent of Karin Gestalt!"
+     ],
+     "raw": "«I'm an agent of Karin Gestalt!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Your badge for the rest of the way...",
+     "display_lines": [
+      "Your badge for the rest of the way..."
+     ],
+     "raw": "«Your badge for the rest of the way...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7256,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 42,
+   "id": 205,
+   "offset": 6365,
+   "length": 166,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Greetings, Citizen!...",
+     "display_lines": [
+      "Greetings, Citizen!..."
+     ],
+     "raw": "«Greetings, Citizen!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I'm the boss here!",
+     "display_lines": [
+      "I'm the boss here!"
+     ],
+     "raw": "«I'm the boss here!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Even if you've got a pass...",
+     "display_lines": [
+      "Even if you've got a pass..."
+     ],
+     "raw": "«Even if you've got a pass...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "You'll have to pay to go through!",
+     "display_lines": [
+      "You'll have to pay to go through!"
+     ],
+     "raw": "«You'll have to pay to go through!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Hand over that medikit, or else...",
+     "display_lines": [
+      "Hand over that medikit, or else..."
+     ],
+     "raw": "«Hand over that medikit, or else...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7287,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 43,
+   "id": 206,
+   "offset": 6532,
+   "length": 328,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Greetings, my imperial son!",
+     "display_lines": [
+      "Greetings, my imperial son!"
+     ],
+     "raw": "«Greetings, my imperial son!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I send you an astral projection !",
+     "display_lines": [
+      "I send you an astral projection !"
+     ],
+     "raw": "«I send you an astral projection !»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I've come to warn you to be careful!",
+     "display_lines": [
+      "I've come to warn you to be careful!"
+     ],
+     "raw": "«I've come to warn you to be careful!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "You'll have to go across a minefield.",
+     "display_lines": [
+      "You'll have to go across a minefield."
+     ],
+     "raw": "«You'll have to go across a minefield.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Find their trajectory before you move.",
+     "display_lines": [
+      "Find their trajectory before you move."
+     ],
+     "raw": "«Find their trajectory before you move.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "There's also an object to find!...",
+     "display_lines": [
+      "There's also an object to find!..."
+     ],
+     "raw": "«There's also an object to find!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "May Rachnou keep you safe...",
+     "display_lines": [
+      "May Rachnou keep you safe..."
+     ],
+     "raw": "«May Rachnou keep you safe...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "But don't forget:",
+     "display_lines": [
+      "But don't forget:"
+     ],
+     "raw": "«But don't forget:"
+    },
+    {
+     "speaker": "npc",
+     "text": "A spoonful of oil at dinner, always!",
+     "display_lines": [
+      "A spoonful of oil at dinner, always!"
+     ],
+     "raw": "«A spoonful of oil at dinner, always!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7324,
+     "radius": 500
+    }
+   ]
+  },
+  {
+   "index": 44,
+   "id": 207,
+   "offset": 6861,
+   "length": 179,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Greetings, O Being,",
+     "display_lines": [
+      "Greetings, O Being,"
+     ],
+     "raw": "«Greetings, O Being,»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I've been told to inform you:",
+     "display_lines": [
+      "I've been told to inform you:"
+     ],
+     "raw": "«I've been told to inform you:»"
+    },
+    {
+     "speaker": "npc",
+     "text": "feeding the animals is forbidden!",
+     "display_lines": [
+      "feeding the animals is forbidden!"
+     ],
+     "raw": "«feeding the animals is forbidden!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "If you get yourself killed...",
+     "display_lines": [
+      "If you get yourself killed..."
+     ],
+     "raw": "«If you get yourself killed...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I'll throw your body into the crusher!",
+     "display_lines": [
+      "I'll throw your body into the crusher!"
+     ],
+     "raw": "«I'll throw your body into the crusher!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7227,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 45,
+   "id": 208,
+   "offset": 7041,
+   "length": 153,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Good day, dear noble friend!",
+     "display_lines": [
+      "Good day, dear noble friend!"
+     ],
+     "raw": "«Good day, dear noble friend!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "You'd better be careful.",
+     "display_lines": [
+      "You'd better be careful."
+     ],
+     "raw": "«You'd better be careful.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Go back to the main path or",
+     "display_lines": [
+      "Go back to the main path or"
+     ],
+     "raw": "«Go back to the main path or»"
+    },
+    {
+     "speaker": "npc",
+     "text": "your life will be in danger...",
+     "display_lines": [
+      "your life will be in danger..."
+     ],
+     "raw": "«your life will be in danger...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Safe journey!",
+     "display_lines": [
+      "Safe journey!"
+     ],
+     "raw": "«Safe journey!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7346,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 46,
+   "id": 209,
+   "offset": 7195,
+   "length": 37,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Good luck, friend!",
+     "display_lines": [
+      "Good luck, friend!"
+     ],
+     "raw": "«Good luck, friend!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": []
+  },
+  {
+   "index": 47,
+   "id": 210,
+   "offset": 7233,
+   "length": 178,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Wait, friend!",
+     "display_lines": [
+      "Wait, friend!"
+     ],
+     "raw": "«Wait, friend!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Haven't you seen the charming girl...",
+     "display_lines": [
+      "Haven't you seen the charming girl..."
+     ],
+     "raw": "«Haven't you seen the charming girl...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "you're about to leave behind!",
+     "display_lines": [
+      "you're about to leave behind!"
+     ],
+     "raw": "«you're about to leave behind!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "She could well be your fiancée...",
+     "display_lines": [
+      "She could well be your fiancée..."
+     ],
+     "raw": "«She could well be your fiancée...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Save her from her dreadful destiny!",
+     "display_lines": [
+      "Save her from her dreadful destiny!"
+     ],
+     "raw": "«Save her from her dreadful destiny!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7374,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 48,
+   "id": 211,
+   "offset": 7412,
+   "length": 40,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "It's your destiny!...",
+     "display_lines": [
+      "It's your destiny!..."
+     ],
+     "raw": "«It's your destiny!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7384,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 49,
+   "id": 212,
+   "offset": 7453,
+   "length": 63,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Excuse me!",
+     "display_lines": [
+      "Excuse me!"
+     ],
+     "raw": "«Excuse me!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Anybody can make a mistake! No?",
+     "display_lines": [
+      "Anybody can make a mistake! No?"
+     ],
+     "raw": "«Anybody can make a mistake! No?»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_00",
+     "file_offset": 7390,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 50,
+   "id": 213,
+   "offset": 7517,
+   "length": 116,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "Careful!",
+     "display_lines": [
+      "Careful!"
+     ],
+     "raw": "{robot} Careful!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "We're getting you out of the formec!",
+     "display_lines": [
+      "We're getting you out of the formec!"
+     ],
+     "raw": "{robot} We're getting you out of the formec!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "The bomb is about to explode!",
+     "display_lines": [
+      "The bomb is about to explode!"
+     ],
+     "raw": "{robot} The bomb is about to explode!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "Everything's under C{robot}ntr{robot}l!",
+     "display_lines": [
+      "Everything's under C{robot}ntr{robot}l!"
+     ],
+     "raw": "{robot} Everything's under C{robot}ntr{robot}l!{robot}"
+    }
+   ],
+   "referenced_by": []
+  },
+  {
+   "index": 51,
+   "id": 400,
+   "offset": 7634,
+   "length": 343,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Good day, imperial brother!",
+     "display_lines": [
+      "Good day, imperial brother!"
+     ],
+     "raw": "«Good day, imperial brother!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "The man you're after is a holy hermit.",
+     "display_lines": [
+      "The man you're after is a holy hermit."
+     ],
+     "raw": "«The man you're after is a holy hermit.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "He lives far from Beings in a desert!",
+     "display_lines": [
+      "He lives far from Beings in a desert!"
+     ],
+     "raw": "«He lives far from Beings in a desert!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "To find him, go on to the cape 0°!...",
+     "display_lines": [
+      "To find him, go on to the cape 0°!..."
+     ],
+     "raw": "«To find him, go on to the cape 0°!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I'll give you a tracer locked on him.",
+     "display_lines": [
+      "I'll give you a tracer locked on him."
+     ],
+     "raw": "«I'll give you a tracer locked on him.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "You'll see him in red on your radar!",
+     "display_lines": [
+      "You'll see him in red on your radar!"
+     ],
+     "raw": "«You'll see him in red on your radar!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "He lives on Octopus Island...",
+     "display_lines": [
+      "He lives on Octopus Island..."
+     ],
+     "raw": "«He lives on Octopus Island...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I'll increase your laser's power!",
+     "display_lines": [
+      "I'll increase your laser's power!"
+     ],
+     "raw": "«I'll increase your laser's power!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "May Rachnou keep you safe!",
+     "display_lines": [
+      "May Rachnou keep you safe!"
+     ],
+     "raw": "«May Rachnou keep you safe!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M4_00",
+     "file_offset": 3917,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 52,
+   "id": 401,
+   "offset": 7978,
+   "length": 502,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "You've found me after much wanderings.",
+     "display_lines": [
+      "You've found me after much wanderings."
+     ],
+     "raw": "«You've found me after much wanderings.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Only too happy to grant your request,",
+     "display_lines": [
+      "Only too happy to grant your request,"
+     ],
+     "raw": "«Only too happy to grant your request,»"
+    },
+    {
+     "speaker": "npc",
+     "text": "and give you a DARC!... But...",
+     "display_lines": [
+      "and give you a DARC!... But..."
+     ],
+     "raw": "«and give you a DARC!... But...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "You know, our great spiritual leader,",
+     "display_lines": [
+      "You know, our great spiritual leader,"
+     ],
+     "raw": "«You know, our great spiritual leader,»"
+    },
+    {
+     "speaker": "npc",
+     "text": "the Saar Soufi, he's disappeared!...",
+     "display_lines": [
+      "the Saar Soufi, he's disappeared!..."
+     ],
+     "raw": "«the Saar Soufi, he's disappeared!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I suspect Konrad Lonasi, the governor!",
+     "display_lines": [
+      "I suspect Konrad Lonasi, the governor!"
+     ],
+     "raw": "«I suspect Konrad Lonasi, the governor!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Find the Saar Soufi!",
+     "display_lines": [
+      "Find the Saar Soufi!"
+     ],
+     "raw": "«Find the Saar Soufi!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Bring him back to our Church.",
+     "display_lines": [
+      "Bring him back to our Church."
+     ],
+     "raw": "«Bring him back to our Church.»"
+    },
+    {
+     "speaker": "npc",
+     "text": "If you do, in the name of Rachnou,",
+     "display_lines": [
+      "If you do, in the name of Rachnou,"
+     ],
+     "raw": "«If you do, in the name of Rachnou,»"
+    },
+    {
+     "speaker": "npc",
+     "text": "you'll have the DARC!",
+     "display_lines": [
+      "you'll have the DARC!"
+     ],
+     "raw": "«you'll have the DARC!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "But I can do nothing for your fiancée,",
+     "display_lines": [
+      "But I can do nothing for your fiancée,"
+     ],
+     "raw": "«But I can do nothing for your fiancée,»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Don't trust Konrad Lonasi!...",
+     "display_lines": [
+      "Don't trust Konrad Lonasi!..."
+     ],
+     "raw": "«Don't trust Konrad Lonasi!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Go, and may Rachnou go with you!",
+     "display_lines": [
+      "Go, and may Rachnou go with you!"
+     ],
+     "raw": "«Go, and may Rachnou go with you!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Your spaceship is coming!",
+     "display_lines": [
+      "Your spaceship is coming!"
+     ],
+     "raw": "«Your spaceship is coming!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M4_00",
+     "file_offset": 3976,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 53,
+   "id": 402,
+   "offset": 8481,
+   "length": 312,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "You've succeeded in your mission..",
+     "display_lines": [
+      "You've succeeded in your mission.."
+     ],
+     "raw": "«You've succeeded in your mission..»"
+    },
+    {
+     "speaker": "npc",
+     "text": "May Rachnou protect you!",
+     "display_lines": [
+      "May Rachnou protect you!"
+     ],
+     "raw": "«May Rachnou protect you!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "You really deserve this DARC!",
+     "display_lines": [
+      "You really deserve this DARC!"
+     ],
+     "raw": "«You really deserve this DARC!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Go, and carry out your duty!...",
+     "display_lines": [
+      "Go, and carry out your duty!..."
+     ],
+     "raw": "«Go, and carry out your duty!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "One last piece of advice:",
+     "display_lines": [
+      "One last piece of advice:"
+     ],
+     "raw": "«One last piece of advice:»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Don't trust Konrad Lonasi!...",
+     "display_lines": [
+      "Don't trust Konrad Lonasi!..."
+     ],
+     "raw": "«Don't trust Konrad Lonasi!...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Now you must return to the Teknotour!",
+     "display_lines": [
+      "Now you must return to the Teknotour!"
+     ],
+     "raw": "«Now you must return to the Teknotour!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "Keep walking towards the east, 90°°!",
+     "display_lines": [
+      "Keep walking towards the east, 90°°!"
+     ],
+     "raw": "«Keep walking towards the east, 90°°!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "May Rachnou go with you!",
+     "display_lines": [
+      "May Rachnou go with you!"
+     ],
+     "raw": "«May Rachnou go with you!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M4_00",
+     "file_offset": 3995,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 54,
+   "id": 403,
+   "offset": 8794,
+   "length": 184,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "npc",
+     "text": "Greetings, stranger!",
+     "display_lines": [
+      "Greetings, stranger!"
+     ],
+     "raw": "«Greetings, stranger!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I'll increase your laser's power!",
+     "display_lines": [
+      "I'll increase your laser's power!"
+     ],
+     "raw": "«I'll increase your laser's power!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "I can't talk for long...",
+     "display_lines": [
+      "I can't talk for long..."
+     ],
+     "raw": "«I can't talk for long...»"
+    },
+    {
+     "speaker": "npc",
+     "text": "because of the robots!",
+     "display_lines": [
+      "because of the robots!"
+     ],
+     "raw": "«because of the robots!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "If you want to enter Tekno,",
+     "display_lines": [
+      "If you want to enter Tekno,"
+     ],
+     "raw": "«If you want to enter Tekno,»"
+    },
+    {
+     "speaker": "npc",
+     "text": "go to the central tower!",
+     "display_lines": [
+      "go to the central tower!"
+     ],
+     "raw": "«go to the central tower!»"
+    },
+    {
+     "speaker": "npc",
+     "text": "OVER AND OUT!",
+     "display_lines": [
+      "OVER AND OUT!"
+     ],
+     "raw": "«OVER AND OUT!»"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M4_00",
+     "file_offset": 4030,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 55,
+   "id": 500,
+   "offset": 8979,
+   "length": 334,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "C{robot}ntr{robot}l here, your computer friend!",
+     "display_lines": [
+      "C{robot}ntr{robot}l here, your computer friend!"
+     ],
+     "raw": "{robot} C{robot}ntr{robot}l here, your computer friend!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "We're flying over the city of Shade!",
+     "display_lines": [
+      "We're flying over the city of Shade!"
+     ],
+     "raw": "{robot} We're flying over the city of Shade!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "It's the capital of Kaiser.",
+     "display_lines": [
+      "It's the capital of Kaiser."
+     ],
+     "raw": "{robot} It's the capital of Kaiser.{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "Many enemies are waiting for you... But also some allies!",
+     "display_lines": [
+      "Many enemies are waiting for you...",
+      "But also some allies!"
+     ],
+     "raw": "{robot} Many enemies are waiting for you...{robot}\\{robot} But also some allies!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "Our vessel is arriving safely!",
+     "display_lines": [
+      "Our vessel is arriving safely!"
+     ],
+     "raw": "{robot} Our vessel is arriving safely!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "You'll have to find your way in the labyrinth of Shade...",
+     "display_lines": [
+      "You'll have to find your way",
+      "in the labyrinth of Shade..."
+     ],
+     "raw": "{robot} You'll have to find your way {robot}\\{robot} in the labyrinth of Shade...{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "The vessel will put you down near the astroshuttle...",
+     "display_lines": [
+      "The vessel will put you down",
+      "near the astroshuttle..."
+     ],
+     "raw": "{robot} The vessel will put you down {robot}\\{robot} near the astroshuttle...{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M3_00",
+     "file_offset": 740,
+     "radius": 10000
+    }
+   ]
+  },
+  {
+   "index": 56,
+   "id": 499,
+   "offset": 9314,
+   "length": 157,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "I'll stay in contact with you for the start of your mission...",
+     "display_lines": [
+      "I'll stay in contact with you",
+      "for the start of your mission..."
+     ],
+     "raw": "{robot} I'll stay in contact with you {robot}\\{robot} for the start of your mission...{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "Listen carefully to the advice I give you!",
+     "display_lines": [
+      "Listen carefully to the",
+      "advice I give you!"
+     ],
+     "raw": "{robot} Listen carefully to the {robot}\\{robot} advice I give you!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "Then I'll let you get on with it!",
+     "display_lines": [
+      "Then I'll let you get on with it!"
+     ],
+     "raw": "{robot} Then I'll let you get on with it!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M3_00",
+     "file_offset": 745,
+     "radius": 10000
+    }
+   ]
+  },
+  {
+   "index": 57,
+   "id": 501,
+   "offset": 9472,
+   "length": 74,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "Pick up the object you can see!",
+     "display_lines": [
+      "Pick up the object you can see!"
+     ],
+     "raw": "{robot} Pick up the object you can see!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "It's a laser left by our agents!...",
+     "display_lines": [
+      "It's a laser left by our agents!..."
+     ],
+     "raw": "{robot} It's a laser left by our agents!...{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8511,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 58,
+   "id": 502,
+   "offset": 9547,
+   "length": 33,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "Put it in the control screen!",
+     "display_lines": [
+      "Put it in the control screen!"
+     ],
+     "raw": "{robot} Put it in the control screen!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8522,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 59,
+   "id": 503,
+   "offset": 9581,
+   "length": 40,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer_alert",
+     "text": "Why didn't you take it, it's useful!",
+     "display_lines": [
+      "Why didn't you take it, it's useful!"
+     ],
+     "raw": "{alert} Why didn't you take it, it's useful!{alert}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8531,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 60,
+   "id": 504,
+   "offset": 9622,
+   "length": 72,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer_alert",
+     "text": "Careful! Activate the laser!",
+     "display_lines": [
+      "Careful! Activate the laser!"
+     ],
+     "raw": "{alert} Careful! Activate the laser!{alert}"
+    },
+    {
+     "speaker": "computer_alert",
+     "text": "It's an ugly beast! Defend yourself!",
+     "display_lines": [
+      "It's an ugly beast! Defend yourself!"
+     ],
+     "raw": "{alert} It's an ugly beast! Defend yourself!{alert}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8538,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 61,
+   "id": 505,
+   "offset": 9695,
+   "length": 38,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "Look! There's a medibloc at 180°°!",
+     "display_lines": [
+      "Look! There's a medibloc at 180°°!"
+     ],
+     "raw": "{robot} Look! There's a medibloc at 180°°!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8548,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 62,
+   "id": 506,
+   "offset": 9734,
+   "length": 41,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "Click on it with the electron cursor!",
+     "display_lines": [
+      "Click on it with the electron cursor!"
+     ],
+     "raw": "{robot} Click on it with the electron cursor!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8557,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 63,
+   "id": 507,
+   "offset": 9776,
+   "length": 38,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "Now all the levels are at maximum!",
+     "display_lines": [
+      "Now all the levels are at maximum!"
+     ],
+     "raw": "{robot} Now all the levels are at maximum!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 5816,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 64,
+   "id": 508,
+   "offset": 9815,
+   "length": 79,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "For the express station use a TK!...",
+     "display_lines": [
+      "For the express station use a TK!..."
+     ],
+     "raw": "{robot} For the express station use a TK!...{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "You'll find one in the town centre!",
+     "display_lines": [
+      "You'll find one in the town centre!"
+     ],
+     "raw": "{robot} You'll find one in the town centre!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8577,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 65,
+   "id": 509,
+   "offset": 9895,
+   "length": 111,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "Hey, there's oxygen at this altitude!",
+     "display_lines": [
+      "Hey, there's oxygen at this altitude!"
+     ],
+     "raw": "{robot} Hey, there's oxygen at this altitude!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "Laser activated + \"Missile\" key!",
+     "display_lines": [
+      "Laser activated + \"Missile\" key!"
+     ],
+     "raw": "{robot} Laser activated + \"Missile\" key!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "Try to shoot down the spheres!",
+     "display_lines": [
+      "Try to shoot down the spheres!"
+     ],
+     "raw": "{robot} Try to shoot down the spheres!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8587,
+     "radius": 600
+    }
+   ]
+  },
+  {
+   "index": 66,
+   "id": 510,
+   "offset": 10007,
+   "length": 75,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "Careful, the stand has an object!",
+     "display_lines": [
+      "Careful, the stand has an object!"
+     ],
+     "raw": "{robot} Careful, the stand has an object!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "Take it and speak to the merchant!",
+     "display_lines": [
+      "Take it and speak to the merchant!"
+     ],
+     "raw": "{robot} Take it and speak to the merchant!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8594,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 67,
+   "id": 511,
+   "offset": 10083,
+   "length": 39,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer_alert",
+     "text": "Go back and take what he gives you!",
+     "display_lines": [
+      "Go back and take what he gives you!"
+     ],
+     "raw": "{alert} Go back and take what he gives you!{alert}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8614,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 68,
+   "id": 512,
+   "offset": 10123,
+   "length": 60,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer_alert",
+     "text": "Speak to the merchant!",
+     "display_lines": [
+      "Speak to the merchant!"
+     ],
+     "raw": "{alert} Speak to the merchant!{alert}"
+    },
+    {
+     "speaker": "computer",
+     "text": "Don't neglect any information!",
+     "display_lines": [
+      "Don't neglect any information!"
+     ],
+     "raw": "{robot} Don't neglect any information!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8630,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 69,
+   "id": 513,
+   "offset": 10184,
+   "length": 68,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer_alert",
+     "text": "You shouldn't have killed him!",
+     "display_lines": [
+      "You shouldn't have killed him!"
+     ],
+     "raw": "{alert} You shouldn't have killed him!{alert}"
+    },
+    {
+     "speaker": "computer_alert",
+     "text": "It's a waste of ammunition!...",
+     "display_lines": [
+      "It's a waste of ammunition!..."
+     ],
+     "raw": "{alert} It's a waste of ammunition!...{alert}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8624,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 70,
+   "id": 514,
+   "offset": 10253,
+   "length": 36,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer_alert",
+     "text": "Watch the radar! More beasts!...",
+     "display_lines": [
+      "Watch the radar! More beasts!..."
+     ],
+     "raw": "{alert} Watch the radar! More beasts!...{alert}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8653,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 71,
+   "id": 515,
+   "offset": 10290,
+   "length": 39,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "Well, well! Must be the famous bar!",
+     "display_lines": [
+      "Well, well! Must be the famous bar!"
+     ],
+     "raw": "{robot} Well, well! Must be the famous bar!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8681,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 72,
+   "id": 516,
+   "offset": 10330,
+   "length": 95,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer_alert",
+     "text": "Careful, an automatic laser!",
+     "display_lines": [
+      "Careful, an automatic laser!"
+     ],
+     "raw": "{alert} Careful, an automatic laser!{alert}"
+    },
+    {
+     "speaker": "computer",
+     "text": "Reinforce your armor!",
+     "display_lines": [
+      "Reinforce your armor!"
+     ],
+     "raw": "{robot} Reinforce your armor!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "You've no weapon to neutralize it!",
+     "display_lines": [
+      "You've no weapon to neutralize it!"
+     ],
+     "raw": "{robot} You've no weapon to neutralize it!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8664,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 73,
+   "id": 517,
+   "offset": 10426,
+   "length": 105,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "Perfect! You did really well!",
+     "display_lines": [
+      "Perfect! You did really well!"
+     ],
+     "raw": "{robot} Perfect! You did really well!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "Find Dale at the Centaurians Bar!",
+     "display_lines": [
+      "Find Dale at the Centaurians Bar!"
+     ],
+     "raw": "{robot} Find Dale at the Centaurians Bar!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "Now you can manage on your own!",
+     "display_lines": [
+      "Now you can manage on your own!"
+     ],
+     "raw": "{robot} Now you can manage on your own!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8673,
+     "radius": 500
+    }
+   ]
+  },
+  {
+   "index": 74,
+   "id": 518,
+   "offset": 10532,
+   "length": 71,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "Hope you enjoyed your trip!",
+     "display_lines": [
+      "Hope you enjoyed your trip!"
+     ],
+     "raw": "{robot} Hope you enjoyed your trip!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "To return to the centre, use the TK!",
+     "display_lines": [
+      "To return to the centre, use the TK!"
+     ],
+     "raw": "{robot} To return to the centre, use the TK!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8569,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 75,
+   "id": 519,
+   "offset": 10604,
+   "length": 38,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "Now the  Tekno factory is in sight!",
+     "display_lines": [
+      "Now the  Tekno factory is in sight!"
+     ],
+     "raw": "{robot} Now the  Tekno factory is in sight!"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8689,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 76,
+   "id": 520,
+   "offset": 10643,
+   "length": 35,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "Looks like a religious site!...",
+     "display_lines": [
+      "Looks like a religious site!..."
+     ],
+     "raw": "{robot} Looks like a religious site!...{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8697,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 77,
+   "id": 521,
+   "offset": 10679,
+   "length": 33,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "Here we are! Lonasi's palace!",
+     "display_lines": [
+      "Here we are! Lonasi's palace!"
+     ],
+     "raw": "{robot} Here we are! Lonasi's palace!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M1_00",
+     "file_offset": 8705,
+     "radius": 300
+    }
+   ]
+  },
+  {
+   "index": 78,
+   "id": 522,
+   "offset": 10713,
+   "length": 33,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "Almost there!... Good luck!!!",
+     "display_lines": [
+      "Almost there!... Good luck!!!"
+     ],
+     "raw": "{robot} Almost there!... Good luck!!!{robot}"
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M4_00",
+     "file_offset": 2495,
+     "radius": 200
+    },
+    {
+     "level": "M4_00",
+     "file_offset": 2538,
+     "radius": 200
+    },
+    {
+     "level": "M4_00",
+     "file_offset": 2581,
+     "radius": 200
+    },
+    {
+     "level": "M4_00",
+     "file_offset": 2624,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "index": 79,
+   "id": 900,
+   "offset": 10747,
+   "length": 249,
+   "separator_ok": true,
+   "lines": [
+    {
+     "speaker": "computer",
+     "text": "You've accomplished your mission!",
+     "display_lines": [
+      "You've accomplished your mission!"
+     ],
+     "raw": "{robot} You've accomplished your mission!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "The Empire has got rid of a pest...",
+     "display_lines": [
+      "The Empire has got rid of a pest..."
+     ],
+     "raw": "{robot} The Empire has got rid of a pest...{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "We get on really well with Lonasi!",
+     "display_lines": [
+      "We get on really well with Lonasi!"
+     ],
+     "raw": "{robot} We get on really well with Lonasi!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "Dale has been waiting in the vessel!",
+     "display_lines": [
+      "Dale has been waiting in the vessel!"
+     ],
+     "raw": "{robot} Dale has been waiting in the vessel!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "But you had to finish the job first!",
+     "display_lines": [
+      "But you had to finish the job first!"
+     ],
+     "raw": "{robot} But you had to finish the job first!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "You'll get a promotion!",
+     "display_lines": [
+      "You'll get a promotion!"
+     ],
+     "raw": "{robot} You'll get a promotion!{robot}"
+    },
+    {
+     "speaker": "computer",
+     "text": "Congratulations, Major!",
+     "display_lines": [
+      "Congratulations, Major!"
+     ],
+     "raw": "{robot} Congratulations, Major!{robot}"
+    },
+    {
+     "speaker": null,
+     "text": "",
+     "display_lines": [
+      ""
+     ],
+     "raw": ""
+    }
+   ],
+   "referenced_by": [
+    {
+     "level": "M2_01",
+     "file_offset": 722,
+     "radius": 10000
+    }
+   ]
+  }
+ ]
+}

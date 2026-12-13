@@ -1,0 +1,35 @@
+# TOUREL02  header [-1, 5, 15, 10, 3, 15, 0, 500, 0, -32704]
+mtllib vga.mtl
+v -2 13 0
+v 2 13 0
+v 5 3 -5
+v -5 3 -5
+v -5 3 5
+v 5 3 5
+v -8 3 0
+v 8 3 0
+v 8 3 -7
+v 8 3 7
+v -8 3 7
+v -8 3 -7
+v 0 5 0
+v 8 3 0
+v -8 3 0
+usemtl p1
+f 2 3 4 1
+usemtl p9
+f 2 8 3
+usemtl p10
+f 2 6 8
+usemtl p9
+f 2 1 5 6
+f 1 4 7
+usemtl p10
+f 1 7 5
+usemtl p8
+f 7 4 3 8
+usemtl p14
+f 3 4 7 5
+usemtl p3
+l 10 9
+l 12 11

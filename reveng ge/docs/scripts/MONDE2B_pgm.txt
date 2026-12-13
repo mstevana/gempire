@@ -1,0 +1,903 @@
+trigger 0: A(act) target=-999 param=99 @0000
+    0000 SOLID_ON model162
+    0003 SOLID_ON model163
+    0006 SOLID_ON model168
+    0009 SETSTATE inst#253 = 1
+    000D SETSTATE inst#254 = 1
+    0011 SETSTATE inst#454 = 1
+    0015 MSG "VOUS ETES DANS TIPH-ETHER"
+    0017 END
+trigger 1: A(act) target=-999 param=98 @0018
+    0018 SETPROP model333 p0=0
+    001D SETPROP model750 p0=0
+    0022 SETPROP model334 p0=0
+    0027 SETPROP model270 p0=0
+    002C SOLID_ON model162
+    002F SOLID_ON model163
+    0032 SOLID_ON model168
+    0035 SETSTATE inst#253 = 1
+    0039 SETSTATE inst#254 = 1
+    003D SETSTATE inst#454 = 1
+    0041 MSG "VOUS ETES DANS TIPH-ETHER"
+    0043 END
+trigger 2: A(act) target=270 param=99 @0044
+    0044 MSG "Objet d'art, ne pas toucher!"
+    0046 END
+trigger 3: ZI(zone in) target=105 param=255 @0047
+    0047 MSG "VOUS ETES DANS TIPH-ETHER"
+    0049 SETPROP inst#154 p11=99
+    004E SOLID_OFF inst#154
+    0051 SOLID_OFF inst#50
+    0054 ANIM_GOTO inst#50 label1
+    0058 ANIM_DIR inst#50 = +1
+    005B SOUND 4 (*01SIFFLE2.SND) src=-4023 param=0
+    0061 END
+trigger 4: ZO(zone out) target=105 param=255 @0062
+    0062 MSG "ATTENTION AUX PIEGES"
+    0064 ANIM_GOTO inst#50 label2
+    0068 SOLID_ON inst#50
+    006B SOLID_ON inst#154
+    006E SETPROP inst#154 p0=99
+    0073 SOUND 4 (*01SIFFLE2.SND) src=-4023 param=0
+    0079 END
+trigger 5: ZI(zone in) target=124 param=255 @007A
+    007A IF_STATE inst#30 == 0 (else skip 1)
+    007E SKIP 1
+    0080 END
+    0081 ANIM_GOTO inst#30 label1
+    0085 END
+trigger 6: ZO(zone out) target=124 param=255 @0086
+    0086 ANIM_GOTO inst#30 label2
+    008A SOLID_OFF inst#30
+    008D END
+trigger 7: A(act) target=-250 param=99 @008E
+    008E MSG "Générateur"
+    0090 ANIM_GOTO inst#250 label1
+    0094 ANIM_GOTO inst#30 label2
+    0098 SOLID_OFF inst#30
+    009B SETPROP inst#166 p0=0
+    00A0 ZONE_OFF 124
+    00A2 END
+trigger 8: D(hit/dmg) target=-281 param=98 @00A3
+    00A3 SETPROP self p99=99
+    00A6 SETPROP self p9=99
+    00A9 SETPROP self p1=99
+    00AC SETPROP self p12=99
+    00AF SETPROP self p11=99
+    00B2 SETPOS inst#251 775,0,600
+    00C1 END
+trigger 9: D(hit/dmg) target=-281 param=96 @00C2
+    00C2 SETPROP self p9=99
+    00C5 SETPROP self p11=99
+    00C8 SETPOS inst#251 775,0,600
+    00D7 END
+trigger 10: O(use item) target=37 param=1 @00D8
+    00D8 SPECIAL 1: NPC21.aggression=3
+    00DF END
+trigger 11: O(use item) target=20 param=1 @00E0
+    00E0 SPECIAL 1: NPC13.aggression=6
+    00E7 END
+trigger 12: O(use item) target=3 param=1 @00E8
+    00E8 SPECIAL 1: NPC3.aggression=5
+    00EF END
+trigger 13: O(use item) target=2 param=1 @00F0
+    00F0 SPECIAL 1: NPC8.aggression=3
+    00F7 END
+trigger 14: O(use item) target=1 param=1 @00F8
+    00F8 SPECIAL 1: NPC26.aggression=4
+    00FF END
+trigger 15: O(use item) target=47 param=1 @0100
+    0100 SPECIAL 1: NPC14.aggression=4
+    0107 END
+trigger 16: O(use item) target=45 param=1 @0108
+    0108 SPECIAL 1: NPC9.aggression=5
+    010F END
+trigger 17: O(use item) target=56 param=1 @0110
+    0110 SPECIAL 1: NPC15.aggression=3
+    0117 END
+trigger 18: O(use item) target=57 param=1 @0118
+    0118 SPECIAL 1: NPC15.aggression=3
+    011F END
+trigger 19: A(act) target=-354 param=99 @0120
+    0120 MSG "ATTENTION! ZONE INTERDITE!"
+    0122 END
+trigger 20: A(act) target=-354 param=8 @0123
+    0123 ANIM_GOTO self label1
+    0127 SOLID_OFF inst#354
+    012A MSG "ATTENTION AUX PIEGES"
+    012C DROP item3 (Clé)
+    012E SETPROP inst#244 p0=0
+    0133 SOUND 11 (*00ETOU.SND) src=1000 param=7000
+    0139 END
+trigger 21: D(hit/dmg) target=-434 param=98 @013A
+    013A SETPROP self p99=99
+    013D SETPROP self p9=99
+    0140 SETPROP self p1=99
+    0143 SETPROP self p12=99
+    0146 SETPROP self p11=99
+    0149 SPECIAL 1: NPC5.aggression=-10
+    0150 END
+trigger 22: D(hit/dmg) target=-434 param=96 @0151
+    0151 SETPROP self p9=99
+    0154 SETPROP self p11=99
+    0157 SPECIAL 1: NPC5.aggression=-10
+    015E END
+trigger 23: D(hit/dmg) target=-165 param=98 @015F
+    015F SETPROP self p99=99
+    0162 SETPROP self p9=99
+    0165 SETPROP self p1=99
+    0168 SETPROP self p12=99
+    016B SETPROP self p11=99
+    016E SPECIAL 1: NPC6.aggression=-10
+    0175 END
+trigger 24: D(hit/dmg) target=-165 param=96 @0176
+    0176 SETPROP self p9=99
+    0179 SETPROP self p11=99
+    017C SPECIAL 1: NPC6.aggression=-10
+    0183 END
+trigger 25: A(act) target=807 param=99 @0184
+    0184 MSG "ACCES RESERVE AUX PORTEURS DE CARTE"
+    0186 END
+trigger 26: A(act) target=-417 param=11 @0187
+    0187 ANIM_GOTO self label1
+    018B SETPROP inst#155 p11=99
+    0190 SOLID_OFF inst#155
+    0193 DROP item0 (Carte d'accès)
+    0195 SETPROP inst#241 p0=0
+    019A SOUND 11 (*00ETOU.SND) src=1000 param=7000
+    01A0 END
+trigger 27: A(act) target=-247 param=12 @01A1
+    01A1 ANIM_GOTO self label1
+    01A5 SETPROP inst#158 p11=99
+    01AA SOLID_OFF inst#158
+    01AD DROP item2 (Carte d'accès)
+    01AF SETPROP inst#243 p0=0
+    01B4 SOUND 11 (*00ETOU.SND) src=1000 param=7000
+    01BA END
+trigger 28: Z(touch) target=117 param=0 @01BB
+    01BB SETSTATE inst#432 = 1
+    01BF SETSTATE inst#433 = 1
+    01C3 END
+trigger 29: A(act) target=-252 param=99 @01C4
+    01C4 MSG "Générateur"
+    01C6 ANIM_GOTO inst#252 label1
+    01CA SETPROP inst#164 p0=0
+    01CF ZONE_OFF 117
+    01D1 SETSTATE inst#432 = 0
+    01D5 SETSTATE inst#433 = 0
+    01D9 END
+trigger 30: A(act) target=-418 param=13 @01DA
+    01DA ANIM_GOTO self label1
+    01DE SETPROP inst#157 p11=99
+    01E3 SOLID_OFF inst#157
+    01E6 DROP item1 (Carte d'accès)
+    01E8 SETPROP inst#242 p0=0
+    01ED SOUND 11 (*00ETOU.SND) src=1000 param=7000
+    01F3 END
+trigger 31: A(act) target=166 param=99 @01F4
+    01F4 MSG "ACCES LIMITE AUX PORTEURS DE BADGE"
+    01F6 SOUND 3 (*02MORTH.SND) src=1000 param=7000
+    01FC END
+trigger 32: A(act) target=-245 param=14 @01FD
+    01FD ANIM_GOTO self label1
+    0201 SETPROP inst#156 p11=99
+    0206 SOLID_OFF inst#156
+    0209 DROP item30 (Carte d'accès)
+    020B SETPROP inst#422 p0=0
+    0210 SOUND 11 (*00ETOU.SND) src=1000 param=7000
+    0216 END
+trigger 33: A(act) target=-246 param=15 @0217
+    0217 ANIM_GOTO self label1
+    021B SETPROP inst#159 p11=99
+    0220 SOLID_OFF inst#159
+    0223 DROP item31 (Carte d'accès)
+    0225 SETPROP inst#427 p0=0
+    022A SOUND 11 (*00ETOU.SND) src=1000 param=7000
+    0230 END
+trigger 34: A(act) target=-426 param=16 @0231
+    0231 ANIM_GOTO self label1
+    0235 SETPROP inst#381 p11=99
+    023A SOLID_OFF inst#381
+    023D DROP item32 (Carte d'accès)
+    023F SETPROP inst#428 p0=0
+    0244 SOUND 11 (*00ETOU.SND) src=1000 param=7000
+    024A END
+trigger 35: A(act) target=-472 param=99 @024B
+    024B ANIM_GOTO inst#469 label1
+    024F SOLID_OFF inst#29
+    0252 ANIM_GOTO inst#29 label1
+    0256 ANIM_DIR inst#29 = +1
+    0259 SETPROP inst#472 p11=99
+    025E SOUND 11 (*00ETOU.SND) src=1000 param=7000
+    0264 SETSTATE inst#29 = 1
+    0268 END
+trigger 36: ZI(zone in) target=112 param=255 @0269
+    0269 ANIM_GOTO inst#56 label1
+    026D MSG "ADIEU, SALE ESPION!"
+    026F END
+trigger 37: ZI(zone in) target=115 param=255 @0270
+    0270 MSG "ADIEU, SALE ESPION!"
+    0272 ANIM_GOTO inst#56 label2
+    0276 END
+trigger 38: A(act) target=-412 param=99 @0277
+    0277 IF_STATE self == 0 (else skip 1)
+    027B SKIP 4
+    027D ZONE_ON 112
+    027F SETSTATE self = 0
+    0283 MSG "RAYON TRACTEUR ACTIVE"
+    0285 END
+    0286 ZONE_OFF 112
+    0288 MSG "RAYON TRACTEUR DESACTIVE"
+    028A SETSTATE self = 1
+    028E END
+trigger 39: A(act) target=-413 param=99 @028F
+    028F IF_STATE self == 0 (else skip 1)
+    0293 SKIP 4
+    0295 ZONE_ON 115
+    0297 SETSTATE self = 0
+    029B MSG "RAYON TRACTEUR ACTIVE"
+    029D END
+    029E ZONE_OFF 115
+    02A0 SPECIAL 1: NPC28.aggression=10
+    02A7 SPECIAL 2: NPC28.fear=-10
+    02AE MSG "RAYON TRACTEUR DESACTIVE"
+    02B0 SETSTATE self = 1
+    02B4 END
+trigger 40: A(act) target=-447 param=97 @02B5
+    02B5 SETPROP inst#172 p3=5
+    02BA SUB oxygen 1
+    02BD SOUND 4 (*01SIFFLE2.SND) src=4000 param=7000
+    02C3 END
+trigger 41: A(act) target=-306 param=84 @02C4
+    02C4 SETPROP inst#447 p0=0
+    02C9 END
+trigger 42: A(act) target=-448 param=97 @02CA
+    02CA SETPROP inst#175 p8=4
+    02CF SETPROP inst#175 p9=4
+    02D4 ADD temp 1
+    02D7 SOUND 4 (*01SIFFLE2.SND) src=4000 param=7000
+    02DD END
+trigger 43: D(hit/dmg) target=-461 param=0 @02DE
+    02DE ANIM_GOTO inst#260 label1
+    02E2 SOLID_OFF inst#260
+    02E5 ANIM_DIR inst#260 = +1
+    02E8 SETPROP inst#461 p11=99
+    02ED END
+trigger 44: A(act) target=-425 param=9 @02EE
+    02EE MSG "ACCES AUTORISE"
+    02F0 ANIM_GOTO self label1
+    02F4 SOLID_OFF self
+    02F7 SOLID_OFF inst#261
+    02FA SETPROP inst#261 p11=99
+    02FF ANIM_DIR self = +1
+    0302 SOUND 4 (*01SIFFLE2.SND) src=-4425 param=0
+    0308 END
+trigger 45: ZI(zone in) target=123 param=255 @0309
+    0309 ANIM_GOTO inst#197 label1
+    030D ANIM_GOTO inst#198 label1
+    0311 END
+trigger 46: ZO(zone out) target=123 param=255 @0312
+    0312 ANIM_GOTO inst#197 label2
+    0316 ANIM_GOTO inst#197 label2
+    031A END
+trigger 47: A(act) target=-249 param=99 @031B
+    031B SPECIAL 1: NPC25.aggression=10
+    0322 SPECIAL 2: NPC25.fear=-10
+    0329 MSG "Générateur"
+    032B ANIM_GOTO inst#249 label1
+    032F SETPROP inst#167 p0=0
+    0334 ZONE_OFF 123
+    0336 END
+trigger 48: A(act) target=-424 param=17 @0337
+    0337 ANIM_GOTO self label1
+    033B SETPROP inst#160 p11=99
+    0340 SOLID_OFF inst#160
+    0343 DROP item33 (Carte d'accès)
+    0345 SETPROP inst#421 p0=0
+    034A SOUND 11 (*00ETOU.SND) src=1000 param=7000
+    0350 END
+trigger 49: A(act) target=-449 param=97 @0351
+    0351 SETPROP inst#177 p6=5
+    0356 SUB temp 1
+    0359 SOUND 4 (*01SIFFLE2.SND) src=4000 param=7000
+    035F END
+trigger 50: A(act) target=-474 param=99 @0360
+    0360 ANIM_GOTO inst#473 label1
+    0364 SOLID_OFF inst#320
+    0367 ANIM_GOTO inst#320 label1
+    036B ANIM_DIR inst#320 = +1
+    036E SETPROP inst#474 p11=99
+    0373 SOUND 11 (*00ETOU.SND) src=1000 param=7000
+    0379 SETSTATE inst#320 = 1
+    037D END
+trigger 51: A(act) target=-430 param=20 @037E
+    037E ANIM_GOTO self label1
+    0382 SETPROP inst#163 p11=99
+    0387 SOLID_OFF inst#163
+    038A SOUND 4 (*01SIFFLE2.SND) src=4000 param=7000
+    0390 END
+trigger 52: A(act) target=-423 param=20 @0391
+    0391 ANIM_GOTO self label1
+    0395 SETPROP inst#161 p11=99
+    039A SOLID_OFF inst#161
+    039D SOUND 4 (*01SIFFLE2.SND) src=4000 param=7000
+    03A3 END
+trigger 53: D(hit/dmg) target=-269 param=98 @03A4
+    03A4 SETPROP self p99=99
+    03A7 SETPROP self p9=99
+    03AA SETPROP self p1=99
+    03AD SETPROP self p12=99
+    03B0 SETPROP self p11=99
+    03B3 SPECIAL 1: NPC11.aggression=-10
+    03BA END
+trigger 54: D(hit/dmg) target=-269 param=96 @03BB
+    03BB SETPROP self p9=99
+    03BE SETPROP self p11=99
+    03C1 SPECIAL 1: NPC11.aggression=-10
+    03C8 END
+trigger 55: D(hit/dmg) target=-270 param=98 @03C9
+    03C9 SETPROP self p99=99
+    03CC SETPROP self p9=99
+    03CF SETPROP self p1=99
+    03D2 SETPROP self p12=99
+    03D5 SETPROP self p11=99
+    03D8 SPECIAL 1: NPC10.aggression=-10
+    03DF END
+trigger 56: D(hit/dmg) target=-270 param=96 @03E0
+    03E0 SETPROP self p9=99
+    03E3 SETPROP self p11=99
+    03E6 SPECIAL 1: NPC10.aggression=-10
+    03ED END
+trigger 57: D(hit/dmg) target=-272 param=98 @03EE
+    03EE SETPROP self p99=99
+    03F1 SETPROP self p9=99
+    03F4 SETPROP self p1=99
+    03F7 SETPROP self p12=99
+    03FA SETPROP self p11=99
+    03FD SPECIAL 1: NPC19.aggression=-10
+    0404 END
+trigger 58: D(hit/dmg) target=-272 param=96 @0405
+    0405 SETPROP self p9=99
+    0408 SETPROP self p11=99
+    040B SPECIAL 1: NPC19.aggression=-10
+    0412 END
+trigger 59: D(hit/dmg) target=-273 param=98 @0413
+    0413 SETPROP self p99=99
+    0416 SETPROP self p9=99
+    0419 SETPROP self p1=99
+    041C SETPROP self p12=99
+    041F SETPROP self p11=99
+    0422 SPECIAL 1: NPC18.aggression=-10
+    0429 END
+trigger 60: D(hit/dmg) target=-273 param=96 @042A
+    042A SETPROP self p9=99
+    042D SETPROP self p11=99
+    0430 SPECIAL 1: NPC18.aggression=-10
+    0437 END
+trigger 61: ZI(zone in) target=118 param=255 @0438
+    0438 IF_STATE inst#226 == 0 (else skip 1)
+    043C SKIP 1
+    043E END
+    043F ANIM_GOTO inst#226 label1
+    0443 END
+trigger 62: ZI(zone in) target=118 param=255 @0444
+    0444 IF_STATE inst#225 == 0 (else skip 1)
+    0448 SKIP 1
+    044A END
+    044B ANIM_GOTO inst#225 label1
+    044F END
+trigger 63: ZI(zone in) target=119 param=255 @0450
+    0450 ANIM_GOTO inst#226 label2
+    0454 ANIM_GOTO inst#225 label2
+    0458 END
+trigger 64: D(hit/dmg) target=-468 param=0 @0459
+    0459 ANIM_GOTO inst#26 label1
+    045D SOLID_OFF inst#26
+    0460 ANIM_DIR inst#26 = +1
+    0463 SETPROP inst#468 p11=99
+    0468 END
+trigger 65: A(act) target=-450 param=97 @0469
+    0469 SETPROP inst#179 p8=99
+    046E SETPROP inst#179 p9=99
+    0473 ADD temp 1
+    0476 SOUND 4 (*01SIFFLE2.SND) src=4000 param=7000
+    047C END
+trigger 66: A(act) target=154 param=99 @047D
+    047D IF_STATE self == 1 (else skip 1)
+    0481 SKIP 6
+    0483 SOLID_OFF self
+    0486 ANIM_GOTO self label1
+    048A SETSTATE self = 1
+    048E SOUND 4 (*01SIFFLE2.SND) src=2154 param=0
+    0494 MSG "ACCES AUTORISE"
+    0496 END
+    0497 ANIM_GOTO self label2
+    049B ANIM_DIR self = +1
+    049E SOUND 4 (*01SIFFLE2.SND) src=2154 param=0
+    04A4 SETSTATE self = 0
+    04A8 END
+trigger 67: A(act) target=157 param=99 @04A9
+    04A9 IF_STATE self == 1 (else skip 1)
+    04AD SKIP 6
+    04AF SOLID_OFF self
+    04B2 ANIM_GOTO self label1
+    04B6 SETSTATE self = 1
+    04BA SOUND 4 (*01SIFFLE2.SND) src=2157 param=0
+    04C0 MSG "ACCES AUTORISE"
+    04C2 END
+    04C3 ANIM_GOTO self label2
+    04C7 ANIM_DIR self = +1
+    04CA SOUND 4 (*01SIFFLE2.SND) src=2157 param=0
+    04D0 SETSTATE self = 0
+    04D4 END
+trigger 68: A(act) target=158 param=99 @04D5
+    04D5 IF_STATE self == 1 (else skip 1)
+    04D9 SKIP 6
+    04DB SOLID_OFF self
+    04DE ANIM_GOTO self label1
+    04E2 SETSTATE self = 1
+    04E6 SOUND 4 (*01SIFFLE2.SND) src=2158 param=0
+    04EC MSG "ACCES AUTORISE"
+    04EE END
+    04EF ANIM_GOTO self label2
+    04F3 ANIM_DIR self = +1
+    04F6 SOUND 4 (*01SIFFLE2.SND) src=2158 param=0
+    04FC SETSTATE self = 0
+    0500 END
+trigger 69: A(act) target=-229 param=99 @0501
+    0501 IF_STATE inst#229 == 1 (else skip 1)
+    0505 SKIP 5
+    0507 SOUND 1 (*07CHOC1.SND) src=-1229 param=2000
+    050D SETPOS inst#391 -225,-17,925
+    051C MSG "Recharge livrée"
+    051E SETSTATE self = 1
+    0522 END
+    0523 MSG "Distributeur vide"
+    0525 END
+trigger 70: A(act) target=-230 param=99 @0526
+    0526 IF_STATE inst#230 == 1 (else skip 1)
+    052A SKIP 5
+    052C SOUND 1 (*07CHOC1.SND) src=-1230 param=2000
+    0532 SETPOS inst#392 -850,-17,625
+    0541 MSG "Recharge livrée"
+    0543 SETSTATE self = 1
+    0547 END
+    0548 MSG "Distributeur vide"
+    054A END
+trigger 71: A(act) target=-233 param=99 @054B
+    054B IF_STATE inst#233 == 1 (else skip 1)
+    054F SKIP 5
+    0551 SOUND 1 (*07CHOC1.SND) src=-1233 param=2000
+    0557 SETPOS inst#393 -693,-17,-323
+    0566 MSG "Recharge livrée"
+    0568 SETSTATE self = 1
+    056C END
+    056D MSG "Distributeur vide"
+    056F END
+trigger 72: A(act) target=-235 param=99 @0570
+    0570 IF_STATE inst#235 == 1 (else skip 1)
+    0574 SKIP 5
+    0576 SOUND 1 (*07CHOC1.SND) src=-1235 param=2000
+    057C SETPOS inst#394 373,-17,-590
+    058B MSG "Recharge livrée"
+    058D SETSTATE self = 1
+    0591 END
+    0592 MSG "Distributeur vide"
+    0594 END
+trigger 73: A(act) target=-236 param=99 @0595
+    0595 IF_STATE inst#236 == 1 (else skip 1)
+    0599 SKIP 5
+    059B SOUND 1 (*07CHOC1.SND) src=-1236 param=2000
+    05A1 SETPOS inst#395 275,-17,-125
+    05B0 MSG "Recharge livrée"
+    05B2 SETSTATE self = 1
+    05B6 END
+    05B7 MSG "Distributeur vide"
+    05B9 END
+trigger 74: A(act) target=-238 param=99 @05BA
+    05BA IF_STATE inst#238 == 1 (else skip 1)
+    05BE SKIP 5
+    05C0 SOUND 1 (*07CHOC1.SND) src=-1238 param=3000
+    05C6 SETPOS inst#396 775,-15,475
+    05D5 MSG "Oxygène livré"
+    05D7 SETSTATE self = 1
+    05DB END
+    05DC MSG "Distributeur vide"
+    05DE END
+trigger 75: A(act) target=-231 param=99 @05DF
+    05DF IF_STATE inst#231 == 1 (else skip 1)
+    05E3 SKIP 5
+    05E5 SOUND 1 (*07CHOC1.SND) src=-1231 param=3000
+    05EB SETPOS inst#397 -475,-15,425
+    05FA MSG "Oxygène livré"
+    05FC SETSTATE self = 1
+    0600 END
+    0601 MSG "Distributeur vide"
+    0603 END
+trigger 76: A(act) target=-232 param=99 @0604
+    0604 IF_STATE inst#232 == 1 (else skip 1)
+    0608 SKIP 5
+    060A SOUND 1 (*07CHOC1.SND) src=-1232 param=3000
+    0610 SETPOS inst#398 -600,-15,-50
+    061F MSG "Oxygène livré"
+    0621 SETSTATE self = 1
+    0625 END
+    0626 MSG "Distributeur vide"
+    0628 END
+trigger 77: A(act) target=-234 param=99 @0629
+    0629 IF_STATE inst#234 == 1 (else skip 1)
+    062D SKIP 5
+    062F SOUND 1 (*07CHOC1.SND) src=-1234 param=3000
+    0635 SETPOS inst#399 -269,-15,-633
+    0644 MSG "Oxygène livré"
+    0646 SETSTATE self = 1
+    064A END
+    064B MSG "Distributeur vide"
+    064D END
+trigger 78: A(act) target=-237 param=99 @064E
+    064E IF_STATE inst#237 == 1 (else skip 1)
+    0652 SKIP 5
+    0654 SOUND 1 (*07CHOC1.SND) src=-1237 param=3000
+    065A SETPOS inst#400 550,-15,-725
+    0669 MSG "Oxygène livré"
+    066B SETSTATE self = 1
+    066F END
+    0670 MSG "Distributeur vide"
+    0672 END
+trigger 79: A(act) target=160 param=97 @0673
+    0673 SOUND 11 (*00ETOU.SND) src=1160 param=3000
+    0679 SUB life 5
+    067C END
+trigger 80: D(hit/dmg) target=-56 param=1 @067D
+    067D SETPROP self p99=99
+    0680 SOUND 11 (*00ETOU.SND) src=1000 param=7000
+    0686 SETPROP self p6=12
+    0689 SUB temp 2
+    068C END
+trigger 81: D(hit/dmg) target=-56 param=2 @068D
+    068D SETPROP self p99=99
+    0690 SETPROP self p1=7
+    0693 SOUND 4 (*01SIFFLE2.SND) src=1000 param=7000
+    0699 END
+trigger 82: D(hit/dmg) target=-56 param=3 @069A
+    069A SETPROP self p99=99
+    069D SOUND 4 (*01SIFFLE2.SND) src=4000 param=7000
+    06A3 SETPROP self p1=10
+    06A6 SETPROP self p6=10
+    06A9 SETPROP self p3=10
+    06AC SUB oxygen 3
+    06AF END
+trigger 83: D(hit/dmg) target=-56 param=4 @06B0
+    06B0 SETPROP self p99=99
+    06B3 SOUND 1 (*07CHOC1.SND) src=1000 param=5000
+    06B9 SETPROP self p4=5
+    06BC END
+trigger 84: D(hit/dmg) target=-56 param=5 @06BD
+    06BD SETPROP self p99=99
+    06C0 SETPROP self p1=10
+    06C3 SETPROP self p7=10
+    06C6 SETPROP self p8=10
+    06C9 ADD temp 2
+    06CC SOUND 1 (*07CHOC1.SND) src=1000 param=3500
+    06D2 END
+trigger 85: D(hit/dmg) target=-56 param=6 @06D3
+    06D3 SETPROP self p99=99
+    06D6 SETPROP self p1=10
+    06D9 SETPROP self p9=10
+    06DC SETPROP self p8=10
+    06DF ADD temp 2
+    06E2 SOUND 4 (*01SIFFLE2.SND) src=1000 param=3500
+    06E8 END
+trigger 86: D(hit/dmg) target=-56 param=7 @06E9
+    06E9 SETPROP self p99=99
+    06EC SETPROP self p9=9
+    06EF SETPROP self p8=9
+    06F2 SETPROP self p5=2
+    06F5 SOUND 13 (*06EXPLO.SND) src=1000 param=5000
+    06FB END
+trigger 87: D(hit/dmg) target=-56 param=8 @06FC
+    06FC SETPROP self p99=99
+    06FF SETPROP self p9=9
+    0702 SETPROP self p8=9
+    0705 SETPROP self p5=2
+    0708 SOUND 13 (*06EXPLO.SND) src=1000 param=5000
+    070E END
+trigger 88: D(hit/dmg) target=-56 param=9 @070F
+    070F SETPROP self p99=99
+    0712 SETPROP self p1=9
+    0715 SETPROP self p6=9
+    0718 SOUND 11 (*00ETOU.SND) src=1000 param=7000
+    071E END
+trigger 89: D(hit/dmg) target=-56 param=10 @071F
+    071F SETPROP self p99=99
+    0722 SETPROP self p1=48
+    0725 SETPROP self p6=48
+    0728 SETPROP self p12=48
+    072B SOUND 11 (*00ETOU.SND) src=1000 param=7000
+    0731 END
+trigger 90: D(hit/dmg) target=-56 param=11 @0732
+    0732 SETPROP self p99=99
+    0735 SETPROP self p5=4
+    0738 SETPROP self p7=99
+    073B SETPROP self p8=99
+    073E SOUND 13 (*06EXPLO.SND) src=1000 param=5000
+    0744 END
+trigger 91: D(hit/dmg) target=-56 param=12 @0745
+    0745 SETPROP self p99=99
+    0748 SETPROP self p9=3
+    074B SETPROP self p1=3
+    074E SOUND 11 (*00ETOU.SND) src=1000 param=7000
+    0754 END
+trigger 92: D(hit/dmg) target=-56 param=13 @0755
+    0755 SETPROP self p99=99
+    0758 SETPROP self p9=6
+    075B SETPROP self p1=6
+    075E SOUND 11 (*00ETOU.SND) src=1000 param=7000
+    0764 END
+trigger 93: D(hit/dmg) target=-56 param=14 @0765
+    0765 SETPROP self p99=99
+    0768 SETPROP self p1=10
+    076B SETPROP self p7=10
+    076E SETPROP self p12=10
+    0771 SETPROP self p8=10
+    0774 SOUND 11 (*00ETOU.SND) src=2000 param=3500
+    077A END
+trigger 94: D(hit/dmg) target=-56 param=98 @077B
+    077B SETPROP self p99=99
+    077E SETPROP self p9=2
+    0781 SETPROP self p1=99
+    0784 SETPROP self p12=99
+    0787 END
+trigger 95: D(hit/dmg) target=88 param=1 @0788
+    0788 SETPROP self p99=99
+    078B SETPROP self p6=12
+    078E END
+trigger 96: D(hit/dmg) target=88 param=2 @078F
+    078F SETPROP self p99=99
+    0792 SETPROP self p1=7
+    0795 END
+trigger 97: D(hit/dmg) target=88 param=3 @0796
+    0796 SETPROP self p99=99
+    0799 SETPROP self p1=10
+    079C SETPROP self p6=10
+    079F SETPROP self p3=10
+    07A2 END
+trigger 98: D(hit/dmg) target=88 param=4 @07A3
+    07A3 SETPROP self p99=99
+    07A6 SETPROP self p4=5
+    07A9 END
+trigger 99: D(hit/dmg) target=88 param=5 @07AA
+    07AA SETPROP self p99=99
+    07AD SETPROP self p1=10
+    07B0 SETPROP self p7=10
+    07B3 SETPROP self p8=10
+    07B6 END
+trigger 100: D(hit/dmg) target=88 param=6 @07B7
+    07B7 SETPROP self p99=99
+    07BA SETPROP self p1=10
+    07BD SETPROP self p9=10
+    07C0 SETPROP self p8=10
+    07C3 END
+trigger 101: D(hit/dmg) target=88 param=7 @07C4
+    07C4 SETPROP self p99=99
+    07C7 SETPROP self p9=4
+    07CA SETPROP self p8=4
+    07CD END
+trigger 102: D(hit/dmg) target=88 param=8 @07CE
+    07CE SETPROP self p99=99
+    07D1 SETPROP self p9=4
+    07D4 SETPROP self p8=4
+    07D7 END
+trigger 103: D(hit/dmg) target=88 param=9 @07D8
+    07D8 SETPROP self p99=99
+    07DB SETPROP self p1=9
+    07DE SETPROP self p6=9
+    07E1 END
+trigger 104: D(hit/dmg) target=88 param=10 @07E2
+    07E2 SETPROP self p99=99
+    07E5 SETPROP self p1=48
+    07E8 SETPROP self p6=48
+    07EB SETPROP self p12=48
+    07EE END
+trigger 105: D(hit/dmg) target=88 param=11 @07EF
+    07EF SETPROP self p99=99
+    07F2 SETPROP self p5=4
+    07F5 SETPROP self p7=99
+    07F8 SETPROP self p11=99
+    07FB SETPROP self p8=99
+    07FE END
+trigger 106: D(hit/dmg) target=88 param=12 @07FF
+    07FF SETPROP self p99=99
+    0802 SETPROP self p9=3
+    0805 SETPROP self p1=3
+    0808 END
+trigger 107: D(hit/dmg) target=88 param=13 @0809
+    0809 SETPROP self p99=99
+    080C SETPROP self p9=6
+    080F SETPROP self p1=6
+    0812 END
+trigger 108: D(hit/dmg) target=88 param=14 @0813
+    0813 SETPROP self p99=99
+    0816 SETPROP self p1=10
+    0819 SETPROP self p7=10
+    081C SETPROP self p12=10
+    081F SETPROP self p8=10
+    0822 END
+trigger 109: D(hit/dmg) target=88 param=98 @0823
+    0823 SETPROP self p99=99
+    0826 SETPROP self p9=99
+    0829 SETPROP self p1=99
+    082C SETPROP self p12=99
+    082F SETPROP self p11=99
+    0832 END
+trigger 110: D(hit/dmg) target=87 param=1 @0833
+    0833 SETPROP self p6=10
+    0836 SETSTATE self = 0
+    083A SOUND 11 (*00ETOU.SND) src=1000 param=7000
+    0840 END
+trigger 111: A(act) target=87 param=84 @0841
+    0841 SETSTATE self = 1
+    0845 MSG "Mine activée"
+    0847 END
+trigger 112: D(hit/dmg) target=87 param=98 @0848
+    0848 SETSTATE self = 0
+    084C SETPROP self p9=99
+    084F SETPROP self p5=2
+    0852 SETPROP self p11=99
+    0855 SETPROP self p8=10
+    0858 SOUND 13 (*06EXPLO.SND) src=1000 param=5000
+    085E END
+trigger 113: D(hit/dmg) target=866 param=7 @085F
+    085F SETPROP self p9=99
+    0862 SETPROP self p1=99
+    0865 SETPROP self p12=99
+    0868 SETPROP self p0=0
+    086B SOLID_OFF self
+    086E SOUND 13 (*06EXPLO.SND) src=1000 param=5000
+    0874 END
+trigger 114: D(hit/dmg) target=866 param=0 @0875
+    0875 SETPROP self p1=10
+    0878 SETSTATE self = 1
+    087C END
+trigger 115: D(hit/dmg) target=184 param=7 @087D
+    087D SETPROP self p9=99
+    0880 SETPROP self p1=99
+    0883 SETPROP self p12=99
+    0886 SETPROP self p11=99
+    0889 ANIM_STOP self
+    088C SOLID_OFF self
+    088F SETSTATE self = 1
+    0893 SOUND 13 (*06EXPLO.SND) src=1000 param=5000
+    0899 END
+trigger 116: D(hit/dmg) target=-460 param=7 @089A
+    089A SETPROP self p9=99
+    089D SETPROP self p1=99
+    08A0 SETPROP self p12=99
+    08A3 SETPROP self p11=99
+    08A6 SOLID_OFF self
+    08A9 SOUND 13 (*06EXPLO.SND) src=1000 param=5000
+    08AF END
+trigger 117: D(hit/dmg) target=0 param=7 @08B0
+    08B0 SETPROP self p9=9
+    08B3 SETPROP self p8=9
+    08B6 SETPROP self p5=2
+    08B9 SOUND 13 (*06EXPLO.SND) src=1000 param=5000
+    08BF END
+trigger 118: D(hit/dmg) target=950 param=0 @08C0
+    08C0 SETPROP self p9=99
+    08C3 SETPROP self p5=2
+    08C6 SETPROP self p11=99
+    08C9 SETPROP self p8=10
+    08CC SOUND 13 (*06EXPLO.SND) src=1000 param=5000
+    08D2 END
+trigger 119: D(hit/dmg) target=0 param=1 @08D3
+    08D3 SETPROP self p99=99
+    08D6 SETPROP self p6=4
+    08D9 END
+trigger 120: D(hit/dmg) target=0 param=2 @08DA
+    08DA SETPROP self p99=99
+    08DD SETPROP self p1=4
+    08E0 END
+trigger 121: D(hit/dmg) target=0 param=3 @08E1
+    08E1 SETPROP self p99=99
+    08E4 SETPROP self p1=4
+    08E7 SETPROP self p6=4
+    08EA SETPROP self p12=4
+    08ED SETPROP self p3=4
+    08F0 END
+trigger 122: D(hit/dmg) target=0 param=4 @08F1
+    08F1 SETPROP self p99=99
+    08F4 SETPROP self p4=4
+    08F7 END
+trigger 123: D(hit/dmg) target=0 param=5 @08F8
+    08F8 SETPROP self p99=99
+    08FB SETPROP self p1=4
+    08FE SETPROP self p7=4
+    0901 SETPROP self p8=4
+    0904 END
+trigger 124: D(hit/dmg) target=0 param=6 @0905
+    0905 SETPROP self p99=99
+    0908 SETPROP self p1=4
+    090B SETPROP self p9=4
+    090E SETPROP self p8=4
+    0911 END
+trigger 125: D(hit/dmg) target=0 param=9 @0912
+    0912 SETPROP self p99=99
+    0915 SETPROP self p1=4
+    0918 SETPROP self p6=4
+    091B END
+trigger 126: D(hit/dmg) target=0 param=10 @091C
+    091C SETPROP self p99=99
+    091F SETPROP self p1=4
+    0922 SETPROP self p6=4
+    0925 SETPROP self p12=4
+    0928 SETPROP self p2=4
+    092B END
+trigger 127: D(hit/dmg) target=0 param=12 @092C
+    092C SETPROP self p99=99
+    092F SETPROP self p9=3
+    0932 SETPROP self p1=3
+    0935 END
+trigger 128: D(hit/dmg) target=0 param=13 @0936
+    0936 SETPROP self p99=99
+    0939 SETPROP self p9=6
+    093C SETPROP self p1=6
+    093F END
+trigger 129: D(hit/dmg) target=0 param=14 @0940
+    0940 SETPROP self p99=99
+    0943 SETPROP self p1=6
+    0946 SETPROP self p7=6
+    0949 SETPROP self p12=6
+    094C SETPROP self p8=6
+    094F SETPROP self p2=6
+    0952 END
+trigger 130: D(hit/dmg) target=-56 param=96 @0953
+    0953 SETPROP self p99=99
+    0956 SETPROP self p5=4
+    0959 SETPROP self p9=99
+    095C SETPROP self p11=99
+    095F SETPROP self p8=99
+    0962 SOUND 13 (*06EXPLO.SND) src=1000 param=5000
+    0968 SETPROP self p1=99
+    096B SETPROP self p12=99
+    096E END
+trigger 131: D(hit/dmg) target=88 param=96 @096F
+    096F SOUND 13 (*06EXPLO.SND) src=1000 param=5000
+    0975 SETPROP self p9=99
+    0978 SETPROP self p11=99
+    097B END
+trigger 132: ZI(zone in) target=116 param=255 @097C
+    097C IF_STATE inst#257 == 0 (else skip 1)
+    0980 SKIP 1
+    0982 END
+    0983 MSG "SOUHAITEZ-VOUS UNE REVISION COMPLETE? O/N"
+    0985 ASK_YN expect=Y (else skip 1)
+    0987 SKIP 1
+    0989 END
+    098A ANIM_GOTO model206 label1
+    098E ADD shield 50
+    0991 SET temp 10
+    0994 SET oxygen 20
+    0997 ADD life 140
+    099A SUB fatigue 140
+    099D ADD charge 64
+    09A0 MSG "REVISION EFFECTUEE"
+    09A2 SETSTATE inst#257 = 1
+    09A6 END
+trigger 133: ZO(zone out) target=116 param=255 @09A7
+    09A7 IF_STATE inst#257 == 1 (else skip 1)
+    09AB SKIP 1
+    09AD END
+    09AE ANIM_GOTO model206 label2
+    09B2 SETSTATE inst#257 = 0
+    09B6 END
+trigger 134: A(act) target=-491 param=99 @09B7
+    09B7 MSG "POSSEDEZ-VOUS UN BADGE DE SORTIE? O/N"
+    09B9 ASK_YN expect=Y (else skip 1)
+    09BB SKIP 2
+    09BD MSG "ALLEZ CHERCHER LE BADGE!"
+    09BF END
+    09C0 MSG "PRET POUR LA TELEPORTATION? O/N"
+    09C2 SPECIAL 0: TELEPORT_IF_HAS item21 -> world 4
+    09C9 DROP item21 (Badge de sortie)
+    09CB END

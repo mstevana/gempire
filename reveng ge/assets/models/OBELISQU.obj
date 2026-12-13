@@ -1,0 +1,20 @@
+# OBELISQU  header: -1 3 12 3 3 1 100 200 12345 -32768
+mtllib ega.mtl
+v 12 0 2
+v -12 0 2
+v -10 0 8
+v 10 0 8
+v 2 0 -10
+v -2 0 -10
+v -2 70 0
+v 2 70 0
+v 0 70 2
+v 5 23 -2
+v -5 23 -2
+v 0 23 6
+usemtl c11
+f 1 5 8
+usemtl c9
+f 6 2 7
+usemtl c10
+f 9 3 4

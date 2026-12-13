@@ -1,0 +1,890 @@
+
+T0  on action key=-999 (world (startup)) param=99 (use/touch)
+      0  MSG         48   ; "BIENVENUE SUR ETHER"
+      2  END         
+
+T1  on action key=-99 (obj#99 PORTE3.3D id=158 @[-650, 0, 770]) param=99 (use/touch)
+      3  MSG         1   ; "NE PAS TOUCHER!"
+      5  ACTOR_START -39   ; obj#39 FORMEC01.3D id=88 @[-800, 0, 860]
+      8  END         
+
+T2  on hit key=-299 (obj#299 FORMEC01.3D id=88 @[735, 0, -200]) param=98 (killed)
+      9  FX          99 99   ; clear all FX
+     12  FX          9 2
+     15  FX          1 99
+     18  FX          12 99
+     21  SPECIAL     1 0 10   ; NPC[0].aggression += 10
+     28  MOVE        -369 700 0 420   ; obj#369 FORMEC01.3D id=88 @[-1872, 0, 844]
+     43  END         
+
+T3  on hit key=-369 (obj#369 FORMEC01.3D id=88 @[-1872, 0, 844]) param=98 (killed)
+     44  FX          99 99   ; clear all FX
+     47  FX          9 2
+     50  FX          1 99
+     53  FX          12 99
+     56  SPECIAL     2 8 10   ; NPC[8].fear += 10
+     63  END         
+
+T4  on hit key=-300 (obj#300 FORMEC01.3D id=88 @[50, 0, 825]) param=98 (killed)
+     64  FX          9 2
+     67  FX          1 99
+     70  FX          12 99
+     73  MOVE        -368 50 0 650   ; obj#368 FORMEC01.3D id=88 @[-1824, 0, 844]
+     88  END         
+
+T5  on hit key=-299 (obj#299 FORMEC01.3D id=88 @[735, 0, -200]) param=96 (neutralised (weapon kind 7/8))
+     89  FX          99 99   ; clear all FX
+     92  FX          5 4
+     95  FX          9 99
+     98  FX          11 99
+    101  FX          8 99
+    104  FX          1 99
+    107  FX          12 99
+    110  SPECIAL     1 0 10   ; NPC[0].aggression += 10
+    117  MOVE        -369 700 0 420   ; obj#369 FORMEC01.3D id=88 @[-1872, 0, 844]
+    132  END         
+
+T6  on hit key=-369 (obj#369 FORMEC01.3D id=88 @[-1872, 0, 844]) param=96 (neutralised (weapon kind 7/8))
+    133  FX          99 99   ; clear all FX
+    136  FX          5 4
+    139  FX          9 99
+    142  FX          11 99
+    145  FX          8 99
+    148  FX          1 99
+    151  FX          12 99
+    154  SPECIAL     2 8 10   ; NPC[8].fear += 10
+    161  END         
+
+T7  on hit key=-300 (obj#300 FORMEC01.3D id=88 @[50, 0, 825]) param=96 (neutralised (weapon kind 7/8))
+    162  FX          99 99   ; clear all FX
+    165  FX          5 4
+    168  FX          9 99
+    171  FX          11 99
+    174  FX          8 99
+    177  FX          1 99
+    180  FX          12 99
+    183  MOVE        -368 50 0 650   ; obj#368 FORMEC01.3D id=88 @[-1824, 0, 844]
+    198  END         
+
+T8  on action key=-97 (obj#97 PORTE3.3D id=158 @[-550, 0, -800]) param=99 (use/touch)
+    199  MSG         1   ; "NE PAS TOUCHER!"
+    201  ACTOR_START -38   ; obj#38 FORMEC01.3D id=88 @[-500, 0, -900]
+    204  END         
+
+T9  on action key=-94 (obj#94 PORTE3.3D id=158 @[-625, 0, -500]) param=99 (use/touch)
+    205  MSG         1   ; "NE PAS TOUCHER!"
+    207  ACTOR_START -38   ; obj#38 FORMEC01.3D id=88 @[-500, 0, -900]
+    210  END         
+
+T10  on zone_enter key=105 (zone id 105) param=255
+    211  MSG         48   ; "BIENVENUE SUR ETHER"
+    213  FX_OBJ      -344 11 99   ; obj#344 FILROUGE.3D id=163 @[575, 0, 100]
+    218  SOLID_OFF   -344   ; obj#344 FILROUGE.3D id=163 @[575, 0, 100]
+    221  SOLID_OFF   -46   ; obj#46 BLIND01.3D id=149 @[565, 0, 100]
+    224  ACTOR_GOTO  -46 1   ; obj#46 BLIND01.3D id=149 @[565, 0, 100]
+    228  ACTOR_FWD   -46   ; obj#46 BLIND01.3D id=149 @[565, 0, 100]
+    231  SOUND       4 -4023 0   ; sound 4 *01SIFFLE2.SND repeat=4 src=obj#23 (if drawn) rate=0
+    237  END         
+
+T11  on zone_leave key=105 (zone id 105) param=255
+    238  MSG         49   ; "VEUILLEZ PASSER A LA DOUANE, S.V.P."
+    240  ACTOR_GOTO  -46 2   ; obj#46 BLIND01.3D id=149 @[565, 0, 100]
+    244  SOLID_ON    -46   ; obj#46 BLIND01.3D id=149 @[565, 0, 100]
+    247  SOLID_ON    -344   ; obj#344 FILROUGE.3D id=163 @[575, 0, 100]
+    250  FX_OBJ      -344 0 99   ; show obj#344 FILROUGE.3D id=163 @[575, 0, 100]
+    255  SOUND       4 -4023 0   ; sound 4 *01SIFFLE2.SND repeat=4 src=obj#23 (if drawn) rate=0
+    261  END         
+
+T12  on action key=-299 (obj#299 FORMEC01.3D id=88 @[735, 0, -200]) param=99 (use/touch)
+    262  ZONE_OFF    105
+    264  END         
+
+T13  on action key=-346 (obj#346 TABLE.3D id=807 @[700, -1, 325]) param=13 (player uses item of kind 13 (access card) on it)
+    265  ACTOR_GOTO  0 1   ; self
+    269  FX_OBJ      -191 11 99   ; obj#191 FILROUGE.3D id=163 @[650, 0, 325]
+    274  FX_OBJ      -189 11 99   ; obj#189 FILROUGE.3D id=163 @[750, 0, 325]
+    279  SOLID_OFF   -191   ; obj#191 FILROUGE.3D id=163 @[650, 0, 325]
+    282  SOLID_OFF   -189   ; obj#189 FILROUGE.3D id=163 @[750, 0, 325]
+    285  ITEM_TAKE   40   ; item 40 out of the inventory, dropped visible at the player
+    287  FX_OBJ      -347 0 0   ; hide obj#347 CARTE.3D id=863 @[-1792, 0, -404]
+    292  SOUND       11 1000 7000   ; sound 11 *00ETOU.SND repeat=1 src=self (if drawn) rate=7000
+    298  END         
+
+T14  on zone_enter key=109 (zone id 109) param=255
+    299  MSG         60   ; "PASSAGE OBLIGATOIRE AU BATIMENT NORD,SVP"
+    301  END         
+
+T15  on item key=41 (item 41 Carte d'accès) param=1 (picked up)
+    302  ZONE_OFF    109
+    304  END         
+
+T16  on action key=807 (id 807: 4 obj (TABLE.3D)) param=99 (use/touch)
+    305  MSG         39   ; "ACCES RESERVE AUX PORTEURS DE CARTE"
+    307  END         
+
+T17  on action key=-353 (obj#353 TABLE.3D id=807 @[-225, -1, 600]) param=14 (player uses item of kind 14 (access card) on it)
+    308  ACTOR_GOTO  0 1   ; self
+    312  FX_OBJ      -60 11 99   ; obj#60 FILROUGE.3D id=163 @[-225, 0, 600]
+    317  SOLID_OFF   -60   ; obj#60 FILROUGE.3D id=163 @[-225, 0, 600]
+    320  ITEM_TAKE   41   ; item 41 out of the inventory, dropped visible at the player
+    322  FX_OBJ      -357 0 0   ; hide obj#357 CARTE.3D id=863 @[24, 0, 812]
+    327  SOUND       11 1000 7000   ; sound 11 *00ETOU.SND repeat=1 src=self (if drawn) rate=7000
+    333  END         
+
+T18  on action key=-366 (obj#366 TABLE.3D id=807 @[-700, -1, -325]) param=12 (player uses item of kind 12 (access card) on it)
+    334  ACTOR_GOTO  0 1   ; self
+    338  FX_OBJ      -367 11 99   ; obj#367 FILROUGE.3D id=163 @[-700, 0, -325]
+    343  SOLID_OFF   -367   ; obj#367 FILROUGE.3D id=163 @[-700, 0, -325]
+    346  ITEM_TAKE   39   ; item 39 out of the inventory, dropped visible at the player
+    348  FX_OBJ      -355 0 0   ; hide obj#355 CARTE.3D id=863 @[-820, 0, 350]
+    353  SOUND       11 1000 7000   ; sound 11 *00ETOU.SND repeat=1 src=self (if drawn) rate=7000
+    359  END         
+
+T19  on zone_enter key=106 (zone id 106) param=255
+    360  MSG         0   ; "ATTENTION! ZONE INTERDITE!"
+    362  ACTOR_START -37   ; obj#37 FORMEC01.3D id=88 @[785, 0, -200]
+    365  END         
+
+T20  on item key=0 (item 0 Radar) param=1 (picked up)
+    366  SPECIAL     1 0 10   ; NPC[0].aggression += 10
+    373  END         
+
+T21  on item key=28 (item 28 Grenade) param=1 (picked up)
+    374  SPECIAL     1 15 2   ; NPC[15].aggression += 2
+    381  END         
+
+T22  on item key=29 (item 29 Grenade) param=1 (picked up)
+    382  SPECIAL     1 15 2   ; NPC[15].aggression += 2
+    389  END         
+
+T23  on hit key=-40 (obj#40 FORMEC01.3D id=88 @[-620, 0, 640]) param=98 (killed)
+    390  FX          99 99   ; clear all FX
+    393  FX          9 2
+    396  FX          1 99
+    399  FX          12 99
+    402  SPECIAL     1 0 10   ; NPC[0].aggression += 10
+    409  SOUND       3 1000 0   ; sound 3 *02MORTH.SND repeat=1 src=self (if drawn) rate=0
+    415  SPECIAL     2 9 10   ; NPC[9].fear += 10
+    422  END         
+
+T24  on item key=33 (item 33 Recharge) param=1 (picked up)
+    423  SPECIAL     1 16 5   ; NPC[16].aggression += 5
+    430  END         
+
+T25  on item key=30 (item 30 Grenade) param=1 (picked up)
+    431  SPECIAL     1 13 3   ; NPC[13].aggression += 3
+    438  SPECIAL     1 22 10   ; NPC[22].aggression += 10
+    445  END         
+
+T26  on item key=31 (item 31 Grenade) param=1 (picked up)
+    446  SPECIAL     1 13 3   ; NPC[13].aggression += 3
+    453  SPECIAL     1 22 10   ; NPC[22].aggression += 10
+    460  END         
+
+T27  on action key=154 (id 154: 1 obj (GRPORTE.3D)) param=99 (use/touch)
+    461  IF_VAR      0 1   ; self
+    465  SKIP        6
+    467  SOLID_OFF   0   ; self
+    470  ACTOR_GOTO  0 1   ; self
+    474  SET_VAR     0 1   ; self
+    478  SOUND       4 3154 0   ; sound 4 *01SIFFLE2.SND repeat=3 src=id 154 (if drawn) rate=0
+    484  MSG         0   ; "ATTENTION! ZONE INTERDITE!"
+    486  END         
+    487  ACTOR_GOTO  0 2   ; self
+    491  ACTOR_FWD   0   ; self
+    494  SOUND       4 2154 0   ; sound 4 *01SIFFLE2.SND repeat=2 src=id 154 (if drawn) rate=0
+    500  SET_VAR     0 0   ; self
+    504  END         
+
+T28  on item key=39 (item 39 Carte d'accès) param=1 (picked up)
+    505  SPECIAL     1 5 7   ; NPC[5].aggression += 7
+    512  SPECIAL     1 10 7   ; NPC[10].aggression += 7
+    519  SPECIAL     1 3 8   ; NPC[3].aggression += 8
+    526  END         
+
+T29  on action key=157 (id 157: 2 obj (PORTE.3D)) param=99 (use/touch)
+    527  IF_VAR      0 1   ; self
+    531  SKIP        6
+    533  SOLID_OFF   0   ; self
+    536  ACTOR_GOTO  0 1   ; self
+    540  SET_VAR     0 1   ; self
+    544  SOUND       4 2157 0   ; sound 4 *01SIFFLE2.SND repeat=2 src=id 157 (if drawn) rate=0
+    550  MSG         45   ; "ACCES AUTORISE"
+    552  END         
+    553  ACTOR_GOTO  0 2   ; self
+    557  ACTOR_FWD   0   ; self
+    560  SOUND       4 2157 0   ; sound 4 *01SIFFLE2.SND repeat=2 src=id 157 (if drawn) rate=0
+    566  SET_VAR     0 0   ; self
+    570  END         
+
+T30  on action key=158 (id 158: 8 obj (PORTE3.3D)) param=99 (use/touch)
+    571  IF_VAR      0 1   ; self
+    575  SKIP        6
+    577  SOLID_OFF   0   ; self
+    580  ACTOR_GOTO  0 1   ; self
+    584  SET_VAR     0 1   ; self
+    588  SOUND       4 2158 0   ; sound 4 *01SIFFLE2.SND repeat=2 src=id 158 (if drawn) rate=0
+    594  MSG         45   ; "ACCES AUTORISE"
+    596  END         
+    597  ACTOR_GOTO  0 2   ; self
+    601  ACTOR_FWD   0   ; self
+    604  SOUND       4 2158 0   ; sound 4 *01SIFFLE2.SND repeat=2 src=id 158 (if drawn) rate=0
+    610  SET_VAR     0 0   ; self
+    614  END         
+
+T31  on action key=-68 (obj#68 DISTRIBU.3D id=202 @[-250, 0, 175]) param=99 (use/touch)
+    615  IF_VAR      -68 1   ; obj#68 DISTRIBU.3D id=202 @[-250, 0, 175]
+    619  SKIP        5
+    621  SOUND       1 -1068 2000   ; sound 1 *07CHOC1.SND repeat=1 src=obj#68 (if drawn) rate=2000
+    627  MOVE        -32 -250 -17 175   ; obj#32 MUNITION.3D id=798 @[-2052, 0, 474]
+    642  MSG         70   ; "Recharge livrée"
+    644  SET_VAR     0 1   ; self
+    648  END         
+    649  MSG         54   ; "Distributeur vide"
+    651  END         
+
+T32  on action key=-69 (obj#69 DISTRIBU.3D id=202 @[400, 0, 0]) param=99 (use/touch)
+    652  IF_VAR      -69 1   ; obj#69 DISTRIBU.3D id=202 @[400, 0, 0]
+    656  SKIP        5
+    658  SOUND       1 -1069 3000   ; sound 1 *07CHOC1.SND repeat=1 src=obj#69 (if drawn) rate=3000
+    664  MOVE        -150 400 -15 0   ; obj#150 OXYGENE.3D id=799 @[-1940, 0, 602]
+    679  MSG         51   ; "Oxygène livré"
+    681  SET_VAR     0 1   ; self
+    685  END         
+    686  MSG         54   ; "Distributeur vide"
+    688  END         
+
+T33  on action key=-70 (obj#70 DISTRIBU.3D id=202 @[0, 0, -100]) param=99 (use/touch)
+    689  IF_VAR      -70 1   ; obj#70 DISTRIBU.3D id=202 @[0, 0, -100]
+    693  SKIP        5
+    695  SOUND       1 -1070 3000   ; sound 1 *07CHOC1.SND repeat=1 src=obj#70 (if drawn) rate=3000
+    701  MOVE        -286 0 -15 -100   ; obj#286 OXYGENE.3D id=799 @[-1940, 0, 466]
+    716  MSG         51   ; "Oxygène livré"
+    718  SET_VAR     0 1   ; self
+    722  END         
+    723  MSG         54   ; "Distributeur vide"
+    725  END         
+
+T34  on action key=-71 (obj#71 DISTRIBU.3D id=202 @[400, 0, 200]) param=99 (use/touch)
+    726  IF_VAR      -71 1   ; obj#71 DISTRIBU.3D id=202 @[400, 0, 200]
+    730  SKIP        5
+    732  SOUND       1 -1071 3000   ; sound 1 *07CHOC1.SND repeat=1 src=obj#71 (if drawn) rate=3000
+    738  MOVE        -312 400 -17 200   ; obj#312 MUNITION.3D id=798 @[-2048, 0, 588]
+    753  MSG         70   ; "Recharge livrée"
+    755  SET_VAR     0 1   ; self
+    759  END         
+    760  MSG         54   ; "Distributeur vide"
+    762  END         
+
+T35  on action key=-2 (obj#2 DISTRIBU.3D id=202 @[-750, 0, -200]) param=99 (use/touch)
+    763  IF_VAR      -2 1   ; obj#2 DISTRIBU.3D id=202 @[-750, 0, -200]
+    767  SKIP        5
+    769  SOUND       1 -1002 3000   ; sound 1 *07CHOC1.SND repeat=1 src=obj#2 (if drawn) rate=3000
+    775  MOVE        -313 -750 -17 -200   ; obj#313 MUNITION.3D id=798 @[-2048, 0, 524]
+    790  MSG         70   ; "Recharge livrée"
+    792  SET_VAR     0 1   ; self
+    796  END         
+    797  MSG         54   ; "Distributeur vide"
+    799  END         
+
+T36  on action key=-20 (obj#20 DISTRIBU.3D id=202 @[870, 0, -600]) param=99 (use/touch)
+    800  IF_VAR      -20 1   ; obj#20 DISTRIBU.3D id=202 @[870, 0, -600]
+    804  SKIP        5
+    806  SOUND       1 -1020 3000   ; sound 1 *07CHOC1.SND repeat=1 src=obj#20 (if drawn) rate=3000
+    812  MOVE        -285 870 -15 -600   ; obj#285 OXYGENE.3D id=799 @[-1940, 0, 414]
+    827  MSG         51   ; "Oxygène livré"
+    829  SET_VAR     0 1   ; self
+    833  END         
+    834  MSG         54   ; "Distributeur vide"
+    836  END         
+
+T37  on action key=-295 (obj#295 DISTRIBU.3D id=202 @[-752, 0, 568]) param=99 (use/touch)
+    837  IF_VAR      -295 1   ; obj#295 DISTRIBU.3D id=202 @[-752, 0, 568]
+    841  SKIP        5
+    843  SOUND       1 -1295 3000   ; sound 1 *07CHOC1.SND repeat=1 src=obj#295 (if drawn) rate=3000
+    849  MOVE        -287 -752 -15 568   ; obj#287 OXYGENE.3D id=799 @[-1940, 0, 550]
+    864  MSG         51   ; "Oxygène livré"
+    866  SET_VAR     0 1   ; self
+    870  END         
+    871  MSG         54   ; "Distributeur vide"
+    873  END         
+
+T38  on action key=166 (id 166: 5 obj (BLIND01.3D)) param=99 (use/touch)
+    874  MSG         56   ; "ACCES LIMITE AUX PORTEURS D'UN BADGE"
+    876  END         
+
+T39  on action key=153 (id 153: 12 obj (OBELISQU.3D)) param=97 (player near)
+    877  SOUND       2 1000 3500   ; sound 2 *08DRING.SND repeat=1 src=self (if drawn) rate=3500 (1/20 chance)
+    883  MSG         0   ; "ATTENTION! ZONE INTERDITE!"
+    885  END         
+
+T40  on action key=-141 (obj#141 BLIND01.3D id=166 @[0, 0, -860]) param=9 (player uses item of kind 9 (badge) on it)
+    886  MSG         45   ; "ACCES AUTORISE"
+    888  ACTOR_GOTO  0 1   ; self
+    892  SOLID_OFF   0   ; self
+    895  SOLID_OFF   -192   ; obj#192 FILROUGE.3D id=163 @[0, 0, -875]
+    898  FX_OBJ      -192 11 99   ; obj#192 FILROUGE.3D id=163 @[0, 0, -875]
+    903  ACTOR_FWD   0   ; self
+    906  SOUND       4 -4141 0   ; sound 4 *01SIFFLE2.SND repeat=4 src=obj#141 (if drawn) rate=0
+    912  END         
+
+T41  on action key=-82 (obj#82 MAISON.3D id=151 @[852, 0, 925]) param=99 (use/touch)
+    913  MSG         36   ; "SORTIE DE L'ASTROPORT"
+    915  ACTOR_GOTO  -101 1   ; obj#101 PORTE3.3D id=158 @[852, 0, 875]
+    919  SOLID_OFF   -101   ; obj#101 PORTE3.3D id=158 @[852, 0, 875]
+    922  END         
+
+T42  on action key=-83 (obj#83 MAISNEW.3D id=151 @[705, 0, -200]) param=99 (use/touch)
+    923  MSG         52   ; "VOUS ETES A LA DOUANE, VEUILLEZ ENTRER!"
+    925  ACTOR_GOTO  -95 1   ; obj#95 PORTE.3D id=157 @[655, 0, -200]
+    929  SOLID_OFF   -95   ; obj#95 PORTE.3D id=157 @[655, 0, -200]
+    932  END         
+
+T43  on action key=-87 (obj#87 MAISNEW.3D id=151 @[50, 0, 800]) param=99 (use/touch)
+    933  MSG         58   ; "FOUILLE OBLIGATOIRE! ENTREZ!"
+    935  ACTOR_GOTO  -76 1   ; obj#76 PORTE.3D id=157 @[50, 0, 750]
+    939  ZONE_OFF    109
+    941  SOLID_OFF   -76   ; obj#76 PORTE.3D id=157 @[50, 0, 750]
+    944  END         
+
+T44  on action key=-23 (obj#23 BLIND01.3D id=166 @[0, 0, 520]) param=9 (player uses item of kind 9 (badge) on it)
+    945  MSG         45   ; "ACCES AUTORISE"
+    947  ACTOR_GOTO  0 1   ; self
+    951  SOLID_OFF   0   ; self
+    954  SOLID_OFF   -345   ; obj#345 FILROUGE.3D id=163 @[0, 0, 525]
+    957  SOUND       4 -4023 0   ; sound 4 *01SIFFLE2.SND repeat=4 src=obj#23 (if drawn) rate=0
+    963  ACTOR_FWD   0   ; self
+    966  FX_OBJ      -345 11 99   ; obj#345 FILROUGE.3D id=163 @[0, 0, 525]
+    971  END         
+
+T45  on action key=-190 (obj#190 BLIND01.3D id=166 @[-420, 0, 100]) param=9 (player uses item of kind 9 (badge) on it)
+    972  MSG         45   ; "ACCES AUTORISE"
+    974  ACTOR_GOTO  0 1   ; self
+    978  SOLID_OFF   -190   ; obj#190 BLIND01.3D id=166 @[-420, 0, 100]
+    981  SOLID_OFF   -362   ; obj#362 FILROUGE.3D id=163 @[-425, 0, 100]
+    984  ACTOR_FWD   0   ; self
+    987  FX_OBJ      -362 0 0   ; hide obj#362 FILROUGE.3D id=163 @[-425, 0, 100]
+    992  SOUND       4 -4190 0   ; sound 4 *01SIFFLE2.SND repeat=4 src=obj#190 (if drawn) rate=0
+    998  END         
+
+T46  on action key=-361 (obj#361 BLIND01.3D id=166 @[-415, 0, -555]) param=9 (player uses item of kind 9 (badge) on it)
+    999  SPECIAL     1 4 10   ; NPC[4].aggression += 10
+   1006  MSG         45   ; "ACCES AUTORISE"
+   1008  ACTOR_GOTO  0 1   ; self
+   1012  SOLID_OFF   -361   ; obj#361 BLIND01.3D id=166 @[-415, 0, -555]
+   1015  SOLID_OFF   -45   ; obj#45 FILROUGE.3D id=163 @[-425, 0, -555]
+   1018  ACTOR_FWD   0   ; self
+   1021  FX_OBJ      -45 11 99   ; obj#45 FILROUGE.3D id=163 @[-425, 0, -555]
+   1026  ACTOR_START -90   ; obj#90 FORMEC01.3D id=88 @[20, 0, -345]
+   1029  SOUND       4 -4190 0   ; sound 4 *01SIFFLE2.SND repeat=4 src=obj#190 (if drawn) rate=0
+   1035  END         
+
+T47  on zone_enter key=111 (zone id 111) param=255
+   1036  MSG         55   ; "ATTENTION: RESERVE D'ANIMAUX. ACCES INTERDIT"
+   1038  END         
+
+T48  on action key=-89 (obj#89 TABLE.3D id=807 @[0, -1, -325]) param=11 (player uses item of kind 11 (access card) on it)
+   1039  ACTOR_GOTO  0 1   ; self
+   1043  MSG         55   ; "ATTENTION: RESERVE D'ANIMAUX. ACCES INTERDIT"
+   1045  FX_OBJ      -352 11 99   ; obj#352 FILROUGE.3D id=163 @[0, 0, -325]
+   1050  SOLID_OFF   -352   ; obj#352 FILROUGE.3D id=163 @[0, 0, -325]
+   1053  ITEM_TAKE   4   ; item 4 out of the inventory, dropped visible at the player
+   1055  FX_OBJ      -27 0 0   ; hide obj#27 CARTE.3D id=863 @[-1792, 0, -308]
+   1060  END         
+
+T49  on action key=165 (id 165: 3 obj (PLATER.3D)) param=97 (player near)
+   1061  MSG         0   ; "ATTENTION! ZONE INTERDITE!"
+   1063  SOUND       11 1165 3000   ; sound 11 *00ETOU.SND repeat=1 src=id 165 (if drawn) rate=3000
+   1069  STAT_SUB    3 2   ; health(0-137)
+   1072  END         
+
+T50  on action key=-303 (obj#303 PIEGE.3D id=810 @[172, 0, -345]) param=84 (item switched on)
+   1073  MSG         57   ; "LES ANIMAUX SONT LIBRES"
+   1075  SOLID_OFF   168   ; id 168: 4 obj (FILASER.3D,FILASER1.3D)
+   1078  SOUND       9 -1303 0   ; sound 9 *04ATAK1.SND repeat=1 src=obj#303 (if drawn) rate=0
+   1084  FX_OBJ      168 0 0   ; hide id 168: 4 obj (FILASER.3D,FILASER1.3D)
+   1089  ITEM_TAKE   15   ; item 15 out of the inventory, dropped visible at the player
+   1091  FX_OBJ      -303 0 0   ; hide obj#303 PIEGE.3D id=810 @[172, 0, -345]
+   1096  SPECIAL     1 18 10   ; NPC[18].aggression += 10
+   1103  END         
+
+T51  on hit key=-225 (player body (obj#225)) param=1
+   1104  FX          99 99   ; clear all FX
+   1107  SOUND       11 1000 7000   ; sound 11 *00ETOU.SND repeat=1 src=self (if drawn) rate=7000
+   1113  FX          6 60
+   1116  STAT_SUB    1 2   ; temperature(0-19,10=ok)
+   1119  END         
+
+T52  on hit key=-225 (player body (obj#225)) param=2
+   1120  FX          99 99   ; clear all FX
+   1123  FX          1 24
+   1126  SOUND       4 1000 7000   ; sound 4 *01SIFFLE2.SND repeat=1 src=self (if drawn) rate=7000
+   1132  END         
+
+T53  on hit key=-225 (player body (obj#225)) param=3
+   1133  FX          99 99   ; clear all FX
+   1136  SOUND       4 4000 7000   ; sound 4 *01SIFFLE2.SND repeat=4 src=self (if drawn) rate=7000
+   1142  FX          1 10
+   1145  FX          6 10
+   1148  FX          3 10
+   1151  STAT_SUB    2 3   ; oxygen(0-19)
+   1154  END         
+
+T54  on hit key=-225 (player body (obj#225)) param=4
+   1155  FX          99 99   ; clear all FX
+   1158  SOUND       1 1000 5000   ; sound 1 *07CHOC1.SND repeat=1 src=self (if drawn) rate=5000
+   1164  FX          4 24
+   1167  END         
+
+T55  on hit key=-225 (player body (obj#225)) param=5
+   1168  FX          99 99   ; clear all FX
+   1171  FX          1 10
+   1174  FX          7 10
+   1177  FX          8 10
+   1180  STAT_ADD    1 2   ; temperature(0-19,10=ok)
+   1183  SOUND       1 1000 3500   ; sound 1 *07CHOC1.SND repeat=1 src=self (if drawn) rate=3500
+   1189  END         
+
+T56  on hit key=-225 (player body (obj#225)) param=6
+   1190  FX          99 99   ; clear all FX
+   1193  FX          1 10
+   1196  FX          9 10
+   1199  FX          8 10
+   1202  STAT_ADD    1 2   ; temperature(0-19,10=ok)
+   1205  SOUND       4 1000 3500   ; sound 4 *01SIFFLE2.SND repeat=1 src=self (if drawn) rate=3500
+   1211  END         
+
+T57  on hit key=-225 (player body (obj#225)) param=7
+   1212  FX          99 99   ; clear all FX
+   1215  FX          9 9
+   1218  FX          8 9
+   1221  FX          5 2
+   1224  SOUND       13 1000 5000   ; sound 13 *06EXPLO.SND repeat=1 src=self (if drawn) rate=5000
+   1230  END         
+
+T58  on hit key=-225 (player body (obj#225)) param=8
+   1231  FX          99 99   ; clear all FX
+   1234  FX          9 9
+   1237  FX          8 9
+   1240  FX          5 2
+   1243  SOUND       13 1000 5000   ; sound 13 *06EXPLO.SND repeat=1 src=self (if drawn) rate=5000
+   1249  END         
+
+T59  on hit key=-225 (player body (obj#225)) param=9
+   1250  FX          99 99   ; clear all FX
+   1253  FX          1 36
+   1256  FX          6 36
+   1259  SOUND       11 1000 7000   ; sound 11 *00ETOU.SND repeat=1 src=self (if drawn) rate=7000
+   1265  END         
+
+T60  on hit key=-225 (player body (obj#225)) param=10
+   1266  FX          99 99   ; clear all FX
+   1269  FX          1 48
+   1272  FX          6 48
+   1275  FX          12 48
+   1278  SOUND       11 1000 7000   ; sound 11 *00ETOU.SND repeat=1 src=self (if drawn) rate=7000
+   1284  END         
+
+T61  on hit key=-225 (player body (obj#225)) param=11
+   1285  FX          99 99   ; clear all FX
+   1288  FX          5 4
+   1291  FX          7 99
+   1294  FX          11 99
+   1297  FX          8 99
+   1300  SOUND       13 1000 5000   ; sound 13 *06EXPLO.SND repeat=1 src=self (if drawn) rate=5000
+   1306  END         
+
+T62  on hit key=-225 (player body (obj#225)) param=12
+   1307  FX          99 99   ; clear all FX
+   1310  FX          9 3
+   1313  FX          1 3
+   1316  SOUND       11 1000 7000   ; sound 11 *00ETOU.SND repeat=1 src=self (if drawn) rate=7000
+   1322  END         
+
+T63  on hit key=-225 (player body (obj#225)) param=13
+   1323  FX          99 99   ; clear all FX
+   1326  FX          9 6
+   1329  FX          1 6
+   1332  SOUND       11 1000 7000   ; sound 11 *00ETOU.SND repeat=1 src=self (if drawn) rate=7000
+   1338  END         
+
+T64  on hit key=-225 (player body (obj#225)) param=14
+   1339  FX          99 99   ; clear all FX
+   1342  FX          1 10
+   1345  FX          7 10
+   1348  FX          12 10
+   1351  FX          8 10
+   1354  SOUND       11 2000 3500   ; sound 11 *00ETOU.SND repeat=2 src=self (if drawn) rate=3500
+   1360  END         
+
+T65  on hit key=-225 (player body (obj#225)) param=96 (neutralised (weapon kind 7/8))
+   1361  FX          99 99   ; clear all FX
+   1364  FX          5 4
+   1367  FX          9 99
+   1370  FX          11 99
+   1373  FX          8 99
+   1376  FX          1 99
+   1379  FX          12 99
+   1382  SOUND       13 1000 5000   ; sound 13 *06EXPLO.SND repeat=1 src=self (if drawn) rate=5000
+   1388  END         
+
+T66  on hit key=-225 (player body (obj#225)) param=98 (killed)
+   1389  FX          99 99   ; clear all FX
+   1392  FX          9 2
+   1395  FX          1 99
+   1398  FX          12 99
+   1401  END         
+
+T67  on hit key=88 (id 88 = every NPC body) param=1
+   1402  FX          99 99   ; clear all FX
+   1405  FX          6 60
+   1408  END         
+
+T68  on hit key=88 (id 88 = every NPC body) param=2
+   1409  FX          99 99   ; clear all FX
+   1412  FX          1 24
+   1415  END         
+
+T69  on hit key=88 (id 88 = every NPC body) param=3
+   1416  FX          99 99   ; clear all FX
+   1419  FX          1 10
+   1422  FX          6 10
+   1425  FX          3 10
+   1428  END         
+
+T70  on hit key=88 (id 88 = every NPC body) param=4
+   1429  FX          99 99   ; clear all FX
+   1432  FX          4 10
+   1435  END         
+
+T71  on hit key=88 (id 88 = every NPC body) param=5
+   1436  FX          99 99   ; clear all FX
+   1439  FX          1 10
+   1442  FX          7 10
+   1445  FX          8 10
+   1448  END         
+
+T72  on hit key=88 (id 88 = every NPC body) param=6
+   1449  FX          99 99   ; clear all FX
+   1452  FX          1 10
+   1455  FX          9 10
+   1458  FX          8 10
+   1461  END         
+
+T73  on hit key=88 (id 88 = every NPC body) param=7
+   1462  FX          99 99   ; clear all FX
+   1465  FX          9 9
+   1468  FX          8 9
+   1471  FX          5 2
+   1474  SOUND       13 1000 5000   ; sound 13 *06EXPLO.SND repeat=1 src=self (if drawn) rate=5000
+   1480  END         
+
+T74  on hit key=88 (id 88 = every NPC body) param=8
+   1481  FX          99 99   ; clear all FX
+   1484  FX          5 2
+   1487  FX          9 9
+   1490  FX          8 9
+   1493  END         
+
+T75  on hit key=88 (id 88 = every NPC body) param=9
+   1494  FX          99 99   ; clear all FX
+   1497  FX          1 36
+   1500  FX          6 36
+   1503  END         
+
+T76  on hit key=88 (id 88 = every NPC body) param=10
+   1504  FX          99 99   ; clear all FX
+   1507  FX          1 48
+   1510  FX          6 48
+   1513  FX          12 48
+   1516  END         
+
+T77  on hit key=88 (id 88 = every NPC body) param=11
+   1517  FX          99 99   ; clear all FX
+   1520  FX          5 4
+   1523  FX          7 99
+   1526  FX          11 99
+   1529  FX          8 99
+   1532  END         
+
+T78  on hit key=88 (id 88 = every NPC body) param=12
+   1533  FX          99 99   ; clear all FX
+   1536  FX          9 3
+   1539  FX          1 3
+   1542  END         
+
+T79  on hit key=88 (id 88 = every NPC body) param=13
+   1543  FX          99 99   ; clear all FX
+   1546  FX          9 6
+   1549  FX          1 6
+   1552  END         
+
+T80  on hit key=88 (id 88 = every NPC body) param=14
+   1553  FX          99 99   ; clear all FX
+   1556  FX          1 10
+   1559  FX          7 10
+   1562  FX          12 10
+   1565  FX          8 10
+   1568  END         
+
+T81  on hit key=88 (id 88 = every NPC body) param=96 (neutralised (weapon kind 7/8))
+   1569  FX          99 99   ; clear all FX
+   1572  FX          5 4
+   1575  FX          9 99
+   1578  FX          11 99
+   1581  FX          8 99
+   1584  FX          1 99
+   1587  FX          12 99
+   1590  END         
+
+T82  on hit key=88 (id 88 = every NPC body) param=98 (killed)
+   1591  SPECIAL     3 0 0   ; end game (world=-2)
+   1598  FX          99 99   ; clear all FX
+   1601  FX          9 99
+   1604  FX          1 99
+   1607  FX          12 99
+   1610  END         
+
+T83  on hit key=999 (id 999 = dynamic objects (animals)) param=1
+   1611  FX          99 99   ; clear all FX
+   1614  FX          6 60
+   1617  SOUND       15 1000 5000   ; sound 15 *03ATAK3.SND repeat=1 src=self (if drawn) rate=5000
+   1623  END         
+
+T84  on hit key=999 (id 999 = dynamic objects (animals)) param=2
+   1624  FX          99 99   ; clear all FX
+   1627  FX          1 24
+   1630  SOUND       15 1000 5000   ; sound 15 *03ATAK3.SND repeat=1 src=self (if drawn) rate=5000
+   1636  END         
+
+T85  on hit key=999 (id 999 = dynamic objects (animals)) param=3
+   1637  FX          99 99   ; clear all FX
+   1640  FX          1 10
+   1643  FX          6 10
+   1646  FX          3 10
+   1649  SOUND       15 1000 5000   ; sound 15 *03ATAK3.SND repeat=1 src=self (if drawn) rate=5000
+   1655  END         
+
+T86  on hit key=999 (id 999 = dynamic objects (animals)) param=4
+   1656  FX          99 99   ; clear all FX
+   1659  FX          4 10
+   1662  SOUND       15 1000 5000   ; sound 15 *03ATAK3.SND repeat=1 src=self (if drawn) rate=5000
+   1668  END         
+
+T87  on hit key=999 (id 999 = dynamic objects (animals)) param=5
+   1669  FX          99 99   ; clear all FX
+   1672  FX          1 10
+   1675  FX          7 10
+   1678  FX          8 10
+   1681  SOUND       15 1000 5000   ; sound 15 *03ATAK3.SND repeat=1 src=self (if drawn) rate=5000
+   1687  END         
+
+T88  on hit key=999 (id 999 = dynamic objects (animals)) param=6
+   1688  FX          99 99   ; clear all FX
+   1691  FX          1 10
+   1694  FX          9 10
+   1697  FX          8 10
+   1700  SOUND       15 1000 5000   ; sound 15 *03ATAK3.SND repeat=1 src=self (if drawn) rate=5000
+   1706  END         
+
+T89  on hit key=999 (id 999 = dynamic objects (animals)) param=7
+   1707  FX          99 99   ; clear all FX
+   1710  FX          5 4
+   1713  FX          9 99
+   1716  FX          11 99
+   1719  FX          8 99
+   1722  SOUND       15 1000 5000   ; sound 15 *03ATAK3.SND repeat=1 src=self (if drawn) rate=5000
+   1728  END         
+
+T90  on hit key=999 (id 999 = dynamic objects (animals)) param=8
+   1729  FX          99 99   ; clear all FX
+   1732  FX          5 4
+   1735  FX          9 99
+   1738  FX          11 99
+   1741  FX          8 99
+   1744  SOUND       15 1000 5000   ; sound 15 *03ATAK3.SND repeat=1 src=self (if drawn) rate=5000
+   1750  END         
+
+T91  on hit key=999 (id 999 = dynamic objects (animals)) param=9
+   1751  FX          99 99   ; clear all FX
+   1754  FX          1 36
+   1757  FX          6 36
+   1760  SOUND       15 1000 5000   ; sound 15 *03ATAK3.SND repeat=1 src=self (if drawn) rate=5000
+   1766  END         
+
+T92  on hit key=999 (id 999 = dynamic objects (animals)) param=10
+   1767  FX          99 99   ; clear all FX
+   1770  FX          1 48
+   1773  FX          6 48
+   1776  FX          12 48
+   1779  SOUND       15 1000 5000   ; sound 15 *03ATAK3.SND repeat=1 src=self (if drawn) rate=5000
+   1785  END         
+
+T93  on hit key=999 (id 999 = dynamic objects (animals)) param=11
+   1786  FX          99 99   ; clear all FX
+   1789  FX          5 4
+   1792  FX          7 99
+   1795  FX          11 99
+   1798  FX          8 99
+   1801  SOUND       15 1000 5000   ; sound 15 *03ATAK3.SND repeat=1 src=self (if drawn) rate=5000
+   1807  END         
+
+T94  on hit key=999 (id 999 = dynamic objects (animals)) param=12
+   1808  FX          99 99   ; clear all FX
+   1811  FX          9 3
+   1814  FX          1 3
+   1817  SOUND       15 1000 5000   ; sound 15 *03ATAK3.SND repeat=1 src=self (if drawn) rate=5000
+   1823  END         
+
+T95  on hit key=999 (id 999 = dynamic objects (animals)) param=13
+   1824  FX          99 99   ; clear all FX
+   1827  FX          9 6
+   1830  FX          1 6
+   1833  SOUND       15 1000 5000   ; sound 15 *03ATAK3.SND repeat=1 src=self (if drawn) rate=5000
+   1839  END         
+
+T96  on hit key=999 (id 999 = dynamic objects (animals)) param=14
+   1840  FX          99 99   ; clear all FX
+   1843  FX          1 10
+   1846  FX          7 10
+   1849  FX          12 10
+   1852  FX          8 10
+   1855  SOUND       15 1000 5000   ; sound 15 *03ATAK3.SND repeat=1 src=self (if drawn) rate=5000
+   1861  END         
+
+T97  on hit key=999 (id 999 = dynamic objects (animals)) param=96 (neutralised (weapon kind 7/8))
+   1862  FX          9 99
+   1865  FX          1 99
+   1868  FX          10 99
+   1871  END         
+
+T98  on hit key=999 (id 999 = dynamic objects (animals)) param=98 (killed)
+   1872  FX          99 99   ; clear all FX
+   1875  FX          9 99
+   1878  FX          1 99
+   1881  FX          10 99
+   1884  SOUND       15 1000 2000   ; sound 15 *03ATAK3.SND repeat=1 src=self (if drawn) rate=2000
+   1890  END         
+
+T99  on hit key=950 (id 950: 8 obj (GRENADE.3D)) param=0 (any)
+   1891  FX          9 99
+   1894  FX          5 2
+   1897  FX          11 99
+   1900  FX          8 10
+   1903  SOUND       13 1000 5000   ; sound 13 *06EXPLO.SND repeat=1 src=self (if drawn) rate=5000
+   1909  END         
+
+T100  on hit key=0 (any object) param=1
+   1910  FX          99 99   ; clear all FX
+   1913  FX          6 4
+   1916  END         
+
+T101  on hit key=0 (any object) param=2
+   1917  FX          99 99   ; clear all FX
+   1920  FX          1 4
+   1923  END         
+
+T102  on hit key=0 (any object) param=3
+   1924  FX          99 99   ; clear all FX
+   1927  FX          1 4
+   1930  FX          6 4
+   1933  FX          12 4
+   1936  FX          3 4
+   1939  END         
+
+T103  on hit key=0 (any object) param=4
+   1940  FX          99 99   ; clear all FX
+   1943  FX          4 4
+   1946  END         
+
+T104  on hit key=0 (any object) param=5
+   1947  FX          99 99   ; clear all FX
+   1950  FX          1 4
+   1953  FX          7 4
+   1956  FX          8 4
+   1959  END         
+
+T105  on hit key=0 (any object) param=6
+   1960  FX          99 99   ; clear all FX
+   1963  FX          1 4
+   1966  FX          9 4
+   1969  FX          8 4
+   1972  END         
+
+T106  on hit key=0 (any object) param=7
+   1973  FX          9 9
+   1976  FX          8 9
+   1979  FX          5 2
+   1982  SOUND       13 1000 5000   ; sound 13 *06EXPLO.SND repeat=1 src=self (if drawn) rate=5000
+   1988  END         
+
+T107  on hit key=0 (any object) param=9
+   1989  FX          99 99   ; clear all FX
+   1992  FX          1 4
+   1995  FX          6 4
+   1998  END         
+
+T108  on hit key=0 (any object) param=10
+   1999  FX          99 99   ; clear all FX
+   2002  FX          1 4
+   2005  FX          6 4
+   2008  FX          12 4
+   2011  FX          2 4
+   2014  END         
+
+T109  on hit key=0 (any object) param=12
+   2015  FX          99 99   ; clear all FX
+   2018  FX          9 3
+   2021  FX          1 3
+   2024  END         
+
+T110  on hit key=0 (any object) param=13
+   2025  FX          99 99   ; clear all FX
+   2028  FX          9 6
+   2031  FX          1 6
+   2034  END         
+
+T111  on hit key=0 (any object) param=14
+   2035  FX          99 99   ; clear all FX
+   2038  FX          1 6
+   2041  FX          7 6
+   2044  FX          12 6
+   2047  FX          8 6
+   2050  FX          2 6
+   2053  END         
+
+T112  on zone_enter key=110 (zone id 110) param=255
+   2054  IF_VAR      -306 0   ; obj#306 MEDIBL01.3D id=206 @[330, 0, 840]
+   2058  SKIP        1
+   2060  END         
+   2061  MSG         68   ; "SOUHAITEZ-VOUS UNE REVISION COMPLETE? O/N"
+   2063  IF_YESNO    1
+   2065  SKIP        1
+   2067  END         
+   2068  ACTOR_GOTO  206 1   ; id 206: 1 obj (MEDIBL01.3D)
+   2072  STAT_SET    1 10   ; temperature(0-19,10=ok)
+   2075  STAT_SET    2 20   ; oxygen(0-19)
+   2078  STAT_ADD    3 140   ; health(0-137)
+   2081  STAT_SUB    4 140   ; fatigue?(<=health)
+   2084  STAT_ADD    5 64   ; energy(0-63)
+   2087  MSG         67   ; "REVISION EFFECTUEE"
+   2089  SET_VAR     -306 1   ; obj#306 MEDIBL01.3D id=206 @[330, 0, 840]
+   2093  END         
+
+T113  on zone_leave key=110 (zone id 110) param=255
+   2094  IF_VAR      -306 1   ; obj#306 MEDIBL01.3D id=206 @[330, 0, 840]
+   2098  SKIP        1
+   2100  END         
+   2101  ACTOR_GOTO  206 2   ; id 206: 1 obj (MEDIBL01.3D)
+   2105  SET_VAR     -306 0   ; obj#306 MEDIBL01.3D id=206 @[330, 0, 840]
+   2109  END         
+
+T114  on action key=-348 (obj#348 BORNE.3D id=357 @[832, 0, 945]) param=99 (use/touch)
+   2110  MSG         40   ; "POSSEDEZ-VOUS UN BADGE DE SORTIE? O/N"
+   2112  IF_YESNO    1
+   2114  SKIP        2
+   2116  MSG         41   ; "ALLEZ CHERCHER LE BADGE!"
+   2118  END         
+   2119  MSG         42   ; "PRET POUR LA TELEPORTATION? O/N"
+   2121  SPECIAL     0 38 4   ; teleport: if item 38 carried, ask Y/N, then go to planet 4
+   2128  END         

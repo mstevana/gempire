@@ -1,0 +1,5 @@
+CLA.IMD: 555978 bytes, header count 271, 270 frame records (frame0 64770 bytes, raw), end 555976, frame period 33 ms (30 fps max), palette CLA.CLT
+DIO.IMD: 164880 bytes, header count 81, 80 frame records (frame0 64770 bytes, raw), end 164878, frame period 33 ms (30 fps max), palette DIO.CLT
+DISK.IMD: 241700 bytes, header count 81, 80 frame records (frame0 64770 bytes, raw), end 241698, frame period 33 ms (30 fps max), palette DISK.CLT
+PUCE.IMD: 552620 bytes, header count 231, 230 frame records (frame0 64770 bytes, raw), end 552618, frame period 33 ms (30 fps max), palette PUCE.CLT
+TOM.IMD: 191359 bytes, header count 111, 110 frame records (frame0 64770 bytes, raw), end 191357, frame period 33 ms (30 fps max), palette TOM.CLT

@@ -1,0 +1,465 @@
+; M6_00.DAT (2d, 2190 bytes): 0 entities, 11 species, 79 triggers, 708 bytes of bytecode; strings: English (A)
+;   species id2  hp=26  name=«Good luck, my friend!»
+;   species id3  hp=40  name=«You've got to go to the factory!»
+;   species id4  hp=30  name=«The Gravitik bomb is there!»
+;   species id5  hp=70  name=«I'll say no more...»
+;   species id6  hp=80  name=«Did you go to the Tekno factory?»
+;   species id7  hp=60  name=«Greetings, wise imperial envoy.»
+;   species id8  hp=24  name=«Can't you find the church?»
+;   species id9  hp=60  name=«Your health!»
+;   species id10 hp=90  name=«Want to leave the bar? Yes/No!»
+;   species id11 hp=100 name=«See you around!»
+;   species id12 hp=22  name=«Good luck, my friend!»
+
+T0   on action key=-999 (world) param=98 (fresh entry (low detail))
+
+T1   on action key=-999 (world) param=99 (fresh entry (high detail) / use)
+  0000  SET_CLICK_ACTION gvar20+50
+  0003  VIEW_MODE 1
+  0005  HOTSPOT 10 0
+  0008  IF_VAR gvar20 == 0
+  0012  SKIP 1
+  0014  SKIP 8
+  0016  ANIM_START 14 1 0
+  0020  ANIM_START 5 1 0
+  0024  ANIM_START 16 1 0
+  0028  ANIM_STOP 16
+  0030  ANIM_START 0 4 0
+  0034  ANIM_START 9 4 0
+  0038  MSG "«A new guy in the Centaurians bar!»"
+  0040  END
+  0041  IF_VAR gvar20 == 1
+  0045  SKIP 1
+  0047  SKIP 6
+  0049  ANIM_START 6 1 0
+  0053  ANIM_START 7 1 0
+  0057  ANIM_START 14 1 0
+  0061  ANIM_START 5 1 0
+  0065  ANIM_START 0 1 0
+  0069  END
+  0070  IF_VAR gvar20 == 2
+  0074  SKIP 1
+  0076  SKIP 12
+  0078  HOTSPOT 10 1
+  0081  HOTSPOT 8 0
+  0084  HOTSPOT 2 0
+  0087  HOTSPOT 7 0
+  0090  ANIM_START 6 1 0
+  0094  ANIM_START 7 1 0
+  0098  ANIM_START 14 1 0
+  0102  ANIM_START 16 1 0
+  0106  ANIM_START 5 1 0
+  0110  ANIM_START 11 1 0
+  0114  ANIM_START 10 4 0
+  0118  END
+  0119  IF_VAR gvar20 == 3
+  0123  SKIP 1
+  0125  SKIP 6
+  0127  ANIM_START 6 1 0
+  0131  ANIM_START 7 1 0
+  0135  ANIM_START 14 1 0
+  0139  ANIM_START 5 1 0
+  0143  ANIM_START 0 1 0
+  0147  END
+  0148  IF_VAR gvar20 == 4
+  0152  SKIP 1
+  0154  SKIP 8
+  0156  ANIM_START 14 0 0
+  0160  ANIM_START 5 1 0
+  0164  ANIM_START 16 1 0
+  0168  ANIM_STOP 16
+  0170  ANIM_START 0 4 0
+  0174  ANIM_START 9 4 0
+  0178  MSG "«Look at our sad loverboy!»\«Nyark, Nyark!»"
+  0180  END
+  0181  END
+
+T2   on near_repeat key=1 (obj#1 VEHIC01.3D id=1) param=0 () w2=10 w4=10 (counter)
+  0182  CALL 1
+  0184  END
+
+T3   on near_repeat key=1 (obj#1 VEHIC01.3D id=1) param=0 () w2=12 w4=12 (counter)
+  0185  CALL 2
+  0187  END
+
+T4   on label key=30 (label 30) param=255 ()
+  0188  MSG "«Can I help you?...»"
+  0190  END
+
+T5   on label key=31 (label 31) param=255 ()
+  0191  MSG "«Leave me alone!»"
+  0193  END
+
+T6   on label key=32 (label 32) param=255 ()
+  0194  MSG "«OK, that's enough!»\«I've nothing to say!»"
+  0196  SET_VAR obj#3 1
+  0200  END
+
+T7   on action key=-1000 (2D hotspot 0) param=0 (any)
+  0201  ANIM_START 4 0 0
+  0205  CALL_VAR label(obj#3.var + 30)
+  0209  INC_VAR obj#3
+  0212  END
+
+T8   on action key=-1012 (2D hotspot 12) param=0 (any)
+  0213  ANIM_START 13 0 0
+  0217  END
+
+T9   on action key=-1011 (2D hotspot 11) param=0 (any)
+  0218  IF_VAR obj#20.var == 1
+  0222  SKIP 4
+  0224  ANIM_STOP 5
+  0226  MSG "«Clik!!!»"
+  0228  SET_VAR obj#20 1
+  0232  END
+  0233  ANIM_RESUME 5
+  0235  MSG "«Clak!!!»"
+  0237  SET_VAR obj#20 0
+  0241  END
+
+T10  on action key=-1001 (2D hotspot 1) param=0 (any)
+  0242  IF_VAR obj#4.var == 1
+  0246  SKIP 4
+  0248  ANIM_START 15 0 0
+  0252  MSG "«My name is Manuelle...»"
+  0254  SET_VAR obj#4 1
+  0258  END
+  0259  ANIM_START 15 8 1
+  0263  MSG "«Mmmh!... See you in another game.»"
+  0265  SET_VAR obj#4 0
+  0269  END
+
+T11  on action key=-1002 (2D hotspot 2) param=0 (any)
+  0270  IF_VAR obj#5.var == 1
+  0274  SKIP 3
+  0276  ANIM_START 6 1 0
+  0280  SET_VAR obj#5 1
+  0284  END
+  0285  ANIM_STOP 6
+  0287  SET_VAR obj#5 0
+  0291  END
+
+T12  on action key=-1007 (2D hotspot 7) param=0 (any)
+  0292  IF_VAR obj#6.var == 1
+  0296  SKIP 3
+  0298  ANIM_START 7 1 0
+  0302  SET_VAR obj#6 1
+  0306  END
+  0307  ANIM_STOP 7
+  0309  SET_VAR obj#6 0
+  0313  END
+
+T13  on label key=40 (label 40) param=255 ()
+  0314  MSG "«Hello! I'm your contact on Kaiser!»"
+  0316  END
+
+T14  on label key=41 (label 41) param=255 ()
+  0317  MSG "«Bad news, Dale has disappeared.»"
+  0319  END
+
+T15  on label key=42 (label 42) param=255 ()
+  0320  MSG "«Ask that weird beside me!»"
+  0322  END
+
+T16  on label key=43 (label 43) param=255 ()
+  0323  MSG "«He knows the whole story...»"
+  0325  SET_VAR obj#9 1
+  0329  END
+
+T17  on label key=44 (label 44) param=255 ()
+  0330  MSG "«That's all I know!»\«I can only repeat myself...»"
+  0332  END
+
+T18  on label key=45 (label 45) param=255 ()
+  0333  MSG "«Bad news, Dale has disappeared.»"
+  0335  END
+
+T19  on label key=46 (label 46) param=255 ()
+  0336  MSG "«Ask that weird beside me!»"
+  0338  END
+
+T20  on label key=47 (label 47) param=255 ()
+  0339  MSG "«He knows the whole story...»"
+  0341  END
+
+T21  on label key=48 (label 48) param=255 ()
+  0342  MSG "«What's wrong with you!?!»"
+  0344  SET_VAR obj#8 4
+  0348  END
+
+T22  on label key=49 (label 49) param=255 ()
+  0349  MSG "«You've got to go to the factory!»"
+  0351  END
+
+T23  on label key=50 (label 50) param=255 ()
+  0352  MSG "«You'll find this pass useful...»"
+  0354  ITEM_PUT item29
+  0356  AFTER 3 87
+  0359  END
+
+T24  on label key=51 (label 51) param=255 ()
+  0360  MSG "«You'll find this pass useful...»"
+  0362  SET_VAR obj#8 10
+  0366  END
+
+T25  on action key=-1003 (2D hotspot 3) param=50 (action 50)
+  0367  ANIM_START 1 2 0
+  0371  CALL_VAR label(obj#8.var + 40)
+  0375  INC_VAR obj#8
+  0378  END
+
+T26  on label key=60 (label 60) param=255 ()
+  0379  MSG "«Nyark... Nyark...»"
+  0381  END
+
+T27  on label key=61 (label 61) param=255 ()
+  0382  MSG "«I know who took Dale...»"
+  0384  INC_VAR obj#9
+  0387  END
+
+T28  on label key=62 (label 62) param=255 ()
+  0388  MSG "«You must trade a Gravitik bomb»\«to get her back...»"
+  0390  INC_VAR obj#9
+  0393  SET_VAR obj#8 9
+  0397  END
+
+T29  on label key=63 (label 63) param=255 ()
+  0398  MSG "«Go and find one, then!...»\«Otherwise!...»"
+  0400  INC_VAR obj#9
+  0403  END
+
+T30  on label key=64 (label 64) param=255 ()
+  0404  MSG "«I'll say no more...»"
+  0406  SET_VAR obj#9 0
+  0410  END
+
+T31  on action key=-1008 (2D hotspot 8) param=50 (action 50)
+  0411  ANIM_START 9 4 0
+  0415  CALL_VAR label(obj#9.var + 60)
+  0419  END
+
+T32  on action key=-1005 (2D hotspot 5) param=0 (any)
+
+T33  on action key=-1006 (2D hotspot 6) param=0 (any)
+
+T34  on action key=-1014 (2D hotspot 14) param=50 (action 50)
+  0420  MSG "«Your health!»"
+  0422  CALL 1
+  0424  END
+
+T35  on label key=87 (label 87) param=255 ()
+  0425  MSG "«See you around!»"
+  0427  CALL 3
+  0429  SET_GVAR gvar90 = 1
+  0432  SET_GVAR gvar24 = 0
+  0435  EXTERN 5 1 0   ; goto_level(p=a,n=b)
+  0442  END
+
+T36  on label key=1 (label 1) param=255 ()
+  0443  ANIM_START 2 0 0
+  0447  ANIM_START 8 2 3
+  0451  END
+
+T37  on label key=2 (label 2) param=255 ()
+  0452  ANIM_START 13 0 0
+  0456  END
+
+T38  on label key=3 (label 3) param=255 ()
+  0457  IF_VAR gvar20 == 0
+  0461  SKIP 1
+  0463  SKIP 2
+  0465  SET_GVAR gvar20 = 1
+  0468  SET_GVAR gvar22 = 1
+  0471  END
+
+T39  on label key=100 (label 100) param=255 ()
+  0472  MSG "«You again?!?»"
+  0474  END
+
+T40  on label key=101 (label 101) param=255 ()
+  0475  MSG "«Did you go to the Tekno factory?»"
+  0477  END
+
+T41  on label key=102 (label 102) param=255 () w4=-1 ()
+  0478  MSG "«The Gravitik bomb is there!»"
+  0480  END
+
+T42  on label key=103 (label 103) param=255 ()
+  0481  MSG "«He works for General Massadeh»"
+  0483  END
+
+T43  on label key=104 (label 104) param=255 ()
+  0484  MSG "«They're plotting against Lonasi!...»"
+  0486  END
+
+T44  on label key=105 (label 105) param=255 ()
+  0487  MSG "«Go to the factory with the pass!»"
+  0489  END
+
+T45  on label key=106 (label 106) param=255 ()
+  0490  MSG "«Good luck!»"
+  0492  AFTER 10 87
+  0495  END
+
+T46  on action key=-1003 (2D hotspot 3) param=51 (action 51)
+  0496  IF_VAR obj#8.var == 7
+  0500  SKIP 4
+  0502  ANIM_STOP 0
+  0504  ANIM_START 1 2 0
+  0508  CALL_VAR label(obj#8.var + 100)
+  0512  INC_VAR obj#8
+  0515  END
+
+T47  on label key=110 (label 110) param=255 ()
+  0516  MSG "«Good day, noble imperial brother!»"
+  0518  END
+
+T48  on label key=111 (label 111) param=255 ()
+  0519  MSG "«My name is Mother Lio!»"
+  0521  END
+
+T49  on label key=112 (label 112) param=255 ()
+  0522  MSG "«Yes, our church has a DARC»\«Thanks be to Rachnou.»"
+  0524  END
+
+T50  on label key=113 (label 113) param=255 ()
+  0525  MSG "«I can give you a pass...»\«Use it to return to our church!»"
+  0527  END
+
+T51  on label key=114 (label 114) param=255 ()
+  0528  MSG "«May Rachnou peace be with you!»"
+  0530  END
+
+T52  on label key=115 (label 115) param=255 () w4=-1 ()
+  0531  MSG "«I can tell you no more, brother!»\«Go to the church!»"
+  0533  SET_GVAR gvar20 = 3
+  0536  ITEM_PUT item28
+  0538  AFTER 10 87
+  0541  END
+
+T53  on action key=-1009 (2D hotspot 9) param=52 (action 52)
+  0542  ANIM_START 10 4 0
+  0546  CALL_VAR label(obj#10.var + 110)
+  0550  INC_VAR obj#10
+  0553  IF_VAR obj#10.var == 6
+  0557  SET_VAR obj#10 5
+  0561  END
+
+T54  on label key=120 (label 120) param=255 ()
+  0562  MSG "«Greetings, wise imperial envoy.»"
+  0564  END
+
+T55  on label key=121 (label 121) param=255 ()
+  0565  MSG "«Our Teknopopesse, Karin Gestalt,»\«told me of your mission...»"
+  0567  END
+
+T56  on label key=122 (label 122) param=255 ()
+  0568  MSG "«Only the DARC can save us!»"
+  0570  END
+
+T57  on label key=123 (label 123) param=255 ()
+  0571  MSG "«Save us from the robots!»\«Goodbye...»"
+  0573  END
+
+T58  on label key=124 (label 124) param=255 () w4=-1 ()
+  0574  MSG "«Courage, and don't trust anyone!»\«The streets of Shade aren't safe!»"
+  0576  END
+
+T59  on action key=-1010 (2D hotspot 10) param=52 (action 52) w4=-1 ()
+  0577  ANIM_STOP 11
+  0579  ANIM_START 12 2 11
+  0583  CALL_VAR label(obj#11.var + 120)
+  0587  INC_VAR obj#11
+  0590  IF_VAR obj#11.var == 5
+  0594  SET_VAR obj#11 4
+  0598  END
+
+T60  on label key=130 (label 130) param=255 () w4=-1 ()
+  0599  MSG "«Hi, old comrade!»"
+  0601  END
+
+T61  on label key=131 (label 131) param=255 () w4=-1 ()
+  0602  MSG "«Can't you find the church?»"
+  0604  END
+
+T62  on label key=132 (label 132) param=255 ()
+  0605  MSG "«She's south-west of the town!»\«After the forest...»"
+  0607  END
+
+T63  on label key=133 (label 133) param=255 ()
+  0608  MSG "«Careful, there are octopuses!»\«The priests adore this creature...»"
+  0610  END
+
+T64  on label key=134 (label 134) param=255 ()
+  0611  MSG "«Good luck, my friend!»"
+  0613  SET_VAR obj#8 3
+  0617  AFTER 10 87
+  0620  END
+
+T65  on action key=-1003 (2D hotspot 3) param=53 (action 53)
+  0621  ANIM_STOP 0
+  0623  ANIM_START 1 2 0
+  0627  CALL_VAR label(obj#8.var + 130)
+  0631  INC_VAR obj#8
+  0634  END
+
+T66  on label key=140 (label 140) param=255 ()
+  0635  MSG "«You must go fast now!...»\«Lonasi refuses any audiences»"
+  0637  END
+
+T67  on label key=141 (label 141) param=255 ()
+  0638  MSG "«Hurry to Lonasi's palace!»"
+  0640  END
+
+T68  on label key=142 (label 142) param=255 ()
+  0641  MSG "«The only possible way...»\«past the church, then to the west.»"
+  0643  END
+
+T69  on label key=143 (label 143) param=255 ()
+  0644  MSG "«There are many guards and traps!»"
+  0646  END
+
+T70  on label key=144 (label 144) param=255 ()
+  0647  MSG "«Good luck!»\«You'll find Dale!»"
+  0649  SET_VAR obj#8 3
+  0653  AFTER 10 87
+  0656  END
+
+T71  on action key=-1003 (2D hotspot 3) param=54 (action 54)
+  0657  ANIM_STOP 0
+  0659  ANIM_START 1 2 0
+  0663  CALL_VAR label(obj#8.var + 140)
+  0667  INC_VAR obj#8
+  0670  END
+
+T72  on label key=150 (label 150) param=255 ()
+  0671  MSG "«You've got the bomb?!?»"
+  0673  END
+
+T73  on label key=151 (label 151) param=255 ()
+  0674  MSG "«Hurry if you want to see her...»\«Nyark Nyark!»"
+  0676  END
+
+T74  on label key=152 (label 152) param=255 () w4=-1 ()
+  0677  MSG "«If you see the Governor...»\ «Not a word about us, or else!»"
+  0679  END
+
+T75  on label key=153 (label 153) param=255 ()
+  0680  MSG "«Anyway...»\«He won't last long!»"
+  0682  END
+
+T76  on label key=154 (label 154) param=255 ()
+  0683  MSG "«General Massadeh will mangle him!»\«Big fat idiot!»"
+  0685  END
+
+T77  on label key=155 (label 155) param=255 ()
+  0686  MSG "«Hurry if you want to see her...»\«Nyark Nyark!»"
+  0688  SET_VAR obj#9 4
+  0692  AFTER 10 87
+  0695  END
+
+T78  on action key=-1008 (2D hotspot 8) param=54 (action 54)
+  0696  ANIM_START 9 4 0
+  0700  CALL_VAR label(obj#9.var + 150)
+  0704  INC_VAR obj#9
+  0707  END

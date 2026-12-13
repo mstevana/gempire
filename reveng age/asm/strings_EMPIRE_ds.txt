@@ -1,0 +1,198 @@
+0004 Borland C++ - Copyright 1991 Borland Intl.
+002F Divide error
+Abnormal program termination
+
+0094 Insert Save Game Disk
+00AA Insert Disk %d
+00B9 Loading...
+00CB Texte DIALOG.DLG absent %d
+00E6 DIALOG%c.DAG
+00FF 1OMPTEUR
+0108 DATA.STL
+0111 M2_09.3DW
+011B 1BIT01
+0122 Moi introuvable.
+0133 2BIT01.CLT
+013E 1S%d_%02d
+0148 ZONE_%1d%02d.RXY
+0159 BMP_%1d%02d.ANI
+0169 1S%d_%02d.RXY
+0177 2S%d_%02d
+0183 .ANI
+0188 .DEC
+018D .CMP
+01BD X:%06ld Y:%06ld Z:%06ld
+01D5 Programming:MARCIACQ Mathieu.Menu Unlocked!
+0265 %2s %03d %2s
+029B .MNU
+02A0 .TXT
+02A5 [TEST]
+02AC FORMEC
+02B3 [ANTIGRAV]
+02BE [PROTECT]
+02C8 [MAINTIEN]
+02D3 [MOTEUR]
+02DC [TABLEAU]
+02E6 ARMES
+02EC ARME
+02F1 [LASER]
+02F9 [ETOUR]
+0301 [GAZ]
+0307 [FUSION]
+0310 [SPHEROGEL]
+031C [GRENADE]
+0326 [MINE]
+032D TABLEAU
+0335 HELP.RXY
+033E PLANET
+0345 GALAXY
+034C [PLANET%d]
+0357 2SYSTEME
+0360 2CARTES
+0368 CITY
+036D 2OMPTEUR.CLT
+037A DOCS.STK
+0383 ECRANDOC.CMP
+0390 MENU
+0395 WORLD.STK
+03AC Pause
+03B2 Select your option :
+03C7   1) Illimited life
+03DB   2) Collision Map 
+03EF   3) Display Vars   
+0404   4) No Collision   
+0419   5) Info Mode      
+0437 (P) M.D.O.
+0442 (p) Mathieu
+044E (C) C.V.S 1991
+0466 Rxy : %d
+046F Life:%s (%03d/%03d)
+04A9 *Galactic Empire II      (c) M.D.O. (p) Mathieu
+
+04DA VGA 320x200x256 game is loading...
+
+0503 EMPIRE.STK
+0512 EMPIRE8.LET
+051E 2OMODO.CLT
+0529 WORLD.STK
+0533 OverFlow
+0691 2OMPTEUR.CLT
+069E Object %d inconnu dans OBJ.3DW
+06BD DATA.STL
+06C6 ALL_%c.DAT
+06D1 ALL.DAT
+06D9 OBJ.3DW pas à jour.
+06ED Objet non NULOS : %d %d
+0705 SAVED.GAM
+070F EMPIRE_%d.SAV
+071D EMPIRE.TRS
+0728 Version Sauvegarde incorrecte.
+0747 Erreur de checksum
+075A M%1d_%02d%c.DAT
+076A M%1d_%02d.DAT
+0778 M%1d_%02d.3DW
+0786 NUIT_%d.CLT
+0792 JOUR_%d.CLT
+079E Moi introuvable.
+07AF 1OMPTEUR
+07B8 .RXY
+07BD WORLD.STK
+07C7 Overflow Sauvegarde : %ld
+07E1 DOCS.STK
+07EA EMPIRE.STK
+07F5 MORE.STK
+07FE 1SAVING
+082B %s %ld
+0846 Free Ram
+0850 .RXY
+0855 .CMP
+0866 MOVE_OBJ : numéro positif.
+0881 CLOSE : numéro positif.
+0899 Trop de AFTER
+08A7 Trop de AFTER2
+08B6 GOTO non codé %d
+08C7 Fichier PGM error. %d
+08DD ZI%d
+08E2 ZO%d
+08E7 A%d %d
+08EE Z%d %d
+08F5 AF2 %d
+08FC AF %d
+0902 EV %d
+0908 AT %d
+090E O%d %d
+0915 D%d %d
+091C ES %d
+0922 EP %d
+0928 inconnu :EXTERN %d,%d,%d
+0985 Time:%3d
+098E Obj Error :
+099A Max Facet :
+0AAA ÇÇûÿ
+0AB5 Ram:%d
+0ABC Ram:1 MMax2=%08ld Size=%08ld %Fp
+0ADD Ram:0 Size=%08ld %Fp
+0AF2 Ram:%d Ptr=%Fp
+0B01    %06ld %06ld -%04d
+
+0B17 
+--->>>    System_Err(%d)    <<---
+Appuyez sur TAB pour sortir de là
+
+0B5F C:\UTILS\SYSTEM.000
+0B78 Problème de timer70 dans un Delay
+0B9A Restant : %d
+0BA7 Restant : %d
+0BB4 Restant : %d
+0BC1 Divide Error !!! Tout kaput !!
+
+0BE1    %06ld %06ld %06ld %04d
+
+0BFC Ram toute pleine
+0C13 _DEBUG_
+0C1B _BREAK_
+0C23 LPT2
+0C28 NOSOUND
+0C30 SOUND
+0C36 ADLIB
+0C3C BLASTER
+0C44 MEDIA
+0C4A SCARD
+0C50 MOUSE
+0C56 KEY
+0C5A VGA
+0C5E EGA
+0C62 CGA
+0C66 HGC
+0C6A BPLT
+0C6F SLOWCD
+0C76 BREAK
+0C7C EXTERN
+0C83 COM1
+0C88 VIDEO
+0C8E COM2
+0C93 DEBUG
+0C99 RECORD
+0CA0 CHK_MEM
+0CA8 LG_GB
+0CAE LG_FR
+0CB4 LG_DE
+0CBA LG_IT
+0CC0 LG_SP
+0CCD .STK
+0D06 Erreur de lecture
+0D4E Trop de séquences
+0D60 DIST_CHK : %d
+0D6E DIST_CHK : %d
+0D7C DIST_CHK : %d
+0D8A DIST_CHK : %d
+0D98 Bad Seq
+0DA0 Inconnu 3D : %d
+0DB0 L'objet %d doit être libre 3 axes
+
+0DD3 Impossible de continuer
+16D3 COMPAQ
+1750 \Dà6`Dà6PF
+1761 EST
+1765 EDT
+176A (null)

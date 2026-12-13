@@ -1,0 +1,56 @@
+ECRAN
+L'écran de stase
+réglable fournit une
+protection efficace
+contre presque tous les
+types d'armes connus
+
+FONCTIONNEMENT
+L'écran de stase fonctionne sur la même
+énergie que les armes. La dépense sur le
+compteur "charge" dépend du pourcentage
+de protection réglé sur le tableau de bord.
+
+PROTECTION CONTRE
+LASER
+Seuil minimum: 25%
+Compteur concerné:
+Vie
+Unité: pourcentage
+
+PROTECTION CONTRE
+ETOURDISSEUR
+Seuil minimum: 25%
+Compteur concerné:
+Néant
+Unité: secondes
+
+PROTECTION CONTRE
+LANCE-GAZ
+Seuil minimum: 25%
+Compteur concerné:
+Oxygène
+Unité: pourcentage
+
+PROTECTION CONTRE
+FUSIL A FUSION
+Seuil minimum: 25%
+Compteur concerné:
+Température
+Unité: degrés Celcius
+
+PROTECTION CONTRE
+SPHEROGEL
+Seuil minimum: 25%
+Compteur concerné:
+Température
+Unité: degrés Celcius
+
+PROTECTION CONTRE
+GRENADE OU MINE
+Seuil minimum: 25%
+Compteur concerné:
+Vie
+Unité: pourcentage
+
+

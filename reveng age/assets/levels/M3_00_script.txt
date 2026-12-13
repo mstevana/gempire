@@ -1,0 +1,29 @@
+; M3_00.DAT  (780 bytes, planet 3 sub-level 0, 2D view, window height 150 px)  strings: English
+; 0 NPCs, 7 creature species, 4 triggers, 36 bytes of bytecode
+;   species id2  hp=26  name=None
+;   species id3  hp=40  name=None
+;   species id4  hp=30  name=None
+;   species id6  hp=80  name=None
+;   species id7  hp=60  name=None
+;   species id8  hp=24  name=None
+;   species id12 hp=22  name=None
+
+T0   on action key=WORLD param=99(use/new-game(hi))
+
+T1   on action key=WORLD param=98(new-game(lo))
+  0000  VIEW_MODE 0
+  0002  SOUND_LOAD 1
+  0004  AFTER 3 0
+  0007  END
+
+T2   on label key=0 param=255
+  0008  SAY dlg500 radius=10000
+  0013  SAY dlg499 radius=10000
+  0018  END
+
+T3   on seq_event_ES key=6 param=255
+  0019  SOUND 0(stop) count=0 rate=0
+  0024  SOUND_FREE 1
+  0026  VIEW_MODE 1
+  0028  EXTERN 5 1 0   ; goto_level(p=a,n=b)
+  0035  END

@@ -1,0 +1,36 @@
+# BALANCE  header: -1 3 16 9 3 50 100 190 300 -32768
+mtllib ega.mtl
+v 30 35 0
+v -30 50 0
+v -30 30 0
+v 30 29 0
+v 0 43 0
+v -36 30 -6
+v -24 30 -6
+v -24 30 6
+v -36 30 6
+v -36 0 6
+v -36 0 -6
+v -24 0 -6
+v -24 0 6
+v -30 18 0
+v 0 0 0
+v 0 21 0
+usemtl c8
+l 2 1
+usemtl c8
+l 4 1
+usemtl c6
+l 2 3
+usemtl c9
+f 13 12 7 8
+usemtl c9
+f 12 11 6 7
+usemtl c11
+f 6 11 10 9
+usemtl c6
+f 6 9 8 7
+usemtl c11
+f 8 9 10 13
+usemtl c8
+l 15 5

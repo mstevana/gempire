@@ -1,0 +1,134 @@
+; M1_01.DAT (3d, 1266 bytes): 2 entities, 5 species, 17 triggers, 305 bytes of bytecode; strings: English (A)
+;   NPC0  obj#32 GORE.3D id=50 hp=100 friendly (static) held=99 name=Kali Mercenary
+;   NPC1  obj#36 BONZE2.3D id=41 hp=100 friendly (static) held=99 name=Saar Soufi
+;   species id2  hp=26  name=None
+;   species id4  hp=30  name=None
+;   species id6  hp=80  name=None
+;   species id8  hp=24  name=None
+;   species id12 hp=22  name=None
+
+T0   on action key=-999 (world) param=98 (fresh entry (low detail))
+
+T1   on action key=-999 (world) param=99 (fresh entry (high detail) / use)
+
+T2   on action key=-999 (world) param=88 (restored entry (low))
+
+T3   on action key=-999 (world) param=89 (restored entry (high))
+  0000  VIEW_MODE 2
+  0002  PICTURE "1MOND1.CMP" y=0 h=200
+  0006  ACTION WORLD 100
+  0010  AFTER 5 2
+  0013  SET_VAR id90 0
+  0017  END
+
+T4   on action key=-999 (world) param=100 (action 100)
+  0018  PICTURE "1HGORE.CMP" y=69 h=66
+  0022  PICTURE "1BBONZE.CMP" y=135 h=66
+  0026  SET_ENTRY 100
+  0028  END
+
+T5   on label key=2 (label 2) param=255 ()
+  0029  ACTOR_GOTO id411 1
+  0033  SOLID_OFF id411
+  0036  IF_VAR gvar24 == 2
+  0040  SKIP 2
+  0042  MSG "═ Prisoner, your cell's opening!╬"
+  0044  END
+  0045  MSG "═ One minute, Sir!╬"
+  0047  END
+
+T6   on action key=-31 (obj#31 ROBOT1.3D id=641 @[50, 0, -384]) param=97 (bump)
+  0048  IF_VAR self.var == 1
+  0052  END
+  0053  ACTOR_STOP self
+  0056  MSG "═ Robot guard: COMMUNICATION O.K.!╬"
+  0058  AFTER 2 1
+  0061  SET_VAR self 1
+  0065  END
+
+T7   on label key=1 (label 1) param=255 ()
+  0066  SAY_CLEAR
+  0067  AFTER 10 0
+  0070  IF_VAR gvar24 == 2
+  0074  SKIP 2
+  0076  SAY dlg100 radius=500
+  0081  END
+  0082  SAY dlg106 radius=500
+  0087  END
+
+T8   on label key=0 (label 0) param=255 ()
+  0088  ACTOR_START obj#31
+  0091  MSG "Hi there, folks"
+  0093  END
+
+T9   on action key=-32 (obj#32 GORE.3D id=50 @[176, -5, 200]) param=77 (communication (F6 twice on a Being))
+  0094  IF_VAR self.var == 1
+  0098  SKIP 4
+  0100  SAY dlg103 radius=200
+  0105  EXTERN 8 1 1   ; npc[a].mode=b after dialogue
+  0112  SET_VAR self 1
+  0116  END
+  0117  SAY dlg104 radius=200
+  0122  END
+
+T10  on action key=-36 (obj#36 BONZE2.3D id=41 @[-144, -5, -96]) param=77 (communication (F6 twice on a Being))
+  0123  AFTER 20 3
+  0126  IF_VAR gvar24 == 2
+  0130  SKIP 8
+  0132  IF_VAR self.var == 1
+  0136  SKIP 4
+  0138  SAY dlg101 radius=200
+  0143  EXTERN 8 2 1   ; npc[a].mode=b after dialogue
+  0150  SET_VAR self 1
+  0154  END
+  0155  SAY dlg102 radius=200
+  0160  END
+  0161  SAY dlg105 radius=200
+  0166  END
+
+T11  on label key=3 (label 3) param=255 ()
+  0167  IF_VAR gvar24 == 2
+  0171  SKIP 3
+  0173  MSG "Go to the interrogation room!"
+  0175  EXTERN 5 6 3   ; goto_level(p=a,n=b)
+  0182  END
+  0183  SET_GVAR gvar23 = 3
+  0186  EXTERN 5 6 4   ; goto_level(p=a,n=b)
+  0193  END
+
+T12  on hit key=0 (self) param=0 (damage kind (0 = any))
+  0194  SAY_CLEAR
+  0195  MSG "Weapon disconnected!"
+  0197  END
+
+T13  on item key=23 (item 23 Received) param=2 (item event (1 taken, 2 dropped, 3 used...))
+  0198  SET_GVAR gvar74 = 0
+  0201  END
+
+T14  on item key=23 (item 23 Received) param=1 (item event (1 taken, 2 dropped, 3 used...))
+  0202  SET_GVAR gvar74 = 1
+  0205  END
+
+T15  on action key=838 (id 838) param=84 (item activated)
+  0206  IF_VAR self.var == 1
+  0210  END
+  0211  PALETTE 4 0 24 0 1
+  0217  PALETTE 5 0 28 0 1
+  0223  PALETTE 6 0 32 0 1
+  0229  PALETTE 7 0 36 0 1
+  0235  PALETTE 8 0 40 0 1
+  0241  PALETTE 9 0 44 0 1
+  0247  PALETTE 10 0 47 0 1
+  0253  PALETTE 11 0 51 0 1
+  0259  PALETTE 12 0 55 0 1
+  0265  PALETTE 13 0 59 0 1
+  0271  PALETTE 14 0 63 0 1
+  0277  PALETTE 21 0 59 0 1
+  0283  PALETTE 22 0 28 0 1
+  0289  SET_VAR self 1
+  0293  END
+
+T16  on action key=838 (id 838) param=85 (item deactivated)
+  0294  PALETTE 20 1 1 1 1
+  0300  SET_VAR self 0
+  0304  END

@@ -1,0 +1,38 @@
+[ANTIGRAV]
+ANTIGRAV GENERATOR
+Repulsor of medium
+power gravity field
+Fixed altitude =  120cm
+.
+
+[MOTEUR]
+MOTOR BLOCK
+Alternative electro-
+magnetic modulator
+with integrated
+compensator
+Speed = 20 m/s
+.
+
+[MAINTIEN]
+LIFE MAINTENANCE
+Correctly supplied
+by life spheres,
+this device provides
+water, food,
+and oxygen
+.
+
+[PROTECT]
+PROTECTION
+Adjustable stasis
+screen using combat
+energy
+Protection against
+all weapons
+.
+
+[TABLEAU]
+CONTROLS
+
+.

@@ -1,0 +1,38 @@
+# RADIO  header [-1, 5, 16, 13, 2, 20, 0, 300, 0, -32704]
+mtllib vga.mtl
+v 3 0 -3
+v -3 0 -3
+v -3 0 3
+v 3 0 3
+v 5 1 5
+v 5 1 -5
+v -5 1 -5
+v -5 1 5
+v 0 3 -4
+v 0 3 3
+v 0 2 0
+v 0 10 2
+v 5 7 4
+v -5 7 4
+v 0 6 2
+v 0 6 2
+usemtl p4
+f 1 2 7 6
+f 1 6 5 4
+f 5 8 3 4
+f 8 7 2 3
+usemtl p7
+f 6 9 10 5
+usemtl p6
+f 6 7 9
+usemtl p7
+f 9 7 8 10
+usemtl p6
+f 10 8 5
+usemtl p3
+l 10 14
+l 13 10
+l 12 13
+l 14 12
+usemtl p1
+l 15 9

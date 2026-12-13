@@ -1,0 +1,26 @@
+# MASGAZ  header [-1, 5, 11, 10, 2, 20, 0, 400, 0, -32704]
+mtllib vga.mtl
+v -4 0 -3
+v -4 0 3
+v 4 0 3
+v 4 0 -3
+v 0 2 0
+v 4 4 3
+v 4 4 -3
+v -4 4 -3
+v -4 4 3
+v 4 2 0
+v -4 2 0
+usemtl p2
+f 4 7 6 3
+usemtl p9
+f 7 5 6
+f 7 4 5
+f 6 5 3
+f 3 5 4
+f 5 1 8
+f 5 8 9
+f 5 9 2
+f 5 2 1
+usemtl p2
+f 2 9 8 1

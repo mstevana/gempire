@@ -1,0 +1,33 @@
+# LUNET  header [-1, 5, 13, 9, 1, 30, 0, 300, 0, -32704]
+mtllib vga.mtl
+v 10 5 15
+v -10 5 15
+v -10 0 15
+v 10 0 15
+v 12 0 5
+v -12 0 5
+v -12 8 5
+v 12 8 5
+v 3 3 -10
+v -3 3 -10
+v -3 0 -10
+v 3 0 -10
+v 0 2 1
+usemtl p3
+f 12 11 10 9
+usemtl p10
+f 5 12 9 8
+usemtl p9
+f 8 1 4 5
+usemtl p10
+f 10 11 6 7
+usemtl p9
+f 2 7 6 3
+usemtl p3
+f 2 3 4 1
+usemtl p11
+f 3 6 11 12
+usemtl p10
+f 1 8 7 2
+usemtl p11
+f 8 9 10 7

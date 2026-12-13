@@ -1,0 +1,34 @@
+# VEHIC01  header [-1, 5, 14, 10, 2, 20, 0, -1, -1, -32704]
+mtllib vga.mtl
+v -7 -7 15
+v -10 -3 14
+v 10 -3 14
+v 7 -7 15
+v 10 -3 -15
+v 7 -7 -8
+v -7 -7 -8
+v -10 -3 -15
+v -5 5 8
+v 5 5 8
+v 10 -1 17
+v 10 5 12
+v 0 -3 -1
+v 10 0 13
+usemtl p6
+f 5 6 7 8
+usemtl p5
+f 5 3 4 6
+f 8 7 1 2
+usemtl p4
+f 3 2 1 4
+usemtl p3
+f 5 8 9 10
+usemtl p7
+f 3 5 10
+usemtl p6
+f 3 10 9 2
+usemtl p7
+f 9 8 2
+usemtl p212
+l 11 12
+l 3 11

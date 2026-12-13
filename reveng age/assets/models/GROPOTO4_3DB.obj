@@ -1,0 +1,19 @@
+# GROPOTO4_3DB  header [-1, 5, 10, 4, 1, 100, 0, -1, 0, -32704]
+mtllib vga.mtl
+v 3 0 0
+v -3 0 0
+v 0 10 0
+v 5 12 5
+v -5 12 5
+v -5 12 -5
+v 5 12 -5
+v -6 12 0
+v 6 12 0
+v 0 9 0
+usemtl p4
+f 1 2 3
+usemtl p7
+f 3 7 6
+f 4 3 5
+usemtl p1
+l 9 8

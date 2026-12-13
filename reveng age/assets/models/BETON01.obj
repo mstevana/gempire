@@ -1,0 +1,17 @@
+# BETON01  header [-1, 5, 7, 4, 1, 100, 0, 600, 0, -32704]
+mtllib vga.mtl
+v -20 0 20
+v -20 0 -20
+v 0 0 -20
+v 0 0 20
+v 15 30 20
+v 15 30 -20
+v -8 12 0
+usemtl p11
+f 2 3 6
+usemtl p12
+f 3 4 5 6
+usemtl p14
+f 5 1 2 6
+usemtl p13
+f 4 1 5

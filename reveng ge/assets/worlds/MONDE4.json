@@ -1,0 +1,8238 @@
+{
+ "version": 10,
+ "scripts": [
+  {
+   "id": 208,
+   "bind": "object_id 208",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 28,
+     "name": "morph_setup(model of id a -> model of id b)",
+     "a": 864,
+     "b": 865,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 29,
+     "name": "morph_frame(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 36,
+     "name": "halt_morph(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 4
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 2
+    },
+    {
+     "op": 36,
+     "name": "halt_morph(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": -4
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "bind": "object_id 154",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 28,
+     "name": "morph_setup(model of id a -> model of id b)",
+     "a": 888,
+     "b": 889,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 29,
+     "name": "morph_frame(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 36,
+     "name": "halt_morph(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 4
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 2
+    },
+    {
+     "op": 36,
+     "name": "halt_morph(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": -4
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -1,
+     "b": 858993615,
+     "c": -2013315169,
+     "d": -31993
+    }
+   ]
+  },
+  {
+   "id": -86,
+   "bind": "object_index 86",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 28,
+     "name": "morph_setup(model of id a -> model of id b)",
+     "a": 881,
+     "b": 882,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 29,
+     "name": "morph_frame(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 36,
+     "name": "halt_morph(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 2
+    },
+    {
+     "op": 36,
+     "name": "halt_morph(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": -2
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -1,
+     "b": -1,
+     "c": -1,
+     "d": -30721
+    }
+   ]
+  },
+  {
+   "id": -142,
+   "bind": "object_index 142",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 12,
+     "name": "set_pos(a,b,c)",
+     "a": -1400,
+     "b": -90,
+     "c": -1450,
+     "d": 0
+    },
+    {
+     "op": 15,
+     "name": "set_forward_speed(a)",
+     "a": 5,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 900
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -1,
+     "b": -1,
+     "c": -1,
+     "d": -1
+    }
+   ]
+  },
+  {
+   "id": -93,
+   "bind": "object_index 93",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 28,
+     "name": "morph_setup(model of id a -> model of id b)",
+     "a": 884,
+     "b": 885,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 29,
+     "name": "morph_frame(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 36,
+     "name": "halt_morph(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 36,
+     "name": "halt_morph(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": -1
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -1,
+     "b": -1,
+     "c": -1,
+     "d": -30721
+    }
+   ]
+  },
+  {
+   "id": -100,
+   "bind": "object_index 100",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 28,
+     "name": "morph_setup(model of id a -> model of id b)",
+     "a": 878,
+     "b": 879,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 29,
+     "name": "morph_frame(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 36,
+     "name": "halt_morph(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 4
+    },
+    {
+     "op": 36,
+     "name": "halt_morph(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": -4
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": -4
+    }
+   ]
+  },
+  {
+   "id": 853,
+   "bind": "object_id 853",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 28,
+     "name": "morph_setup(model of id a -> model of id b)",
+     "a": 910,
+     "b": 911,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 29,
+     "name": "morph_frame(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 36,
+     "name": "halt_morph(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 4
+    },
+    {
+     "op": 36,
+     "name": "halt_morph(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": -4
+    },
+    {
+     "op": 7,
+     "name": "goto(label d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 2
+    }
+   ]
+  },
+  {
+   "id": -37,
+   "bind": "object_index 37",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 28,
+     "name": "morph_setup(model of id a -> model of id b)",
+     "a": 875,
+     "b": 876,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 29,
+     "name": "morph_frame(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 36,
+     "name": "halt_morph(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 2
+    },
+    {
+     "op": 36,
+     "name": "halt_morph(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": -2
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": -4
+    }
+   ]
+  },
+  {
+   "id": 206,
+   "bind": "object_id 206",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 28,
+     "name": "morph_setup(model of id a -> model of id b)",
+     "a": 304,
+     "b": 305,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 29,
+     "name": "morph_frame(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 36,
+     "name": "halt_morph(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 4
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 2
+    },
+    {
+     "op": 36,
+     "name": "halt_morph(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": -4
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -1,
+     "b": 858993615,
+     "c": -2013315169,
+     "d": -31993
+    }
+   ]
+  },
+  {
+   "id": -173,
+   "bind": "object_index 173",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 12,
+     "name": "set_pos(a,b,c)",
+     "a": -750,
+     "b": 0,
+     "c": -700,
+     "d": 0
+    },
+    {
+     "op": 15,
+     "name": "set_forward_speed(a)",
+     "a": 5,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 320
+    },
+    {
+     "op": 5,
+     "name": "rotate_rel(a,b,c)",
+     "a": 0,
+     "b": 90,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 160
+    },
+    {
+     "op": 5,
+     "name": "rotate_rel(a,b,c)",
+     "a": 0,
+     "b": 90,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 140
+    },
+    {
+     "op": 5,
+     "name": "rotate_rel(a,b,c)",
+     "a": 0,
+     "b": 90,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 120
+    },
+    {
+     "op": 5,
+     "name": "rotate_rel(a,b,c)",
+     "a": 0,
+     "b": -90,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 220
+    },
+    {
+     "op": 5,
+     "name": "rotate_rel(a,b,c)",
+     "a": 0,
+     "b": -90,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 120
+    },
+    {
+     "op": 5,
+     "name": "rotate_rel(a,b,c)",
+     "a": 0,
+     "b": 90,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 48
+    },
+    {
+     "op": 5,
+     "name": "rotate_rel(a,b,c)",
+     "a": 0,
+     "b": 90,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 159
+    },
+    {
+     "op": 5,
+     "name": "rotate_rel(a,b,c)",
+     "a": 0,
+     "b": 90,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 4,
+     "name": "wait(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 90
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -49357,
+     "b": -1882218497,
+     "c": -3133,
+     "d": -3097
+    }
+   ]
+  },
+  {
+   "id": -153,
+   "bind": "object_index 153",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 12,
+     "name": "set_pos(a,b,c)",
+     "a": -400,
+     "b": 0,
+     "c": 700,
+     "d": 0
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -1,
+     "b": -1,
+     "c": -1,
+     "d": -30721
+    }
+   ]
+  },
+  {
+   "id": -156,
+   "bind": "object_index 156",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 12,
+     "name": "set_pos(a,b,c)",
+     "a": -500,
+     "b": 0,
+     "c": -550,
+     "d": 0
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -1,
+     "b": -1,
+     "c": -1,
+     "d": -30721
+    }
+   ]
+  },
+  {
+   "id": -154,
+   "bind": "object_index 154",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 12,
+     "name": "set_pos(a,b,c)",
+     "a": 620,
+     "b": 0,
+     "c": -570,
+     "d": 0
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -1,
+     "b": -1,
+     "c": -1,
+     "d": -30721
+    }
+   ]
+  },
+  {
+   "id": -64,
+   "bind": "object_index 64",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 28,
+     "name": "morph_setup(model of id a -> model of id b)",
+     "a": 870,
+     "b": 871,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 29,
+     "name": "morph_frame(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 36,
+     "name": "halt_morph(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 2
+    },
+    {
+     "op": 36,
+     "name": "halt_morph(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": -2
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": -4
+    }
+   ]
+  },
+  {
+   "id": 166,
+   "bind": "object_id 166",
+   "code": [
+    {
+     "op": 22,
+     "name": "reset_to_initial_pose",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 28,
+     "name": "morph_setup(model of id a -> model of id b)",
+     "a": 167,
+     "b": 172,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 29,
+     "name": "morph_frame(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 8,
+     "name": "label(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 1
+    },
+    {
+     "op": 36,
+     "name": "halt_morph(d)",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 4
+    },
+    {
+     "op": 9,
+     "name": "stop_self",
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "d": 0
+    },
+    {
+     "op": 255,
+     "name": "end(restart)",
+     "a": -1,
+     "b": -12635137,
+     "c": -811597825,
+     "d": 14735
+    }
+   ]
+  }
+ ],
+ "header": {
+  "view_range": 300,
+  "w2A": 600,
+  "w2C": 5,
+  "w2E": 4,
+  "w30": 4,
+  "w32": 1,
+  "w34": 4,
+  "colour_38": 1,
+  "colour_36": 7,
+  "w3A": 42,
+  "w3C": 200
+ },
+ "models": [
+  "NULOS.3D",
+  "TETE01.3D",
+  "TETE02.3D",
+  "TETE03.3D",
+  "TETE04.3D",
+  "TETE05.3D",
+  "TETE06.3D",
+  "TETE07.3D",
+  "TETE08.3D",
+  "TETE09.3D",
+  "TETE10.3D",
+  "TETE11.3D",
+  "TETE12.3D",
+  "CORPS01.3D",
+  "CORPS02.3D",
+  "CORPS03.3D",
+  "CORPS04.3D",
+  "PATTES01.3D",
+  "PATTES02.3D",
+  "PIEDSA.3D",
+  "PIEDSB.3D",
+  "FORMEC01.3D",
+  "PLANCA01.3D",
+  "PLANCA02.3D",
+  "PLANTE.3D",
+  "ANEMONE.3D",
+  "GRPORTE.3D",
+  "HERBE.3D",
+  "ANEMONE1.3D",
+  "PALMIER.3D",
+  "AILES02.3D",
+  "PLANTE1.3D",
+  "AILES01.3D",
+  "MAIMAIRE.3D",
+  "GRASS.3D",
+  "GRASS1.3D",
+  "VERDUR1.3D",
+  "VERDUR.3D",
+  "PLANT1.3D",
+  "PLANT.3D",
+  "GRPORTE1.3D",
+  "MAIRH.3D",
+  "JARB1.3D",
+  "HERBE1.3D",
+  "AIRCON.3D",
+  "BADGE.3D",
+  "BORNE.3D",
+  "ECHOC.3D",
+  "ECLAZER.3D",
+  "ECRANFEU.3D",
+  "ECRANSON.3D",
+  "ECRGAZ.3D",
+  "ETOURDIS.3D",
+  "GRENADE.3D",
+  "LANCFLA.3D",
+  "LAZLEGER.3D",
+  "MINE.3D",
+  "OXYGENE.3D",
+  "PASSE.3D",
+  "PISTOFRO.3D",
+  "RADHUMAN.3D",
+  "RADHUM01.3D",
+  "SORTIE.3D",
+  "VOLANT.3D",
+  "MUNITION.3D",
+  "CARTE.3D",
+  "ARACNOPI.3D",
+  "LANCEGAZ.3D",
+  "LANCAIGU.3D",
+  "FUSIGAU.3D",
+  "FUSION.3D",
+  "LASERLOU.3D",
+  "PSYCHO.3D",
+  "TRACEUR.3D",
+  "ROBOT.3D",
+  "MALCOUT.3D",
+  "MEDIBL01.3D",
+  "MEDIBL02.3D",
+  "GROTTE.3D",
+  "cle.3D",
+  "piege.3D",
+  "BLIND01.3D",
+  "BLIND02.3D",
+  "FILASER.3D",
+  "FILROUGE.3D",
+  "murinvis.3D",
+  "FILASER1.3D"
+ ],
+ "objects": [
+  {
+   "index": 0,
+   "model_index": 0,
+   "model": "NULOS.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 0,
+   "pos": [
+    -4828,
+    0,
+    460
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 1,
+   "model_index": 1,
+   "model": "TETE01.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4784,
+    0,
+    300
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 2,
+   "model_index": 2,
+   "model": "TETE02.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4784,
+    0,
+    268
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 3,
+   "model_index": 3,
+   "model": "TETE03.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4784,
+    0,
+    236
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 4,
+   "model_index": 4,
+   "model": "TETE04.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4784,
+    0,
+    204
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 5,
+   "model_index": 5,
+   "model": "TETE05.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4784,
+    0,
+    172
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 6,
+   "model_index": 6,
+   "model": "TETE06.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4784,
+    0,
+    140
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 7,
+   "model_index": 7,
+   "model": "TETE07.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4784,
+    0,
+    108
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 8,
+   "model_index": 8,
+   "model": "TETE08.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4784,
+    0,
+    76
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 9,
+   "model_index": 9,
+   "model": "TETE09.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4784,
+    0,
+    44
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 10,
+   "model_index": 10,
+   "model": "TETE10.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4784,
+    0,
+    12
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 11,
+   "model_index": 11,
+   "model": "TETE11.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4784,
+    0,
+    -20
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 12,
+   "model_index": 12,
+   "model": "TETE12.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4784,
+    0,
+    -52
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 13,
+   "model_index": 13,
+   "model": "CORPS01.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4752,
+    0,
+    300
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 14,
+   "model_index": 14,
+   "model": "CORPS02.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4752,
+    0,
+    268
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 15,
+   "model_index": 15,
+   "model": "CORPS03.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4752,
+    0,
+    236
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 16,
+   "model_index": 16,
+   "model": "CORPS04.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4752,
+    0,
+    204
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 17,
+   "model_index": 17,
+   "model": "PATTES01.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4752,
+    0,
+    172
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 18,
+   "model_index": 18,
+   "model": "PATTES02.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4752,
+    0,
+    140
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 19,
+   "model_index": 19,
+   "model": "PIEDSA.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4752,
+    0,
+    108
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 20,
+   "model_index": 20,
+   "model": "PIEDSB.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4752,
+    0,
+    76
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 21,
+   "model_index": 21,
+   "model": "FORMEC01.3D",
+   "editor_byte": 11,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 99,
+   "pos": [
+    -256,
+    -10,
+    64
+   ],
+   "matrix": [
+    [
+     -16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     -16384
+    ]
+   ],
+   "angles": [
+    0,
+    180,
+    0
+   ]
+  },
+  {
+   "index": 22,
+   "model_index": 22,
+   "model": "PLANCA01.3D",
+   "editor_byte": 2,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 865,
+   "pos": [
+    -4784,
+    0,
+    324
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 23,
+   "model_index": 23,
+   "model": "PLANCA02.3D",
+   "editor_byte": 2,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 864,
+   "pos": [
+    -4752,
+    0,
+    324
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 24,
+   "model_index": 24,
+   "model": "PLANTE.3D",
+   "editor_byte": 14,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 870,
+   "pos": [
+    -4784,
+    0,
+    348
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 25,
+   "model_index": 25,
+   "model": "ANEMONE.3D",
+   "editor_byte": 14,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 875,
+   "pos": [
+    -4778,
+    0,
+    522
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 26,
+   "model_index": 26,
+   "model": "GRPORTE.3D",
+   "editor_byte": 1,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 888,
+   "pos": [
+    -4776,
+    0,
+    476
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 27,
+   "model_index": 23,
+   "model": "PLANCA02.3D",
+   "editor_byte": 10,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 208,
+   "pos": [
+    688,
+    -1,
+    528
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 28,
+   "model_index": 26,
+   "model": "GRPORTE.3D",
+   "editor_byte": 1,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 154,
+   "pos": [
+    -250,
+    0,
+    -24
+   ],
+   "matrix": [
+    [
+     -16370,
+     0,
+     -24
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     18,
+     0,
+     -16347
+    ]
+   ],
+   "angles": [
+    0,
+    180,
+    0
+   ]
+  },
+  {
+   "index": 29,
+   "model_index": 23,
+   "model": "PLANCA02.3D",
+   "editor_byte": 10,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 208,
+   "pos": [
+    -592,
+    -1,
+    304
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 30,
+   "model_index": 23,
+   "model": "PLANCA02.3D",
+   "editor_byte": 10,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 208,
+   "pos": [
+    -128,
+    -1,
+    562
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 31,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    453,
+    0,
+    782
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 32,
+   "model_index": 24,
+   "model": "PLANTE.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 505,
+   "pos": [
+    -92,
+    0,
+    -406
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 33,
+   "model_index": 25,
+   "model": "ANEMONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 503,
+   "pos": [
+    534,
+    0,
+    10
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 34,
+   "model_index": 24,
+   "model": "PLANTE.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 505,
+   "pos": [
+    972,
+    0,
+    -282
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 35,
+   "model_index": 24,
+   "model": "PLANTE.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 505,
+   "pos": [
+    874,
+    0,
+    -722
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 36,
+   "model_index": 24,
+   "model": "PLANTE.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 505,
+   "pos": [
+    15,
+    0,
+    506
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 37,
+   "model_index": 25,
+   "model": "ANEMONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 503,
+   "pos": [
+    -362,
+    0,
+    714
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 38,
+   "model_index": 28,
+   "model": "ANEMONE1.3D",
+   "editor_byte": 14,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 876,
+   "pos": [
+    -4730,
+    0,
+    522
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 39,
+   "model_index": 24,
+   "model": "PLANTE.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 505,
+   "pos": [
+    360,
+    0,
+    -803
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 40,
+   "model_index": 23,
+   "model": "PLANCA02.3D",
+   "editor_byte": 10,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 208,
+   "pos": [
+    -624,
+    -1,
+    -880
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 41,
+   "model_index": 23,
+   "model": "PLANCA02.3D",
+   "editor_byte": 10,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 208,
+   "pos": [
+    576,
+    -1,
+    -688
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 42,
+   "model_index": 24,
+   "model": "PLANTE.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 505,
+   "pos": [
+    -193,
+    0,
+    437
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 43,
+   "model_index": 24,
+   "model": "PLANTE.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 505,
+   "pos": [
+    855,
+    0,
+    -103
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 44,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    743,
+    0,
+    107
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 45,
+   "model_index": 30,
+   "model": "AILES02.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4752,
+    0,
+    16
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 46,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    -1000,
+    0,
+    200
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 47,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    431,
+    0,
+    938
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 48,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    1,
+    0,
+    102
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 49,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    109,
+    0,
+    -711
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 50,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    354,
+    0,
+    -332
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 51,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    -151,
+    0,
+    -994
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 52,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    774,
+    0,
+    -547
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 53,
+   "model_index": 31,
+   "model": "PLANTE1.3D",
+   "editor_byte": 14,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 871,
+   "pos": [
+    -4752,
+    0,
+    348
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 54,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    608,
+    0,
+    -486
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 55,
+   "model_index": 24,
+   "model": "PLANTE.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 505,
+   "pos": [
+    -384,
+    0,
+    -177
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 56,
+   "model_index": 32,
+   "model": "AILES01.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4752,
+    0,
+    40
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 57,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    -887,
+    0,
+    -914
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 58,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    -650,
+    0,
+    128
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 59,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    -600,
+    0,
+    -119
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 60,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    -402,
+    0,
+    415
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 61,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    -110,
+    0,
+    736
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 62,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    -638,
+    0,
+    772
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 63,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    -848,
+    0,
+    -336
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 64,
+   "model_index": 24,
+   "model": "PLANTE.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 505,
+   "pos": [
+    -528,
+    0,
+    566
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 65,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    172,
+    0,
+    859
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 66,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    578,
+    0,
+    -956
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 67,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    940,
+    0,
+    91
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 68,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    684,
+    0,
+    283
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 69,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    172,
+    0,
+    475
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 70,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -189,
+    0,
+    860
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 71,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -827,
+    0,
+    78
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 72,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -628,
+    0,
+    -302
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 73,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -811,
+    0,
+    -432
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 74,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -96,
+    0,
+    -143
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 75,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    241,
+    0,
+    -128
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 76,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -480,
+    0,
+    -926
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 77,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    508,
+    0,
+    -819
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 78,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -818,
+    0,
+    710
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 79,
+   "model_index": 33,
+   "model": "MAIMAIRE.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 150,
+   "pos": [
+    -250,
+    0,
+    76
+   ],
+   "yaw": 180
+  },
+  {
+   "index": 80,
+   "model_index": 24,
+   "model": "PLANTE.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 505,
+   "pos": [
+    -509,
+    0,
+    -696
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 81,
+   "model_index": 24,
+   "model": "PLANTE.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 505,
+   "pos": [
+    452,
+    0,
+    -360
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 82,
+   "model_index": 24,
+   "model": "PLANTE.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 505,
+   "pos": [
+    78,
+    0,
+    -236
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 83,
+   "model_index": 34,
+   "model": "GRASS.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 501,
+   "pos": [
+    -244,
+    0,
+    592
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 84,
+   "model_index": 34,
+   "model": "GRASS.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 501,
+   "pos": [
+    -408,
+    0,
+    -368
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 85,
+   "model_index": 34,
+   "model": "GRASS.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 501,
+   "pos": [
+    -52,
+    0,
+    -816
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 86,
+   "model_index": 34,
+   "model": "GRASS.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 501,
+   "pos": [
+    44,
+    0,
+    -48
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 87,
+   "model_index": 34,
+   "model": "GRASS.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 501,
+   "pos": [
+    716,
+    0,
+    -368
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 88,
+   "model_index": 34,
+   "model": "GRASS.3D",
+   "editor_byte": 5,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 501,
+   "pos": [
+    -436,
+    0,
+    848
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 89,
+   "model_index": 34,
+   "model": "GRASS.3D",
+   "editor_byte": 5,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 881,
+   "pos": [
+    -4780,
+    0,
+    376
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 90,
+   "model_index": 35,
+   "model": "GRASS1.3D",
+   "editor_byte": 5,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 882,
+   "pos": [
+    -4748,
+    0,
+    376
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 91,
+   "model_index": 36,
+   "model": "VERDUR1.3D",
+   "editor_byte": 9,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 885,
+   "pos": [
+    -4748,
+    0,
+    408
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 92,
+   "model_index": 37,
+   "model": "VERDUR.3D",
+   "editor_byte": 9,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 884,
+   "pos": [
+    -4780,
+    0,
+    408
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 93,
+   "model_index": 37,
+   "model": "VERDUR.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 500,
+   "pos": [
+    -500,
+    0,
+    324
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 94,
+   "model_index": 37,
+   "model": "VERDUR.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 500,
+   "pos": [
+    332,
+    0,
+    -496
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 95,
+   "model_index": 37,
+   "model": "VERDUR.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 500,
+   "pos": [
+    -180,
+    0,
+    -720
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 96,
+   "model_index": 37,
+   "model": "VERDUR.3D",
+   "editor_byte": 9,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 500,
+   "pos": [
+    396,
+    0,
+    580
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 97,
+   "model_index": 38,
+   "model": "PLANT1.3D",
+   "editor_byte": 3,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 879,
+   "pos": [
+    -4748,
+    0,
+    440
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 98,
+   "model_index": 39,
+   "model": "PLANT.3D",
+   "editor_byte": 3,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 878,
+   "pos": [
+    -4780,
+    0,
+    440
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 99,
+   "model_index": 39,
+   "model": "PLANT.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 502,
+   "pos": [
+    172,
+    0,
+    -880
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 100,
+   "model_index": 39,
+   "model": "PLANT.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 502,
+   "pos": [
+    130,
+    0,
+    336
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 101,
+   "model_index": 39,
+   "model": "PLANT.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 502,
+   "pos": [
+    748,
+    0,
+    -176
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 102,
+   "model_index": 30,
+   "model": "AILES02.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4752,
+    0,
+    -52
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 103,
+   "model_index": 32,
+   "model": "AILES01.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 50,
+   "pos": [
+    -4752,
+    0,
+    -20
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 104,
+   "model_index": 40,
+   "model": "GRPORTE1.3D",
+   "editor_byte": 1,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 889,
+   "pos": [
+    -4748,
+    0,
+    472
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 105,
+   "model_index": 41,
+   "model": "MAIRH.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 296,
+   "pos": [
+    -349,
+    0,
+    76
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 106,
+   "model_index": 41,
+   "model": "MAIRH.3D",
+   "editor_byte": 15,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 296,
+   "pos": [
+    -151,
+    0,
+    76
+   ],
+   "yaw": 180
+  },
+  {
+   "index": 107,
+   "model_index": 42,
+   "model": "JARB1.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 504,
+   "pos": [
+    822,
+    0,
+    266
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 108,
+   "model_index": 42,
+   "model": "JARB1.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 504,
+   "pos": [
+    1014,
+    0,
+    714
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 109,
+   "model_index": 42,
+   "model": "JARB1.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 504,
+   "pos": [
+    854,
+    0,
+    -950
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 110,
+   "model_index": 42,
+   "model": "JARB1.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 504,
+   "pos": [
+    -880,
+    0,
+    -694
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 111,
+   "model_index": 25,
+   "model": "ANEMONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 503,
+   "pos": [
+    2,
+    0,
+    266
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 112,
+   "model_index": 25,
+   "model": "ANEMONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 503,
+   "pos": [
+    342,
+    0,
+    -630
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 113,
+   "model_index": 25,
+   "model": "ANEMONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 503,
+   "pos": [
+    -1000,
+    0,
+    -502
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 114,
+   "model_index": 25,
+   "model": "ANEMONE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 503,
+   "pos": [
+    -910,
+    0,
+    522
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 115,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    578,
+    0,
+    644
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 116,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    898,
+    0,
+    4
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 117,
+   "model_index": 42,
+   "model": "JARB1.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 504,
+   "pos": [
+    -870,
+    0,
+    -182
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 118,
+   "model_index": 42,
+   "model": "JARB1.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 504,
+   "pos": [
+    -950,
+    0,
+    970
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 119,
+   "model_index": 42,
+   "model": "JARB1.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 504,
+   "pos": [
+    -870,
+    0,
+    330
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 120,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 886,
+   "pos": [
+    -4779,
+    0,
+    574
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 121,
+   "model_index": 43,
+   "model": "HERBE1.3D",
+   "editor_byte": 6,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 887,
+   "pos": [
+    -4736,
+    0,
+    576
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 122,
+   "model_index": 44,
+   "model": "AIRCON.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 800,
+   "pos": [
+    -4784,
+    0,
+    -84
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 123,
+   "model_index": 45,
+   "model": "BADGE.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 850,
+   "pos": [
+    -4752,
+    0,
+    -84
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 124,
+   "model_index": 46,
+   "model": "BORNE.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 1,
+   "type_name": "fixed",
+   "id": 357,
+   "pos": [
+    -192,
+    0,
+    60
+   ]
+  },
+  {
+   "index": 125,
+   "model_index": 47,
+   "model": "ECHOC.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 803,
+   "pos": [
+    -4752,
+    0,
+    -116
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 126,
+   "model_index": 48,
+   "model": "ECLAZER.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 804,
+   "pos": [
+    -4784,
+    0,
+    -148
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 127,
+   "model_index": 49,
+   "model": "ECRANFEU.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 808,
+   "pos": [
+    -4752,
+    0,
+    -148
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 128,
+   "model_index": 50,
+   "model": "ECRANSON.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 814,
+   "pos": [
+    -4784,
+    0,
+    -180
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 129,
+   "model_index": 51,
+   "model": "ECRGAZ.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 809,
+   "pos": [
+    -4752,
+    0,
+    -180
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 130,
+   "model_index": 52,
+   "model": "ETOURDIS.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 902,
+   "pos": [
+    -4784,
+    0,
+    -212
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 131,
+   "model_index": 53,
+   "model": "GRENADE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 950,
+   "pos": [
+    -4752,
+    0,
+    -212
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 132,
+   "model_index": 54,
+   "model": "LANCFLA.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 904,
+   "pos": [
+    -4784,
+    0,
+    -244
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 133,
+   "model_index": 55,
+   "model": "LAZLEGER.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 901,
+   "pos": [
+    -4752,
+    0,
+    -244
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 134,
+   "model_index": 56,
+   "model": "MINE.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 87,
+   "pos": [
+    -4784,
+    0,
+    -276
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 135,
+   "model_index": 57,
+   "model": "OXYGENE.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 799,
+   "pos": [
+    -4752,
+    0,
+    -276
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 136,
+   "model_index": 58,
+   "model": "PASSE.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 852,
+   "pos": [
+    -4784,
+    0,
+    -308
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 137,
+   "model_index": 59,
+   "model": "PISTOFRO.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 955,
+   "pos": [
+    -4752,
+    0,
+    -308
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 138,
+   "model_index": 60,
+   "model": "RADHUMAN.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 753,
+   "pos": [
+    -4832,
+    0,
+    -340
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 139,
+   "model_index": 61,
+   "model": "RADHUM01.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 754,
+   "pos": [
+    -4864,
+    0,
+    -340
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 140,
+   "model_index": 60,
+   "model": "RADHUMAN.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 755,
+   "pos": [
+    -4784,
+    0,
+    -340
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 141,
+   "model_index": 62,
+   "model": "SORTIE.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 200,
+   "pos": [
+    -4752,
+    0,
+    -340
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 142,
+   "model_index": 63,
+   "model": "VOLANT.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 333,
+   "pos": [
+    -1400,
+    -90,
+    -1450
+   ],
+   "matrix": [
+    [
+     10523,
+     0,
+     12526
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     -12541,
+     0,
+     10520
+    ]
+   ],
+   "angles": [
+    0,
+    50,
+    0
+   ]
+  },
+  {
+   "index": 143,
+   "model_index": 64,
+   "model": "MUNITION.3D",
+   "editor_byte": 7,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 798,
+   "pos": [
+    -4784,
+    0,
+    -372
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 144,
+   "model_index": 65,
+   "model": "CARTE.3D",
+   "editor_byte": 13,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 863,
+   "pos": [
+    -4752,
+    0,
+    -372
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 145,
+   "model_index": 66,
+   "model": "ARACNOPI.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 951,
+   "pos": [
+    -4784,
+    0,
+    -404
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 146,
+   "model_index": 67,
+   "model": "LANCEGAZ.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 953,
+   "pos": [
+    -4752,
+    0,
+    -404
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 147,
+   "model_index": 68,
+   "model": "LANCAIGU.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 952,
+   "pos": [
+    -4784,
+    0,
+    -436
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 148,
+   "model_index": 69,
+   "model": "FUSIGAU.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 903,
+   "pos": [
+    -4752,
+    0,
+    -436
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 149,
+   "model_index": 70,
+   "model": "FUSION.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 900,
+   "pos": [
+    -4784,
+    0,
+    -468
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 150,
+   "model_index": 71,
+   "model": "LASERLOU.3D",
+   "editor_byte": 2,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 905,
+   "pos": [
+    -4752,
+    0,
+    -468
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 151,
+   "model_index": 72,
+   "model": "PSYCHO.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 806,
+   "pos": [
+    -4672,
+    0,
+    -436
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 152,
+   "model_index": 73,
+   "model": "TRACEUR.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 854,
+   "pos": [
+    -4672,
+    0,
+    -372
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 153,
+   "model_index": 74,
+   "model": "ROBOT.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 88,
+   "pos": [
+    -2000,
+    0,
+    -2000
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 154,
+   "model_index": 74,
+   "model": "ROBOT.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 88,
+   "pos": [
+    2000,
+    0,
+    -2000
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 155,
+   "model_index": 74,
+   "model": "ROBOT.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 88,
+   "pos": [
+    -240,
+    0,
+    -500
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 156,
+   "model_index": 74,
+   "model": "ROBOT.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 88,
+   "pos": [
+    2000,
+    0,
+    2000
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 157,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    1000,
+    0,
+    320
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 158,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    901,
+    0,
+    462
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 159,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    485,
+    0,
+    206
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 160,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    -1000,
+    0,
+    -252
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 161,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    578,
+    0,
+    -252
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 162,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    386,
+    0,
+    388
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 163,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    962,
+    0,
+    900
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 164,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    770,
+    0,
+    388
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 165,
+   "model_index": 56,
+   "model": "MINE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 87,
+   "pos": [
+    336,
+    0,
+    24
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 166,
+   "model_index": 42,
+   "model": "JARB1.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 504,
+   "pos": [
+    128,
+    0,
+    -440
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 167,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    837,
+    0,
+    974
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 168,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    684,
+    0,
+    -805
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 169,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -411,
+    0,
+    -530
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 170,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    876,
+    0,
+    603
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 171,
+   "model_index": 29,
+   "model": "PALMIER.3D",
+   "editor_byte": 11,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 256,
+   "pos": [
+    258,
+    0,
+    4
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 172,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    581,
+    0,
+    974
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 173,
+   "model_index": 75,
+   "model": "MALCOUT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 88,
+   "pos": [
+    -3822,
+    0,
+    -700
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 174,
+   "model_index": 61,
+   "model": "RADHUM01.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 756,
+   "pos": [
+    -4864,
+    0,
+    -364
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 175,
+   "model_index": 61,
+   "model": "RADHUM01.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 757,
+   "pos": [
+    -4832,
+    0,
+    -364
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 176,
+   "model_index": 61,
+   "model": "RADHUM01.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 758,
+   "pos": [
+    -4808,
+    0,
+    -364
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 177,
+   "model_index": 61,
+   "model": "RADHUM01.3D",
+   "editor_byte": 3,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 759,
+   "pos": [
+    -4808,
+    0,
+    -340
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 178,
+   "model_index": 76,
+   "model": "MEDIBL01.3D",
+   "editor_byte": 14,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 206,
+   "pos": [
+    -224,
+    0,
+    364
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 179,
+   "model_index": 76,
+   "model": "MEDIBL01.3D",
+   "editor_byte": 14,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 304,
+   "pos": [
+    -4784,
+    0,
+    610
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 180,
+   "model_index": 77,
+   "model": "MEDIBL02.3D",
+   "editor_byte": 14,
+   "flags": 1,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 305,
+   "pos": [
+    -4672,
+    0,
+    610
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 181,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    844,
+    0,
+    -1210
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 182,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    979,
+    0,
+    -1402
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 183,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -1078,
+    0,
+    -1246
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 184,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -468,
+    0,
+    -1397
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 185,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -170,
+    0,
+    -1665
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 186,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    1378,
+    0,
+    -1576
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 187,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    571,
+    0,
+    -1168
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 188,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -716,
+    0,
+    -1164
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 189,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -1227,
+    0,
+    -1202
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 190,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    339,
+    0,
+    -1603
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 191,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -871,
+    0,
+    -1301
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 192,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    252,
+    0,
+    -1176
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 193,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    48,
+    0,
+    -1363
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 194,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -185,
+    0,
+    -1277
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 195,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    1358,
+    0,
+    -1430
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 196,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    458,
+    0,
+    1314
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 197,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    1068,
+    0,
+    1163
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 198,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    12,
+    0,
+    603
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 199,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    820,
+    0,
+    1396
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 200,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    309,
+    0,
+    1358
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 201,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    537,
+    0,
+    427
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 202,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -436,
+    0,
+    1350
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 203,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -301,
+    0,
+    1158
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 204,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -709,
+    0,
+    1392
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 205,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -1028,
+    0,
+    1384
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 206,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    78,
+    0,
+    1130
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 207,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -1334,
+    0,
+    -478
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 208,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -1483,
+    0,
+    -434
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 209,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -1334,
+    0,
+    34
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 210,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -1182,
+    0,
+    -808
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 211,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -1202,
+    0,
+    -662
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 212,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -1334,
+    0,
+    546
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 213,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -1483,
+    0,
+    590
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 214,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -1334,
+    0,
+    1058
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 215,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -1182,
+    0,
+    216
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 216,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    -1202,
+    0,
+    362
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 217,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    1461,
+    0,
+    -1202
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 218,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    1354,
+    0,
+    -478
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 219,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    1205,
+    0,
+    -434
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 220,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    1354,
+    0,
+    34
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 221,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    1506,
+    0,
+    -808
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 222,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    1486,
+    0,
+    -662
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 223,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    1354,
+    0,
+    546
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 224,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    1205,
+    0,
+    590
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 225,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    1354,
+    0,
+    1058
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 226,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    1506,
+    0,
+    216
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 227,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    398,
+    0,
+    -150
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 228,
+   "model_index": 78,
+   "model": "GROTTE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 750,
+   "pos": [
+    -250,
+    0,
+    154
+   ],
+   "yaw": 180
+  },
+  {
+   "index": 229,
+   "model_index": 27,
+   "model": "HERBE.3D",
+   "editor_byte": 6,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 252,
+   "pos": [
+    684,
+    0,
+    859
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 230,
+   "model_index": 34,
+   "model": "GRASS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 501,
+   "pos": [
+    204,
+    0,
+    -560
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 231,
+   "model_index": 34,
+   "model": "GRASS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 501,
+   "pos": [
+    780,
+    0,
+    720
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 232,
+   "model_index": 34,
+   "model": "GRASS.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 501,
+   "pos": [
+    -820,
+    0,
+    848
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 233,
+   "model_index": 42,
+   "model": "JARB1.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 504,
+   "pos": [
+    300,
+    0,
+    990
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 234,
+   "model_index": 24,
+   "model": "PLANTE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 505,
+   "pos": [
+    484,
+    0,
+    -598
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 235,
+   "model_index": 24,
+   "model": "PLANTE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 505,
+   "pos": [
+    100,
+    0,
+    42
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 236,
+   "model_index": 39,
+   "model": "PLANT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 502,
+   "pos": [
+    -894,
+    0,
+    -48
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 237,
+   "model_index": 39,
+   "model": "PLANT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 502,
+   "pos": [
+    770,
+    0,
+    -304
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 238,
+   "model_index": 39,
+   "model": "PLANT.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 502,
+   "pos": [
+    -318,
+    0,
+    -752
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 239,
+   "model_index": 79,
+   "model": "cle.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 851,
+   "pos": [
+    -4784,
+    0,
+    -500
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 240,
+   "model_index": 80,
+   "model": "piege.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 810,
+   "pos": [
+    -4752,
+    0,
+    -500
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 241,
+   "model_index": 81,
+   "model": "BLIND01.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 166,
+   "pos": [
+    -250,
+    0,
+    -300
+   ],
+   "matrix": [
+    [
+     6,
+     0,
+     -16372
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     16360,
+     0,
+     13
+    ]
+   ],
+   "angles": [
+    0,
+    270,
+    0
+   ]
+  },
+  {
+   "index": 242,
+   "model_index": 81,
+   "model": "BLIND01.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 167,
+   "pos": [
+    -4608,
+    0,
+    -756
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 243,
+   "model_index": 82,
+   "model": "BLIND02.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 172,
+   "pos": [
+    -4352,
+    0,
+    -756
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 244,
+   "model_index": 83,
+   "model": "FILASER.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 162,
+   "pos": [
+    -125,
+    0,
+    -300
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 245,
+   "model_index": 83,
+   "model": "FILASER.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 162,
+   "pos": [
+    -375,
+    0,
+    -300
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 246,
+   "model_index": 83,
+   "model": "FILASER.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 162,
+   "pos": [
+    -475,
+    0,
+    -400
+   ],
+   "yaw": 90
+  },
+  {
+   "index": 247,
+   "model_index": 83,
+   "model": "FILASER.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 162,
+   "pos": [
+    -375,
+    0,
+    -650
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 248,
+   "model_index": 83,
+   "model": "FILASER.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 162,
+   "pos": [
+    -125,
+    0,
+    -650
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 249,
+   "model_index": 84,
+   "model": "FILROUGE.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 0,
+   "type_name": "matrix",
+   "id": 249,
+   "pos": [
+    -250,
+    0,
+    -300
+   ],
+   "matrix": [
+    [
+     16384,
+     0,
+     0
+    ],
+    [
+     0,
+     16384,
+     0
+    ],
+    [
+     0,
+     0,
+     16384
+    ]
+   ],
+   "angles": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "index": 250,
+   "model_index": 85,
+   "model": "murinvis.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 161,
+   "pos": [
+    -475,
+    0,
+    -300
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 251,
+   "model_index": 85,
+   "model": "murinvis.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 161,
+   "pos": [
+    -25,
+    0,
+    -300
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 252,
+   "model_index": 83,
+   "model": "FILASER.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 162,
+   "pos": [
+    -475,
+    0,
+    -550
+   ],
+   "yaw": 90
+  },
+  {
+   "index": 253,
+   "model_index": 85,
+   "model": "murinvis.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 161,
+   "pos": [
+    -475,
+    0,
+    -650
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 254,
+   "model_index": 85,
+   "model": "murinvis.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 161,
+   "pos": [
+    -25,
+    0,
+    -650
+   ],
+   "yaw": 0
+  },
+  {
+   "index": 255,
+   "model_index": 83,
+   "model": "FILASER.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 162,
+   "pos": [
+    -25,
+    0,
+    -400
+   ],
+   "yaw": 90
+  },
+  {
+   "index": 256,
+   "model_index": 83,
+   "model": "FILASER.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 162,
+   "pos": [
+    -25,
+    0,
+    -550
+   ],
+   "yaw": 90
+  },
+  {
+   "index": 257,
+   "model_index": 86,
+   "model": "FILASER1.3D",
+   "editor_byte": 14,
+   "flags": 0,
+   "type": 3,
+   "type_name": "static_yaw",
+   "id": 162,
+   "pos": [
+    -225,
+    0,
+    -650
+   ],
+   "yaw": 0
+  }
+ ],
+ "boxes": [],
+ "editor_path": "\u0000:\\EMPIRE\\MONDE\\M4.LBM",
+ "zones": [
+  {
+   "x1": -258,
+   "z1": 347,
+   "x2": -189,
+   "z2": 376,
+   "id": 120,
+   "extra_byte": 255,
+   "prefix_byte": 13
+  },
+  {
+   "x1": -1100,
+   "z1": 0,
+   "x2": 0,
+   "z2": 1100,
+   "id": 21,
+   "extra_byte": 255,
+   "prefix_byte": 11
+  },
+  {
+   "x1": 0,
+   "z1": 0,
+   "x2": 1100,
+   "z2": 1100,
+   "id": 22,
+   "extra_byte": 255,
+   "prefix_byte": 11
+  },
+  {
+   "x1": 0,
+   "z1": -1100,
+   "x2": 1100,
+   "z2": 0,
+   "id": 23,
+   "extra_byte": 255,
+   "prefix_byte": 11
+  },
+  {
+   "x1": -1100,
+   "z1": -1100,
+   "x2": 0,
+   "z2": 0,
+   "id": 24,
+   "extra_byte": 255,
+   "prefix_byte": 11
+  },
+  {
+   "x1": -360,
+   "z1": -36,
+   "x2": -138,
+   "z2": 186,
+   "id": 20,
+   "extra_byte": 255,
+   "prefix_byte": 14
+  },
+  {
+   "x1": -512,
+   "z1": -692,
+   "x2": 20,
+   "z2": -256,
+   "id": 50,
+   "extra_byte": 0,
+   "prefix_byte": 14
+  },
+  {
+   "x1": -312,
+   "z1": -284,
+   "x2": -192,
+   "z2": -154,
+   "id": 130,
+   "extra_byte": 0,
+   "prefix_byte": 14
+  },
+  {
+   "x1": -1400,
+   "z1": -1400,
+   "x2": 1400,
+   "z2": 1400,
+   "id": 113,
+   "extra_byte": 0,
+   "prefix_byte": 14
+  },
+  {
+   "x1": -1500,
+   "z1": -1500,
+   "x2": 1500,
+   "z2": 1500,
+   "id": 115,
+   "extra_byte": 0,
+   "prefix_byte": 14
+  }
+ ],
+ "section7": [],
+ "polylines": [],
+ "_consumed": 11723,
+ "_size": 11723,
+ "_name": "MONDE4",
+ "_source": "MONDE4B.3DW",
+ "_missing_models": []
+}

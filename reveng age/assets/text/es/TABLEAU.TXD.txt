@@ -1,0 +1,306 @@
+0
+BRUJULA
+
+La brújula sirve para conocer tu 
+
+orientación en el mundo: 
+
+Nort = 0# Est = 90# Sur = 180# Oest = 270#
+.
+3
+ALARMA CALOR
+
+Parpadea si la temperatura es demasiado ALTA
+
+en tu formec 
+
+Es necesario enfriarla con un REGUL'AIRE
+.
+2
+TERMOMETRO
+
+Cursor al centro = temperatura ideal
+
+Dominante rojo = el calor sube
+
+Dominante azul = el frío aumenta
+.
+1
+ALARMA FRIO
+
+Parpadea si la temperatura es
+
+demasiado BAJA en tu formec
+
+Necesitas recargarla con un  REGUL'AIRE
+.
+4
+ALARMA DE OXIGENO
+
+Parpadea cuando te falta oxígeno
+
+Es necesario encontrar rápidamente 
+
+una esfera de oxígeno o un medicobloc
+.
+5
+NIVEL DE OXIGENO
+
+Indica tu nivel de oxígeno
+
+ATENCION: El consumo varía según el
+
+lugar donde estás
+.
+6
+ALARMA DE RECARGA DE ENERGIA
+
+Parpadea cuando tu capacidad
+
+ofensiva o defensiva es
+
+demasiado baja
+.
+7
+NIVEL DE RECARGA DE ENERGIA
+
+Indica tu capacidad ofensiva o 
+
+defensiva. Este nivel baja cuando utilizas
+
+tus armas o tu pantalla protectora
+.
+8
+ALARMA DE SUPERVIVENCIA
+
+¡ATENCION! Parpadea cuando  
+
+tu energía vital está demasiado baja
+
+¡Es necesario elevarla rápidamente!
+.
+9
+NIVEL DE SUPERVIVENCIA
+
+El nivel verde indica tu energía vital
+
+¡MUY IMPORTANTE! ¡vigilar de cerca!
+.
+10
+APARATO DE MENSAJES
+
+Parpadea cuando un interlocutor 
+
+quiere hablarte,
+
+Cliquea entonces sobre el botón COMUNICACION
+.
+11
+APARATO DE MENSAJES
+
+Parpadea cuando un interlocutor
+
+te busca para hablarte,
+
+Cliquea entonces el botón COMUNICACION
+.
+12
+VENTANA DE COMUNICACION
+
+Es aquí donde tendrás los mensajes
+
+de tu biordenador de a bordo.
+
+También algunos mensajes exteriores.
+.
+13
+EXPLICACIONES DE PANEL DE A BORDO
+
+Lleva el RATON sobre las diferentes zonas de
+
+tu PANEL DE A BORDO.
+
+Recibirás todas las informaciones útiles
+.
+14
+RADAR
+
+Tu eres el punto rojo en el centro
+
+Azul = Ser   Verde = Animal
+
+Blanco = oxígeno en órbita
+.
+15
+OBJETO PRESELECCIONADO
+
+Puedes seleccionar este objeto
+
+cliqueando debajo. Aparecerá entonces en
+
+el selector principal
+.
+16
+OBJETO  PRESELECCIONADO
+
+Puedes seleccionar este objeto 
+
+cliqueando debajo. Aparecerá entonces en
+
+el selector principal
+.
+17
+SELECTOR  PRINCIPAL DEL OBJETO
+
+Es necesario cliquear sobre esta pantalla 
+
+para activar el objeto que contiene.
+
+Para desactivarlo cliquear de nuevo.
+.
+18
+PARA PONER UN OBJETO EN EL INVENTARIO
+
+Cuando lo tenga cliquea AQUI
+
+Para utilizarlo inmediatamente
+
+cliquea sobre el selector principal.
+.
+19
+PARA TIRAR FUERA UN OBJETO
+
+
+Ponlo en el selector principal
+
+después cliquea AQUI
+
+.
+20
+MODO MISIL
+
+Para recuperar el oxígeno en órbita.
+
+Selecciona un laser después cliquea AQUI
+
+Para abandonar, cliquea el botón derecho
+.
+21
+ACCESO AL INVENTARIO
+
+Cliquea sobre un objeto para desplazarlo
+
+sobre el inventario o sobre los selectores
+
+Cliquea a la derecha para volver al juego
+.
+22
+MENU DE JUEGO
+
+NEW = nueva partida
+LOAD = carga una partida salvaguardada
+SAVE = salvaguarda una partida en curso
+QUIT = abandona el juego
+ABOUT = informaciones
+PAUSE = interrupción provisional
+.
+23
+VISTA EXTERIOR
+
+Deslízate con las flechas para cambiar
+
+el punto de vista de tu camara
+
+.
+24
+DOCUMENTACION
+
+Está en el servicio de documentación
+
+Para conseguir todo en el juego
+
+Cliquea AQUI
+.
+25
+COMUNICACION
+
+Para hablar a un interlocutor
+
+cliquea sobre él  y después acciona este botón
+.
+26
+AUMENTAR LA PANTALLA PROTECTORA
+
+¡Atención! A mayor potencia de la pantalla
+
+menos eficacia para tus armas...
+
+Además, ¡vigila el consumo!
+.
+27
+DISMINUIR LA PANTALLA PROTECTORA
+
+¡Atención! A menor potencia de la pantalla
+
+tus armas serán más eficaces...
+
+¡Pero tu serás más vulnerable!
+.
+29
+AUMENTAR LA POTENCIA DE LAS ARMAS
+
+¡Atención! A mayor potencia de tu arma
+
+menos protegido estarás. ¡Pero el
+
+consumo difiere según el arma!
+.
+28
+DISMINUIR LA POTENCIA DE LAS ARMAS
+
+¡Atención! A menor potencia de tu
+
+arma, mayor protección. ¡Pero el 
+
+consumo difiere según el arma!
+
+.
+30
+NIVEL DE LA PANTALLA PROTECTORA
+
+Este nivel (en azul) forma pareja 
+
+con el del arma (en rojo)
+
+.
+31
+NIVEL DE POTENCIA DEL ARMA
+
+Este nivel (en rojo) forma pareja
+
+con la de la armadura (en azul)
+
+.
+32
+INFORMACION 
+
+En esta ventana aparece el nombre
+
+del objeto que has seleccionado
+
+.
+33
+RADAR
+
+En esta pantalla aparecen
+
+los objetos que te rodean
+
+.
+-1
+
+CLIQUEA para abandonar la DOCUMENTACION
+
+
+
+.

@@ -1,0 +1,303 @@
+0
+BUSSOLA
+
+La bussola serve a conoscere 
+
+la vostra posizione nel mondo: 
+
+Nord = 0# Est = 90# Sud = 180# Ovest = 270#
+.
+3
+SEGNALATORE CALDO
+
+Lampeggia se la temperatura
+
+Š troppo ELEVATA nel vostro formec
+
+Bisogna raffreddarla con un REG. ARIA
+.
+2
+TERMOMETRO
+
+Cursore al centro = temperatura ideale
+
+Dominante rosso = il calore aumenta
+
+Dominante blu = il freddo aumenta
+.
+1
+SEGNALATORE FREDDO
+
+Lampeggia se la temperatura Š
+
+troppo BASSA nel vostro formec
+
+Bisogna riscaldarla con un REG. ARIA
+.
+4
+SEGNALATORE OSSIGENO
+
+
+Lampeggia quando l'ossigeno scarseggia
+
+Bisogna trovare rapidamente 
+
+una sfera d'ossigeno o un medibloc
+.
+5
+LIVELLO OSSIGENO
+
+Indica il vostro livello d'ossigeno
+
+ATTENZIONE: il consumo varia a seconda
+
+del luogo in cui vi trovate
+.
+6
+SEGNALATORE INTENSITA'COMBATTIMENTO
+
+Lampeggia quando la vostra capacit… 
+
+offensiva o difensiva
+
+Š troppo bassa 
+.
+7
+LIVELLO INTENSITA' COMBATTIMENTO
+
+Indica la vostra capacit… offensiva o difen-
+
+siva. Tale livello si abbassa quando utiliz-
+
+zate le vostre armi o lo schermo protettivo
+.
+8
+SEGNALATORE DI SOPRAVVIVENZA
+
+ATTENZIONE! Lampeggia quando 
+
+la vostra energia vitale Š troppo bassa
+
+Da incrementare rapidamente!
+.
+9
+LIVELLO DI SOPRAVVIVENZA
+
+Il livello verde indica la energia vitale
+
+MOLTO IMPORTANTE! Da sorvegliare da vicino!
+.
+10
+SEGNALATORE DI MESSAGGI
+
+Lampeggia quando un interlocutore 
+
+cerca di parlarvi
+
+Fate clic sul pulsante COMUNICAZIONE
+.
+11
+SEGNALATORE DI MESSAGGI
+
+Lampeggia quando un interlocutore 
+
+cerca di parlarvi
+
+Fate clic sul pulsante COMUNICAZIONE
+.
+12
+FINESTRA DI COMUNICAZIONE
+
+Qui arrivano i messaggi del
+
+vostro biocomputer di bordo 
+
+E anche certi messaggi esterni 
+.
+13
+SPIEGAZIONI DEL QUADRO DI BORDO
+
+Muovete il MOUSE sulle diverse
+
+parti del vostro QUADRO DI BORDO: 
+
+riceverete tutte le informazioni utili
+.
+14
+RADAR
+
+Siete il punto rosso al centro
+
+Blu = Essere   Verde = Animale
+
+Bianco = ossigeno in orbita
+.
+15
+OGGETTO PRESELEZIONATO
+
+Potete selezionare questo oggetto
+
+cliccandovi sopra. Apparir… allora
+
+nel selezionatore principale
+.
+16
+OGGETTO PRESELEZIONATO
+
+Potete selezionare questo oggetto
+
+cliccandovi sopra. Apparir… allora
+
+nel selezionatore principale
+.
+17
+SELEZIONATORE PRINCIPALE D'OGGETTI
+
+Bisogna fare clic su questo schermo 
+
+per attivare l'oggetto che contiene
+
+Per disattivarlo fare di nuovo clic
+.
+18
+PER METTERE UN OGGETTO NELL'INVENTARIO
+
+Quando lo tenete, fate clic QUI
+
+Per utilizzarlo immediatamente 
+
+fate clic sul selezionatore principale
+.
+19
+PER GETTARE FUORI UN OGGETTO
+
+Mettetelo nel selezionatore principale
+
+poi fate clic QUI
+
+.
+20
+FUNZIONE MISSILE
+
+Per recuperare ossigeno in orbita
+
+Selezionate un laser poi fate clic QUI
+
+Per abbandonare, facet clic a destra
+.
+21
+ACCESSO ALL'INVENTARIO
+
+Fate clic su un oggetto per spostarlo 
+
+nell'inventario o sul selezionatore
+
+Per ritornare al gioco fate clic a destra.
+.
+22
+MENU DEL GIOCO
+
+NEW = nuova partita
+LOAD = carica una partita salvata
+SAVE = salva una partita in corso
+QUIT = abbandona il gioco
+ABOUT = informazioni
+PAUSE = interruzione provvisoria
+.
+23
+VISTA ESTERNA
+
+Agite sulle frecce per cambiare
+
+la visuale della vostra cinepresa
+
+.
+24
+DOCUMENTAZIONE
+
+Siete al servizio di documentazione
+
+Per accedervi in ogni momento del gioco
+
+Fate clic QUI
+.
+25
+COMUNICAZIONE
+
+Per parlare a un interlocutore
+
+fate clic su di lui,azionate poi questo pulsante 
+.
+26
+AUMENTARE LO SCHERMO PROTETTORE
+
+Attenzione! Pi— lo schermo Š potente
+
+e meno le vostre armi saranno efficaci...
+
+Inoltre, sorvegliate il consumo!
+.
+27
+DIMINUIRE LO SCHERMO PROTETTORE
+
+Attenzione! Meno lo schermo Š potente,
+
+e pi— le vostre armi saranno efficaci...
+
+Ma sarete anche pi— vulnerabili!
+.
+29
+AUMENTARE LA POTENZA DELLE ARMI
+
+Attenzione! Pi— la vostra arma Š potente
+
+meno protetto sarete. Inoltre,
+
+il consumo varia secondo l'arma!
+.
+28
+DIMINUIRE LA POTENZA DELLE ARMI
+
+Attenzione! Meno la vostra arma Š potente
+
+pi— protetto sarete. Inoltre,
+
+il consumo varia secondo l'arma!
+.
+30
+LIVELLO DELLO SCHERMO PROTETTORE
+
+Questo livello (in blu) Š unito
+
+a quello dell'arma (in rosso)
+.
+31
+LIVELLO DI POTENZA DELL'ARMA
+
+Questo livello (in rosso) Š unito 
+
+a quello dell'armatura (in blu)
+
+.
+32
+INFORMAZIONE 
+
+In questa finestra appare il nome
+
+dell'oggetto che avete selezionato.
+
+.
+33
+RADAR
+
+Su questo schermo appaiono  
+
+gli oggetti che vi circondano
+.
+-1
+
+FATE CLIC per abbandonare la DOCUMENTAZIONE
+
+
+
+.

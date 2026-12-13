@@ -1,0 +1,422 @@
+[1] (M1_00 r=200, M1_00 r=200, M1_00 r=200, M1_00 r=200, M1_00 r=200, M1_00 r=200, M2_00 r=200, M2_00 r=200, M2_00 r=200, M4_00 r=200)
+  npc            Alles Gute, Freund!
+  npc            ENDE DER VERBINDUNG!
+[2] (M1_00 r=200)
+  npc            Sei gegrüßt, Mitbürger!
+  npc            Sie sind zum Gouverneur vorgeladen!
+  npc            Neuankömmlinge sehe ich so gerne...!
+  npc            Ich geben Ihnen einen Anstecker...
+  npc            Müssen's auf Express-Station aktivieren!
+  npc            ENDE DER VERBINDUNG!
+[3] (M1_00 r=200)
+  npc            Guten Tag, der Herr!
+  npc            Sehen's bitte mal den Stand hier!
+  npc            Der bietet Ihnen 'ne Gasmaske an!
+  npc            Das ist das jüngste galaktische Modell.
+  npc            Für 1000 Einheiten gehört es Ihnen...
+  npc            Schlagen Sie ein, is'n gutes Geschäft!
+  npc            ENDE DER VERBINDUNG!
+[4] (M1_00 r=200)
+  -              
+  npc            Guten Tag, der Herr!
+  npc            So'n Gerät schützt vor Tiergas!
+  npc            Wird Ihnen sicher sehr gut gefallen!
+  npc            Danke, Ihre Einheiten sind abgebucht!
+  npc            ENDE DER VERBINDUNG!
+[5] (M1_00 r=200)
+  npc            Grüß Dich, Fremdling!
+  npc            Paß auf, wenn Du den See überquerst!
+  npc            Trödel bloß nicht bei den Hailöwen...
+  npc            Ich schick Dir 'nen Ablasser rüber...
+  npc            Setze den aber korrekt ein!
+  npc            ENDE DER VERBINDUNG!
+[6] (M2_00 r=200)
+  npc            Tausend Grüße, edler Imperialherr!
+  npc            Rachnou und alle Götter seien mit Dir!
+  npc            Weisheit zeige Dir den Weg!
+  npc            ENDE DER VERBINDUNG!
+[7] (M1_00 r=200)
+  npc            Tausend Grüße, edler Imperialherr!
+  npc            Werd mal Deinen Laser voll aufdrehen!
+  npc            Du wirst mir noch dankbar dafür sein!
+  npc            Laß, ich buch's von Deinem Konto ab!
+  npc            ENDE DER VERBINDUNG!
+[8] (M1_00 r=200, M1_00 r=200, M1_00 r=200)
+  npc            Wirst in der Zentaurier-Bar erwartet!
+  npc            ENDE DER VERBINDUNG!
+[9] (M1_00 r=200)
+  npc            Willkommen in der Hardware-Garage!
+  npc            Wir sind die Physcraft-Weltmeister!
+  npc            Alle Vertragsarbeiten für Physcrafts!
+  npc            ENDE DER VERBINDUNG!
+[10] (M1_00 r=200)
+  npc            Wird Ihnen gefallen, der neue "Phys"!
+  npc            Guten Tag, der Herr!
+  npc            ENDE DER VERBINDUNG!
+[11] (M1_00 r=150)
+  npc            Willkommen im Wertsachendepot!
+  npc            Wir stehen ganz zu Ihren Diensten...
+  npc            Wir bewahren Ihre Waffen sicher auf!
+  npc            Der Service ist kostenlos!
+  npc            Zum deponieren, auf mich klicken!
+  npc            ENDE DER VERBINDUNG!
+[12] (M1_00 r=150)
+  npc            Das wär's, Ihre Waffen sind verstaut!
+  npc            Im Inventar finden Sie Ihre Quittung:
+  npc            Die Rückgabe von Waffen ist da drüben!
+  npc            ENDE DER VERBINDUNG!
+[13] (M1_00 r=150)
+  npc            Willkommen im Waffendepot, Rückgabe!
+  npc            Sie möchten Ihre Waffen abholen?
+  npc            In Ordnung - Ihre Quittung bitte!
+  npc            Ihre Waffen sind zurück im Inventar!
+  npc            ENDE DER VERBINDUNG!
+[14] (M1_00 r=150)
+  npc            Tut mir leid, aber ohne Quittung....!
+  npc            Kann Ihre Waffen so nicht rausgeben!
+  npc            ENDE DER VERBINDUNG!
+[15] (M1_00 r=200)
+  npc            Sei gegrüßt, Mitbürger!
+  npc            Um hier durchzukommen, müssen
+  npc            Sie einen Rachnou-Paß vorlegen!...
+  npc            ENDE DER VERBINDUNG!
+[16] (M1_00 r=200)
+  npc            Sei gegrüßt, Mitbürger!
+  npc            Kennen Sie unsere Express-Dienste?
+  npc            Mit einem T.K. von der Verwaltung
+  npc            kommen Sie schnell durch die Stadt!
+  npc            Zumindest, da wo's erlaubt ist!...
+  npc            ENDE DER VERBINDUNG!
+[17] (M1_00 r=200)
+  npc            Sei gegrüßt, Mitbürger!
+  npc            Hier können Sie nicht weiter!
+  npc            Hier ist die Zentralhaftanstalt..
+  npc            Bitte entfernen Sie sich von hier!
+  npc            ENDE DER VERBINDUNG!
+[18] (M1_00 r=200)
+  npc            Wiedersehn, Mitbürger!
+  npc            Hoffe, Sie hatten 'ne schöne Zeit !
+  npc            ENDE DER VERBINDUNG!
+[19] (M1_00 r=200)
+  npc            He, Fremdling, Salut!
+  npc            Mit der Nachtoptik siehst Du wieder!
+  npc            Alles Gute und Kopf hoch!
+  npc            ENDE DER VERBINDUNG!
+[20] (unreferenced)
+  npc            Kennen Sie denn die Zentaurier-Bar?
+  npc            Dort findet man immer Kumpel und Tips!
+  npc            ENDE DER VERBINDUNG!
+[21] (M1_00 r=200)
+  npc            Hallo, mein schöner Unbekannter!
+  npc            Was treibst'n hier bei der Tekno u. Co?
+  npc            Für Toröffnen, schieß die Taube ab!
+  npc            Halt die Ohren steif!
+  npc            ENDE DER VERBINDUNG!
+[22] (M1_00 r=200)
+  npc            He Fremder, die Tekno-Fabrik ist nah!
+  npc            Aber paß auf die Krabs auf!
+  npc            ENDE DER VERBINDUNG!
+[23] (M1_00 r=200)
+  npc            Hallo, Fremder!
+  npc            Werd Dein TK aktivieren!
+  npc            Damit kommt Du schneller hier zurück!
+  npc            ENDE DER VERBINDUNG!
+[24] (M1_00 r=200)
+  npc            Salut , Fremdling!
+  npc            Du hast kein Ticket?
+  npc            Geh zur Zentralverwaltung!
+  npc            Dann kommste wieder hierher zu mir!
+  npc            ENDE DER VERBINDUNG!
+[25] (M1_00 r=200)
+  npc            Schönes Wetter, mein imperialer Freund!
+  npc            Mother Lio hat mich gebeten auf Dich
+  npc            zu warten...
+  npc            Paß bloß auf die Mine auf.
+  npc            Konrad Lonasi ließ die hier
+  npc            gegen die Gläubigen verbuddeln!
+  npc            Rachnou möge über Dich wachen!
+  npc            ENDE DER VERBINDUNG!
+[26] (M1_00 r=200)
+  npc            Heil Dir, Imperiumbruder!
+  npc            Die Straße zum Palast ist lange...
+  npc            Werd mal Deinen Laser voll anturnen!
+  npc            Töte kein Wesen ohne Not!
+  npc            Sei wachsam und Rachnou schützt Dich!
+  npc            ENDE DER VERBINDUNG!
+[27] (M1_00 r=150)
+  npc            Willkommen: Depot, Rückgabe-Service!
+  npc            Einlagern von Waffen hier gegenüber!
+  npc            ENDE DER VERBINDUNG!
+[28] (M1_00 r=150)
+  npc            Willkommen im Wertsachendepot!
+  npc            Haben Sie schon Waffen deponiert?
+  npc            Die Rückgabe ist hier gegenüber!
+  npc            ENDE DER VERBINDUNG!
+[29] (M1_00 r=200)
+  npc            Tausend Grüße, edler Imperialherr!
+  npc            Nimm diesen Schallähmer als Geschenk!
+  npc            Er wird Dir gute Dienste leisten...
+  npc            Ich buch's ab, kein Problem für Dich
+  npc            ENDE DER VERBINDUNG!
+[30] (M1_00 r=200, M1_00 r=200, M4_00 r=200)
+  npc            Heil, mein Imperialer Bruder!
+  npc            Willst Du eine Geld spenden?
+  npc            Das ist für Rachnou!...
+[100] (M1_01 r=500)
+  npc            Du bist hier in Haft, Mitbürger!
+  npc            Beim Signal, zurück in Deine Zelle!
+  npc            ENDE DER VERBINDUNG!
+[101] (M1_01 r=200)
+  npc            Herrlicher Tag, Brüderchen, oder?!
+  npc            Wie ich sehe Bürger des Imperiums!
+  npc            Ich bin der Saa Sufi!
+  npc            Ich bin hier festgesetzt...
+  npc            Rachnou beschütze Deine Pfade...
+  npc            Und denk immer daran:
+  npc            einen Löffel öl beim Essen einnehmen!
+  npc            ENDE DER VERBINDUNG!
+[102] (M1_01 r=200)
+  npc            Hab Vertrauen, edler Imperialer..
+  npc            Rachnou wacht über Dich!
+  npc            Nur Konrad Lonasi persönlich kann Dir
+  npc            helfen, hier rauszukommen!
+  npc            Versuche, ihn zu sprechen, wenn Du
+  npc            kannst, und für mich zu bitten...
+  npc            Möge Rachnou Dich beschützen...
+  npc            Und denk immer daran:
+  npc            einen Löffel öl beim Essen einnehmen!
+  npc            ENDE DER VERBINDUNG!
+[103] (M1_01 r=200)
+  npc            Hallo, Sie da!
+  npc            Ganz toll, Deine Rüstung, Junge...!
+  npc            Ich hatt' auch mal genau so eine!
+  npc            Ich war Leutnant in der Armee von Massadeh
+  npc            und habe versucht, Konrad Lonasi zu töten
+  npc            aber der kriegt schon noch sein Fett!
+  npc            Gibst Du mir Deine Rüstung,
+  npc            wenn Du hier rauskommst?
+  npc            ENDE DER VERBINDUNG!
+[104] (M1_01 r=200)
+  npc            Was ist, krieg ich Deine Rüstung jetzt?
+  npc            ENDE DER VERBINDUNG!
+[105] (M1_01 r=200)
+  npc            Mein lieber Sohn!
+  npc            Du hast mich befreit!
+  npc            Laß uns sofort zu meiner Kirche gehen!...
+  npc            Und denk immer daran:
+  npc            einen Löffel öl beim Essen einnehmen!
+  npc            ENDE DER VERBINDUNG!
+[106] (M1_01 r=500)
+  npc            Sei willkommen, Mitbürger!
+  npc            Du kannst den Saa Sufi mitnehmen!
+  npc            ENDE DER VERBINDUNG!
+[200] (M2_00 r=200)
+  npc            Halt! Stehnbleiben, Mitbürger!
+  npc            Wenn Du den General Massadeh sehen
+  npc            willst, brauchst Du einen Ausweis!
+  npc            Wenn Du den nicht hast...
+  npc            dann rat ich Dir: nix wie weg hier...
+  npc            ENDE DER VERBINDUNG!
+[201] (M2_00 r=200)
+  npc            Danke für Deine Gabe...
+  npc            Du brauchst einen Passierschein, wenn
+  npc            Du weiter willst! Hier, nimm den mit!
+  npc            Mach's gut, Kumpel!
+  npc            ENDE DER VERBINDUNG!
+[202] (M2_00 r=200)
+  npc            Sei gegrüßt, galaktisches Wesen,
+  npc            Hüte Dich, mein Kollege ist jähzornig!
+  npc            Die Auftankzelle ist nicht mehr weit!
+  npc            Aber damit Sie funktioniert,...
+  npc            mußt Du ihr Rätsel knacken! Vorsicht:
+  npc            Jede flasche Antwort verkürzt Dein Leben!
+  npc            Vorsicht! Hüte Dich vor Waffendieben!
+  npc            ENDE DER VERBINDUNG!
+[203] (M2_00 r=200)
+  npc            Mehr kann ich nicht dazu sagen.
+  npc            Löse das Rätsel, das Schicksal will's!
+  npc            ENDE DER VERBINDUNG!
+[204] (M2_00 r=200)
+  npc            Grüß Dich, Fremder!
+  npc            Ich bin ein Agent von Karin Gestalt!
+  npc            Hier ein Anstecker für die Weiterreise!
+  npc            ENDE DER VERBINDUNG!
+[205] (M2_00 r=200)
+  npc            Sei mir gegrüßt, braver Bürger!
+  npc            Ich bin der Chef hier, sonst niemand!
+  npc            Auch wenn Du einen Paß hast...
+  npc            mußt Du hier erst mal löhnen!
+  npc            Rück Deinen Medikit raus, sonst...
+  npc            ENDE DER VERBINDUNG!
+[206] (M2_00 r=500)
+  npc            Sei gegrüßt, Sohn des Imperiums!
+  npc            Ich schick Dir eine Astralprojektion!
+  npc            Ich warne Dich: allergrößte Vorsicht!
+  npc            Du mußt ein Minenfeld durchqueren...
+  npc            Beobachte genau, wie die wandern...
+  npc            Außerdem mußt Du ein Objekt finden!
+  npc            Möge Rachnou Dein Leben schützen...
+  npc            Und denk immer daran:
+  npc            Einen Löffel öl beim Essen einnehmen!
+  npc            ENDE DER VERBINDUNG!
+[207] (M2_00 r=200)
+  npc            Sei gegrüßt, Lebewesen,
+  npc            ich bin beauftragt, Dich zu warnen:
+  npc            das Füttern der Tiere ist verboten!
+  npc            Wenn Du bei der überquerung stirbst...
+  npc            werfe ich Dich in den Brecher!
+  npc            ENDE DER VERBINDUNG!
+[208] (M2_00 r=200)
+  npc            Sei mir gegrüßt, hochgeborener Freund!
+  npc            Du solltest äußerst vorsichtig sein.
+  npc            Kehre auf den Hauptweg zurück,
+  npc            sonst riskierst Du Dein Leben...
+  npc            Gute Reise!
+  npc            ENDE DER VERBINDUNG!
+[209] (unreferenced)
+  npc            Glückauf mein lieber Freund!
+  npc            ENDE DER VERBINDUNG!
+[210] (M2_00 r=200)
+  npc            Warte, mein Lieber!
+  npc            Sieh doch, welch reizendes Wesen...
+  npc            Du allein lassen willst!
+  npc            Könnte Deine Verlobte sein...
+  npc            erspare ihr ein grausames Geschick!
+  npc            ENDE DER VERBINDUNG!
+[211] (M2_00 r=200)
+  npc            Dein Schicksal ereilt Dich!...
+  npc            ENDE DER VERBINDUNG!
+[212] (M2_00 r=200)
+  npc            Entschuldige bitte!
+  npc            Jeder kann sich mal irren, oder?
+  npc            ENDE DER VERBINDUNG!
+[213] (unreferenced)
+  computer       Aufgepaßt!
+  computer       Wir holen Sie aus dem Physcraft raus!
+  computer       Die Bombe geht gleich hoch!
+  computer       Halten Sie still, alles ist unter K{robot}ntr{robot}lle!
+[400] (M4_00 r=200)
+  npc            Iss'n schöner Tag, imperialer Bruder!
+  npc            Der, den Du suchst, ist ein Einsiedler
+  npc            Er lebt allein mitten der Wüste!
+  npc            Um ihn zu finden, steuere Kap 0° an!...
+  npc            Dies Suchmodul ist auf ihn eingestellt!
+  npc            Er wird rot auf Deinem Radar angezeigt
+  npc            Er lebt im Zentrum der Krakeninsel...
+  npc            Werd mal Deinen Laser voll aufdrehen!
+  npc            Rachnou behüte Dich!
+  npc            ENDE DER VERBINDUNG!
+[401] (M4_00 r=200)
+  npc            Du fandst mich nach langer Irrfahrt...
+  npc            Ich komme Deinem Wunsch gern nach,
+  npc            ein KYRO zu erhalten!... Aber...
+  npc            Du weißt, daß unsere große Seele,
+  npc            der Saa Sufi, verschwunden ist!
+  npc            Ich verdächtige diesen Konrad Lonasi!
+  npc            Finde Du den Saa Sufi!
+  npc            Bring ihn in unsere Kirche zurück.
+  npc            Dann sollst Du im Name Rachnous
+  npc            Deinen KYRO bekommen!
+  npc            Für Deine Verlobte kann ich nichts tun
+  npc            Hüte Dich vor Gouverneur Konrad Lonasi!
+  npc            Geh hin, und Rachnou sei mit Dir!
+  npc            Dein Raumschiff wird bald kommen!
+  npc            ENDE DER VERBINDUNG!
+[402] (M4_00 r=200)
+  npc            Dein Auftrag ist geglückt!
+  npc            Rachnou behüte Deine Pfade!
+  npc            Nimm - Du hast Deinen KYRO verdient!
+  npc            Geh hin und erfülle Deine Aufgabe!
+  npc            Ein letzter Rat auf Deinen Weg:
+  npc            Hüte Dich bloß vor Konrad Lonasi!
+  npc            Jetzt mußt Du erstmal zum Teknoturm!
+  npc            Ein langer Weg nach Osten, Kap 90°!
+  npc            Rachnou sei mit Dir!
+  npc            ENDE DER VERBINDUNG!
+[403] (M4_00 r=200)
+  npc            Hallo, Fremder, wohin des Weges?
+  npc            Werd mal Deinen Laser voll aufdrehen!
+  npc            Kann nur ganz kurz mit Dir reden...
+  npc            wegen der verflixten Roboter!
+  npc            Willst Du in die große Tekno-Stadt,
+  npc            dann geh zum Zentralturm!
+  npc            ENDE DER VERBINDUNG!
+[500] (M3_00 r=10000)
+  computer       Hier K{robot}ntr{robot}lle, Ihr Lieblingscomputer!
+  computer       Wir überfliegen gerade Schatten-City!
+  computer       Die Hauptstadt des Planeten Kaiser...
+  computer       Zahlreiche Feinde warten auf Sie... / Aber auch Verbündete!
+  computer       Das Raumschiff bringt Sie sicher ans Ziel!
+  computer       Sie müssen Ihren Weg finden / im Labyrinth von Schatten-City...
+  computer       Das Raumschiff landet / neben dem Astrotransmobil...
+[499] (M3_00 r=10000)
+  computer       Ich halt mit Ihnen Kontakt / während der ersten Auftragsphase...
+  computer       Hören Sie mir jetzt aufmerksam zu / Ich gebe Ihnen letzte Ratschläge!
+  computer       Danach müssen Sie allein zurechtkommen!
+[501] (M1_00 r=300)
+  computer       Nehmen Sie dieses Objekt hier auf!
+  computer       Den Laser haben unsere Agenten deponiert!...
+[502] (M1_00 r=200)
+  computer       Laser auf Kontrollbildschirm bringen!
+[503] (M1_00 r=200)
+  computer_alert Nehmen Sie nur: ist immer praktisch!
+[504] (M1_00 r=300)
+  computer_alert Achtung! Laser aktivieren!
+  computer_alert Das ist so'n Mistvieh! Wehren Sie sich!
+[505] (M1_00 r=300)
+  computer       Augen auf! Bei Kap 180° ist ein Mediblock!
+[506] (M1_00 r=300)
+  computer       Mit dem "Elektron"-Cursor draufklicken!
+[507] (M1_00 r=200)
+  computer       Jetzt sind alle Niveaus auf Höchststand!
+[508] (M1_00 r=300)
+  computer       Express-Station funktioniert mit einem TK!
+  computer       Sie befinden sich im Stadtzentrum!...
+[509] (M1_00 r=600)
+  computer       übrigens! Im Flugbereich gibts Sauerstoff!
+  computer       Laser aktivieren + Knopf "Geschoß"!
+  computer       Zielschießen auf die Sphären! Feuer!
+[510] (M1_00 r=300)
+  computer       Achtung! Der Stand birgt ein Objekt!
+  computer       Nehmen und mit dem Händler sprechen!
+[511] (M1_00 r=300)
+  computer_alert Zurück zum Stand: nehmen Sie seine Gabe an!
+[512] (M1_00 r=300)
+  computer_alert Reden Sie mit dem Händler!
+  computer       Jede Information ist wichtig!
+[513] (M1_00 r=300)
+  computer_alert Sie hätten ihn nicht töten sollen!
+  computer_alert Reine Munitionsverschwendung!
+[514] (M1_00 r=300)
+  computer_alert Radarschirm überwachen! Noch mehr Viecher!
+[515] (M1_00 r=300)
+  computer       Na, ob das wohl diese berühmte Bar ist?!
+[516] (M1_00 r=300)
+  computer_alert Achtung, ein Automatiklaser!
+  computer       Schutzrüstung ganz abpanzern!
+  computer       Sie haben keine Waffe,
+  computer       um ihn zu neutralisieren!
+[517] (M1_00 r=500)
+  computer       Bravo! Das haben Sie gut gemacht!
+  computer       Finden Sie Dale in der Zentaurier-Bar!
+  computer       Jetzt kommen Sie allein zurecht!
+[518] (M1_00 r=200)
+  computer       Hoffe, Sie hatten eine gute Reise!
+  computer       Zur Rückkehr in Zentrum, das TK benutzen!
+[519] (M1_00 r=300)
+  computer       Da wären wir: das ist die Tekno-Fabrik!
+[520] (M1_00 r=300)
+  computer       Sieht ganz wie eine Gebetsstätte aus!
+[521] (M1_00 r=300)
+  computer       Endlich! Da ist der Palast von Lonasi!
+[522] (M4_00 r=200, M4_00 r=200, M4_00 r=200, M4_00 r=200)
+  computer       Gleich haben wir's!  -  Nur Mut!!!
+[900] (M2_01 r=10000)
+  computer       Ihr Auftrag ist erfüllt, Glückwunsch!
+  computer       Das Imperium ist einen Störenfried los...
+  computer       Unsere Beziehungen mit Lonasi sind gut!
+  computer       Dale ist schon lange im Raumschiff!
+  computer       Aber Sie mußten ja zum Ende kommen!
+  computer       Sie werden eine Beförderung erhalten!
+  computer       Meine Glückwünschen, Herr Major!
+  -              

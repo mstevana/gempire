@@ -1,0 +1,433 @@
+; M4_01.DAT (3d, 2596 bytes): 7 entities, 11 species, 61 triggers, 1005 bytes of bytecode; strings: English (A)
+;   NPC0  obj#46 ROBY.3D id=42 hp=1000 hostile held=99 name=Robot guard
+;   NPC1  obj#47 ROBY.3D id=42 hp=1000 hostile held=99 name=Robot guard
+;   NPC2  obj#48 ROBOTBM2.3D id=48 hp=1500 hostile held=99 name=Combat robot
+;   NPC3  obj#49 ROBOTBM2.3D id=48 hp=1500 hostile held=99 name=Combat robot
+;   NPC4  obj#50 ROBOT1.3D id=38 hp=500 hostile held=99 name=Robot berserk
+;   NPC5  obj#51 ROBOT2.3D id=39 hp=500 hostile held=99 name=Robot berserk
+;   NPC6  obj#52 CERBER.3D id=52 hp=2000 hostile held=99 name=U.B. 42
+;   species id2  hp=26  name=None
+;   species id3  hp=40  name=None
+;   species id4  hp=30  name=None
+;   species id5  hp=70  name=None
+;   species id6  hp=80  name=None
+;   species id7  hp=60  name=None
+;   species id8  hp=24  name=None
+;   species id9  hp=60  name=None
+;   species id10 hp=90  name=None
+;   species id11 hp=100 name=None
+;   species id12 hp=22  name=None
+
+T0   on action key=-999 (world) param=98 (fresh entry (low detail))
+
+T1   on action key=-999 (world) param=99 (fresh entry (high detail) / use)
+
+T2   on action key=-999 (world) param=88 (restored entry (low))
+
+T3   on action key=-999 (world) param=89 (restored entry (high))
+  0000  SET_GVAR gvar90 = 0
+  0003  PICTURE "1MOND2.CMP" y=0 h=200
+  0007  ACTION WORLD 100
+  0011  SOUND_LOAD 1
+  0013  SOUND_LOAD 2
+  0015  END
+
+T4   on action key=-999 (world) param=100 (action 100)
+  0016  PICTURE "1HROBOBM.CMP" y=69 h=66
+  0020  PICTURE "1BROBY.CMP" y=135 h=66
+  0024  SET_ENTRY 100
+  0026  END
+
+T5   on action key=-52 (obj#52 CERBER.3D id=52 @[816, 0, -840]) param=1 (player event 1)
+  0027  INC_VAR obj#52
+  0030  CALL 15
+  0032  END
+
+T6   on label key=15 (label 15) param=255 ()
+  0033  IF_VAR obj#52.var == 3
+  0037  SKIP 1
+  0039  END
+  0040  MSG "╚ D.A.R.C Operation successfull! Greets!Ã"
+  0042  FX_OBJ obj#52 bit=11 val=99
+  0047  SET_GVAR gvar45 = 1
+  0050  EXTERN 5 5 0   ; goto_level(p=a,n=b)
+  0057  END
+
+T7   on action key=832 (id 832) param=84 (item activated)
+  0058  PALETTE 20 0 0 0 0
+  0064  END
+
+T8   on hit key=421 (id 421) param=1 (damage kind (0 = any))
+  0065  ACTOR_STOP self
+  0068  FX bit=6 val=99
+  0071  SET_VAR self 0
+  0075  END
+
+T9   on item key=30 (item 30 Anti-gaz scren) param=2 (item event (1 taken, 2 dropped, 3 used...))
+  0076  IF_VAR gvar11 == 0
+  0080  END
+  0081  SET_GVAR gvar11 = 0
+  0084  END
+
+T10  on action key=848 (id 848) param=84 (item activated)
+  0085  IF_VAR gvar11 == 1
+  0089  SKIP 2
+  0091  SET_GVAR gvar11 = 1
+  0094  END
+  0095  SET_GVAR gvar11 = 0
+  0098  END
+
+T11  on action key=838 (id 838) param=84 (item activated)
+  0099  IF_VAR self.var == 1
+  0103  END
+  0104  PALETTE 4 0 24 0 1
+  0110  PALETTE 5 0 28 0 1
+  0116  PALETTE 6 0 32 0 1
+  0122  PALETTE 7 0 36 0 1
+  0128  PALETTE 8 0 40 0 1
+  0134  PALETTE 9 0 44 0 1
+  0140  PALETTE 10 0 47 0 1
+  0146  PALETTE 11 0 51 0 1
+  0152  PALETTE 12 0 55 0 1
+  0158  PALETTE 13 0 59 0 1
+  0164  PALETTE 14 0 63 0 1
+  0170  PALETTE 21 0 59 0 1
+  0176  PALETTE 22 0 28 0 1
+  0182  SET_VAR self 1
+  0186  END
+
+T12  on action key=838 (id 838) param=85 (item deactivated)
+  0187  PALETTE 20 1 1 1 1
+  0193  SET_VAR self 0
+  0197  END
+
+T13  on action key=841 (id 841) param=84 (item activated)
+  0198  STAT_SET 0 1
+  0201  STAT_SET 1 10
+  0204  STAT_SET 2 44
+  0207  STAT_SET 3 216
+  0210  STAT_SET 4 1
+  0213  STAT_SET 5 80
+  0216  ACTION id841 85 (switched off)
+  0220  ITEM_TAKE item24
+  0222  MOVE id841 (0,-500,0)
+  0237  END
+
+T14  on label key=16 (label 16) param=255 ()
+  0238  MOVE_TO_OBJ obj#45 0
+  0243  MOVE_TO_OBJ obj#42 0
+  0248  VIEW_MODE 2
+  0250  ACTOR_GOTO id603 1
+  0254  SOUND 101(0EXPLO.SND) count=1 rate=0
+  0259  PALETTE 4 34 0 0 1
+  0265  PALETTE 5 42 4 0 1
+  0271  PALETTE 6 47 9 0 1
+  0277  PALETTE 7 48 14 0 1
+  0283  PALETTE 8 50 19 0 1
+  0289  PALETTE 9 53 26 0 1
+  0295  PALETTE 10 55 32 0 1
+  0301  PALETTE 11 57 38 0 1
+  0307  PALETTE 12 59 45 0 1
+  0313  PALETTE 13 61 53 0 1
+  0319  PALETTE 14 63 61 0 1
+  0325  PALETTE 21 61 53 0 1
+  0331  PALETTE 22 42 4 0 1
+  0337  AFTER2 10 17
+  0340  END
+
+T15  on label key=17 (label 17) param=255 ()
+  0341  PALETTE 20 0 0 0 0
+  0347  VIEW_MODE 1
+  0349  END
+
+T16  on hit key=999 (id 999 = any creature (ids 2..30)) param=5 (damage kind (0 = any))
+  0350  CALL 85
+  0352  END
+
+T17  on hit key=999 (id 999 = any creature (ids 2..30)) param=8 (damage kind (0 = any))
+
+T18  on hit key=999 (id 999 = any creature (ids 2..30)) param=7 (damage kind (0 = any))
+  0353  CALL 16
+  0355  END
+
+T19  on hit key=999 (id 999 = any creature (ids 2..30)) param=98 (damage kind (0 = any))
+
+T20  on hit key=999 (id 999 = any creature (ids 2..30)) param=96 (damage kind (0 = any))
+  0356  FX bit=0 val=0
+  0359  CALL 16
+  0361  END
+
+T21  on hit key=-1 (obj#1 VEHIC01.3D id=1 @[-832, -15, 760]) param=1 (damage kind (0 = any))
+  0362  FX bit=99 val=99
+  0365  STAT_SUB 1 1
+  0368  FX bit=6 val=12
+  0371  FX bit=1 val=12
+  0374  PALETTE -5 -9 -9 9 1
+  0380  PALETTE -6 -9 -9 9 1
+  0386  PALETTE -7 -9 -9 9 1
+  0392  PALETTE -8 -9 -9 9 1
+  0398  PALETTE -9 -9 -9 9 1
+  0404  PALETTE -1 -9 -9 9 1
+  0410  PALETTE -11 -9 -9 9 1
+  0416  PALETTE -12 -9 -9 9 1
+  0422  PALETTE -13 -9 -9 9 1
+  0428  PALETTE -14 -9 -9 9 1
+  0434  PALETTE -15 -9 -9 9 1
+  0440  PALETTE -16 -9 -9 9 1
+  0446  PALETTE 21 20 20 40 1
+  0452  PALETTE 22 10 10 30 1
+  0458  AFTER2 10 17
+  0461  SOUND 104(5CHOC.SND) count=1 rate=0
+  0466  END
+
+T22  on hit key=-1 (obj#1 VEHIC01.3D id=1 @[-832, -15, 760]) param=3 (damage kind (0 = any))
+  0467  FX bit=99 val=99
+  0470  FX bit=1 val=10
+  0473  FX bit=6 val=10
+  0476  FX bit=3 val=10
+  0479  SOUND 104(5CHOC.SND) count=1 rate=0
+  0484  IF_VAR gvar11 == 1
+  0488  SKIP 14
+  0490  STAT_SUB 2 10
+  0493  PALETTE -5 -9 9 -9 1
+  0499  PALETTE -6 -9 9 -9 1
+  0505  PALETTE -7 -9 9 -9 1
+  0511  PALETTE -8 -9 9 -9 1
+  0517  PALETTE -9 -9 9 -9 1
+  0523  PALETTE -10 -9 9 -9 1
+  0529  PALETTE -11 -9 9 -9 1
+  0535  PALETTE -12 -9 9 -9 1
+  0541  PALETTE -13 -9 9 -9 1
+  0547  PALETTE -14 -9 9 -9 1
+  0553  PALETTE -15 -9 9 -9 1
+  0559  PALETTE -16 -9 9 -9 1
+  0565  PALETTE 21 20 40 20 1
+  0571  PALETTE 22 10 30 10 1
+  0577  AFTER2 10 17
+  0580  END
+  0581  MSG #65
+  0583  END
+
+T23  on hit key=-1 (obj#1 VEHIC01.3D id=1 @[-832, -15, 760]) param=5 (damage kind (0 = any))
+  0584  FX bit=99 val=99
+  0587  STAT_ADD 1 1
+  0590  FX bit=1 val=10
+  0593  FX bit=7 val=10
+  0596  FX bit=8 val=4
+  0599  PALETTE -5 9 -9 -2 1
+  0605  PALETTE -6 9 -9 -2 1
+  0611  PALETTE -7 9 -9 -2 1
+  0617  PALETTE -8 9 -9 -2 1
+  0623  PALETTE -9 9 -9 -2 1
+  0629  PALETTE -10 9 -9 -2 1
+  0635  PALETTE -11 9 -9 -2 1
+  0641  PALETTE -12 9 -9 -2 1
+  0647  PALETTE -13 9 -9 -2 1
+  0653  PALETTE -14 9 -9 -2 1
+  0659  PALETTE -15 9 -9 -2 1
+  0665  PALETTE -16 5 -5 -5 1
+  0671  PALETTE 21 40 20 20 1
+  0677  PALETTE 22 30 10 10 1
+  0683  AFTER2 10 17
+  0686  SOUND 104(5CHOC.SND) count=1 rate=0
+  0691  END
+
+T24  on hit key=-1 (obj#1 VEHIC01.3D id=1 @[-832, -15, 760]) param=7 (damage kind (0 = any))
+
+T25  on hit key=-1 (obj#1 VEHIC01.3D id=1 @[-832, -15, 760]) param=8 (damage kind (0 = any))
+  0692  FX bit=99 val=99
+  0695  FX bit=8 val=4
+  0698  CALL 88
+  0700  END
+
+T26  on hit key=-1 (obj#1 VEHIC01.3D id=1 @[-832, -15, 760]) param=9 (damage kind (0 = any))
+  0701  FX bit=99 val=99
+  0704  FX bit=6 val=3
+  0707  FX bit=4 val=3
+  0710  AFTER 5 15
+  0713  SOUND 104(5CHOC.SND) count=1 rate=0
+  0718  END
+
+T27  on hit key=-1 (obj#1 VEHIC01.3D id=1 @[-832, -15, 760]) param=12 (damage kind (0 = any))
+
+T28  on hit key=-1 (obj#1 VEHIC01.3D id=1 @[-832, -15, 760]) param=13 (damage kind (0 = any))
+  0719  FX bit=99 val=99
+  0722  FX bit=9 val=3
+  0725  FX bit=1 val=3
+  0728  SOUND 104(5CHOC.SND) count=1 rate=0
+  0733  END
+
+T29  on hit key=-1 (obj#1 VEHIC01.3D id=1 @[-832, -15, 760]) param=96 (damage kind (0 = any))
+  0734  FX bit=10 val=99
+  0737  CALL 16
+  0739  END
+
+T30  on hit key=-1 (obj#1 VEHIC01.3D id=1 @[-832, -15, 760]) param=98 (damage kind (0 = any))
+  0740  SOUND 104(5CHOC.SND) count=1 rate=0
+  0745  END
+
+T31  on hit key=88 (id 88 = any NPC (ids 31..99)) param=1 (damage kind (0 = any))
+  0746  FX bit=99 val=99
+  0749  CALL 81
+  0751  END
+
+T32  on hit key=88 (id 88 = any NPC (ids 31..99)) param=3 (damage kind (0 = any))
+  0752  FX bit=99 val=99
+  0755  CALL 83
+  0757  END
+
+T33  on hit key=88 (id 88 = any NPC (ids 31..99)) param=5 (damage kind (0 = any))
+  0758  FX bit=99 val=99
+  0761  CALL 85
+  0763  END
+
+T34  on hit key=88 (id 88 = any NPC (ids 31..99)) param=7 (damage kind (0 = any))
+  0764  FX bit=99 val=99
+  0767  CALL 87
+  0769  END
+
+T35  on hit key=88 (id 88 = any NPC (ids 31..99)) param=8 (damage kind (0 = any))
+  0770  FX bit=99 val=99
+  0773  CALL 88
+  0775  END
+
+T36  on hit key=88 (id 88 = any NPC (ids 31..99)) param=9 (damage kind (0 = any))
+  0776  FX bit=99 val=99
+  0779  CALL 89
+  0781  END
+
+T37  on hit key=88 (id 88 = any NPC (ids 31..99)) param=13 (damage kind (0 = any))
+
+T38  on hit key=88 (id 88 = any NPC (ids 31..99)) param=12 (damage kind (0 = any))
+  0782  FX bit=99 val=99
+  0785  CALL 92
+  0787  END
+
+T39  on hit key=88 (id 88 = any NPC (ids 31..99)) param=96 (damage kind (0 = any))
+
+T40  on hit key=88 (id 88 = any NPC (ids 31..99)) param=98 (damage kind (0 = any))
+  0788  FX bit=99 val=99
+  0791  FX bit=10 val=99
+  0794  CALL 16
+  0796  END
+
+T41  on action key=800 (id 800 = ids 800..809) param=84 (item activated) w4=-1 ()
+  0797  SET_VAR self 10
+  0801  MSG "Robot guard"
+  0803  END
+
+T42  on hit key=800 (id 800 = ids 800..809) param=98 (damage kind (0 = any))
+  0804  SET_VAR self 0
+  0808  FX bit=10 val=99
+  0811  FX bit=9 val=99
+  0814  CALL 16
+  0816  END
+
+T43  on hit key=800 (id 800 = ids 800..809) param=1 (damage kind (0 = any))
+  0817  SET_VAR self 0
+  0821  ACTOR_STOP self
+  0824  MSG "1BROBY.CMP"
+  0826  CALL 81
+  0828  END
+
+T44  on hit key=800 (id 800 = ids 800..809) param=0 (damage kind (0 = any))
+  0829  FX bit=10 val=99
+  0832  SET_VAR self 0
+  0836  CALL 16
+  0838  END
+
+T45  on hit key=810 (id 810) param=0 (damage kind (0 = any))
+  0839  FX bit=10 val=99
+  0842  CALL 88
+  0844  END
+
+T46  on hit key=0 (self) param=1 (damage kind (0 = any))
+  0845  FX bit=99 val=99
+  0848  FX bit=1 val=99
+  0851  FX bit=6 val=99
+  0854  END
+
+T47  on hit key=0 (self) param=2 (damage kind (0 = any))
+  0855  FX bit=99 val=99
+  0858  FX bit=1 val=4
+  0861  END
+
+T48  on hit key=0 (self) param=3 (damage kind (0 = any))
+  0862  FX bit=99 val=99
+  0865  FX bit=1 val=4
+  0868  FX bit=6 val=4
+  0871  FX bit=12 val=4
+  0874  FX bit=3 val=4
+  0877  END
+
+T49  on hit key=0 (self) param=5 (damage kind (0 = any))
+  0878  FX bit=99 val=99
+  0881  FX bit=1 val=4
+  0884  FX bit=7 val=99
+  0887  FX bit=8 val=4
+  0890  END
+
+T50  on hit key=0 (self) param=7 (damage kind (0 = any))
+  0891  FX bit=99 val=99
+  0894  FX bit=1 val=2
+  0897  FX bit=12 val=2
+  0900  CALL 16
+  0902  END
+
+T51  on hit key=0 (self) param=9 (damage kind (0 = any))
+  0903  FX bit=99 val=99
+  0906  FX bit=6 val=3
+  0909  END
+
+T52  on hit key=0 (self) param=12 (damage kind (0 = any)) w4=-1 ()
+  0910  FX bit=99 val=99
+  0913  FX bit=9 val=3
+  0916  FX bit=1 val=3
+  0919  END
+
+T53  on hit key=0 (self) param=13 (damage kind (0 = any))
+  0920  FX bit=99 val=99
+  0923  FX bit=9 val=3
+  0926  FX bit=1 val=3
+  0929  END
+
+T54  on label key=81 (label 81) param=255 ()
+  0930  FX bit=6 val=12
+  0933  SOUND 103(3CHOCMOU.SND) count=1 rate=0
+  0938  END
+
+T55  on label key=83 (label 83) param=255 ()
+  0939  FX bit=1 val=10
+  0942  FX bit=6 val=10
+  0945  FX bit=3 val=10
+  0948  SOUND 103(3CHOCMOU.SND) count=1 rate=0
+  0953  END
+
+T56  on label key=85 (label 85) param=255 ()
+  0954  FX bit=1 val=10
+  0957  FX bit=7 val=10
+  0960  FX bit=8 val=10
+  0963  SOUND 103(3CHOCMOU.SND) count=1 rate=0
+  0968  END
+
+T57  on label key=87 (label 87) param=255 ()
+  0969  FX bit=9 val=4
+  0972  CALL 16
+  0974  END
+
+T58  on label key=88 (label 88) param=255 () w4=-1 ()
+  0975  FX bit=9 val=4
+  0978  CALL 16
+  0980  END
+
+T59  on label key=89 (label 89) param=255 () w4=-1 ()
+  0981  FX bit=1 val=9
+  0984  FX bit=6 val=9
+  0987  SOUND 103(3CHOCMOU.SND) count=1 rate=0
+  0992  END
+
+T60  on label key=92 (label 92) param=255 () w4=-1 ()
+  0993  FX bit=9 val=3
+  0996  FX bit=1 val=3
+  0999  SOUND 103(3CHOCMOU.SND) count=1 rate=0
+  1004  END

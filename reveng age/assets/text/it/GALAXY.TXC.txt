@@ -1,0 +1,47 @@
+[PLANET0]
+Dari
+Pianetoide
+senza interesse
+
+.
+
+[PLANET1]
+Kharma
+Gigante gassoso
+riserva d'energia
+per il sistema Metick
+.
+
+[PLANET2]
+Kaiser
+Pianeta principale
+Governato da S.E.
+Konrad Lonasi
+.
+
+[PLANET3]
+Stix
+Pianeta minerario
+sotto-sfruttato
+.
+
+[PLANET4]
+Sabra
+Riserva ecologica
+.
+
+[PLANET5]
+Falien
+Mondo prigione
+.
+
+[PLANET6]
+RAA IV
+Stella verde
+.
+
+[TEST]
+Testo
+Video
+.
+

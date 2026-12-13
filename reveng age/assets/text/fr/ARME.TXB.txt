@@ -1,0 +1,68 @@
+[LASER]
+LASER
+Arme à rayon laser
+Dépense d'énergie: 10%
+Usage: destruction
+Nota: peut déclencher
+certains pièges
+.
+
+[ETOUR]
+ETOURDISSEUR
+Arme à flux sonique
+Dépense d'énergie: 10%
+Usage: immobilisation
+Nota: effet très
+momentané
+.
+
+[GAZ]
+LANCE-GAZ
+Projecteur de gaz fluo
+Dépense d'énergie: 20%
+Usage: étouffement
+Nota: détruit oxygène
+environnant
+.
+
+[FUSION]
+FUSIL A FUSION
+Lanceur de plasma
+Dépense d'énergie: 30%
+Usage: destruction
+Nota: augmente la
+température interne
+.
+
+[SPHEROGEL]
+SPHEROGEL
+Projecteur de gaz cryo
+Dépense d'énergie: 10%
+Usage: immobilisation
+Nota: peut geler les
+mécanimes fragiles
+.
+
+[GRENADE]
+GRENADE
+Bombe A jetable
+Dépense d'énergie: 0%
+Usage: destruction
+Nota: inefficace
+contre écrans Béta
+.
+
+[MINE]
+MINE
+Bombe neutrogénique
+Dépense d'énergie: 0%
+Usage: destruction
+Nota: déclenchement
+par proximité ou par
+programmation
+.
+
+[TEST]
+Action
+Fonction
+.

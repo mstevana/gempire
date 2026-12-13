@@ -1,0 +1,19 @@
+; M9_00.DAT  (715 bytes, planet 9 sub-level 0, 2D view, window height 200 px)  strings: English
+; 0 NPCs, 11 creature species, 2 triggers, 3 bytes of bytecode
+;   species id2  hp=26  name=None
+;   species id3  hp=40  name=None
+;   species id4  hp=30  name=None
+;   species id5  hp=70  name=and better off dead than lying...
+;   species id6  hp=80  name=None
+;   species id7  hp=60  name=None
+;   species id8  hp=24  name=None
+;   species id9  hp=60  name=None
+;   species id10 hp=90  name=None
+;   species id11 hp=100 name=None
+;   species id12 hp=22  name=None
+
+T0   on action key=WORLD param=99(use/new-game(hi))
+
+T1   on action key=WORLD param=98(new-game(lo))
+  0000  MSG "The Bouyonskubs are barking "
+  0002  END

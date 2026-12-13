@@ -1,0 +1,46 @@
+# EXPRESS  header [-1, 5, 19, 13, 2, 150, 0, 700, 0, -32704]
+mtllib vga.mtl
+v 13 0 -21
+v 22 0 0
+v -8 0 -30
+v -8 0 30
+v 13 0 21
+v -8 6 42
+v -8 6 -42
+v 34 6 0
+v -33 0 -31
+v -33 0 31
+v 22 6 30
+v 22 6 -30
+v 34 0 -42
+v 34 0 42
+v -26 0 -42
+v -26 0 42
+v -33 40 -30
+v 2 2 0
+v -33 20 -30
+usemtl p10
+f 4 5 11 6
+usemtl p12
+f 1 3 7 12
+usemtl p0
+f 13 15 7
+usemtl p12
+f 14 6 16
+f 14 11 6
+usemtl p212
+f 6 10 16
+usemtl p9
+f 13 7 12
+usemtl p212
+f 7 15 9
+usemtl p10
+f 14 13 12 11
+usemtl p11
+f 5 1 12 11
+usemtl p14
+f 9 7 3
+usemtl p12
+f 6 10 4
+usemtl p212
+l 9 17

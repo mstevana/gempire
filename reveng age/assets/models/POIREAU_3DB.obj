@@ -1,0 +1,17 @@
+# POIREAU_3DB  header [-1, 5, 9, 3, 1, 100, 0, -1, 0, -32704]
+mtllib vga.mtl
+v 0 0 -4
+v 0 0 4
+v 4 0 0
+v -4 0 0
+v 0 0 0
+v 5 10 -5
+v 5 10 5
+v -1 8 0
+v 0 4 0
+usemtl p4
+f 3 2 4 1
+usemtl p6
+l 5 8
+usemtl p2
+f 8 7 6

@@ -1,0 +1,23 @@
+# PANADMI  header [-1, 5, 13, 4, 1, 20, 0, 200, 0, -32704]
+mtllib vga.mtl
+v 10 0 4
+v -10 0 4
+v 0 0 -6
+v 3 0 7
+v 0 0 10
+v -3 0 7
+v 8 0 -1
+v 5 0 -4
+v 9 0 -5
+v -5 0 -4
+v -8 0 -1
+v -9 0 -5
+v 0 0 0
+usemtl p212
+f 3 2 1
+usemtl p15
+f 6 5 4
+usemtl p2
+f 9 8 7
+usemtl p3
+f 12 11 10

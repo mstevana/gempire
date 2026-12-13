@@ -1,0 +1,303 @@
+0
+KOMPASS
+
+Der Kompass dient zur Erkennung
+
+Ihrer Position in der Welt:
+
+Norden=0# Osten=90# Süden=180# Westen=270#
+.
+3
+HITZEALARM
+
+Blinkt, wenn die Temperatur
+
+in Ihrem Physcraft au weit ANSTEIGT.
+
+REGUL'AIR zum Abkühlen einsetzen
+.
+2
+THERMOMETER
+
+Kursor im Zentrum = Optimale Temperatur
+
+Vorherrschend rot = Hitze nimmt zu
+
+Vorherrschend blau = Kälte verschärft sich
+.
+1
+KÄLTEALARM
+
+Blinkt, wenn die Temperatur
+
+in Ihrem Physcraft zu weit ABSINKT
+
+REGUL'AIR zum Aufheizen einsetzen
+.
+4
+SAUERSTOFFALARM
+
+Blinkt, wenn Ihr Sauerstoffvorrat
+zur Neige geht
+Sie müssen schleunigst eine Sauerstoff-
+kugel oder einen Mediblock finden
+.
+5
+SAUERSTOFFNIVEAU
+
+Gibt Ihren Sauerstoffvorrat an
+
+VORSICHT: der Verbrauch hängt von
+
+der Umgebung ab, in der Sie sind
+.
+6
+KAMPFDOSISALARM
+
+Blinkt, wenn Ihre Abwehr- oder 
+
+Angriffskapazität zu 
+
+niedrig ist 
+.
+7
+KAMPFDOSISNIVEAU
+
+Gibt Ihre Abwehr- oder Angriffs-
+
+kapazität an. Das Niveau sinkt, wenn
+
+Sie Ihre Waffen oder Schild einsetzen
+.
+8
+üBERLEBENSANZEIGER
+
+VORSICHT! Blinkt, wenn Ihre
+
+Lebensenergie zu weit absinkt
+
+Sie müssen rasch Abhilfe finden!
+.
+9
+üBERLEBENSNIVEAU
+
+Die grüne Anzeige gibt Ihre Lebens-
+
+energie an - VORSICHT! Ständig überwachen!
+.
+10
+DIALOGANZEIGER
+
+Blinkt, wenn ein Gesprächspartner
+
+mit Ihnen reden möchte
+
+Daraufhin Knopf KOMMUNIKATION drücken
+.
+11
+DIALOGANZEIGER
+
+Blinkt, wenn ein Gesprächspartner 
+
+mit Ihnen reden möchte
+
+Daraufhin Knopf KOMMUNIKATION drücken
+.
+12
+KOMMUNIKATIONSFENSTER
+
+Hier kommen Nachrichten von Ihrem
+
+Bordcomputer an. Außerdem vielleicht
+
+auch manche Nachrichten von Außen
+.
+13
+ERKLÄRUNGEN ZUM ARMATURENBRETT
+
+Mit der Maus an den Abschnitten des
+ARMATURENBRETTES entlangfahren:
+so erhalten Sie alle praktischen Infos
+.
+14
+RADAR
+
+Ihre Position ist der rote Punkt im 
+
+Zentrum. Blau = Wesen  Grün = Tier
+
+Weiß = Sauerstoff in Umlaufbahn
+.
+15
+VORHER GEWÄHLTER GEGENSTAND
+
+Sie können dieses Objekt wählen,
+
+indem Sie darauf klicken. Dann erscheint
+
+es im Hauptwahlbereich
+.
+16
+VORHER GEWÄHLTER GEGENSTAND
+
+Sie können dieses Objekt wählen,
+
+indem Sie darauf klicken. Dann erscheint
+
+es im Hauptwahlbereich
+.
+17
+HAUTWAHLBEREICH
+
+Auf diesen Bildschirm klicken, um
+
+das enthaltene Objekt zu aktivieren.
+
+Entaktivieren: nochmals dort klicken
+.
+18
+ZUR AUFNAHME EINES OBJEKTS INS INVENTAR
+
+Wenn Sie das Objekt "haben", HIER
+
+klicken. Zum sofortigen Einsatz auf
+
+Hauptwahlbildschirm klicken
+.
+19
+UM EIN OBJEKT LOSZUWERDEN
+
+In den Hauptwahlbereich bringen,
+
+dann HIER klicken
+.
+20
+GESCHOSSMODUS
+
+Um Sauerstoff aus der Umlaufbahn zu 
+
+erhalten, Laser anwählen und HIER 
+
+klicken. Ausstieg: Maus rechts klicken
+
+.
+21
+ZUGANG ZUM INVENTAR
+
+Auf ein Objekt klicken, um es ins In-
+
+ventar oder die Wahlbereiche zu bringen
+
+Rechts klicken zum Weiterspielen
+.
+22
+SPIELMENü
+
+NEW = neue Spielrunde
+LOAD = gespeicherte Spielrunde laden
+SAVE = eine laufende Partie speichern
+QUIT = aus dem Spiel aussteigen
+ABOUT = Informationen
+PAUSE = vorläufige Unterbrechung
+.
+23
+AUSSENANSICHT
+
+
+Mit den Pfeilen können Sie 
+
+den Standort Ihrer Kamera verändern
+.
+24
+DOKUMENTATION
+
+Sie sind in der Abteilung Dokumentation
+
+Um aus jeder Spielsituation anzufragen,
+
+HIER klicken
+.
+25
+KOMMUNIKATION
+
+Um mit einem Gesprächspartner Kontakt
+
+zu nehmen, auf ihn klicken, dann diesen
+
+Knopf betätigen
+.
+26
+SCHUTZSCHILD VERSTÄRKEN
+
+Vorsicht! Je stärker der Schutzschild,
+
+umso geringer Ihre Waffenwirkung...
+
+Den Energieverbrauch genau überwachen!
+.
+27
+SCHUTZSCHILD ABSCHWÄCHEN
+
+Vorsicht! Je schwächer der Schild,
+
+umso wirkungsvoller sind Ihre Waffen...
+
+Aber Sie werden leichter verwundbar!
+.
+29
+WAFFENSCHLAGKRAFT VERSTÄRKEN
+
+Vorsicht! Je wirkungsvoller Ihre Waffe,
+
+umso geringer der Schutzschild. Auch
+
+ändert sich Verbrauch je nach Waffe!
+
+.
+28
+WAFFENSCHLAGKRAFT VERRINGERN
+
+Vorsicht! Je schwächer Ihre Waffe,
+
+umso besser der Schutz. Auch ändert
+
+sich der Verbrauch je nach Waffe!
+
+.
+30
+STÄRKE DES SCHUTZSCHIRMS
+
+Diese (in blau) ist gekoppelt
+
+mit der Waffenstärke (in rot)
+
+.
+31
+DURCHSCHLAGSKRAFT DER WAFFE
+
+Diese (in rot) ist gekoppelt
+
+mit der Schutzwirkung (in blau)
+
+.
+32
+INFORMATION
+
+Diese Bildschirmfenster gibt den
+
+Namen des angewählten Objekts an.
+.
+33
+RADAR
+
+Bildschirm zeigt die Objekte an, 
+
+die in Ihrer Umgebung vorhanden sind
+
+.
+-1
+
+KLICKEN für Ausstieg aus der DOKUMENTATION
+
+
+.

@@ -1,0 +1,25 @@
+# STAND02  header [-1, 5, 9, 8, 1, 70, 0, 1000, 0, -32704]
+mtllib vga.mtl
+v -5 15 -10
+v 5 15 -10
+v 15 0 -10
+v -15 0 -10
+v -15 0 0
+v 15 0 0
+v 25 8 8
+v -25 8 8
+v 0 4 -1
+usemtl p4
+f 1 2 3 4
+usemtl p7
+f 2 6 5 1
+usemtl p5
+f 7 3 2
+usemtl p6
+f 6 2 7
+f 5 8 1
+usemtl p5
+f 1 4 8
+usemtl p4
+f 7 6 3
+f 5 8 4

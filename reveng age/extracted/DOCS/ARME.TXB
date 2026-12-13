@@ -1,0 +1,69 @@
+[LASER]
+LASER
+Arme … rayon laser
+D‚pense d'‚nergie: 10%
+Usage: destruction
+Nota: peut d‚clencher
+certains piŠges
+.
+
+[ETOUR]
+ETOURDISSEUR
+Arme … flux sonique
+D‚pense d'‚nergie: 10%
+Usage: immobilisation
+Nota: effet trŠs
+momentan‚
+.
+
+[GAZ]
+LANCE-GAZ
+Projecteur de gaz fluo
+D‚pense d'‚nergie: 20%
+Usage: ‚touffement
+Nota: d‚truit oxygŠne
+environnant
+.
+
+[FUSION]
+FUSIL A FUSION
+Lanceur de plasma
+D‚pense d'‚nergie: 30%
+Usage: destruction
+Nota: augmente la
+temp‚rature interne
+.
+
+[SPHEROGEL]
+SPHEROGEL
+Projecteur de gaz cryo
+D‚pense d'‚nergie: 10%
+Usage: immobilisation
+Nota: peut geler les
+m‚canimes fragiles
+.
+
+[GRENADE]
+GRENADE
+Bombe A jetable
+D‚pense d'‚nergie: 0%
+Usage: destruction
+Nota: inefficace
+contre ‚crans B‚ta
+.
+
+[MINE]
+MINE
+Bombe neutrog‚nique
+D‚pense d'‚nergie: 0%
+Usage: destruction
+Nota: d‚clenchement
+par proximit‚ ou par
+programmation
+.
+
+[TEST]
+Action
+Fonction
+.
+

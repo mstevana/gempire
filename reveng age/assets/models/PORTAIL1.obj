@@ -1,0 +1,39 @@
+# PORTAIL1  header [-1, 5, 15, 12, 1, 100, 0, 800, 0, -32704]
+mtllib vga.mtl
+v -25 30 0
+v -5 0 0
+v -25 0 10
+v -25 0 -10
+v -70 20 0
+v 70 20 0
+v 60 0 -10
+v -60 0 -10
+v -60 0 10
+v 0 0 0
+v 25 30 0
+v 25 0 -10
+v 25 0 10
+v 60 0 10
+v 0 12 0
+usemtl p12
+f 1 4 2
+f 11 10 12
+usemtl p13
+f 10 11 13
+f 2 3 1
+usemtl p11
+f 7 12 11
+usemtl p12
+f 6 7 11
+usemtl p13
+f 6 11 14
+usemtl p14
+f 14 11 13
+usemtl p11
+f 1 4 8
+usemtl p12
+f 1 8 5
+usemtl p13
+f 1 5 9
+usemtl p14
+f 1 9 3

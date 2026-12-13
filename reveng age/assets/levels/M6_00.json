@@ -1,0 +1,2672 @@
+{
+ "file": "M6_00.DAT",
+ "size": 2190,
+ "planet": 6,
+ "sublevel": 0,
+ "level_code": 600,
+ "strings_lang": "A",
+ "header": {
+  "byte0": 140,
+  "byte1": 140,
+  "mode": "2D view, window height 140 px"
+ },
+ "creature_species": [
+  {
+   "id": 2,
+   "name_str": 38,
+   "name": "«Good luck, my friend!»",
+   "f02": 0,
+   "f03": 4,
+   "hp": 26,
+   "f06": 50,
+   "f07": 13,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 16,
+   "f0B": 15,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "26 00 00 04 1a 00 32 0d 03 00 10 0f 0f 00"
+  },
+  {
+   "id": 3,
+   "name_str": 23,
+   "name": "«You've got to go to the factory!»",
+   "f02": 4,
+   "f03": 0,
+   "hp": 40,
+   "f06": 15,
+   "f07": 20,
+   "f08": 3,
+   "f09": 15,
+   "f0A": 47,
+   "f0B": 49,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "17 00 04 00 28 00 0f 14 03 0f 2f 31 0f 00"
+  },
+  {
+   "id": 4,
+   "name_str": 27,
+   "name": "«The Gravitik bomb is there!»",
+   "f02": 4,
+   "f03": 246,
+   "hp": 30,
+   "f06": 20,
+   "f07": 15,
+   "f08": 3,
+   "f09": 8,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "1b 00 04 f6 1e 00 14 0f 03 08 36 38 0f 00"
+  },
+  {
+   "id": 5,
+   "name_str": 19,
+   "name": "«I'll say no more...»",
+   "f02": 2,
+   "f03": 0,
+   "hp": 70,
+   "f06": 20,
+   "f07": 35,
+   "f08": 3,
+   "f09": 15,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 5,
+   "f0D": 0,
+   "raw": "13 00 02 00 46 00 14 23 03 0f 36 38 05 00"
+  },
+  {
+   "id": 6,
+   "name_str": 26,
+   "name": "«Did you go to the Tekno factory?»",
+   "f02": 5,
+   "f03": 0,
+   "hp": 80,
+   "f06": 25,
+   "f07": 40,
+   "f08": 3,
+   "f09": 8,
+   "f0A": 47,
+   "f0B": 49,
+   "f0C": 20,
+   "f0D": 0,
+   "raw": "1a 00 05 00 50 00 19 28 03 08 2f 31 14 00"
+  },
+  {
+   "id": 7,
+   "name_str": 34,
+   "name": "«Greetings, wise imperial envoy.»",
+   "f02": 5,
+   "f03": 251,
+   "hp": 60,
+   "f06": 15,
+   "f07": 30,
+   "f08": 3,
+   "f09": 10,
+   "f0A": 4,
+   "f0B": 12,
+   "f0C": 1,
+   "f0D": 0,
+   "raw": "22 00 05 fb 3c 00 0f 1e 03 0a 04 0c 01 00"
+  },
+  {
+   "id": 8,
+   "name_str": 36,
+   "name": "«Can't you find the church?»",
+   "f02": 5,
+   "f03": 246,
+   "hp": 24,
+   "f06": 10,
+   "f07": 12,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 4,
+   "f0B": 12,
+   "f0C": 10,
+   "f0D": 0,
+   "raw": "24 00 05 f6 18 00 0a 0c 03 00 04 0c 0a 00"
+  },
+  {
+   "id": 9,
+   "name_str": 20,
+   "name": "«Your health!»",
+   "f02": 4,
+   "f03": 0,
+   "hp": 60,
+   "f06": 25,
+   "f07": 30,
+   "f08": 3,
+   "f09": 15,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "14 00 04 00 3c 00 19 1e 03 0f 36 38 0f 00"
+  },
+  {
+   "id": 10,
+   "name_str": 21,
+   "name": "«Want to leave the bar? Yes/No!»",
+   "f02": 5,
+   "f03": 0,
+   "hp": 90,
+   "f06": 25,
+   "f07": 45,
+   "f08": 3,
+   "f09": 18,
+   "f0A": 47,
+   "f0B": 49,
+   "f0C": 5,
+   "f0D": 0,
+   "raw": "15 00 05 00 5a 00 19 2d 03 12 2f 31 05 00"
+  },
+  {
+   "id": 11,
+   "name_str": 22,
+   "name": "«See you around!»",
+   "f02": 4,
+   "f03": 0,
+   "hp": 100,
+   "f06": 25,
+   "f07": 50,
+   "f08": 3,
+   "f09": 18,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 25,
+   "f0D": 0,
+   "raw": "16 00 04 00 64 00 19 32 03 12 36 38 19 00"
+  },
+  {
+   "id": 12,
+   "name_str": 38,
+   "name": "«Good luck, my friend!»",
+   "f02": 4,
+   "f03": 0,
+   "hp": 22,
+   "f06": 50,
+   "f07": 11,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 11,
+   "f0B": 13,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "26 00 04 00 16 00 32 0b 03 00 0b 0d 0f 00"
+  }
+ ],
+ "segment_repeaters": [],
+ "list_27ce": [],
+ "list_27f0": [],
+ "word_27d0": 1525,
+ "params": [
+  900,
+  25,
+  20,
+  10,
+  575,
+  75,
+  580,
+  30,
+  200,
+  100,
+  10,
+  100,
+  700,
+  10,
+  10,
+  5,
+  120,
+  60,
+  45,
+  90,
+  48,
+  224,
+  1,
+  0,
+  256,
+  70,
+  25,
+  100,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "npcs": [],
+ "sounds": [],
+ "strings": [
+  "Text Error",
+  "«Can I help you?...»",
+  "«Leave me alone!»",
+  "«OK, that's enough!»\\«I've nothing to say!»",
+  "«Clik!!!»",
+  "«Clak!!!»",
+  "«My name is Manuelle...»",
+  "«Mmmh!... See you in another game.»",
+  "«A new guy in the Centaurians bar!»",
+  "«Hello! I'm your contact on Kaiser!»",
+  "«Bad news, Dale has disappeared.»",
+  "«Ask that weird beside me!»",
+  "«He knows the whole story...»",
+  "«That's all I know!»\\«I can only repeat myself...»",
+  "«What's wrong with you!?!»",
+  "«Nyark... Nyark...»",
+  "«I know who took Dale...»",
+  "«You must trade a Gravitik bomb»\\«to get her back...»",
+  "«Go and find one, then!...»\\«Otherwise!...»",
+  "«I'll say no more...»",
+  "«Your health!»",
+  "«Want to leave the bar? Yes/No!»",
+  "«See you around!»",
+  "«You've got to go to the factory!»",
+  "«You'll find this pass useful...»",
+  "«You again?!?»",
+  "«Did you go to the Tekno factory?»",
+  "«The Gravitik bomb is there!»",
+  "«He works for General Massadeh»",
+  "«They're plotting against Lonasi!...»",
+  "«Go to the factory with the pass!»",
+  "«Good luck!»",
+  "«Good day, noble imperial brother!»",
+  "«I can tell you no more, brother!»\\«Go to the church!»",
+  "«Greetings, wise imperial envoy.»",
+  "«Courage, and don't trust anyone!»\\«The streets of Shade aren't safe!»",
+  "«Can't you find the church?»",
+  "«Hi, old comrade!»",
+  "«Good luck, my friend!»",
+  "«Look at our sad loverboy!»\\«Nyark, Nyark!»",
+  "«You must go fast now!...»\\«Lonasi refuses any audiences»",
+  "«Hurry to Lonasi's palace!»",
+  "«Good luck!»\\«You'll find Dale!»",
+  "«You've got the bomb?!?»",
+  "«Hurry if you want to see her...»\\«Nyark Nyark!»",
+  "«If you see the Governor...»\\ «Not a word about us, or else!»",
+  "«The only possible way...»\\«past the church, then to the west.»",
+  "«There are many guards and traps!»",
+  "",
+  "",
+  "«My name is Mother Lio!»",
+  "«Yes, our church has a DARC»\\«Thanks be to Rachnou.»",
+  "«I can give you a pass...»\\«Use it to return to our church!»",
+  "«May Rachnou peace be with you!»",
+  "«Our Teknopopesse, Karin Gestalt,»\\«told me of your mission...»",
+  "«Only the DARC can save us!»",
+  "«Save us from the robots!»\\«Goodbye...»",
+  "«She's south-west of the town!»\\«After the forest...»",
+  "«Careful, there are octopuses!»\\«The priests adore this creature...»",
+  "«Anyway...»\\«He won't last long!»",
+  "«General Massadeh will mangle him!»\\«Big fat idiot!»"
+ ],
+ "code_size": 708,
+ "triggers": [
+  {
+   "index": 0,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 98,
+   "offset": 0
+  },
+  {
+   "index": 1,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 99,
+   "offset": 0
+  },
+  {
+   "index": 2,
+   "key": 1,
+   "key_ref": "obj#1",
+   "w2_reload": 10,
+   "w4_filter_or_counter": 10,
+   "event": 41,
+   "event_name": "near_repeat",
+   "param": 0,
+   "offset": 182
+  },
+  {
+   "index": 3,
+   "key": 1,
+   "key_ref": "obj#1",
+   "w2_reload": 12,
+   "w4_filter_or_counter": 12,
+   "event": 41,
+   "event_name": "near_repeat",
+   "param": 0,
+   "offset": 185
+  },
+  {
+   "index": 4,
+   "key": 30,
+   "key_ref": 30,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 188
+  },
+  {
+   "index": 5,
+   "key": 31,
+   "key_ref": 31,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 191
+  },
+  {
+   "index": 6,
+   "key": 32,
+   "key_ref": 32,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 194
+  },
+  {
+   "index": 7,
+   "key": -1000,
+   "key_ref": "hotspot0",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 0,
+   "offset": 201
+  },
+  {
+   "index": 8,
+   "key": -1012,
+   "key_ref": "hotspot12",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 0,
+   "offset": 213
+  },
+  {
+   "index": 9,
+   "key": -1011,
+   "key_ref": "hotspot11",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 0,
+   "offset": 218
+  },
+  {
+   "index": 10,
+   "key": -1001,
+   "key_ref": "hotspot1",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 0,
+   "offset": 242
+  },
+  {
+   "index": 11,
+   "key": -1002,
+   "key_ref": "hotspot2",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 0,
+   "offset": 270
+  },
+  {
+   "index": 12,
+   "key": -1007,
+   "key_ref": "hotspot7",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 0,
+   "offset": 292
+  },
+  {
+   "index": 13,
+   "key": 40,
+   "key_ref": 40,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 314
+  },
+  {
+   "index": 14,
+   "key": 41,
+   "key_ref": 41,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 317
+  },
+  {
+   "index": 15,
+   "key": 42,
+   "key_ref": 42,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 320
+  },
+  {
+   "index": 16,
+   "key": 43,
+   "key_ref": 43,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 323
+  },
+  {
+   "index": 17,
+   "key": 44,
+   "key_ref": 44,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 330
+  },
+  {
+   "index": 18,
+   "key": 45,
+   "key_ref": 45,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 333
+  },
+  {
+   "index": 19,
+   "key": 46,
+   "key_ref": 46,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 336
+  },
+  {
+   "index": 20,
+   "key": 47,
+   "key_ref": 47,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 339
+  },
+  {
+   "index": 21,
+   "key": 48,
+   "key_ref": 48,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 342
+  },
+  {
+   "index": 22,
+   "key": 49,
+   "key_ref": 49,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 349
+  },
+  {
+   "index": 23,
+   "key": 50,
+   "key_ref": 50,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 352
+  },
+  {
+   "index": 24,
+   "key": 51,
+   "key_ref": 51,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 360
+  },
+  {
+   "index": 25,
+   "key": -1003,
+   "key_ref": "hotspot3",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 50,
+   "offset": 367
+  },
+  {
+   "index": 26,
+   "key": 60,
+   "key_ref": 60,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 379
+  },
+  {
+   "index": 27,
+   "key": 61,
+   "key_ref": 61,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 382
+  },
+  {
+   "index": 28,
+   "key": 62,
+   "key_ref": 62,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 388
+  },
+  {
+   "index": 29,
+   "key": 63,
+   "key_ref": 63,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 398
+  },
+  {
+   "index": 30,
+   "key": 64,
+   "key_ref": 64,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 404
+  },
+  {
+   "index": 31,
+   "key": -1008,
+   "key_ref": "hotspot8",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 50,
+   "offset": 411
+  },
+  {
+   "index": 32,
+   "key": -1005,
+   "key_ref": "hotspot5",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 0,
+   "offset": 420
+  },
+  {
+   "index": 33,
+   "key": -1006,
+   "key_ref": "hotspot6",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 0,
+   "offset": 420
+  },
+  {
+   "index": 34,
+   "key": -1014,
+   "key_ref": "hotspot14",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 50,
+   "offset": 420
+  },
+  {
+   "index": 35,
+   "key": 87,
+   "key_ref": 87,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 425
+  },
+  {
+   "index": 36,
+   "key": 1,
+   "key_ref": 1,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 443
+  },
+  {
+   "index": 37,
+   "key": 2,
+   "key_ref": 2,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 452
+  },
+  {
+   "index": 38,
+   "key": 3,
+   "key_ref": 3,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 457
+  },
+  {
+   "index": 39,
+   "key": 100,
+   "key_ref": 100,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 472
+  },
+  {
+   "index": 40,
+   "key": 101,
+   "key_ref": 101,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 475
+  },
+  {
+   "index": 41,
+   "key": 102,
+   "key_ref": 102,
+   "w2_reload": 0,
+   "w4_filter_or_counter": -1,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 478
+  },
+  {
+   "index": 42,
+   "key": 103,
+   "key_ref": 103,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 481
+  },
+  {
+   "index": 43,
+   "key": 104,
+   "key_ref": 104,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 484
+  },
+  {
+   "index": 44,
+   "key": 105,
+   "key_ref": 105,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 487
+  },
+  {
+   "index": 45,
+   "key": 106,
+   "key_ref": 106,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 490
+  },
+  {
+   "index": 46,
+   "key": -1003,
+   "key_ref": "hotspot3",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 51,
+   "offset": 496
+  },
+  {
+   "index": 47,
+   "key": 110,
+   "key_ref": 110,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 516
+  },
+  {
+   "index": 48,
+   "key": 111,
+   "key_ref": 111,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 519
+  },
+  {
+   "index": 49,
+   "key": 112,
+   "key_ref": 112,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 522
+  },
+  {
+   "index": 50,
+   "key": 113,
+   "key_ref": 113,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 525
+  },
+  {
+   "index": 51,
+   "key": 114,
+   "key_ref": 114,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 528
+  },
+  {
+   "index": 52,
+   "key": 115,
+   "key_ref": 115,
+   "w2_reload": 0,
+   "w4_filter_or_counter": -1,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 531
+  },
+  {
+   "index": 53,
+   "key": -1009,
+   "key_ref": "hotspot9",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 52,
+   "offset": 542
+  },
+  {
+   "index": 54,
+   "key": 120,
+   "key_ref": 120,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 562
+  },
+  {
+   "index": 55,
+   "key": 121,
+   "key_ref": 121,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 565
+  },
+  {
+   "index": 56,
+   "key": 122,
+   "key_ref": 122,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 568
+  },
+  {
+   "index": 57,
+   "key": 123,
+   "key_ref": 123,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 571
+  },
+  {
+   "index": 58,
+   "key": 124,
+   "key_ref": 124,
+   "w2_reload": 0,
+   "w4_filter_or_counter": -1,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 574
+  },
+  {
+   "index": 59,
+   "key": -1010,
+   "key_ref": "hotspot10",
+   "w2_reload": 0,
+   "w4_filter_or_counter": -1,
+   "event": 16,
+   "event_name": "action",
+   "param": 52,
+   "offset": 577
+  },
+  {
+   "index": 60,
+   "key": 130,
+   "key_ref": 130,
+   "w2_reload": 0,
+   "w4_filter_or_counter": -1,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 599
+  },
+  {
+   "index": 61,
+   "key": 131,
+   "key_ref": 131,
+   "w2_reload": 0,
+   "w4_filter_or_counter": -1,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 602
+  },
+  {
+   "index": 62,
+   "key": 132,
+   "key_ref": 132,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 605
+  },
+  {
+   "index": 63,
+   "key": 133,
+   "key_ref": 133,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 608
+  },
+  {
+   "index": 64,
+   "key": 134,
+   "key_ref": 134,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 611
+  },
+  {
+   "index": 65,
+   "key": -1003,
+   "key_ref": "hotspot3",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 53,
+   "offset": 621
+  },
+  {
+   "index": 66,
+   "key": 140,
+   "key_ref": 140,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 635
+  },
+  {
+   "index": 67,
+   "key": 141,
+   "key_ref": 141,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 638
+  },
+  {
+   "index": 68,
+   "key": 142,
+   "key_ref": 142,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 641
+  },
+  {
+   "index": 69,
+   "key": 143,
+   "key_ref": 143,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 644
+  },
+  {
+   "index": 70,
+   "key": 144,
+   "key_ref": 144,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 647
+  },
+  {
+   "index": 71,
+   "key": -1003,
+   "key_ref": "hotspot3",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 54,
+   "offset": 657
+  },
+  {
+   "index": 72,
+   "key": 150,
+   "key_ref": 150,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 671
+  },
+  {
+   "index": 73,
+   "key": 151,
+   "key_ref": 151,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 674
+  },
+  {
+   "index": 74,
+   "key": 152,
+   "key_ref": 152,
+   "w2_reload": 0,
+   "w4_filter_or_counter": -1,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 677
+  },
+  {
+   "index": 75,
+   "key": 153,
+   "key_ref": 153,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 680
+  },
+  {
+   "index": 76,
+   "key": 154,
+   "key_ref": 154,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 683
+  },
+  {
+   "index": 77,
+   "key": 155,
+   "key_ref": 155,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 686
+  },
+  {
+   "index": 78,
+   "key": -1008,
+   "key_ref": "hotspot8",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 54,
+   "offset": 696
+  }
+ ],
+ "script": [
+  {
+   "pc": 0,
+   "op": 68,
+   "text": "SET_CLICK_ACTION gvar20+50"
+  },
+  {
+   "pc": 3,
+   "op": 60,
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 5,
+   "op": 55,
+   "text": "HOTSPOT 10 0"
+  },
+  {
+   "pc": 8,
+   "op": 36,
+   "text": "IF_VAR gvar20 == 0"
+  },
+  {
+   "pc": 12,
+   "op": 37,
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 14,
+   "op": 37,
+   "text": "SKIP 8"
+  },
+  {
+   "pc": 16,
+   "op": 51,
+   "text": "ANIM_START 14 1 0"
+  },
+  {
+   "pc": 20,
+   "op": 51,
+   "text": "ANIM_START 5 1 0"
+  },
+  {
+   "pc": 24,
+   "op": 51,
+   "text": "ANIM_START 16 1 0"
+  },
+  {
+   "pc": 28,
+   "op": 53,
+   "text": "ANIM_STOP 16"
+  },
+  {
+   "pc": 30,
+   "op": 51,
+   "text": "ANIM_START 0 4 0"
+  },
+  {
+   "pc": 34,
+   "op": 51,
+   "text": "ANIM_START 9 4 0"
+  },
+  {
+   "pc": 38,
+   "op": 2,
+   "text": "MSG \"«A new guy in the Centaurians bar!»\""
+  },
+  {
+   "pc": 40,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 41,
+   "op": 36,
+   "text": "IF_VAR gvar20 == 1"
+  },
+  {
+   "pc": 45,
+   "op": 37,
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 47,
+   "op": 37,
+   "text": "SKIP 6"
+  },
+  {
+   "pc": 49,
+   "op": 51,
+   "text": "ANIM_START 6 1 0"
+  },
+  {
+   "pc": 53,
+   "op": 51,
+   "text": "ANIM_START 7 1 0"
+  },
+  {
+   "pc": 57,
+   "op": 51,
+   "text": "ANIM_START 14 1 0"
+  },
+  {
+   "pc": 61,
+   "op": 51,
+   "text": "ANIM_START 5 1 0"
+  },
+  {
+   "pc": 65,
+   "op": 51,
+   "text": "ANIM_START 0 1 0"
+  },
+  {
+   "pc": 69,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 70,
+   "op": 36,
+   "text": "IF_VAR gvar20 == 2"
+  },
+  {
+   "pc": 74,
+   "op": 37,
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 76,
+   "op": 37,
+   "text": "SKIP 12"
+  },
+  {
+   "pc": 78,
+   "op": 55,
+   "text": "HOTSPOT 10 1"
+  },
+  {
+   "pc": 81,
+   "op": 55,
+   "text": "HOTSPOT 8 0"
+  },
+  {
+   "pc": 84,
+   "op": 55,
+   "text": "HOTSPOT 2 0"
+  },
+  {
+   "pc": 87,
+   "op": 55,
+   "text": "HOTSPOT 7 0"
+  },
+  {
+   "pc": 90,
+   "op": 51,
+   "text": "ANIM_START 6 1 0"
+  },
+  {
+   "pc": 94,
+   "op": 51,
+   "text": "ANIM_START 7 1 0"
+  },
+  {
+   "pc": 98,
+   "op": 51,
+   "text": "ANIM_START 14 1 0"
+  },
+  {
+   "pc": 102,
+   "op": 51,
+   "text": "ANIM_START 16 1 0"
+  },
+  {
+   "pc": 106,
+   "op": 51,
+   "text": "ANIM_START 5 1 0"
+  },
+  {
+   "pc": 110,
+   "op": 51,
+   "text": "ANIM_START 11 1 0"
+  },
+  {
+   "pc": 114,
+   "op": 51,
+   "text": "ANIM_START 10 4 0"
+  },
+  {
+   "pc": 118,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 119,
+   "op": 36,
+   "text": "IF_VAR gvar20 == 3"
+  },
+  {
+   "pc": 123,
+   "op": 37,
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 125,
+   "op": 37,
+   "text": "SKIP 6"
+  },
+  {
+   "pc": 127,
+   "op": 51,
+   "text": "ANIM_START 6 1 0"
+  },
+  {
+   "pc": 131,
+   "op": 51,
+   "text": "ANIM_START 7 1 0"
+  },
+  {
+   "pc": 135,
+   "op": 51,
+   "text": "ANIM_START 14 1 0"
+  },
+  {
+   "pc": 139,
+   "op": 51,
+   "text": "ANIM_START 5 1 0"
+  },
+  {
+   "pc": 143,
+   "op": 51,
+   "text": "ANIM_START 0 1 0"
+  },
+  {
+   "pc": 147,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 148,
+   "op": 36,
+   "text": "IF_VAR gvar20 == 4"
+  },
+  {
+   "pc": 152,
+   "op": 37,
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 154,
+   "op": 37,
+   "text": "SKIP 8"
+  },
+  {
+   "pc": 156,
+   "op": 51,
+   "text": "ANIM_START 14 0 0"
+  },
+  {
+   "pc": 160,
+   "op": 51,
+   "text": "ANIM_START 5 1 0"
+  },
+  {
+   "pc": 164,
+   "op": 51,
+   "text": "ANIM_START 16 1 0"
+  },
+  {
+   "pc": 168,
+   "op": 53,
+   "text": "ANIM_STOP 16"
+  },
+  {
+   "pc": 170,
+   "op": 51,
+   "text": "ANIM_START 0 4 0"
+  },
+  {
+   "pc": 174,
+   "op": 51,
+   "text": "ANIM_START 9 4 0"
+  },
+  {
+   "pc": 178,
+   "op": 2,
+   "text": "MSG \"«Look at our sad loverboy!»\\«Nyark, Nyark!»\""
+  },
+  {
+   "pc": 180,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 181,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 182,
+   "op": 12,
+   "text": "CALL 1"
+  },
+  {
+   "pc": 184,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 185,
+   "op": 12,
+   "text": "CALL 2"
+  },
+  {
+   "pc": 187,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 188,
+   "op": 2,
+   "text": "MSG \"«Can I help you?...»\""
+  },
+  {
+   "pc": 190,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 191,
+   "op": 2,
+   "text": "MSG \"«Leave me alone!»\""
+  },
+  {
+   "pc": 193,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 194,
+   "op": 2,
+   "text": "MSG \"«OK, that's enough!»\\«I've nothing to say!»\""
+  },
+  {
+   "pc": 196,
+   "op": 35,
+   "text": "SET_VAR obj#3 1"
+  },
+  {
+   "pc": 200,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 201,
+   "op": 51,
+   "text": "ANIM_START 4 0 0"
+  },
+  {
+   "pc": 205,
+   "op": 66,
+   "text": "CALL_VAR label(obj#3.var + 30)"
+  },
+  {
+   "pc": 209,
+   "op": 67,
+   "text": "INC_VAR obj#3"
+  },
+  {
+   "pc": 212,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 213,
+   "op": 51,
+   "text": "ANIM_START 13 0 0"
+  },
+  {
+   "pc": 217,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 218,
+   "op": 36,
+   "text": "IF_VAR obj#20.var == 1"
+  },
+  {
+   "pc": 222,
+   "op": 37,
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 224,
+   "op": 53,
+   "text": "ANIM_STOP 5"
+  },
+  {
+   "pc": 226,
+   "op": 2,
+   "text": "MSG \"«Clik!!!»\""
+  },
+  {
+   "pc": 228,
+   "op": 35,
+   "text": "SET_VAR obj#20 1"
+  },
+  {
+   "pc": 232,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 233,
+   "op": 54,
+   "text": "ANIM_RESUME 5"
+  },
+  {
+   "pc": 235,
+   "op": 2,
+   "text": "MSG \"«Clak!!!»\""
+  },
+  {
+   "pc": 237,
+   "op": 35,
+   "text": "SET_VAR obj#20 0"
+  },
+  {
+   "pc": 241,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 242,
+   "op": 36,
+   "text": "IF_VAR obj#4.var == 1"
+  },
+  {
+   "pc": 246,
+   "op": 37,
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 248,
+   "op": 51,
+   "text": "ANIM_START 15 0 0"
+  },
+  {
+   "pc": 252,
+   "op": 2,
+   "text": "MSG \"«My name is Manuelle...»\""
+  },
+  {
+   "pc": 254,
+   "op": 35,
+   "text": "SET_VAR obj#4 1"
+  },
+  {
+   "pc": 258,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 259,
+   "op": 51,
+   "text": "ANIM_START 15 8 1"
+  },
+  {
+   "pc": 263,
+   "op": 2,
+   "text": "MSG \"«Mmmh!... See you in another game.»\""
+  },
+  {
+   "pc": 265,
+   "op": 35,
+   "text": "SET_VAR obj#4 0"
+  },
+  {
+   "pc": 269,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 270,
+   "op": 36,
+   "text": "IF_VAR obj#5.var == 1"
+  },
+  {
+   "pc": 274,
+   "op": 37,
+   "text": "SKIP 3"
+  },
+  {
+   "pc": 276,
+   "op": 51,
+   "text": "ANIM_START 6 1 0"
+  },
+  {
+   "pc": 280,
+   "op": 35,
+   "text": "SET_VAR obj#5 1"
+  },
+  {
+   "pc": 284,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 285,
+   "op": 53,
+   "text": "ANIM_STOP 6"
+  },
+  {
+   "pc": 287,
+   "op": 35,
+   "text": "SET_VAR obj#5 0"
+  },
+  {
+   "pc": 291,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 292,
+   "op": 36,
+   "text": "IF_VAR obj#6.var == 1"
+  },
+  {
+   "pc": 296,
+   "op": 37,
+   "text": "SKIP 3"
+  },
+  {
+   "pc": 298,
+   "op": 51,
+   "text": "ANIM_START 7 1 0"
+  },
+  {
+   "pc": 302,
+   "op": 35,
+   "text": "SET_VAR obj#6 1"
+  },
+  {
+   "pc": 306,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 307,
+   "op": 53,
+   "text": "ANIM_STOP 7"
+  },
+  {
+   "pc": 309,
+   "op": 35,
+   "text": "SET_VAR obj#6 0"
+  },
+  {
+   "pc": 313,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 314,
+   "op": 2,
+   "text": "MSG \"«Hello! I'm your contact on Kaiser!»\""
+  },
+  {
+   "pc": 316,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 317,
+   "op": 2,
+   "text": "MSG \"«Bad news, Dale has disappeared.»\""
+  },
+  {
+   "pc": 319,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 320,
+   "op": 2,
+   "text": "MSG \"«Ask that weird beside me!»\""
+  },
+  {
+   "pc": 322,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 323,
+   "op": 2,
+   "text": "MSG \"«He knows the whole story...»\""
+  },
+  {
+   "pc": 325,
+   "op": 35,
+   "text": "SET_VAR obj#9 1"
+  },
+  {
+   "pc": 329,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 330,
+   "op": 2,
+   "text": "MSG \"«That's all I know!»\\«I can only repeat myself...»\""
+  },
+  {
+   "pc": 332,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 333,
+   "op": 2,
+   "text": "MSG \"«Bad news, Dale has disappeared.»\""
+  },
+  {
+   "pc": 335,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 336,
+   "op": 2,
+   "text": "MSG \"«Ask that weird beside me!»\""
+  },
+  {
+   "pc": 338,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 339,
+   "op": 2,
+   "text": "MSG \"«He knows the whole story...»\""
+  },
+  {
+   "pc": 341,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 342,
+   "op": 2,
+   "text": "MSG \"«What's wrong with you!?!»\""
+  },
+  {
+   "pc": 344,
+   "op": 35,
+   "text": "SET_VAR obj#8 4"
+  },
+  {
+   "pc": 348,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 349,
+   "op": 2,
+   "text": "MSG \"«You've got to go to the factory!»\""
+  },
+  {
+   "pc": 351,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 352,
+   "op": 2,
+   "text": "MSG \"«You'll find this pass useful...»\""
+  },
+  {
+   "pc": 354,
+   "op": 22,
+   "text": "ITEM_PUT item29"
+  },
+  {
+   "pc": 356,
+   "op": 70,
+   "text": "AFTER 3 87"
+  },
+  {
+   "pc": 359,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 360,
+   "op": 2,
+   "text": "MSG \"«You'll find this pass useful...»\""
+  },
+  {
+   "pc": 362,
+   "op": 35,
+   "text": "SET_VAR obj#8 10"
+  },
+  {
+   "pc": 366,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 367,
+   "op": 51,
+   "text": "ANIM_START 1 2 0"
+  },
+  {
+   "pc": 371,
+   "op": 66,
+   "text": "CALL_VAR label(obj#8.var + 40)"
+  },
+  {
+   "pc": 375,
+   "op": 67,
+   "text": "INC_VAR obj#8"
+  },
+  {
+   "pc": 378,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 379,
+   "op": 2,
+   "text": "MSG \"«Nyark... Nyark...»\""
+  },
+  {
+   "pc": 381,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 382,
+   "op": 2,
+   "text": "MSG \"«I know who took Dale...»\""
+  },
+  {
+   "pc": 384,
+   "op": 67,
+   "text": "INC_VAR obj#9"
+  },
+  {
+   "pc": 387,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 388,
+   "op": 2,
+   "text": "MSG \"«You must trade a Gravitik bomb»\\«to get her back...»\""
+  },
+  {
+   "pc": 390,
+   "op": 67,
+   "text": "INC_VAR obj#9"
+  },
+  {
+   "pc": 393,
+   "op": 35,
+   "text": "SET_VAR obj#8 9"
+  },
+  {
+   "pc": 397,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 398,
+   "op": 2,
+   "text": "MSG \"«Go and find one, then!...»\\«Otherwise!...»\""
+  },
+  {
+   "pc": 400,
+   "op": 67,
+   "text": "INC_VAR obj#9"
+  },
+  {
+   "pc": 403,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 404,
+   "op": 2,
+   "text": "MSG \"«I'll say no more...»\""
+  },
+  {
+   "pc": 406,
+   "op": 35,
+   "text": "SET_VAR obj#9 0"
+  },
+  {
+   "pc": 410,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 411,
+   "op": 51,
+   "text": "ANIM_START 9 4 0"
+  },
+  {
+   "pc": 415,
+   "op": 66,
+   "text": "CALL_VAR label(obj#9.var + 60)"
+  },
+  {
+   "pc": 419,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 420,
+   "op": 2,
+   "text": "MSG \"«Your health!»\""
+  },
+  {
+   "pc": 422,
+   "op": 12,
+   "text": "CALL 1"
+  },
+  {
+   "pc": 424,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 425,
+   "op": 2,
+   "text": "MSG \"«See you around!»\""
+  },
+  {
+   "pc": 427,
+   "op": 12,
+   "text": "CALL 3"
+  },
+  {
+   "pc": 429,
+   "op": 65,
+   "text": "SET_GVAR gvar90 = 1"
+  },
+  {
+   "pc": 432,
+   "op": 65,
+   "text": "SET_GVAR gvar24 = 0"
+  },
+  {
+   "pc": 435,
+   "op": 20,
+   "text": "EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 442,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 443,
+   "op": 51,
+   "text": "ANIM_START 2 0 0"
+  },
+  {
+   "pc": 447,
+   "op": 51,
+   "text": "ANIM_START 8 2 3"
+  },
+  {
+   "pc": 451,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 452,
+   "op": 51,
+   "text": "ANIM_START 13 0 0"
+  },
+  {
+   "pc": 456,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 457,
+   "op": 36,
+   "text": "IF_VAR gvar20 == 0"
+  },
+  {
+   "pc": 461,
+   "op": 37,
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 463,
+   "op": 37,
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 465,
+   "op": 65,
+   "text": "SET_GVAR gvar20 = 1"
+  },
+  {
+   "pc": 468,
+   "op": 65,
+   "text": "SET_GVAR gvar22 = 1"
+  },
+  {
+   "pc": 471,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 472,
+   "op": 2,
+   "text": "MSG \"«You again?!?»\""
+  },
+  {
+   "pc": 474,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 475,
+   "op": 2,
+   "text": "MSG \"«Did you go to the Tekno factory?»\""
+  },
+  {
+   "pc": 477,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 478,
+   "op": 2,
+   "text": "MSG \"«The Gravitik bomb is there!»\""
+  },
+  {
+   "pc": 480,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 481,
+   "op": 2,
+   "text": "MSG \"«He works for General Massadeh»\""
+  },
+  {
+   "pc": 483,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 484,
+   "op": 2,
+   "text": "MSG \"«They're plotting against Lonasi!...»\""
+  },
+  {
+   "pc": 486,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 487,
+   "op": 2,
+   "text": "MSG \"«Go to the factory with the pass!»\""
+  },
+  {
+   "pc": 489,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 490,
+   "op": 2,
+   "text": "MSG \"«Good luck!»\""
+  },
+  {
+   "pc": 492,
+   "op": 70,
+   "text": "AFTER 10 87"
+  },
+  {
+   "pc": 495,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 496,
+   "op": 36,
+   "text": "IF_VAR obj#8.var == 7"
+  },
+  {
+   "pc": 500,
+   "op": 37,
+   "text": "SKIP 4"
+  },
+  {
+   "pc": 502,
+   "op": 53,
+   "text": "ANIM_STOP 0"
+  },
+  {
+   "pc": 504,
+   "op": 51,
+   "text": "ANIM_START 1 2 0"
+  },
+  {
+   "pc": 508,
+   "op": 66,
+   "text": "CALL_VAR label(obj#8.var + 100)"
+  },
+  {
+   "pc": 512,
+   "op": 67,
+   "text": "INC_VAR obj#8"
+  },
+  {
+   "pc": 515,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 516,
+   "op": 2,
+   "text": "MSG \"«Good day, noble imperial brother!»\""
+  },
+  {
+   "pc": 518,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 519,
+   "op": 2,
+   "text": "MSG \"«My name is Mother Lio!»\""
+  },
+  {
+   "pc": 521,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 522,
+   "op": 2,
+   "text": "MSG \"«Yes, our church has a DARC»\\«Thanks be to Rachnou.»\""
+  },
+  {
+   "pc": 524,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 525,
+   "op": 2,
+   "text": "MSG \"«I can give you a pass...»\\«Use it to return to our church!»\""
+  },
+  {
+   "pc": 527,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 528,
+   "op": 2,
+   "text": "MSG \"«May Rachnou peace be with you!»\""
+  },
+  {
+   "pc": 530,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 531,
+   "op": 2,
+   "text": "MSG \"«I can tell you no more, brother!»\\«Go to the church!»\""
+  },
+  {
+   "pc": 533,
+   "op": 65,
+   "text": "SET_GVAR gvar20 = 3"
+  },
+  {
+   "pc": 536,
+   "op": 22,
+   "text": "ITEM_PUT item28"
+  },
+  {
+   "pc": 538,
+   "op": 70,
+   "text": "AFTER 10 87"
+  },
+  {
+   "pc": 541,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 542,
+   "op": 51,
+   "text": "ANIM_START 10 4 0"
+  },
+  {
+   "pc": 546,
+   "op": 66,
+   "text": "CALL_VAR label(obj#10.var + 110)"
+  },
+  {
+   "pc": 550,
+   "op": 67,
+   "text": "INC_VAR obj#10"
+  },
+  {
+   "pc": 553,
+   "op": 36,
+   "text": "IF_VAR obj#10.var == 6"
+  },
+  {
+   "pc": 557,
+   "op": 35,
+   "text": "SET_VAR obj#10 5"
+  },
+  {
+   "pc": 561,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 562,
+   "op": 2,
+   "text": "MSG \"«Greetings, wise imperial envoy.»\""
+  },
+  {
+   "pc": 564,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 565,
+   "op": 2,
+   "text": "MSG \"«Our Teknopopesse, Karin Gestalt,»\\«told me of your mission...»\""
+  },
+  {
+   "pc": 567,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 568,
+   "op": 2,
+   "text": "MSG \"«Only the DARC can save us!»\""
+  },
+  {
+   "pc": 570,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 571,
+   "op": 2,
+   "text": "MSG \"«Save us from the robots!»\\«Goodbye...»\""
+  },
+  {
+   "pc": 573,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 574,
+   "op": 2,
+   "text": "MSG \"«Courage, and don't trust anyone!»\\«The streets of Shade aren't safe!»\""
+  },
+  {
+   "pc": 576,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 577,
+   "op": 53,
+   "text": "ANIM_STOP 11"
+  },
+  {
+   "pc": 579,
+   "op": 51,
+   "text": "ANIM_START 12 2 11"
+  },
+  {
+   "pc": 583,
+   "op": 66,
+   "text": "CALL_VAR label(obj#11.var + 120)"
+  },
+  {
+   "pc": 587,
+   "op": 67,
+   "text": "INC_VAR obj#11"
+  },
+  {
+   "pc": 590,
+   "op": 36,
+   "text": "IF_VAR obj#11.var == 5"
+  },
+  {
+   "pc": 594,
+   "op": 35,
+   "text": "SET_VAR obj#11 4"
+  },
+  {
+   "pc": 598,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 599,
+   "op": 2,
+   "text": "MSG \"«Hi, old comrade!»\""
+  },
+  {
+   "pc": 601,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 602,
+   "op": 2,
+   "text": "MSG \"«Can't you find the church?»\""
+  },
+  {
+   "pc": 604,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 605,
+   "op": 2,
+   "text": "MSG \"«She's south-west of the town!»\\«After the forest...»\""
+  },
+  {
+   "pc": 607,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 608,
+   "op": 2,
+   "text": "MSG \"«Careful, there are octopuses!»\\«The priests adore this creature...»\""
+  },
+  {
+   "pc": 610,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 611,
+   "op": 2,
+   "text": "MSG \"«Good luck, my friend!»\""
+  },
+  {
+   "pc": 613,
+   "op": 35,
+   "text": "SET_VAR obj#8 3"
+  },
+  {
+   "pc": 617,
+   "op": 70,
+   "text": "AFTER 10 87"
+  },
+  {
+   "pc": 620,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 621,
+   "op": 53,
+   "text": "ANIM_STOP 0"
+  },
+  {
+   "pc": 623,
+   "op": 51,
+   "text": "ANIM_START 1 2 0"
+  },
+  {
+   "pc": 627,
+   "op": 66,
+   "text": "CALL_VAR label(obj#8.var + 130)"
+  },
+  {
+   "pc": 631,
+   "op": 67,
+   "text": "INC_VAR obj#8"
+  },
+  {
+   "pc": 634,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 635,
+   "op": 2,
+   "text": "MSG \"«You must go fast now!...»\\«Lonasi refuses any audiences»\""
+  },
+  {
+   "pc": 637,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 638,
+   "op": 2,
+   "text": "MSG \"«Hurry to Lonasi's palace!»\""
+  },
+  {
+   "pc": 640,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 641,
+   "op": 2,
+   "text": "MSG \"«The only possible way...»\\«past the church, then to the west.»\""
+  },
+  {
+   "pc": 643,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 644,
+   "op": 2,
+   "text": "MSG \"«There are many guards and traps!»\""
+  },
+  {
+   "pc": 646,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 647,
+   "op": 2,
+   "text": "MSG \"«Good luck!»\\«You'll find Dale!»\""
+  },
+  {
+   "pc": 649,
+   "op": 35,
+   "text": "SET_VAR obj#8 3"
+  },
+  {
+   "pc": 653,
+   "op": 70,
+   "text": "AFTER 10 87"
+  },
+  {
+   "pc": 656,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 657,
+   "op": 53,
+   "text": "ANIM_STOP 0"
+  },
+  {
+   "pc": 659,
+   "op": 51,
+   "text": "ANIM_START 1 2 0"
+  },
+  {
+   "pc": 663,
+   "op": 66,
+   "text": "CALL_VAR label(obj#8.var + 140)"
+  },
+  {
+   "pc": 667,
+   "op": 67,
+   "text": "INC_VAR obj#8"
+  },
+  {
+   "pc": 670,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 671,
+   "op": 2,
+   "text": "MSG \"«You've got the bomb?!?»\""
+  },
+  {
+   "pc": 673,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 674,
+   "op": 2,
+   "text": "MSG \"«Hurry if you want to see her...»\\«Nyark Nyark!»\""
+  },
+  {
+   "pc": 676,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 677,
+   "op": 2,
+   "text": "MSG \"«If you see the Governor...»\\ «Not a word about us, or else!»\""
+  },
+  {
+   "pc": 679,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 680,
+   "op": 2,
+   "text": "MSG \"«Anyway...»\\«He won't last long!»\""
+  },
+  {
+   "pc": 682,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 683,
+   "op": 2,
+   "text": "MSG \"«General Massadeh will mangle him!»\\«Big fat idiot!»\""
+  },
+  {
+   "pc": 685,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 686,
+   "op": 2,
+   "text": "MSG \"«Hurry if you want to see her...»\\«Nyark Nyark!»\""
+  },
+  {
+   "pc": 688,
+   "op": 35,
+   "text": "SET_VAR obj#9 4"
+  },
+  {
+   "pc": 692,
+   "op": 70,
+   "text": "AFTER 10 87"
+  },
+  {
+   "pc": 695,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 696,
+   "op": 51,
+   "text": "ANIM_START 9 4 0"
+  },
+  {
+   "pc": 700,
+   "op": 66,
+   "text": "CALL_VAR label(obj#9.var + 150)"
+  },
+  {
+   "pc": 704,
+   "op": 67,
+   "text": "INC_VAR obj#9"
+  },
+  {
+   "pc": 707,
+   "op": 0,
+   "text": "END"
+  }
+ ]
+}

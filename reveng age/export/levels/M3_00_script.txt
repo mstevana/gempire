@@ -1,0 +1,28 @@
+; M3_00.DAT (2d, 780 bytes): 0 entities, 7 species, 4 triggers, 36 bytes of bytecode; strings: English (A)
+;   species id2  hp=26  name=None
+;   species id3  hp=40  name=None
+;   species id4  hp=30  name=None
+;   species id6  hp=80  name=None
+;   species id7  hp=60  name=None
+;   species id8  hp=24  name=None
+;   species id12 hp=22  name=None
+
+T0   on action key=-999 (world) param=99 (fresh entry (high detail) / use)
+
+T1   on action key=-999 (world) param=98 (fresh entry (low detail))
+  0000  VIEW_MODE 0
+  0002  SOUND_LOAD 1
+  0004  AFTER 3 0
+  0007  END
+
+T2   on label key=0 (label 0) param=255 ()
+  0008  SAY dlg500 radius=10000
+  0013  SAY dlg499 radius=10000
+  0018  END
+
+T3   on seq_event_ES key=6 (code 6) param=255 ()
+  0019  SOUND 0(stop) count=0 rate=0
+  0024  SOUND_FREE 1
+  0026  VIEW_MODE 1
+  0028  EXTERN 5 1 0   ; goto_level(p=a,n=b)
+  0035  END

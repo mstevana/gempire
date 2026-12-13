@@ -1,0 +1,48 @@
+[PLANET0]
+Dari
+Planetoïde
+sín interés
+
+.
+
+[PLANET1]
+Kharma
+Gigante gaseoso
+reserva de energía
+para el sistema Mético.
+
+
+[PLANET2]
+Kaiser
+Planeta principal
+inicio de tu misión
+Gobernado por S.E.
+Konrad Lonasi
+.
+
+[PLANET3]
+Stix
+Planeta minero
+poco explotado
+.
+
+[PLANET4]
+Sabra
+Reserva ecológica
+.
+
+[PLANET5]
+Falien
+Mundo prisión
+.
+
+[PLANET6]
+RAA IV
+Estrella verde
+.
+
+[TEST]
+Texto
+Video
+.
+

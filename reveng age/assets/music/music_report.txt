@@ -1,0 +1,16 @@
+== EMPIRE2.MDY + EMPIRE2.TBR
+TBR {'version': (1, 0), 'count': 5, 'timbre_pos': 51, 'size': 331, 'consumed': 331, 'leftover': 0, 'gap_between_names_and_params': 0}; timbres ['brass1', 'strnlong', 'frhorn1', 'moogsynt', 'piano1']
+MDY header {'version': (1, 0), 'song_id': 0, 'name': '', 'ticks_per_beat': 240, 'beats_per_measure': 4, 'length_ticks': 7200, 'data_size': 1826, 'num_commands': 501, 'unused1': '0000000000000000', 'sound_mode': 0, 'pitch_bend_range': 1, 'base_tempo': 170, 'unused2': '0000000000000000'}
+MDY parse {'file_size': 1896, 'header_size': 70, 'data_size': 1826, 'consumed_data': 1826, 'leftover_in_data': 0, 'leftover_after_data': 0, 'end_marker': True, 'commands': 459, 'end_tick': 16681, 'warnings': []}
+events {'prog': 7, 'bend': 6, 'vol': 1, 'tempo': 1, 'on': 222, 'off': 222, 'end': 1}
+voices with notes [0, 1, 2, 3, 4, 5]
+tempo log [(0, 170, 680.2633979475485), (1, 58, 232.00116663426016)]; one pass 71.90 s; 1534 OPL writes
+WAV 73.90 s
+== AGE.MDY + AGE.TBR
+TBR {'version': (1, 0), 'count': 9, 'timbre_pos': 87, 'size': 591, 'consumed': 591, 'leftover': 0, 'gap_between_names_and_params': 0}; timbres ['frhorn1', 'piano4', 'tromb2', 'trumpet4', 'bdrum1', 'snare1', 'tom1', 'cymbal1', 'hihat1']
+MDY header {'version': (1, 0), 'song_id': 0, 'name': '', 'ticks_per_beat': 240, 'beats_per_measure': 4, 'length_ticks': 29040, 'data_size': 5167, 'num_commands': 1357, 'unused1': '0000000000000000', 'sound_mode': 1, 'pitch_bend_range': 1, 'base_tempo': 120, 'unused2': '0000000000000000'}
+MDY parse {'file_size': 5237, 'header_size': 70, 'data_size': 5167, 'consumed_data': 5167, 'leftover_in_data': 0, 'leftover_after_data': 0, 'end_marker': True, 'commands': 1348, 'end_tick': 29041, 'warnings': []}
+events {'prog': 9, 'bend': 9, 'vol': 3, 'tempo': 1, 'on': 663, 'off': 663, 'end': 1}
+voices with notes [0, 1, 2, 3, 4, 6, 7, 9, 10]
+tempo log [(0, 120, 480.15372233400404), (1, 90, 360.0428485214243)]; one pass 80.66 s; 2832 OPL writes
+WAV 82.66 s

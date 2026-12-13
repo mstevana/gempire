@@ -1,0 +1,251 @@
+0004 Borland C++ - Copyright 1991 Borland Intl.
+002F Divide error
+Abnormal program termination
+
+0092 Insert Save Game Disk
+00A8 Insert Disk %d
+00B7 Loading...
+01C4 Consult the colour chart in the
+01E4    box and type the number
+01FF corresponding with the colour
+021D of the space  :   
+0230 1 - red    2 - black  3 - yellow
+0251 4 - green  5 - blue   6 - white
+0271 7 - grey   8 - magenta
+0288    Consultate la tabella colori
+02A8 contenuta nella scatola e digitate
+02CB     il numero corrispondente.
+02E9 Lo spazio :   
+02F8 1 - rosso  2 - nero   3 - giallo
+0319 4 - verde  5 - blu    6 - bianco
+033A 7 - grigio 8 - malva
+034F  Mire en la carta de colores
+036C adjunto al software y escriba
+038A   el número correspondiente
+03A6      al campo de color : 
+03C0 1 - rojo   2 - negro  3 - amarillo
+03E3 4 - verde  5 - azul   6 - blanco
+0404 7 - gris   8 - malva
+0419 Schauen Sie auf dem der Software
+043A beiliegenden Farbraster nach und
+045B  tippen Sie die der jeweiligen
+047A   Farbe zugehörige Zahl ein : 
+0499 1 - rot    2 - schwartz 3 - Gelb 
+04DC 7 - grau   8 - malvenfarbig
+04F8  Consultez la grille de couleurs
+0519 fournie avec le logiciel et tapez
+053B   le chiffre correspondant à la
+055B       couleur de la case :   
+0579 1 - rouge  2 - noir   3 - jaune 
+059A 4 - vert   5 - bleu   6 - blanc
+05BA 7 - gris   8 - mauve
+05CF GRILLE6.RXY
+05DB GRILLE6.CMP
+05E7 GRILLE4
+0633 óodû₧P7#k52xt
+0662 ,eqRn¢₧
+0688 2Xî zä;%4P
+0758 ;2ùclMR
+07B2 %s.clt
+07B9 %s.imd
+07C0 DIO
+07C4 DEBUT.SND
+07CE EXPLO.SND
+07D8 COME.SND
+07E1 1OGTOM.CMP
+07EC 2OGTOM.CLT
+07F7 EMPIRE2.TBR
+0803 EMPIRE2.MDY
+080F DIO
+0813 DISK
+0818 CLA
+081C PUCE
+0821 TOM
+0828 BEADC
+08E7 
+*******************              WARNING               *******************
+
+0934 To run correctly, this program needs at least %ld bytes of free memory.
+
+097D You have only %ld bytes free.
+
+099C In case of malfunction, consult your manual.
+09CA 
+Do you want to Continue or Exit (C/E) ? 
+09F5 
+*******************              WARNING               *******************
+
+0A42 To run correctly, this program needs at least the line FILES=16 in the
+
+0A8A CONFIG.SYS file.
+
+0A9C In case of malfunction, consult your manual.
+0ACA 
+Do you want to Continue or Exit (C/E) ? 
+0AF4 INTRO.STK
+0AFE M0_00.3DW
+0B08 JVAISSO.ANI
+0B14 2DEMO.CLT
+0B1E 1DEMO.CMP
+0B28 1FOND1.CMP
+0B33 1SCROLL
+0B3B 2FOND2.CLT
+0B46 1FOND2.CMP
+0B51 2FOND1.CLT
+0B5C 1FOND2.CMP
+0B67 2FOND2.CLT
+0B72 1FOND1.CMP
+0B7D 2FOND1.CLT
+0B88 1PLANET.CMP
+0B94 2PLANET.CLT
+0BA0 2TITRE.ANI
+0BAB AGE.MDY
+0BB3 AGE.TBR
+0BBE AGAIN
+0BC4 RAM
+0BC8 Select your language :
+0BE4 Francais
+0BF2 Deutsch
+0BFF English
+0C0C Italiano
+0C1A Español
+0C22 Your choice : [ ]
+0C34 Warning ! Don't write-protect your disks
+0C5D Ram:%ld
+
+0C66 Need Microsoft Mouse to play.
+
+0C85 Advanced Galactic Empire Loading...
+
+0CAA (c) 1991 M.D.O.       (p) MARCIACQ Mathieu
+
+0CD6 
+Not enough ram.
+Limited version will play.
+
+0D03 INTRO.STK
+0D0D EMPIRE8.LET
+0D19 AGE1.SND
+0D22 AGE2.SND
+0D2B AGE3.SND
+0D34 CLIK.SND
+0D3D FUSEE.SND
+0D47 1OMPTEUR
+0D54 INTRO.ST%c
+0D5F 1OMODO.CMP
+0D6A 2OMODO.CLT
+0D75 EMPIRE.STK
+0D81 DOC 
+0D86 CUT
+0D8A EMPIRE
+0D91 DEMO
+0E90 ÇÇûÿ
+0E9B Ram:%d
+0EA2 Ram:1 MMax2=%08ld Size=%08ld %Fp
+0EC3 Ram:0 Size=%08ld %Fp
+0ED8 Ram:%d Ptr=%Fp
+0EE7    %06ld %06ld -%04d
+
+0EFD 
+--->>>    System_Err(%d)    <<---
+Appuyez sur TAB pour sortir de là
+
+0F45 C:\UTILS\SYSTEM.000
+0F5E Problème de timer70 dans un Delay
+0F80 Restant : %d
+0F8D Restant : %d
+0F9A Restant : %d
+0FA7 Divide Error !!! Tout kaput !!
+
+0FC7    %06ld %06ld %06ld %04d
+
+0FE2 Ram toute pleine
+0FF9 _DEBUG_
+1001 _BREAK_
+1009 LPT2
+100E NOSOUND
+1016 SOUND
+101C ADLIB
+1022 BLASTER
+102A MEDIA
+1030 SCARD
+1036 MOUSE
+103C KEY
+1040 VGA
+1044 EGA
+1048 CGA
+104C HGC
+1050 BPLT
+1055 SLOWCD
+105C BREAK
+1062 EXTERN
+1069 COM1
+106E VIDEO
+1074 COM2
+1079 DEBUG
+107F RECORD
+1086 CHK_MEM
+108E LG_GB
+1094 LG_FR
+109A LG_DE
+10A0 LG_IT
+10A6 LG_SP
+10B3 .STK
+10E8 Erreur de lecture
+10FA VGA
+10FE HGC
+1102 CGA
+1106 EGA
+110A MOUSE
+1110 KEY
+1115 BLASTER 
+111E MEDIA 
+1125 SCARD 
+112C SOUND 
+1133 ADLIB 
+113A NOSOUND
+1142  VIDEO
+1149  SLOWCD
+1151 LG_GB
+1157 LG_FR
+115D LG_DE
+1163 LG_IT
+1169 LG_SP
+116F BREAK
+1175 NOBREAK
+1180 .EXE
+1185 EXTERN
+118C PIM
+11B3 CGA
+11CD EGA
+11E7 VGA
+1201 HER
+121D  VGA 320x200, 256 %s.
+1233  EGA 320x200, 16 %s.
+1248  CGA 320x200, 4 %s.
+125C  HGC 720x348, 2 %s.
+1270 ALL.ASK
+1278 .RXY
+127D .CMP
+1288 me de timer70
+12A0 .ANI
+138A Bad MIDI status byte: %d
+
+13A4 SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS
+15D4 Trop de séquences
+15E6 DIST_CHK : %d
+15F4 DIST_CHK : %d
+1602 DIST_CHK : %d
+1610 DIST_CHK : %d
+161E Bad Seq
+1626 Inconnu 3D : %d
+1636 L'objet %d doit être libre 3 axes
+
+1659 Impossible de continuer
+1F33 COMPAQ
+1F98 PATH
+1F9D .COM
+1FA2 .EXE
+1FD3 EST
+1FD7 EDT
+1FDC (null)

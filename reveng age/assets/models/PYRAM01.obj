@@ -1,0 +1,17 @@
+# PYRAM01  header [-1, 5, 7, 4, 1, 100, 0, 1000, 0, -32704]
+mtllib vga.mtl
+v -20 0 20
+v 20 0 20
+v 0 0 -20
+v -7 20 7
+v 7 20 7
+v 0 20 -7
+v 0 12 4
+usemtl p11
+f 6 3 1 4
+usemtl p9
+f 4 1 2 5
+usemtl p12
+f 2 3 6 5
+usemtl p11
+f 5 6 4

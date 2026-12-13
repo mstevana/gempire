@@ -1,0 +1,20 @@
+# BADGTOUR  header [-1, 5, 9, 6, 1, 10, 0, 200, 0, -32768]
+mtllib vga.mtl
+v 4 9 0
+v -4 9 0
+v -4 0 0
+v 4 0 0
+v 3 8 0
+v 3 5 0
+v 0 8 0
+v -3 1 0
+v 0 5 0
+usemtl p2
+l 4 3
+l 4 1
+l 3 2
+l 2 1
+usemtl p0
+f 6 5 7
+usemtl p3
+f 6 7 8

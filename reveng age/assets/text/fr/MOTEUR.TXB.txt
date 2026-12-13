@@ -1,0 +1,6 @@
+BLOC MOTEUR
+Modulateur
+électro-magnétique
+alternatif à
+compensateur intégré
+Vitesse = 20 m/s

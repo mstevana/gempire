@@ -1,0 +1,6 @@
+NIV2B.CMP     off=     134 stored=   4275 packed=1 out=6582
+NIV3B.CMP     off=    4409 stored=   1559 packed=1 out=3969
+NIV4B.CMP     off=    5968 stored=   1282 packed=1 out=2571
+SPLIT.CMP     off=    7250 stored=    559 packed=1 out=3423
+BLOCSM.CMP    off=    7809 stored=    100 packed=1 out=154
+FONTS.CMP     off=    7909 stored=   6251 packed=1 out=13774

@@ -1,0 +1,72 @@
+# TETE05  header: -1 3 28 21 5 100 100 200 300 -32704
+mtllib ega.mtl
+v -7 21 3
+v -7 21 -3
+v -16 21 -5
+v -16 21 5
+v -16 26 3
+v -16 26 -3
+v -7 26 -3
+v -7 26 3
+v -4 26 0
+v -16 26 0
+v -18 32 0
+v -13 34 0
+v -8 33 0
+v -20 22 -2
+v -20 22 2
+v -20 20 2
+v -20 20 -2
+v -18 22 0
+v -10 23 0
+v -12 32 2
+v -14 25 -9
+v -14 25 9
+v -17 23 7
+v -17 23 -7
+v -13 23 -7
+v -13 23 7
+v -16 23 -7
+v -16 23 7
+usemtl c6
+f 17 16 15 14
+usemtl c12
+f 17 14 6
+usemtl c12
+f 17 6 3
+usemtl c6
+f 3 4 16 17
+usemtl c6
+f 14 10 6
+usemtl c12
+f 14 15 10
+usemtl c6
+f 15 5 10
+usemtl c12
+f 15 4 5
+usemtl c12
+f 15 16 4
+usemtl c12
+f 1 4 3 2
+usemtl c14
+f 1 2 9
+usemtl c12
+f 9 4 1
+usemtl c12
+f 9 2 3
+usemtl c13
+f 9 3 6
+usemtl c14
+f 9 6 5
+usemtl c13
+f 9 5 4
+usemtl c11
+f 10 11 12
+usemtl c10
+f 12 13 10
+usemtl c9
+f 13 9 10
+usemtl c13
+f 3 25 21 24
+usemtl c13
+f 4 23 22 26

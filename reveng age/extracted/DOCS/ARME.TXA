@@ -1,0 +1,69 @@
+[LASER]
+LASER
+Laser weapon
+Energy expended: 10%
+Use: destruction
+N.B.: may set off
+some traps
+.
+
+[ETOUR]
+STUNNER
+Sonic paralyzer
+Energy expended: 10%
+Use: immobilization
+N.B.: very brief
+effect
+.
+
+[GAZ]
+GAS PROJECTOR
+Fluo gas projector
+Energy expended: 20%
+Use: suffocation
+N.B.: destroys nearby
+oxygen
+.
+
+[FUSION]
+FUSION GUN
+Plasma launcher
+Energy expended: 30%
+Use: destruction
+N.B.: increases the
+internal temperature 
+.
+
+[SPHEROGEL]
+SPHEROGEL
+Projector of  gas
+Energy expended: 10%
+Use: immobilization
+N.B.: can freeze
+fragile mechanisms
+.
+
+[GRENADE]
+GRENADE
+Throwable A bomb
+Energy expended: 0%
+Use: destruction
+N.B.: ineffective
+against Beta screens
+.
+
+[MINE]
+MINE
+Neutron bomb
+Energy expended: 0%
+Use: destruction
+N.B.: triggered by
+by proximity or by
+programming
+.
+
+[TEST]
+Action
+Function
+.
+

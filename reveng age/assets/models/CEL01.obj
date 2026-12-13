@@ -1,0 +1,9 @@
+# CEL01  header [-1, 5, 4, 2, 1, 100, 0, 200, 0, -32768]
+mtllib vga.mtl
+v 0 0 0
+v 0 10 0
+v -5 5 0
+v -1 6 0
+usemtl p3
+l 1 2
+l 2 3

@@ -1,0 +1,21 @@
+; M2_01.DAT  (760 bytes, planet 2 sub-level 1, 2D view, window height 175 px)  strings: English
+; 0 NPCs, 7 creature species, 3 triggers, 15 bytes of bytecode
+;   species id2  hp=26  name=None
+;   species id3  hp=40  name=None
+;   species id4  hp=30  name=None
+;   species id6  hp=80  name=None
+;   species id7  hp=60  name=None
+;   species id8  hp=24  name=None
+;   species id12 hp=22  name=None
+
+T0   on action key=WORLD param=98(new-game(lo))
+
+T1   on action key=WORLD param=99(use/new-game(hi))
+  0000  SAY dlg900 radius=10000
+  0005  ACTOR_GOTO obj#2 1
+  0009  VIEW_MODE 0
+  0011  END
+
+T2   on seq_event_ES key=1 param=255
+  0012  VIEW_MODE 2
+  0014  END

@@ -1,0 +1,19 @@
+{
+ "game": "age",
+ "format": "age-room-1",
+ "level": "M2_01",
+ "view_height": 175,
+ "palette": "2S2_01.CLT",
+ "backdrop": "2S2_01.png",
+ "viewport_lrtb": [
+  0,
+  319,
+  0,
+  199
+ ],
+ "hotspots": [],
+ "hotspot_rule": "click inside rect i -> event action key -(1000+i) with the click action code ([0x254A], default 99; set by SET_CLICK_ACTION = var+50); HOTSPOT op toggles the sign of x2; right button -> action(WORLD, 0x46); objects need params reach_range (0357)",
+ "animation": null,
+ "script_triggers": 3,
+ "world_json": "M2_01.json"
+}

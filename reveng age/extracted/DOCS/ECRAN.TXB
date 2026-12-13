@@ -1,0 +1,57 @@
+ECRAN
+L'‚cran de stase
+r‚glable fournit une
+protection efficace
+contre presque tous les
+types d'armes connus
+
+FONCTIONNEMENT
+L'‚cran de stase fonctionne sur la mˆme
+‚nergie que les armes. La d‚pense sur le
+compteur "charge" d‚pend du pourcentage
+de protection r‚gl‚ sur le tableau de bord.
+
+PROTECTION CONTRE
+LASER
+Seuil minimum: 25%
+Compteur concern‚:
+Vie
+Unit‚: pourcentage
+
+PROTECTION CONTRE
+ETOURDISSEUR
+Seuil minimum: 25%
+Compteur concern‚:
+N‚ant
+Unit‚: secondes
+
+PROTECTION CONTRE
+LANCE-GAZ
+Seuil minimum: 25%
+Compteur concern‚:
+OxygŠne
+Unit‚: pourcentage
+
+PROTECTION CONTRE
+FUSIL A FUSION
+Seuil minimum: 25%
+Compteur concern‚:
+Temp‚rature
+Unit‚: degr‚s Celcius
+
+PROTECTION CONTRE
+SPHEROGEL
+Seuil minimum: 25%
+Compteur concern‚:
+Temp‚rature
+Unit‚: degr‚s Celcius
+
+PROTECTION CONTRE
+GRENADE OU MINE
+Seuil minimum: 25%
+Compteur concern‚:
+Vie
+Unit‚: pourcentage
+
+
+

@@ -1,0 +1,101 @@
+# VAISSEAU  header [-1, 5, 35, 33, 4, 170, 0, -1, 0, -32703]
+mtllib vga.mtl
+v 50 54 -26
+v 50 54 26
+v -55 54 26
+v -55 54 -26
+v -1 54 -54
+v -1 54 54
+v -1 18 54
+v -1 18 -54
+v 50 18 -26
+v -55 18 -26
+v -55 18 26
+v 50 18 26
+v 158 17 12
+v 141 8 14
+v 141 8 -14
+v 158 17 -12
+v -1 72 0
+v 22 0 -12
+v -1 0 -26
+v -1 0 26
+v -28 0 -12
+v -28 0 12
+v 22 0 12
+v -55 17 -162
+v -47 8 -146
+v -78 8 -129
+v -82 17 -147
+v -46 8 144
+v -55 17 162
+v -82 17 147
+v -77 8 126
+v -2 27 0
+v 114 21 0
+v -52 21 -108
+v -52 21 108
+usemtl p7
+f 9 8 5 1
+f 4 10 11 3
+f 2 6 7 12
+usemtl p3
+f 17 1 5
+usemtl p6
+f 17 2 1
+usemtl p3
+f 17 6 2
+usemtl p6
+f 17 5 4
+usemtl p3
+f 17 4 3
+usemtl p6
+f 17 3 6
+usemtl p5
+f 23 18 9 12
+usemtl p6
+f 18 19 8 9
+usemtl p5
+f 19 21 10 8
+usemtl p6
+f 21 22 11 10
+usemtl p5
+f 22 20 7 11
+usemtl p6
+f 23 12 7 20
+usemtl p4
+f 18 21 19
+usemtl p0
+f 18 23 22 21
+usemtl p4
+f 23 20 22
+usemtl p212
+f 15 16 13 14
+usemtl p5
+f 15 9 1 16
+usemtl p6
+f 13 16 1 2
+usemtl p5
+f 13 2 12 14
+usemtl p4
+f 14 12 9 15
+usemtl p5
+f 8 25 24 5
+usemtl p4
+f 8 10 26 25
+usemtl p212
+f 25 26 27 24
+usemtl p6
+f 5 24 27 4
+usemtl p5
+f 4 27 26 10
+usemtl p6
+f 6 3 30 29
+usemtl p5
+f 6 29 28 7
+usemtl p212
+f 28 29 30 31
+usemtl p5
+f 30 3 11 31
+usemtl p4
+f 31 11 7 28

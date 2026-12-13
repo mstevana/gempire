@@ -1,0 +1,24 @@
+# GRASS1  header: -1 3 14 4 4 30 100 180 400 -32768
+mtllib ega.mtl
+v 8 25 -10
+v 0 0 0
+v 0 10 -5
+v -2 10 -5
+v 8 30 0
+v 8 35 10
+v 2 4 0
+v -10 60 -5
+v 0 55 5
+v -5 7 3
+v 16 210 5
+v -10 59 -5
+v -10 4 -5
+v -10 22 -5
+usemtl c1
+f 1 2 3
+usemtl c2
+f 5 6 1
+usemtl c3
+f 8 9 6
+usemtl c11
+f 12 13 13

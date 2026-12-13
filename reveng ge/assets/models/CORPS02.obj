@@ -1,0 +1,36 @@
+# CORPS02  header: -1 3 12 11 2 100 100 150 300 -32704
+mtllib ega.mtl
+v -7 21 -2
+v -7 21 2
+v -4 21 -1
+v -4 21 1
+v -3 12 7
+v -3 12 -7
+v -1 16 0
+v 8 8 0
+v 24 4 0
+v 10 12 7
+v 10 12 -7
+v 3 12 0
+usemtl c8
+f 1 3 6
+usemtl c8
+f 1 2 4 3
+usemtl c8
+f 2 5 4
+usemtl c6
+f 2 1 6 5
+usemtl c8
+f 11 9 8 6
+usemtl c8
+f 10 5 8 9
+usemtl c6
+f 8 5 6
+usemtl c8
+f 6 3 11
+usemtl c8
+f 5 10 4
+usemtl c8
+f 3 4 10 11
+usemtl c6
+f 9 11 10

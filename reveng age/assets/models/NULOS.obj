@@ -1,0 +1,5 @@
+# NULOS  header [-1, 5, 1, 1, 0, 0, 100, -1, -1, -32768]
+mtllib vga.mtl
+v 0 0 0
+usemtl p1
+f 1

@@ -1,0 +1,41 @@
+# PISTOFRO  header [-1, 5, 17, 12, 3, 10, 100, -1, -1, -32704]
+mtllib vga.mtl
+v 3 4 -2
+v 3 4 2
+v 3 2 2
+v 3 2 -2
+v -8 2 -5
+v -8 2 5
+v -8 4 5
+v -8 4 -5
+v 10 4 -5
+v 10 4 5
+v -2 7 2
+v -4 0 3
+v -4 0 -2
+v -2 7 -2
+v -2 3 0
+v 0 3 -4
+v 0 3 4
+usemtl p1
+f 4 1 2 3
+usemtl p10
+f 1 4 5 8
+usemtl p8
+f 1 8 7 2
+usemtl p3
+f 8 5 6 7
+usemtl p10
+f 2 7 6 3
+usemtl p8
+f 3 6 5 4
+usemtl p3
+f 9 5 8
+usemtl p9
+f 9 8 14
+f 9 13 5
+f 10 11 7
+usemtl p3
+f 10 7 6
+usemtl p9
+f 10 6 12

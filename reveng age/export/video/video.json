@@ -1,0 +1,63 @@
+{
+ "game": "age",
+ "order": [
+  "DIO",
+  "DISK",
+  "CLA",
+  "PUCE",
+  "TOM"
+ ],
+ "note": "Tomahawk logo sequence (INTRO 0578:066D); frame 0 raw, then deltas; at most 30 fps; the player shows the last frame twice",
+ "videos": {
+  "CLA": {
+   "file": "CLA.IMD",
+   "size": 555978,
+   "header_count": 271,
+   "frames": 270,
+   "end_offset": 555976,
+   "palette": "CLA.CLT",
+   "frame_period_ms": 33,
+   "pngs": "CLA/000.png .. 269.png"
+  },
+  "DIO": {
+   "file": "DIO.IMD",
+   "size": 164880,
+   "header_count": 81,
+   "frames": 80,
+   "end_offset": 164878,
+   "palette": "DIO.CLT",
+   "frame_period_ms": 33,
+   "pngs": "DIO/000.png .. 079.png"
+  },
+  "DISK": {
+   "file": "DISK.IMD",
+   "size": 241700,
+   "header_count": 81,
+   "frames": 80,
+   "end_offset": 241698,
+   "palette": "DISK.CLT",
+   "frame_period_ms": 33,
+   "pngs": "DISK/000.png .. 079.png"
+  },
+  "PUCE": {
+   "file": "PUCE.IMD",
+   "size": 552620,
+   "header_count": 231,
+   "frames": 230,
+   "end_offset": 552618,
+   "palette": "PUCE.CLT",
+   "frame_period_ms": 33,
+   "pngs": "PUCE/000.png .. 229.png"
+  },
+  "TOM": {
+   "file": "TOM.IMD",
+   "size": 191359,
+   "header_count": 111,
+   "frames": 110,
+   "end_offset": 191357,
+   "palette": "TOM.CLT",
+   "frame_period_ms": 33,
+   "pngs": "TOM/000.png .. 109.png"
+  }
+ }
+}

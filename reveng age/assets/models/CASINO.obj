@@ -1,0 +1,46 @@
+# CASINO  header [-1, 5, 17, 14, 1, 100, 0, 1500, 0, -32704]
+mtllib vga.mtl
+v 48 50 -25
+v 48 50 25
+v 78 50 40
+v 78 50 -40
+v -78 50 -40
+v -48 50 -25
+v -78 50 40
+v -48 50 25
+v -97 40 -50
+v -97 40 50
+v 97 40 50
+v 97 40 -50
+v 48 30 25
+v -48 30 25
+v 48 30 -25
+v -48 30 -25
+v 0 42 5
+usemtl p7
+f 6 5 7 8
+usemtl p6
+f 5 9 10 7
+usemtl p5
+f 8 6 16 14
+usemtl p10
+f 10 9 16 14
+usemtl p5
+f 11 3 7 10
+usemtl p7
+f 3 2 8 7
+usemtl p4
+f 8 14 13 2
+usemtl p9
+f 11 10 14 13
+usemtl p6
+f 11 12 4 3
+usemtl p7
+f 4 1 2 3
+usemtl p5
+f 2 13 15 1
+usemtl p7
+f 16 9 5 6
+f 4 12 15 1
+usemtl p10
+f 11 13 15 12

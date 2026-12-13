@@ -1,0 +1,1383 @@
+{
+ "file": "M6_01.DAT",
+ "size": 1379,
+ "planet": 6,
+ "sublevel": 1,
+ "level_code": 601,
+ "strings_lang": "A",
+ "header": {
+  "byte0": 142,
+  "byte1": 142,
+  "mode": "2D view, window height 142 px"
+ },
+ "creature_species": [
+  {
+   "id": 2,
+   "name_str": 38,
+   "name": null,
+   "f02": 0,
+   "f03": 4,
+   "hp": 26,
+   "f06": 50,
+   "f07": 13,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 16,
+   "f0B": 15,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "26 00 00 04 1a 00 32 0d 03 00 10 0f 0f 00"
+  },
+  {
+   "id": 3,
+   "name_str": 23,
+   "name": "«Many thanks!»",
+   "f02": 4,
+   "f03": 0,
+   "hp": 40,
+   "f06": 15,
+   "f07": 20,
+   "f08": 3,
+   "f09": 15,
+   "f0A": 47,
+   "f0B": 49,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "17 00 04 00 28 00 0f 14 03 0f 2f 31 0f 00"
+  },
+  {
+   "id": 4,
+   "name_str": 27,
+   "name": null,
+   "f02": 4,
+   "f03": 246,
+   "hp": 30,
+   "f06": 20,
+   "f07": 15,
+   "f08": 3,
+   "f09": 8,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "1b 00 04 f6 1e 00 14 0f 03 08 36 38 0f 00"
+  },
+  {
+   "id": 5,
+   "name_str": 19,
+   "name": "«The Teknopopesse won't like it...»",
+   "f02": 2,
+   "f03": 0,
+   "hp": 70,
+   "f06": 20,
+   "f07": 35,
+   "f08": 3,
+   "f09": 15,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 5,
+   "f0D": 0,
+   "raw": "13 00 02 00 46 00 14 23 03 0f 36 38 05 00"
+  },
+  {
+   "id": 6,
+   "name_str": 26,
+   "name": "«Thanks again, and Good luck»\\«with your friend Dale!...»",
+   "f02": 5,
+   "f03": 0,
+   "hp": 80,
+   "f06": 25,
+   "f07": 40,
+   "f08": 3,
+   "f09": 8,
+   "f0A": 47,
+   "f0B": 49,
+   "f0C": 20,
+   "f0D": 0,
+   "raw": "1a 00 05 00 50 00 19 28 03 08 2f 31 14 00"
+  },
+  {
+   "id": 7,
+   "name_str": 34,
+   "name": null,
+   "f02": 5,
+   "f03": 251,
+   "hp": 60,
+   "f06": 15,
+   "f07": 30,
+   "f08": 3,
+   "f09": 10,
+   "f0A": 4,
+   "f0B": 12,
+   "f0C": 1,
+   "f0D": 0,
+   "raw": "22 00 05 fb 3c 00 0f 1e 03 0a 04 0c 01 00"
+  },
+  {
+   "id": 8,
+   "name_str": 36,
+   "name": null,
+   "f02": 5,
+   "f03": 246,
+   "hp": 24,
+   "f06": 10,
+   "f07": 12,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 4,
+   "f0B": 12,
+   "f0C": 10,
+   "f0D": 0,
+   "raw": "24 00 05 f6 18 00 0a 0c 03 00 04 0c 0a 00"
+  },
+  {
+   "id": 9,
+   "name_str": 20,
+   "name": "«Bring us a DARC to Tekno city»\\«and save us from the robots!»",
+   "f02": 4,
+   "f03": 0,
+   "hp": 60,
+   "f06": 25,
+   "f07": 30,
+   "f08": 3,
+   "f09": 15,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "14 00 04 00 3c 00 19 1e 03 0f 36 38 0f 00"
+  },
+  {
+   "id": 10,
+   "name_str": 21,
+   "name": "«Don't stay there!»\\«They'll find you!»",
+   "f02": 5,
+   "f03": 0,
+   "hp": 90,
+   "f06": 25,
+   "f07": 45,
+   "f08": 3,
+   "f09": 18,
+   "f0A": 47,
+   "f0B": 49,
+   "f0C": 5,
+   "f0D": 0,
+   "raw": "15 00 05 00 5a 00 19 2d 03 12 2f 31 05 00"
+  },
+  {
+   "id": 11,
+   "name_str": 22,
+   "name": "«Wow, great! We've won!»",
+   "f02": 4,
+   "f03": 0,
+   "hp": 100,
+   "f06": 25,
+   "f07": 50,
+   "f08": 3,
+   "f09": 18,
+   "f0A": 54,
+   "f0B": 56,
+   "f0C": 25,
+   "f0D": 0,
+   "raw": "16 00 04 00 64 00 19 32 03 12 36 38 19 00"
+  },
+  {
+   "id": 12,
+   "name_str": 38,
+   "name": null,
+   "f02": 4,
+   "f03": 0,
+   "hp": 22,
+   "f06": 50,
+   "f07": 11,
+   "f08": 3,
+   "f09": 0,
+   "f0A": 11,
+   "f0B": 13,
+   "f0C": 15,
+   "f0D": 0,
+   "raw": "26 00 04 00 16 00 32 0b 03 00 0b 0d 0f 00"
+  }
+ ],
+ "segment_repeaters": [],
+ "list_27ce": [],
+ "list_27f0": [],
+ "word_27d0": 1525,
+ "params": [
+  900,
+  25,
+  20,
+  10,
+  575,
+  75,
+  580,
+  30,
+  200,
+  100,
+  10,
+  100,
+  700,
+  10,
+  10,
+  5,
+  120,
+  60,
+  45,
+  90,
+  48,
+  224,
+  1,
+  0,
+  256,
+  70,
+  25,
+  100,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "npcs": [],
+ "sounds": [],
+ "strings": [
+  "Text Error",
+  "«You can't enter here!»\\«If a robot sees you...»",
+  "«Here the robots are»\\«in control...»",
+  "«Careful, I can see one!»",
+  "«They took over 3 months ago...»",
+  "«Since then, the robots force us»\\«to work like animals!»",
+  "«The Teknopopesse will see you!»\\«Activate the monitor!»",
+  "«I'm Karin Gestalt, Teknopopesse.»",
+  "«You want a Gravitik bomb»\\«to get back your friend?»",
+  "«I'd be delighted»\\«to give you one...»",
+  "«A Teckno gift for the Empire...»\\«But...»",
+  "«In return, you must help us»\\«to fix the robots!»",
+  "«It seems that Saar Soufi»\\«has got a DARC!»",
+  "«It's an anti-robot disruptor!»",
+  "«Bring us the DARC»\\«and I'll give you a Gravitik bomb...»",
+  "«You understand the terms»\\«of the bargain?» (Yes/No)",
+  "«As soon as you get the DARC,»\\«go to Tekno city!»",
+  "«Here's a fusion gun!...»\\«Good luck, may the science guide you...»",
+  "«You again!»\\«You haven't got the DARC..»",
+  "«The Teknopopesse won't like it...»",
+  "«Bring us a DARC to Tekno city»\\«and save us from the robots!»",
+  "«Don't stay there!»\\«They'll find you!»",
+  "«Wow, great! We've won!»",
+  "«Many thanks!»",
+  "«Dear Friend, what a victory!»",
+  "«I took the DARC and the Gravitik»\\«is in your inventory...»",
+  "«Thanks again, and Good luck»\\«with your friend Dale!...»"
+ ],
+ "code_size": 347,
+ "triggers": [
+  {
+   "index": 0,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 99,
+   "offset": 0
+  },
+  {
+   "index": 1,
+   "key": -999,
+   "key_ref": "WORLD",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 98,
+   "offset": 0
+  },
+  {
+   "index": 2,
+   "key": 100,
+   "key_ref": 100,
+   "w2_reload": 10,
+   "w4_filter_or_counter": 10,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 62
+  },
+  {
+   "index": 3,
+   "key": 101,
+   "key_ref": 101,
+   "w2_reload": 12,
+   "w4_filter_or_counter": 12,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 69
+  },
+  {
+   "index": 4,
+   "key": 102,
+   "key_ref": 102,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 86
+  },
+  {
+   "index": 5,
+   "key": 103,
+   "key_ref": 103,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 93
+  },
+  {
+   "index": 6,
+   "key": -1000,
+   "key_ref": "hotspot0",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 50,
+   "offset": 104
+  },
+  {
+   "index": 7,
+   "key": 1,
+   "key_ref": 1,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 114
+  },
+  {
+   "index": 8,
+   "key": 110,
+   "key_ref": 110,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 125
+  },
+  {
+   "index": 9,
+   "key": 111,
+   "key_ref": 111,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 132
+  },
+  {
+   "index": 10,
+   "key": 112,
+   "key_ref": 112,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 135
+  },
+  {
+   "index": 11,
+   "key": 113,
+   "key_ref": 113,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 138
+  },
+  {
+   "index": 12,
+   "key": 114,
+   "key_ref": 114,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 141
+  },
+  {
+   "index": 13,
+   "key": 115,
+   "key_ref": 115,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 144
+  },
+  {
+   "index": 14,
+   "key": 116,
+   "key_ref": 116,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 147
+  },
+  {
+   "index": 15,
+   "key": 117,
+   "key_ref": 117,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 150
+  },
+  {
+   "index": 16,
+   "key": 118,
+   "key_ref": 118,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 153
+  },
+  {
+   "index": 17,
+   "key": 119,
+   "key_ref": 119,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 169
+  },
+  {
+   "index": 18,
+   "key": 120,
+   "key_ref": 120,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 179
+  },
+  {
+   "index": 19,
+   "key": -1002,
+   "key_ref": "hotspot2",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 50,
+   "offset": 201
+  },
+  {
+   "index": 20,
+   "key": 130,
+   "key_ref": 130,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 209
+  },
+  {
+   "index": 21,
+   "key": 131,
+   "key_ref": 131,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 212
+  },
+  {
+   "index": 22,
+   "key": 132,
+   "key_ref": 132,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 215
+  },
+  {
+   "index": 23,
+   "key": 133,
+   "key_ref": 133,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 218
+  },
+  {
+   "index": 24,
+   "key": -1000,
+   "key_ref": "hotspot0",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 51,
+   "offset": 226
+  },
+  {
+   "index": 25,
+   "key": 150,
+   "key_ref": 150,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 240
+  },
+  {
+   "index": 26,
+   "key": 151,
+   "key_ref": 151,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 243
+  },
+  {
+   "index": 27,
+   "key": 160,
+   "key_ref": 160,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 246
+  },
+  {
+   "index": 28,
+   "key": 161,
+   "key_ref": 161,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 249
+  },
+  {
+   "index": 29,
+   "key": 162,
+   "key_ref": 162,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 256
+  },
+  {
+   "index": 30,
+   "key": 170,
+   "key_ref": 170,
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 13,
+   "event_name": "label",
+   "param": 255,
+   "offset": 267
+  },
+  {
+   "index": 31,
+   "key": -1000,
+   "key_ref": "hotspot0",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 52,
+   "offset": 275
+  },
+  {
+   "index": 32,
+   "key": -1002,
+   "key_ref": "hotspot2",
+   "w2_reload": 0,
+   "w4_filter_or_counter": 0,
+   "event": 16,
+   "event_name": "action",
+   "param": 52,
+   "offset": 289
+  },
+  {
+   "index": 33,
+   "key": 0,
+   "key_ref": "global",
+   "w2_reload": 4,
+   "w4_filter_or_counter": 4,
+   "event": 41,
+   "event_name": "near_repeat",
+   "param": 0,
+   "offset": 297
+  }
+ ],
+ "script": [
+  {
+   "pc": 0,
+   "op": 18,
+   "text": "FX_OBJ self bit=99 val=99"
+  },
+  {
+   "pc": 5,
+   "op": 60,
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 7,
+   "op": 35,
+   "text": "SET_VAR obj#1 0"
+  },
+  {
+   "pc": 11,
+   "op": 35,
+   "text": "SET_VAR obj#2 0"
+  },
+  {
+   "pc": 15,
+   "op": 68,
+   "text": "SET_CLICK_ACTION gvar21+50"
+  },
+  {
+   "pc": 18,
+   "op": 55,
+   "text": "HOTSPOT 2 0"
+  },
+  {
+   "pc": 21,
+   "op": 51,
+   "text": "ANIM_START 0 1 0"
+  },
+  {
+   "pc": 25,
+   "op": 51,
+   "text": "ANIM_START 1 1 0"
+  },
+  {
+   "pc": 29,
+   "op": 51,
+   "text": "ANIM_START 5 1 0"
+  },
+  {
+   "pc": 33,
+   "op": 51,
+   "text": "ANIM_START 6 1 0"
+  },
+  {
+   "pc": 37,
+   "op": 51,
+   "text": "ANIM_START 7 0 0"
+  },
+  {
+   "pc": 41,
+   "op": 51,
+   "text": "ANIM_START 8 1 0"
+  },
+  {
+   "pc": 45,
+   "op": 69,
+   "text": "SET_GLOBAL_TIMERS 0"
+  },
+  {
+   "pc": 47,
+   "op": 36,
+   "text": "IF_VAR gvar21 == 2"
+  },
+  {
+   "pc": 51,
+   "op": 37,
+   "text": "SKIP 1"
+  },
+  {
+   "pc": 53,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 54,
+   "op": 51,
+   "text": "ANIM_START 9 4 10"
+  },
+  {
+   "pc": 58,
+   "op": 55,
+   "text": "HOTSPOT 2 1"
+  },
+  {
+   "pc": 61,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 62,
+   "op": 51,
+   "text": "ANIM_START 3 2 7"
+  },
+  {
+   "pc": 66,
+   "op": 2,
+   "text": "MSG \"«You can't enter here!»\\«If a robot sees you...»\""
+  },
+  {
+   "pc": 68,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 69,
+   "op": 51,
+   "text": "ANIM_START 3 2 7"
+  },
+  {
+   "pc": 73,
+   "op": 2,
+   "text": "MSG \"«Here the robots are»\\«in control...»\""
+  },
+  {
+   "pc": 75,
+   "op": 60,
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 77,
+   "op": 53,
+   "text": "ANIM_STOP 1"
+  },
+  {
+   "pc": 79,
+   "op": 51,
+   "text": "ANIM_START 2 1 0"
+  },
+  {
+   "pc": 83,
+   "op": 69,
+   "text": "SET_GLOBAL_TIMERS 1"
+  },
+  {
+   "pc": 85,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 86,
+   "op": 51,
+   "text": "ANIM_START 3 2 7"
+  },
+  {
+   "pc": 90,
+   "op": 2,
+   "text": "MSG \"«They took over 3 months ago...»\""
+  },
+  {
+   "pc": 92,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 93,
+   "op": 51,
+   "text": "ANIM_START 3 2 7"
+  },
+  {
+   "pc": 97,
+   "op": 2,
+   "text": "MSG \"«Since then, the robots force us»\\«to work like animals!»\""
+  },
+  {
+   "pc": 99,
+   "op": 69,
+   "text": "SET_GLOBAL_TIMERS 1"
+  },
+  {
+   "pc": 101,
+   "op": 60,
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 103,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 104,
+   "op": 53,
+   "text": "ANIM_STOP 7"
+  },
+  {
+   "pc": 106,
+   "op": 66,
+   "text": "CALL_VAR label(obj#1.var + 100)"
+  },
+  {
+   "pc": 110,
+   "op": 67,
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 113,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 114,
+   "op": 36,
+   "text": "IF_VAR obj#2.var == 0"
+  },
+  {
+   "pc": 118,
+   "op": 2,
+   "text": "MSG \"«The Teknopopesse will see you!»\\«Activate the monitor!»\""
+  },
+  {
+   "pc": 120,
+   "op": 52,
+   "text": "ANIM_SET 7 1 0"
+  },
+  {
+   "pc": 124,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 125,
+   "op": 2,
+   "text": "MSG \"«I'm Karin Gestalt, Teknopopesse.»\""
+  },
+  {
+   "pc": 127,
+   "op": 35,
+   "text": "SET_VAR obj#2 1"
+  },
+  {
+   "pc": 131,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 132,
+   "op": 2,
+   "text": "MSG \"«You want a Gravitik bomb»\\«to get back your friend?»\""
+  },
+  {
+   "pc": 134,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 135,
+   "op": 2,
+   "text": "MSG \"«I'd be delighted»\\«to give you one...»\""
+  },
+  {
+   "pc": 137,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 138,
+   "op": 2,
+   "text": "MSG \"«A Teckno gift for the Empire...»\\«But...»\""
+  },
+  {
+   "pc": 140,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 141,
+   "op": 2,
+   "text": "MSG \"«In return, you must help us»\\«to fix the robots!»\""
+  },
+  {
+   "pc": 143,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 144,
+   "op": 2,
+   "text": "MSG \"«It seems that Saar Soufi»\\«has got a DARC!»\""
+  },
+  {
+   "pc": 146,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 147,
+   "op": 2,
+   "text": "MSG \"«It's an anti-robot disruptor!»\""
+  },
+  {
+   "pc": 149,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 150,
+   "op": 2,
+   "text": "MSG \"«Bring us the DARC»\\«and I'll give you a Gravitik bomb...»\""
+  },
+  {
+   "pc": 152,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 153,
+   "op": 2,
+   "text": "MSG \"«You understand the terms»\\«of the bargain?» (Yes/No)\""
+  },
+  {
+   "pc": 155,
+   "op": 38,
+   "text": "IF_YESNO 1"
+  },
+  {
+   "pc": 157,
+   "op": 37,
+   "text": "SKIP 3"
+  },
+  {
+   "pc": 159,
+   "op": 35,
+   "text": "SET_VAR obj#1 5"
+  },
+  {
+   "pc": 163,
+   "op": 2,
+   "text": "MSG \"«It seems that Saar Soufi»\\«has got a DARC!»\""
+  },
+  {
+   "pc": 165,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 166,
+   "op": 2,
+   "text": "MSG \"«As soon as you get the DARC,»\\«go to Tekno city!»\""
+  },
+  {
+   "pc": 168,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 169,
+   "op": 2,
+   "text": "MSG \"«Here's a fusion gun!...»\\«Good luck, may the science guide you...»\""
+  },
+  {
+   "pc": 171,
+   "op": 22,
+   "text": "ITEM_PUT item9"
+  },
+  {
+   "pc": 173,
+   "op": 60,
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 175,
+   "op": 70,
+   "text": "AFTER 4 120"
+  },
+  {
+   "pc": 178,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 179,
+   "op": 2,
+   "text": "MSG <clear>"
+  },
+  {
+   "pc": 181,
+   "op": 65,
+   "text": "SET_GVAR gvar21 = 1"
+  },
+  {
+   "pc": 184,
+   "op": 65,
+   "text": "SET_GVAR gvar20 = 2"
+  },
+  {
+   "pc": 187,
+   "op": 65,
+   "text": "SET_GVAR gvar90 = 1"
+  },
+  {
+   "pc": 190,
+   "op": 65,
+   "text": "SET_GVAR gvar24 = 0"
+  },
+  {
+   "pc": 193,
+   "op": 20,
+   "text": "EXTERN 5 1 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 200,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 201,
+   "op": 66,
+   "text": "CALL_VAR label(obj#1.var + 110)"
+  },
+  {
+   "pc": 205,
+   "op": 67,
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 208,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 209,
+   "op": 2,
+   "text": "MSG \"«You again!»\\«You haven't got the DARC..»\""
+  },
+  {
+   "pc": 211,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 212,
+   "op": 2,
+   "text": "MSG \"«The Teknopopesse won't like it...»\""
+  },
+  {
+   "pc": 214,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 215,
+   "op": 2,
+   "text": "MSG \"«Bring us a DARC to Tekno city»\\«and save us from the robots!»\""
+  },
+  {
+   "pc": 217,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 218,
+   "op": 2,
+   "text": "MSG \"«Don't stay there!»\\«They'll find you!»\""
+  },
+  {
+   "pc": 220,
+   "op": 60,
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 222,
+   "op": 70,
+   "text": "AFTER 4 120"
+  },
+  {
+   "pc": 225,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 226,
+   "op": 53,
+   "text": "ANIM_STOP 7"
+  },
+  {
+   "pc": 228,
+   "op": 51,
+   "text": "ANIM_START 3 2 7"
+  },
+  {
+   "pc": 232,
+   "op": 66,
+   "text": "CALL_VAR label(obj#1.var + 130)"
+  },
+  {
+   "pc": 236,
+   "op": 67,
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 239,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 240,
+   "op": 2,
+   "text": "MSG \"«Wow, great! We've won!»\""
+  },
+  {
+   "pc": 242,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 243,
+   "op": 2,
+   "text": "MSG \"«Many thanks!»\""
+  },
+  {
+   "pc": 245,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 246,
+   "op": 2,
+   "text": "MSG \"«Dear Friend, what a victory!»\""
+  },
+  {
+   "pc": 248,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 249,
+   "op": 2,
+   "text": "MSG \"«I took the DARC and the Gravitik»\\«is in your inventory...»\""
+  },
+  {
+   "pc": 251,
+   "op": 23,
+   "text": "ITEM_TAKE item5"
+  },
+  {
+   "pc": 253,
+   "op": 22,
+   "text": "ITEM_PUT item22"
+  },
+  {
+   "pc": 255,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 256,
+   "op": 2,
+   "text": "MSG \"«Thanks again, and Good luck»\\«with your friend Dale!...»\""
+  },
+  {
+   "pc": 258,
+   "op": 60,
+   "text": "VIEW_MODE 0"
+  },
+  {
+   "pc": 260,
+   "op": 65,
+   "text": "SET_GVAR gvar21 = 3"
+  },
+  {
+   "pc": 263,
+   "op": 70,
+   "text": "AFTER 4 170"
+  },
+  {
+   "pc": 266,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 267,
+   "op": 20,
+   "text": "EXTERN 5 5 0   ; goto_level(p=a,n=b)"
+  },
+  {
+   "pc": 274,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 275,
+   "op": 36,
+   "text": "IF_VAR obj#1.var == 2"
+  },
+  {
+   "pc": 279,
+   "op": 37,
+   "text": "SKIP 2"
+  },
+  {
+   "pc": 281,
+   "op": 66,
+   "text": "CALL_VAR label(obj#1.var + 150)"
+  },
+  {
+   "pc": 285,
+   "op": 67,
+   "text": "INC_VAR obj#1"
+  },
+  {
+   "pc": 288,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 289,
+   "op": 66,
+   "text": "CALL_VAR label(obj#2.var + 160)"
+  },
+  {
+   "pc": 293,
+   "op": 67,
+   "text": "INC_VAR obj#2"
+  },
+  {
+   "pc": 296,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 297,
+   "op": 69,
+   "text": "SET_GLOBAL_TIMERS 0"
+  },
+  {
+   "pc": 299,
+   "op": 36,
+   "text": "IF_VAR obj#1.var == 4"
+  },
+  {
+   "pc": 303,
+   "op": 37,
+   "text": "SKIP 7"
+  },
+  {
+   "pc": 305,
+   "op": 53,
+   "text": "ANIM_STOP 7"
+  },
+  {
+   "pc": 307,
+   "op": 53,
+   "text": "ANIM_STOP 2"
+  },
+  {
+   "pc": 309,
+   "op": 51,
+   "text": "ANIM_START 1 1 0"
+  },
+  {
+   "pc": 313,
+   "op": 51,
+   "text": "ANIM_START 3 2 7"
+  },
+  {
+   "pc": 317,
+   "op": 2,
+   "text": "MSG \"«Careful, I can see one!»\""
+  },
+  {
+   "pc": 319,
+   "op": 60,
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 321,
+   "op": 0,
+   "text": "END"
+  },
+  {
+   "pc": 322,
+   "op": 51,
+   "text": "ANIM_START 9 6 3"
+  },
+  {
+   "pc": 326,
+   "op": 52,
+   "text": "ANIM_SET 3 2 7"
+  },
+  {
+   "pc": 330,
+   "op": 52,
+   "text": "ANIM_SET 7 9 1"
+  },
+  {
+   "pc": 334,
+   "op": 55,
+   "text": "HOTSPOT 0 0"
+  },
+  {
+   "pc": 337,
+   "op": 55,
+   "text": "HOTSPOT 2 1"
+  },
+  {
+   "pc": 340,
+   "op": 60,
+   "text": "VIEW_MODE 1"
+  },
+  {
+   "pc": 342,
+   "op": 35,
+   "text": "SET_VAR obj#1 0"
+  },
+  {
+   "pc": 346,
+   "op": 0,
+   "text": "END"
+  }
+ ]
+}

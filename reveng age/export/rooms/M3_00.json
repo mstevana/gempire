@@ -1,0 +1,15 @@
+{
+ "game": "age",
+ "format": "age-room-1",
+ "level": "M3_00",
+ "view_height": 150,
+ "palette": "2S3_00.CLT",
+ "backdrop": null,
+ "note": "no backdrop IMS (only the palette 2S3_00.CLT); the 3D world of the level is drawn",
+ "viewport_lrtb": null,
+ "hotspots": [],
+ "hotspot_rule": "click inside rect i -> event action key -(1000+i) with the click action code ([0x254A], default 99; set by SET_CLICK_ACTION = var+50); HOTSPOT op toggles the sign of x2; right button -> action(WORLD, 0x46); objects need params reach_range (0357)",
+ "animation": null,
+ "script_triggers": 4,
+ "world_json": "M3_00.json"
+}

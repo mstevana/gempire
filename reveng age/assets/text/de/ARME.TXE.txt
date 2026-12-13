@@ -1,0 +1,68 @@
+[LASER]
+LASER
+Waffe mit Laserstrahl
+Energieverbrauch: 10%
+Einsatz: Zerstörung
+Anmerkung: kann manche
+Fallen auslösen
+.
+
+[ETOUR]
+SCHALLÄHMER
+Ultraschallwaffe
+Energieverbrauch: 10%
+Einsatz: zur Lähmung
+Anmerkung: Wirkung
+nur sehr kurz
+.
+
+[GAZ]
+GASPROJEKTOR
+Schleudert Kampfgas
+Energieverbrauch: 20%
+Einsatz: erstickend
+Anmerkung: zerstört
+Umgebungssauerstoff
+.
+
+[FUSION]
+FUSIONSGEWEHR
+Schleudert Plasma
+Energieverbrauch: 30%
+Einsatz: Zerstörung
+Anmerkung: erhöht die
+Innentemperatur
+.
+
+[SPHEROGEL]
+SPHÄROFROS
+Schleudert Kältegas
+Energieverbrauch: 10%
+Einsatz: zur Lähmung
+Anmerkung: friert
+Mechanikbauteile ein
+.
+
+[GRENADE]
+GRANATE
+A-Bombe, auswerfbar
+Energieverbrauch: 0%
+Einsatz: Vernichtung
+Anmerkung: unwirksam
+gegen Beta-Schilde
+.
+
+[MINE]
+MINE
+Neutronenbombe
+Energieverbrauch: 0%
+Einsatz: Vernichtung
+Anmerkung: Auslösung
+durch Näherungssensor
+.
+
+[TEST]
+Aktion
+Funktion
+.
+
